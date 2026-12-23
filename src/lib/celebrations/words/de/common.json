@@ -1,0 +1,102 @@
+{
+	"heading": {
+		"birthday": "Alles Gute zum Geburtstag",
+		"mothers_day": "Alles Liebe zum Muttertag",
+		"fathers_day": "Alles Liebe zum Vatertag",
+		"grandmothers_day": "Alles Liebe zum Omatag",
+		"grandfathers_day": "Alles Liebe zum Opatag",
+		"womens_day": "Alles Liebe zum Frauentag",
+		"mens_day": "Alles Gute zum Männertag",
+		"childrens_day": "Alles Liebe zum Kindertag"
+	},
+	"from": "von {from}",
+	"open": "Zum Öffnen antippen",
+	"pull": "Zieh es heraus",
+	"openCard": "Karte aufklappen",
+	"closeCard": "Karte zuklappen",
+	"prev": "Vorherige Seite",
+	"next": "Nächste Seite",
+	"page": "{n} von {total}",
+	"openings": {
+		"letter": ["Dreh ihn um", "Brich das Siegel", "Zieh sie heraus"],
+		"cake": ["Puste die Kerzen aus", "Nimm dein Geschenk"],
+		"bouquet": ["Antippen, damit es blüht", "Nimm dein Geschenk"],
+		"doorstep": ["Drück auf die Klingel", "Reiß das Klebeband ab", "Hol es heraus"]
+	},
+	"years": { "one": "{n} Jahr", "other": "{n} Jahre" },
+	"onWeekday": ["an einem Sonntag", "an einem Montag", "an einem Dienstag", "an einem Mittwoch", "an einem Donnerstag", "an einem Freitag", "an einem Samstag"],
+	"issue": "Ausgabe {age}",
+	"issueNoAge": "Sonderausgabe",
+	"since": "Erscheint einmal im Jahr, seit {year}",
+	"sinceNoYear": "Auflage: ein Exemplar",
+	"coverTree": "{n} Menschen, ein Anfang",
+	"coverTreeSub": "Die Familie, die mit [ihm|ihr] begann, auf einer Seite",
+	"coverSaying": "Das Zitat des Jahres",
+	"born": "{name} kam am {date} zur Welt, {weekday}. Seitdem ist nichts mehr, wie es war.",
+	"bornUnknown": "{name}. Du glaubst, du kennst diesen Menschen? Lies weiter.",
+	"traits": "Im Detail",
+	"gallery": ["Die", "Sammlung"],
+	"captions": ["(warm)", "(brennt immer)", "(in voller Blüte)", "(der Weg nach Hause)"],
+	"sayingIntro": "Wie [er|sie] immer sagt",
+	"facts": ["Was über dich", "wirklich stimmt"],
+	"factsHint": "Tipp auf eine Zahl",
+	"tree": ["Mit dir", "fing es an"],
+	"memory": "Die eine Erinnerung",
+	"letter": "Brief aus der Redaktion",
+	"coupons": "An der Linie ausschneiden",
+	"couponTitle": "Gutschein für",
+	"couponSmall": "Unbegrenzt gültig. Nicht übertragbar.",
+	"factList": {
+		"weekday": "Du kamst {weekday} zur Welt. Seitdem ist das unser liebster Tag der Woche.",
+		"days": "Tage gibt es dich schon auf der Welt. Für jeden davon fiele uns ein Danke ein.",
+		"cups": "Tassen Tee und Kaffee, grob geschätzt. Mindestens die Hälfte wurde kalt, weil jemand etwas von dir wollte.",
+		"moons": "Vollmonde haben schon auf dich heruntergeschaut. Eine bessere Aussicht hatte keiner von ihnen.",
+		"seasons": [
+			"Winter liegen hinter dir, und nach jedem hat wieder etwas geblüht.",
+			"Mal ist der Frühling zu deinem Geburtstag wiedergekommen. Wir machen das genauso.",
+			"Sommer sind schon zu deinem Geburtstag erschienen. Kein einziger kam zu spät.",
+			"Mal Herbst bisher. Mit dir war jeder ein bisschen wärmer."
+		],
+		"family": "von uns gibt es nur, weil es dich gibt. Im Stammbaum gezählt und zweimal nachgerechnet.",
+		"letters": "Buchstaben hat dein Name. Wir haben probeweise einen weggelassen. Das warst dann nicht mehr du.",
+		"dayOfYear": "ist die Nummer dieses Tages im Jahr. Wir nennen ihn einfach deinen.",
+		"one": "Mal gibt es dich. Wir haben wirklich gründlich gesucht."
+	},
+	"covers": {
+		"news": {
+			"paper": "Familienblatt",
+			"price": "Preis: ein Anruf",
+			"birthday": "{name} wird {age}",
+			"birthdayNoAge": "{name} hat Geburtstag",
+			"other": "{name} hat es wieder geschafft",
+			"sub": "Familie stimmt geschlossen dafür. Gegenstimmen wurden nicht gezählt, es gab keine.",
+			"caption": "Unsere Redaktion suchte nach Fehlern. Sie sucht noch.",
+			"column": "Kurz vor Druckschluss",
+			"quote": "Zitat des Tages",
+			"weather": "Wetter",
+			"weatherText": "Nimm eine Jacke mit."
+		},
+		"sport": { "kicker": "Meisterausgabe", "head": "[Sieger|Siegerin]", "season": "Saison {age}", "seasonNoAge": "Diese Saison", "line": "Zu Hause ungeschlagen" },
+		"science": {
+			"journal": "Annalen der Forschung",
+			"field": "über einen einzigen Menschen",
+			"title": "{name}: ein Phänomen, das die Wissenschaft nicht erklären kann",
+			"since": "Die Beobachtungen begannen {year}.",
+			"figure": "Abb. 1. Alles dreht sich um [ihn|sie].",
+			"reviewed": "Von der ganzen Familie begutachtet, einstimmig"
+		},
+		"comic": { "issue": "Heft", "hero": "Super {name}", "burst": "Zack!", "price": "Unbezahlbar", "foot": "Der Umhang ist in der Wäsche" },
+		"film": { "intro": "{from} präsentiert", "tag": "Nach einer wahren Geschichte", "credits": "Mit {names}", "season": "In allen Wohnzimmern seit {year}" },
+		"travel": { "top": "Bring mich zurück ins Jahr", "topNoYear": "Nächster Halt", "bottom": "Wo alles begann", "bottomNoYear": "Hier ist es am schönsten", "small": "Einfache Fahrt nicht erhältlich. Man kommt immer wieder." },
+		"storybook": { "top": "Es war einmal und ist noch immer", "by": "erzählt von {from}" }
+	},
+	"card": {
+		"office": "Amt für Familienangelegenheiten",
+		"certificate": "Urkunde Nr.",
+		"issuedTo": "ausgestellt für",
+		"signed": "gezeichnet, das Amt",
+		"pressed": "Gepresst seit {year}",
+		"pressedNoYear": "Limitierte Pressung",
+		"sideA": "SEITE A"
+	}
+}

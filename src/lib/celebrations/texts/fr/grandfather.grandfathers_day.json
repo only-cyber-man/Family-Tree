@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Dans ton tiroir",
+			"body": "Le caillou peint, le marque-page, la photo floue : tu as tout gardé, à côté des papiers importants. Je suis {tombé|tombée} dessus un jour en cherchant un crayon et j’ai refermé tout doucement. Bonne fête, Papi."
+		},
+		{
+			"title": "La moitié de la couverture",
+			"body": "Tu en prends un bout et tu me pousses l’autre sans quitter l’écran des yeux. Il ne se passe rien, on regarde des gens pousser des troncs dans un documentaire. C’est l’un de mes endroits préférés sur terre. Bonne fête des Grands-Pères."
+		},
+		{
+			"title": "Quand tu m’expliques une étoile",
+			"body": "Tu lèves le bras, tu attends que mes yeux trouvent, tu ne te presses pas. Je ne vois pas toujours la bonne, mais je vois ton visage tourné vers le haut. Bonne fête, Papi. Moi, c’est comme ça que je m’oriente."
+		},
+		{
+			"title": "« Tu as fait bonne route ? »",
+			"body": "Tu le demandes avant tout le reste. Et tu veux vraiment savoir : les bouchons, la pluie, la sortie que j’ai prise. J’ai toujours l’impression d’être {attendu|attendue} depuis le matin. Bonne fête, Papi."
+		}
+	],
+	"funny": [
+		{
+			"title": "Toc toc sur le baromètre",
+			"body": "Tu le tapotes, tu fais « mmh », et tu annonces de la pluie. Dehors, grand soleil. Mon téléphone aussi dit grand soleil. À seize heures, tout le monde est trempé et toi tu as ton imperméable. Bonne fête, monsieur Météo."
+		},
+		{
+			"title": "Fleuve russe, en deux lettres",
+			"body": "Tu connais la réponse, Papi. Tu la connais depuis toujours. Mais tu me regardes par-dessus la grille, le stylo en l’air, et tu attends que je transpire. Bonne fête au seul homme qui fait passer des examens avec des mots croisés."
+		},
+		{
+			"title": "Silence, c’est l’étape de montagne",
+			"body": "Du pied du col jusqu’à l’arrivée, plus personne ne parle. Tu pousses les coureurs avec les épaules, tu freines dans les virages, tu finis en nage. Franchement, Papi, il te faudrait un maillot. Bonne fête des Grands-Pères au vrai vainqueur."
+		},
+		{
+			"title": "Le chemin de l’école",
+			"body": "Quinze kilomètres, de la neige toute l’année, et ça montait à l’aller comme au retour. Je ne conteste rien, Papi. Je voudrais simplement voir la carte. Bonne fête, et raconte encore, on n’en était qu’au loup."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu plantes quand même",
+			"body": "Un noyau, une graine, un bout de branche dans un verre d’eau. Tu sais qu’il faudra des années et ça ne t’a jamais découragé. J’essaie de faire pareil avec mes projets. Bonne fête, Papi, à toi et à tout ce qui pousse grâce à toi."
+		},
+		{
+			"title": "On vient te demander conseil",
+			"body": "Et tu ne réponds pas tout de suite. Tu te grattes la joue, tu demandes deux précisions, puis tu dis une phrase. Une seule. On repart avec comme avec un outil prêté. Je suis {fier|fière} d’avoir la clé de l’atelier. Bonne fête, Papi."
+		},
+		{
+			"title": "Tu as appris à dire les choses",
+			"body": "Ce n’était sûrement pas ton point fort au départ. Pourtant, un jour, tu m’as dit que tu étais content que je sois là, en regardant tes chaussures. J’ai mesuré le chemin. Bravo, Papi, et bonne fête des Grands-Pères."
+		},
+		{
+			"title": "« Ça fait du bien à la terre »",
+			"body": "C’est ce que tu dis quand il pleut. Et quand on est en retard, « on verra mieux le paysage ». Au début ça m’agaçait, maintenant je trouve ça héroïque. Je suis {fier|fière} de ton fichu bon caractère, Papi. Bonne fête."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Des marrons plein les poches",
+			"body": "On en ramassait plus qu’il n’en fallait, lisses et froids comme des bijoux. Tu avais toujours des allumettes pour leur faire des pattes. Le troupeau séchait sur le rebord de la fenêtre. Bonne fête, Papi, j’ai gardé l’âme d’un berger."
+		},
+		{
+			"title": "Le bouchon sur l’eau",
+			"body": "Il ne fallait pas parler, à cause des poissons. On n’en a pas attrapé beaucoup. J’ai compris plus tard que c’était ta façon de m’apprendre à être bien à côté de quelqu’un, sans rien faire. Bonne fête des Grands-Pères."
+		},
+		{
+			"title": "À la une, à la deux",
+			"body": "Tu m’attrapais sous les bras, je m’envolais par-dessus la flaque, et tu faisais un bruit d’avion très approximatif. Je demandais encore. Tu disais « la dernière », et ce n’était jamais la dernière. Bonne fête, Papi."
+		},
+		{
+			"title": "Le chapeau en papier journal",
+			"body": "Un pli, deux plis, un coup sec avec l’ongle, et j’étais {promu capitaine|promue capitaine} jusqu’au dîner. L’encre me restait sur le front. Tu te mettais au garde-à-vous chaque fois que je passais. Bonne fête, mon général."
+		}
+	],
+	"short": [
+		{
+			"title": "Bonne fête, Papi",
+			"body": "Dis quelque chose de bougon, que je sache que ça t’a fait plaisir."
+		},
+		{
+			"title": "Ton rire tout en épaules",
+			"body": "Il ne fait pas de bruit et il remplit la pièce. Bonne fête, Papi."
+		},
+		{
+			"title": "Merci de ralentir pour moi",
+			"body": "Et merci de m’avoir appris à ralentir. Bonne fête des Grands-Pères."
+		},
+		{
+			"title": "Tu m’en racontes une ?",
+			"body": "J’apporte les gâteaux, tu apportes le passé. Bonne fête, Papi."
+		}
+	]
+}

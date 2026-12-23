@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Llamas y no dices ni hola",
+			"body": "Empiezas por la mitad: «total, que al final no fue». Y yo sé de quién hablas, qué pasó antes y qué cara tienes. No necesito el principio. Contigo hay cosas que llevan toda la vida empezadas. Muchísimas felicidades, hermana. Total, que te quiero."
+		},
+		{
+			"title": "Nos miramos y ya está",
+			"body": "Alguien suelta una frase en la mesa, levanto la vista y tú ya me estabas mirando. Un segundo. No hace falta comentarlo ni después. Me da pena la gente que tiene que explicar los chistes. Hoy, cuando traigan la tarta, mírame."
+		},
+		{
+			"title": "Dijiste que habías sido tú",
+			"body": "No habías sido tú. Cargaste con la bronca, miraste al suelo y ni siquiera me guiñaste un ojo. No recuerdo qué rompí, pero sí que aquel día decidí quererte para siempre. Felicidades, hermana. Aquella te la debo."
+		},
+		{
+			"title": "Contigo no hace falta ordenar",
+			"body": "Vienes, apartas la ropa de la silla y te sientas. Ni la casa ni yo tenemos que estar presentables. Descanso más en una hora así que en una semana de vacaciones. Feliz cumpleaños. La silla está llena de ropa y es toda tuya."
+		}
+	],
+	"funny": [
+		{
+			"title": "Qué bonito tu suéter",
+			"body": "A mí también me lo parecía cuando desapareció de mi armario. Dices que te lo regalé. Dices que hay testigos. Feliz cumpleaños, hermana. Mi regalo viene con recibo, foto y fecha, para que esta vez quede clara la propiedad."
+		},
+		{
+			"title": "Solo yo puedo decirte eso",
+			"body": "Si alguien se mete contigo, lo miro como quien elige arma. Luego llego a casa y te digo exactamente lo mismo, pero con cariño y con ejemplos. Es un derecho de nacimiento, hermana. Feliz cumpleaños. Hoy lo dejo descansar."
+		},
+		{
+			"title": "Reglas del juego que te inventabas",
+			"body": "«No vale, porque tú estabas en casa.» «Tu casa era esa baldosa.» «Las baldosas cambian los martes.» Nunca he ganado nada contra ti y nunca he entendido por qué. Feliz cumpleaños, hermana. ¿Hoy qué baldosa es?"
+		},
+		{
+			"title": "Once capturas de pantalla",
+			"body": "Sin saludo, sin contexto y con un círculo rojo. «MIRA.» «¿LO VES?» Lo veo, hermana. Todavía no sé quién es esa gente, pero ya estoy de tu parte y muy {indignado|indignada}. Feliz cumpleaños. Manda más."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tú preguntas lo que cuesta preguntar",
+			"body": "En la consulta, en el banco, en la reunión donde todos asienten sin haber entendido. «Perdone, ¿me lo explica otra vez?» Yo voy detrás asintiendo. Menos mal que en esta familia hay una como tú, hermana. Feliz cumpleaños."
+		},
+		{
+			"title": "Cambiaste de rumbo",
+			"body": "Y nos lo contaste cuando ya estaba decidido, untando el pan. Unos se preocuparon, otros opinaron. Yo pensé que nunca había visto a nadie girar tan despacio y tan segura. Feliz cumpleaños, hermana. Qué ganas de ver adónde vas."
+		},
+		{
+			"title": "Presumo de ti a tus espaldas",
+			"body": "Con compañeros, con desconocidos, una vez con un taxista. Digo «mi hermana» y me lanzo. A la cara te digo que se te han quemado las tostadas. Hoy, por tu cumpleaños, junto las dos cosas: eres increíble y huele a quemado."
+		},
+		{
+			"title": "Haces hueco a la verdad",
+			"body": "Me dijiste que me estaba equivocando y luego te quedaste a cenar. Las dos cosas. Mucha gente hace solo la primera o solo la segunda. Tú me la dices entera y te sirves más ensalada. Feliz cumpleaños, hermana. No cambies."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "«¿Estás {despierto|despierta}?»",
+			"body": "Con la luz ya apagada, muy bajito. Y claro que lo estaba. Hablábamos de nada hasta que una de las dos voces dejaba de contestar. Aún me entran ganas de preguntártelo algunas noches. Feliz cumpleaños, hermana. ¿Estás despierta?"
+		},
+		{
+			"title": "Gran espectáculo en el salón",
+			"body": "Había entradas de papel, telón de manta y una coreografía con un solo paso, repetido. El público bostezaba con mucho amor. Tú saludabas como en un teatro de verdad. Feliz cumpleaños, hermana. Yo sigo sabiéndome el paso."
+		},
+		{
+			"title": "Contra la pared o en el borde",
+			"body": "Peleamos por el lado de la cama, por la ventana, por el vaso azul. Había otros nueve vasos. Hoy te lo dejaría sin pensarlo y sé que tú a mí también, y sería mucho más aburrido. Feliz cumpleaños, hermana. El azul, para ti."
+		},
+		{
+			"title": "Trenzas y tirones",
+			"body": "«No te muevas.» «¡Que me haces daño!» «Pues no te muevas.» Y al final siempre había un cepillo enganchado en alguna parte. En las fotos salimos con el pelo torcido y {muertos|muertas} de risa. Que cumplas muchos más, hermana. Yo pongo el cepillo."
+		}
+	],
+	"short": [
+		{
+			"title": "Hermana, y encima amiga",
+			"body": "Lo segundo no venía incluido. Qué suerte. Feliz cumpleaños."
+		},
+		{
+			"title": "Te toca a ti el trozo grande",
+			"body": "Lo he medido. Feliz cumpleaños, hermana."
+		},
+		{
+			"title": "Si no existieras",
+			"body": "Tendría que contarle todo esto a una planta. Feliz cumpleaños, hermana."
+		},
+		{
+			"title": "Mi testigo de siempre",
+			"body": "Guárdame los secretos otro año. Feliz cumpleaños, hermana."
+		}
+	]
+}

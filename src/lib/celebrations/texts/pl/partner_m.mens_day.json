@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Mój chłopak",
+			"body": "Na początku {wplatałem|wplatałam} to w każdą rozmowę: mój chłopak lubi, mój chłopak mówi. Nadal podoba mi się, jak to brzmi, niezależnie od tego, jak Cię dziś przedstawiam. Wszystkiego najlepszego w Dniu Chłopaka."
+		},
+		{
+			"title": "Dłoń w Twojej kieszeni",
+			"body": "Wrzesień się kończy, wieczory są już zimne, a w Twojej kurtce jest miejsce na dwie ręce. To cały mój plan na jesień. Wszystkiego najlepszego w Dniu Chłopaka, Kochany."
+		},
+		{
+			"title": "Dziś ja pytam {pierwszy|pierwsza}",
+			"body": "Jak spałeś. O czym myślałeś po drodze. Czego Ci ostatnio brakuje. Zwykle to Ty zaczynasz i zanim się obejrzę, mówimy o mnie. Dziś {chciałbym|chciałabym} posłuchać o Tobie, do ostatniego szczegółu."
+		},
+		{
+			"title": "Tu możesz nic nie wiedzieć",
+			"body": "Cały dzień ktoś czegoś od Ciebie chce i dobrze, żebyś znał odpowiedź. Przy mnie nie trzeba. Połóż głowę na moich kolanach i nie miej zdania na żaden temat. Kocham Cię także w tej wersji."
+		}
+	],
+	"funny": [
+		{
+			"title": "Dzień Chłopaka istnieje",
+			"body": "Naprawdę. Trzydziestego września, co roku. Nie, nie {wymyśliłem|wymyśliłam} go, żeby mieć pretekst do pizzy. Choć skoro już o tym mówimy, Kochanie, Twoja połowa jest z podwójnym serem."
+		},
+		{
+			"title": "Trzydzieści siedem i jedna kreska",
+			"body": "Testament podyktowany, z kanapą pożegnanie odbyte, głos coraz słabszy, ale na rosół jeszcze starczyło. Kochany, na Dzień Chłopaka życzę Ci zdrowia. Także dlatego, że drugi raz tego nie udźwignę."
+		},
+		{
+			"title": "Koszulka z festynu",
+			"body": "Ma dziurę pod pachą i napis, którego nikt już nie odczyta. Trzy razy {odkładałem|odkładałam} ją na szmatki i trzy razy wracała sama. W Dniu Chłopaka ogłaszam rozejm. Zostaje. Możesz w niej nawet iść na kolację."
+		},
+		{
+			"title": "Romantyczny wieczór, plan",
+			"body": "Punkt pierwszy: świece. Punkt drugi: szukamy zapałek. Punkt trzeci: znajdujemy starą grę planszową. Punkt czwarty: oskarżam Cię o oszustwo. Kochanie, wszystko idzie zgodnie z planem. Udanego Dnia Chłopaka!"
+		}
+	],
+	"proud": [
+		{
+			"title": "Prawda, a potem kakao",
+			"body": "Kiedy pytam, czy dobrze robię, nie dostaję od Ciebie grzecznej odpowiedzi, tylko prawdziwą. A zaraz po niej kubek czegoś ciepłego. Na takim człowieku można się oprzeć całym ciężarem. Dobrego Dnia Chłopaka."
+		},
+		{
+			"title": "Miny zza gazety",
+			"body": "Obce dziecko w tramwaju płakało, a Ty robiłeś do niego miny, aż dostało czkawki ze śmiechu. Dla reszty wagonu miałeś twarz całkiem poważną. {Pomyślałem|Pomyślałam} wtedy: tak, ja jestem z nim. I urosło mi serce."
+		},
+		{
+			"title": "Nie wstydzisz się mnie kochać",
+			"body": "Przy kolegach, na peronie, przez głośnik telefonu w pełnym sklepie. Mówisz to zwyczajnie, jak godzinę. Nie każdy tak umie, a ja się przy Tobie prostuję. Też Cię kocham, Kochany, i też na głos."
+		},
+		{
+			"title": "Uczysz się rzeczy ważnych dla mnie",
+			"body": "Zapamiętałeś imiona wszystkich postaci, zasady i to, komu kibicujemy. Nie musiało Cię to obchodzić. Obeszło, bo obchodzi mnie. Mało co podziwiam w ludziach bardziej. Wszystkiego dobrego w Dniu Chłopaka."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Motyle i kebab",
+			"body": "Nasza pierwsza kolacja miała być elegancka, ale było zamknięte. Skończyliśmy na murku, z sosem na rękawach. {Myślałem|Myślałam}, że umrę ze wstydu, a Ty podałeś mi serwetkę jak różę. Nigdy nie jadło mi się lepiej."
+		},
+		{
+			"title": "Pierwszy raz wziąłeś mnie za rękę",
+			"body": "Udawałeś, że chodzi o śliski chodnik. Było sucho od tygodnia. Nic nie {powiedziałem|powiedziałam}, tylko {zacząłem|zaczęłam} ostrożnie stąpać. Kochany, chodniki do dziś są bardzo śliskie. Trzymaj."
+		},
+		{
+			"title": "Piosenka z tamtej jesieni",
+			"body": "Leciała wszędzie i {obaj|oboje} mówiliśmy, że mamy jej dość. Teraz, kiedy trafiam na nią w sklepie, staję między półkami i nie idę dalej, aż się skończy. {Wysłałbym|Wysłałabym} Ci ją dziś, ale wolę zanucić. Dobrego Dnia Chłopaka."
+		},
+		{
+			"title": "W telefonie z nazwiskiem",
+			"body": "Bo nie {wiedziałem|wiedziałam} jeszcze, że będziesz tym jedynym, do którego nazwisko niepotrzebne. Potem zniknęło z telefonu nazwisko, potem doszło serce. Cała nasza historia w książce adresowej. Wszystkiego najlepszego."
+		}
+	],
+	"short": [
+		{
+			"title": "Chłopak roku",
+			"body": "Jury było jednoosobowe i przekupione pocałunkiem."
+		},
+		{
+			"title": "Przystojniaku z sąsiedniej poduszki",
+			"body": "Wszystkiego najlepszego w Dniu Chłopaka. Jeszcze pięć minut?"
+		},
+		{
+			"title": "Z Tobą na koniec świata",
+			"body": "Albo do sklepu po bułki. Byle z Tobą."
+		},
+		{
+			"title": "Lubię Cię",
+			"body": "Kocham też, ale lubię Cię tak bardzo, że trzeba to było napisać osobno."
+		}
+	]
+}

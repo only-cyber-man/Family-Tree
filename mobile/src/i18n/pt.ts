@@ -505,7 +505,7 @@ export const pt: Dict = {
 		offline: "Você está offline — sua conta não pode ser excluída agora.",
 		permanently: "Isso exclui permanentemente:",
 		yourAccount: (email) => `• sua conta${email ? ` (${email})` : ""}`,
-		everyTree: "• todas as árvores que você criou, com todas as pessoas, fotos e relações",
+		everyTree: "• todas as árvores que você criou, com todas as pessoas, fotos e relações\n• os presentes que você enviou; os links param de funcionar",
 		consequences: "As pessoas que você convidou perdem o acesso a essas árvores. Árvores que outras pessoas compartilharam com você não são afetadas. Não há como desfazer.",
 		failed: (reason) => `Sua conta não foi excluída. ${reason} Nada foi apagado; tente novamente.`,
 		deleteMine: "Excluir minha conta",

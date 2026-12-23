@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "«Tráemelo, que te lo coso»",
+			"body": "Se me cae un botón y no lo arreglo, abuela. Lo guardo para tu casa. Te pones las gafas, buscas el hilo y mientras coses hablamos de lo que de verdad me pasa. Creo que lo sabes. Feliz Día de los Abuelos."
+		},
+		{
+			"title": "Tu voz antes de colgar",
+			"body": "Te despides cuatro veces y en la última dices «cuídate mucho, ¿eh?» como si fuera la primera. Yo ya tengo el dedo en el botón y siempre espero a esa. Es la que me llevo puesta. Que tengas un día precioso, abuela."
+		},
+		{
+			"title": "Lo que nunca le contaste a nadie",
+			"body": "Rompí aquello, lo barriste y no se habló más. Ni entonces ni después, ni con una sonrisita en las cenas. Hay secretos míos que siguen a salvo contigo. Qué descanso tenerte de mi lado, abuela. Feliz Día de los Abuelos."
+		},
+		{
+			"title": "Una manga más larga que la otra",
+			"body": "Querías deshacer la chaqueta entera y no te dejé. Me la pongo los días malos, porque lleva dentro muchas tardes tuyas pensando en mí, punto por punto. No abriga nada igual. Feliz Día de los Abuelos, abuela."
+		}
+	],
+	"funny": [
+		{
+			"title": "Comunicado para el resto de los nietos",
+			"body": "Se hace saber que la parte tostada del arroz la guarda la abuela para mí. No es favoritismo, es una tradición que ella empezó y que yo respeto por educación. Reclamaciones, a ella. Suerte. Feliz Día de los Abuelos, abuela."
+		},
+		{
+			"title": "¿Qué haces sin calcetines?",
+			"body": "Según tu teoría, abuela, todo empieza por los pies fríos: el catarro, el dolor de tripa, las malas compañías. He consultado a médicos y ninguno se atreve a llevarte la contraria. Hoy, en tu día, llevo dos pares."
+		},
+		{
+			"title": "El salón que no se usa",
+			"body": "Tiene el mejor sofá de la casa y nadie se ha sentado jamás. «Es para las visitas.» ¿Qué visitas, abuela? Llevamos años esperándolas en la cocina, felices. Feliz Día de los Abuelos. ¿Puedo tocar la figurita? Vale, no."
+		},
+		{
+			"title": "Congelador con historia",
+			"body": "Hay un envase que pone «caldo 2» y nadie sabe qué fue de «caldo 1». Tú abres esa puerta, apartas un hielo, sacas comida para nueve y dices que no tenías nada preparado. Feliz Día de los Abuelos, abuela. Pregunto por el caldo 1."
+		}
+	],
+	"proud": [
+		{
+			"title": "La que junta las sillas",
+			"body": "Si nos sentamos todos a la misma mesa, aun siendo como somos, es porque llamas tú. A ti no te decimos que no. Un día entenderemos la obra de ingeniería que hay debajo de cada comida tuya. Yo ya empiezo. Feliz día, abuela."
+		},
+		{
+			"title": "Sin nada que demostrar",
+			"body": "Dices lo que piensas, te vas cuando te cansas y te ríes de ti antes que nadie. Hay gente que paga cursos para llegar a eso. Yo lo veo gratis y con merienda. Feliz Día de los Abuelos, abuela. Sigo tomando apuntes."
+		},
+		{
+			"title": "Aquí no se tira nada",
+			"body": "Con el pan de ayer, un postre. Con una camisa, tres trapos y un vestido de muñeca. Ahora le han puesto un nombre moderno y dan charlas sobre ello. Tú llevabas la vida entera haciéndolo, sin micrófono. Me siento {orgulloso|orgullosa}, abuela."
+		},
+		{
+			"title": "«¿Y la abuela qué opina?»",
+			"body": "Antes de una decisión grande, tarde o temprano alguien de la familia lo pregunta. No es por costumbre. Es que sueles tener razón y no nos la restriegas. Feliz Día de los Abuelos a nuestra consejera."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Bailando con la escoba",
+			"body": "Sonó algo en la radio, dejaste de barrer y me sacaste a bailar entre las sillas. Yo te pisaba y tú contabas «uno, dos, uno, dos». Duró una canción. Cuando suena por ahí, me lleva derecho a tu cocina. Feliz Día de los Abuelos."
+		},
+		{
+			"title": "Con las rodillas sucias",
+			"body": "Me dabas un trozo de pan con algo, según el día, y me mandabas afuera con la boca llena. Ningún restaurante ha conseguido ese sabor, abuela. Creo que le falta la prisa y tu voz gritando que masticara. Feliz Día de los Abuelos."
+		},
+		{
+			"title": "Tu joyero",
+			"body": "Me dejabas ponérmelo todo a la vez: collares, broches, un anillo en cada dedo. Me mirabas muy seria y decías «vámonos, que nos esperan». No nos esperaba nadie. Qué bien lo pasábamos. Feliz Día de los Abuelos."
+		},
+		{
+			"title": "La cabeza en tu falda",
+			"body": "Me separabas los mechones despacio, sin buscar nada, y yo dejaba de moverme, cosa rara en mí. Cuando alguien habla de paz me imagino exactamente eso, abuela: tus dedos y nada que hacer. Feliz Día de los Abuelos."
+		}
+	],
+	"short": [
+		{
+			"title": "Para la abuela, en mano",
+			"body": "Un beso y otro de repuesto. Feliz Día de los Abuelos."
+		},
+		{
+			"title": "Ponme otro plato",
+			"body": "Hoy no pienso discutir. Feliz Día de los Abuelos, abuela."
+		},
+		{
+			"title": "Quererte es facilísimo",
+			"body": "El mérito es tuyo, abuela. Feliz Día de los Abuelos."
+		},
+		{
+			"title": "Un beso de los que suenan",
+			"body": "De los tuyos, pero esta vez te lo mando yo, abuela."
+		}
+	]
+}

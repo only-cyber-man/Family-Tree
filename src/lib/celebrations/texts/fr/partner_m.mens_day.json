@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Pose ton sac",
+			"body": "Celui que je vois, et surtout celui dont tu ne parles pas. Tu n’as rien à prouver ici, tu peux même être de mauvaise humeur. Pour la journée de l’homme, je t’offre une soirée où personne ne te demande d’être fort."
+		},
+		{
+			"title": "Le pli entre tes sourcils",
+			"body": "Il apparaît quand tu penses à quelque chose de sérieux. J’ai longtemps voulu l’effacer du pouce. Maintenant je m’assois à côté et j’attends que tu me racontes. Belle journée de l’homme, mon amour. Je suis là, avec le pouce."
+		},
+		{
+			"title": "Dos contre dos",
+			"body": "Tu lis de ton côté, moi du mien, et je sens ta respiration à travers deux pulls. On ne se dit rien pendant une heure. Je ne savais pas qu’on pouvait être aussi bien {accompagné|accompagnée}. Belle journée à toi, mon cœur."
+		},
+		{
+			"title": "Quand tu chuchotes",
+			"body": "Le matin, tu parles tout bas à la cafetière pour qu’elle ne me réveille pas. Elle n’obéit jamais. Je t’écoute, les yeux fermés, et j’ai de la tendresse pour l’humanité entière. Belle journée de l’homme, mon amour."
+		}
+	],
+	"funny": [
+		{
+			"title": "Le tiroir du milieu est tombé",
+			"body": "D’abord les vis, puis les piles, puis les télécommandes d’appareils disparus. Tes affaires avancent la nuit, j’ai vu les traces. En cette journée de l’homme, je te cède ce tiroir. Celui des chaussettes, mon amour, je le défendrai."
+		},
+		{
+			"title": "« C’est où, le beurre ? »",
+			"body": "Tu es devant le frigo, la porte ouverte, et il est à la hauteur de tes yeux. Il te regarde. Je pourrais te le dire, mais j’aime voir travailler un explorateur. Belle journée de l’homme. Deuxième étage, à gauche."
+		},
+		{
+			"title": "Tout en un seul voyage",
+			"body": "Six sacs, le pain sous le menton, les clés entre les dents. Je t’ai proposé mon aide, tu as fait « mmmh » avec beaucoup de dignité. On a perdu un yaourt. Belle journée de l’homme à mon héros du quatrième étage."
+		},
+		{
+			"title": "Ton vieux t-shirt",
+			"body": "Il a trois trous, un col qui ondule et le nom d’un festival effacé. J’ai voulu en faire un chiffon. Tu l’as regardé comme on regarde un ami qui part en mer. Il reste, c’est promis. Belle journée de l’homme à vous deux."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu as dit que tu avais peur",
+			"body": "Sans plaisanter, sans regarder ailleurs. J’ai pris ta main et je me suis dit que je n’avais jamais vu quelqu’un d’aussi courageux. En cette journée de l’homme, je voulais que tu saches que je t’admire surtout pour ça."
+		},
+		{
+			"title": "Tu ne prends pas toute la lumière",
+			"body": "Quand je réussis quelque chose, tu le racontes mieux que moi, avec les détails et les bras. On dirait que c’est à toi que c’est arrivé. J’ai rarement vu une joie aussi peu jalouse. Belle journée de l’homme, mon amour."
+		},
+		{
+			"title": "Tu l’as repris, gentiment",
+			"body": "Quelqu’un a fait une blague moche, et toi tu as juste dit « non, pas ça ». Tout le monde a respiré. Il paraît que c’est peu de chose. Moi, je suis {rentré|rentrée} ce soir-là plus {amoureux|amoureuse} qu’à l’aller."
+		},
+		{
+			"title": "La patience d’un horloger",
+			"body": "Avec un nœud, avec un formulaire, avec moi avant le premier café. Tu cherches le bout du fil et tu tires tout doucement. J’en connais peu qui savent faire ça sans soupirer. Belle journée de l’homme, mon cœur, et merci."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "On avait froid et on restait",
+			"body": "On s’était dit au revoir trois fois. Tu avais les mains dans les poches, moi le nez rouge, et personne ne partait. Je crois que tout s’est décidé là, entre deux nuages de buée. Belle journée de l’homme, mon amour."
+		},
+		{
+			"title": "Tu m’as fait visiter chez toi",
+			"body": "Tu avais rangé, ça se voyait, et caché le reste dans le placard, ça se voyait aussi. Tu parlais trop vite. J’ai trouvé ça bouleversant, cet effort pour me plaire. J’étais déjà {conquis|conquise}, tu sais. Belle journée à toi."
+		},
+		{
+			"title": "Ton numéro sur un bout de papier",
+			"body": "Ou dans mon téléphone, avec une faute dans ton prénom que je n’ai pas corrigée tout de suite. J’avais trop peur d’appuyer au mauvais endroit et de te perdre. Regarde où on en est, mon cœur. Belle journée de l’homme."
+		},
+		{
+			"title": "Le premier dimanche sans programme",
+			"body": "Pas de restaurant, pas de musée, rien à impressionner. Juste nous, des miettes et le même vieux film. J’ai pensé : ah, c’est donc ça. J’y repense souvent, à ce « ah ». Belle journée de l’homme, mon amour."
+		}
+	],
+	"short": [
+		{
+			"title": "Mon homme, tout simplement",
+			"body": "Je ne changerais pas une virgule. Belle journée à toi."
+		},
+		{
+			"title": "Viens là",
+			"body": "Le reste peut attendre. Belle journée de l’homme, mon amour."
+		},
+		{
+			"title": "Tu me fais du bien",
+			"body": "Voilà, c’est écrit. Belle journée de l’homme, mon cœur."
+		},
+		{
+			"title": "À l’homme qui sait où sont mes clés",
+			"body": "Et comment je vais, rien qu’à ma façon de fermer la porte."
+		}
+	]
+}

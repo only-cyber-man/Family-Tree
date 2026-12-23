@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Tree, getPocketbaseError } from "@/lib";
 import { initPocketBase } from "@/lib/ssr";
 import { AppNav } from "@/components/AppNav";
 import { isAdmin } from "@/lib/adminStats";
+import { celebrateLabel } from "@/lib/ssr/celebrate";
 import { getT } from "@/i18n/server";
 import { TreesDashboard, TreeSummary } from "./TreesDashboard";
 
@@ -16,6 +18,7 @@ export default async function TreesPage() {
 	}
 	const t = getT();
 	const me = pb.authStore.record;
+	const celebrating = celebrateLabel(pb);
 	const userName: string = me?.username || me?.name || me?.email || t.common.you;
 
 	let trees: Tree[];
@@ -74,9 +77,15 @@ export default async function TreesPage() {
 		})
 	);
 
+	const celebrate = await celebrating;
 	return (
 		<>
-			<AppNav userName={userName} isAdmin={isAdmin(me)} />
+			<AppNav userName={userName} isAdmin={isAdmin(me)} celebrate={celebrate} />
+			{celebrate && trees.length > 0 ? (
+				<Link href="/celebrate" className="celebrate-bar">
+					{celebrate}
+				</Link>
+			) : null}
 			<TreesDashboard trees={summaries} userName={userName} />
 		</>
 	);

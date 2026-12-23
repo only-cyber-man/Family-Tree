@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Niosłeś mnie z auta",
+			"body": "Czasem tylko {udawałem|udawałam}, że śpię. Głowa na Twoim ramieniu, chłód na podwórku, a potem buty zdejmowane tak ostrożnie, żeby mnie nie obudzić. Przyznaję się dziś, w Dniu Ojca. I {udawałbym|udawałabym} jeszcze raz."
+		},
+		{
+			"title": "Miłość w jednym słowie",
+			"body": "„{Dojechałeś|Dojechałaś}?”, „Zjedzone?”, „Kaloryfer grzeje?”. Ktoś inny usłyszy pytania. Ja od dawna słyszę, co jest pod spodem. Też Cię kocham, Tato. I tak, grzeje."
+		},
+		{
+			"title": "Uczyłeś się mnie",
+			"body": "Zapinać małe guziki, czytać tę samą bajkę po raz setny, czesać tak, żeby nie bolało. Nikt Ci nie pokazał, jak to się robi. Brałeś i próbowałeś. Dziękuję, Tato, za każde nieporadne podejście. To właśnie je kocham."
+		},
+		{
+			"title": "Kurtka większa ode mnie",
+			"body": "Zdejmowałeś ją bez słowa i zarzucałeś mi na plecy, rękawy do ziemi, w kieszeni bilet i jakaś śrubka. Mówiłeś, że Tobie jest ciepło. Nie było, prawda? Wszystkiego najlepszego w Dniu Ojca."
+		}
+	],
+	"funny": [
+		{
+			"title": "„Ok.”",
+			"body": "Dostałeś ode mnie trzy akapity, zdjęcia i prośbę o radę. Odpowiedź przyszła po dwóch dniach: „Ok.”. Z kropką. Tato, z okazji Twojego święta długo {szukałem|szukałam} właściwych słów. Są. Ok."
+		},
+		{
+			"title": "Ten żart {znałem|znałam} już w zerówce",
+			"body": "A Ty i tak robisz pauzę przed puentą i patrzysz, czy zadziałało. Zadziałało, Tato. Śmieję się z Ciebie śmiejącego się z własnego żartu. Na Dzień Ojca zamawiam jeszcze raz ten o bacy."
+		},
+		{
+			"title": "Kaloryfer na trójce",
+			"body": "{Przekręciłem|Przekręciłam} na czwórkę. Na sekundę. Byłeś w innym pokoju, a i tak zapytałeś, kto tu otwiera saunę. Tato, wywiad mógłby się od Ciebie uczyć. Wszystkiego ciepłego w Dniu Ojca, w granicach rozsądku."
+		},
+		{
+			"title": "Skrót, którym będzie szybciej",
+			"body": "Zwiedziliśmy dzięki niemu trzy wsie, żwirownię i podwórko pewnego zdziwionego pana. Nikt nie śmiał zapytać o mapę. Tato, to były najlepsze wycieczki w moim życiu. Szczęśliwego Dnia Ojca i szerokiej drogi, jakiejkolwiek."
+		}
+	],
+	"proud": [
+		{
+			"title": "Przyznałeś się do błędu",
+			"body": "Przyszedłeś, usiadłeś na brzegu łóżka i powiedziałeś: „Przesadziłem, przepraszam”. Żaden pomnik nie zrobiłby na mnie większego wrażenia. Od tamtej pory wiem, jak wygląda siła. Dziękuję, Tato."
+		},
+		{
+			"title": "Rzeczy, które przetrwały",
+			"body": "Półka, którą kiedyś przykręciłeś, wisi prosto. Rada, której kiedyś udzieliłeś, też się trzyma. Robisz wszystko tak, jakby miało komuś długo służyć. Mnie służy, Tato. Wszystkiego najlepszego w Dniu Ojca."
+		},
+		{
+			"title": "Dałeś mi się pomylić",
+			"body": "Widziałeś, że to się nie uda, i nie powiedziałeś „a nie mówiłem”. Stałeś obok z miotłą i czekałeś, aż {sam|sama} zrozumiem. Teraz wiem, ile to kosztuje cierpliwości. Podziwiam Cię za to, Tato."
+		},
+		{
+			"title": "Dla każdego dzień dobry",
+			"body": "Pana z ochrony, pani z warzywniaka i prezesa witasz dokładnie tak samo. Nigdy mi nie tłumaczyłeś, że tak trzeba. {Szedłem|Szłam} obok i {słuchałem|słuchałam}. Jestem {dumny|dumna}, że mam takiego ojca."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Piłka i dwa plecaki",
+			"body": "Plecaki robiły za bramkę, a Ty broniłeś tak, żebym nie {zauważył|zauważyła}, że nie bronisz. Kłóciliśmy się potem, czy był słupek. Był, Tato. Dziś, w Dniu Ojca, mogę to wreszcie powiedzieć."
+		},
+		{
+			"title": "Pokaz golenia",
+			"body": "{Siadałem|Siadałam} na brzegu wanny i {patrzyłem|patrzyłam}, jak pod pianą znajduje się moja znajoma broda. Kropka na nosie była zawsze dla mnie. Zapach tamtej pianki do dziś ustawia mi dzień na dobre tory. Dziękuję, Tato."
+		},
+		{
+			"title": "Lody przed obiadem",
+			"body": "Spojrzałeś w lewo, w prawo i powiedziałeś, że dziś kolejność jest odwrotna. {Szedłem|Szłam} obok Ciebie z kapiącym rożkiem i {czułem|czułam} się {dopuszczony|dopuszczona} do wielkich spraw. Szczęśliwego Dnia Ojca."
+		},
+		{
+			"title": "Kreski na futrynie",
+			"body": "Pięty do ściany, książka na głowę, ołówek. Pilnowałeś, żebym nie {stawał|stawała} na palcach, i oglądałeś każdy centymetr jak własny sukces. Mało kto tak się cieszył, że rosnę. Wszystkiego dobrego, Tato."
+		}
+	],
+	"short": [
+		{
+			"title": "Dzień Ojca",
+			"body": "Czyli dzień, w którym mówię na głos to, co zwykle przykrywa „no to cześć”."
+		},
+		{
+			"title": "Puściłeś w dobrym momencie",
+			"body": "I nigdy nie odszedłeś za daleko. Dziękuję, Tato."
+		},
+		{
+			"title": "{Wdałem|Wdałam} się w Ciebie",
+			"body": "Reklamacji nie składam. Wszystkiego najlepszego w Dniu Ojca."
+		},
+		{
+			"title": "Tato, masz chwilę?",
+			"body": "Zawsze miałeś. Dziękuję Ci za każdą."
+		}
+	]
+}

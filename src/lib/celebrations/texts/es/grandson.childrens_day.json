@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Aquí no hay que darse prisa",
+			"body": "Puedes tardar en ponerte los zapatos. Puedes mirar una hormiga hasta que llegue a su casa. Yo te espero, nieto, porque no se me ocurre nada mejor que hacer. Feliz Día del Niño. Salimos cuando la hormiga diga."
+		},
+		{
+			"title": "Tu risa llega antes que tú",
+			"body": "Se oye por la escalera y me da tiempo a poner la leche, esconder los regalos y hacer como que no sabía que venías. Es mi ruido preferido del mundo, nieto. Feliz Día del Niño. Hoy sube haciendo mucho."
+		},
+		{
+			"title": "Me das la mano para cruzar",
+			"body": "Todos creen que te llevo yo. La verdad es que me aprietas fuerte y miras a los dos lados por mí. Me siento muy {protegido|protegida} contigo, nieto. Feliz Día del Niño a quien me cuida sin que se entere nadie."
+		},
+		{
+			"title": "Un beso para cada bolsillo",
+			"body": "Uno para el recreo. Otro por si no te gusta la comida. Otro para dárselo a alguien que lo necesite. Y este último no se gasta, se queda en el fondo. Feliz Día del Niño, nieto mío. Los repongo cada vez que nos vemos."
+		}
+	],
+	"funny": [
+		{
+			"title": "Has metido un caracol en mi zapato",
+			"body": "Dices que tenía frío. Lo entiendo, nieto, pero la próxima vez avísame antes de que meta el pie. Los dos nos llevamos un susto tremendo. Ya está en su maceta, con vistas. Feliz Día del Niño de parte suya y mía."
+		},
+		{
+			"title": "Tu superpoder",
+			"body": "Oyes abrir un paquete de galletas desde el otro extremo de la casa, con la puerta cerrada y la tele puesta. En cambio, «recoge los juguetes» no lo detecta el aparato. Feliz Día del Niño, nieto. Lo estudiaremos comiendo galletas."
+		},
+		{
+			"title": "Me has nombrado portero",
+			"body": "La portería va de la silla al sofá y yo no me puedo agachar del todo. Me metiste once. Al final me dijiste «lo has hecho muy bien» y me diste una palmadita. Feliz Día del Niño, entrenador. Mañana entreno, nieto."
+		},
+		{
+			"title": "Tenemos una coartada",
+			"body": "Si preguntan, comimos verdura. Era verde, era helado de pistacho y no hemos mentido del todo. Tú limpia la mancha y yo hablo. Feliz Día del Niño, nieto. El último que llegue al helado es un brócoli."
+		}
+	],
+	"proud": [
+		{
+			"title": "Fuiste valiente con la aguja",
+			"body": "Cerraste un ojo nada más. Y luego le dijiste a la señora que ella también lo había hecho bien. Yo estuve a punto de pedir una pegatina para mí. Qué corazón tan grande llevas, nieto. Feliz Día del Niño."
+		},
+		{
+			"title": "La lenteja en el algodón",
+			"body": "La regabas con cuchara y le dabas las noticias. Nadie confiaba en ella más que tú. Cuando salió el primer verde lo anunciaste por toda la casa en voz baja, para no asustarla. Así se cuidan las cosas, nieto. Feliz Día del Niño."
+		},
+		{
+			"title": "Inventor de cosas útiles",
+			"body": "Hiciste una máquina para dar los buenos días con un rollo de cartón, un globo y mi colador. Funciona, nieto. Yo desde entonces me levanto de mejor humor. Feliz Día del Niño al genio. Solo una cosa: necesito el colador."
+		},
+		{
+			"title": "Lo dijiste por él",
+			"body": "No se atrevía a decir que le habían quitado su turno y fuiste tú: «ahora le tocaba a él». Con tu voz pequeña y clarísima. Yo aplaudí con las cejas para que no te diera vergüenza. Feliz Día del Niño, nieto."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Tus pies no llegaban al suelo",
+			"body": "Te sentabas en mi silla y los columpiabas sin parar, uno, otro, mientras esperabas la tostada. Yo cortaba el pan más despacio para mirarlos. Cada vez cuelgan menos, nieto. Feliz Día del Niño. Hoy hay tostadas."
+		},
+		{
+			"title": "La primera vez que te quedaste a dormir",
+			"body": "Traías un pijama de cohetes y muchas dudas. Dejamos encendida la luz del pasillo y la puerta con una rendija exacta. A las dos dijiste mi nombre bajito, solo para comprobar. Aquí sigo, nieto. Feliz Día del Niño."
+		},
+		{
+			"title": "Decías adiós a todo",
+			"body": "Adiós, árbol. Adiós, perro. Adiós, señor. Desde el carrito, moviendo la mano al revés. Volver a casa nos llevaba un siglo y la calle entera nos conocía. Yo aún le digo adiós a ese árbol, nieto. Feliz Día del Niño."
+		},
+		{
+			"title": "Aquella torre de cazuelas",
+			"body": "Abriste el armario de abajo y organizaste una orquesta. No quedó una tapa en su sitio. Vinieron a ver qué pasaba y me encontraron tocando la segunda sartén. Fue un gran concierto, nieto. Feliz Día del Niño."
+		}
+	],
+	"short": [
+		{
+			"title": "Una vuelta más en el columpio",
+			"body": "Y otra. Y la última de verdad. Feliz Día del Niño, nieto."
+		},
+		{
+			"title": "Rey de mi sofá",
+			"body": "Con corona de cojines. Feliz Día del Niño, nieto."
+		},
+		{
+			"title": "Hoy me ensucio yo también",
+			"body": "Tú enséñame el charco, nieto. Feliz Día del Niño."
+		},
+		{
+			"title": "¿A qué jugamos?",
+			"body": "Yo ya me he puesto las zapatillas, nieto. Feliz Día del Niño."
+		}
+	]
+}

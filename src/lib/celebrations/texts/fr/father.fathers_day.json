@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "De la voiture jusqu’au lit",
+			"body": "Je ne dormais pas toujours. Je gardais les yeux fermés pour que tu me portes, avec tes pas prudents dans l’escalier et la clé que tu tournais d’une seule main. C’était le meilleur endroit du monde. Bonne fête, Papa."
+		},
+		{
+			"title": "Tu savais te taire à côté de moi",
+			"body": "Les jours où ça n’allait pas, tu t’asseyais et tu épluchais une orange. Tu m’en tendais la moitié. Pas de discours, pas de questions. Je n’ai jamais retrouvé de consolation aussi précise. Bonne fête des Pères."
+		},
+		{
+			"title": "Le porte-clés en pâte à sel",
+			"body": "Il était lourd, il était moche, il a perdu de la peinture dans toutes tes poches. Tu l’as gardé bien plus longtemps que la raison ne l’autorisait. Merci d’avoir pris mes cadeaux au sérieux. Bonne fête, Papa."
+		},
+		{
+			"title": "Ton pas à ma mesure",
+			"body": "Un des tiens faisait trois des miens. Un jour, j’ai remarqué que tu ralentissais sans rien dire, les mains dans le dos, comme si tu avais tout ton temps. Je marche encore à cette vitesse quand je suis bien. Bonne fête des Pères."
+		}
+	],
+	"funny": [
+		{
+			"title": "« J’en ai pour trois minutes »",
+			"body": "C’était un samedi. Il y avait une étagère, une notice jugée inutile et une vis en trop à la fin. Elle est toujours dans le bol de l’entrée, la vis. L’étagère tient, personne ne sait comment. Bonne fête, Papa."
+		},
+		{
+			"title": "Que personne ne touche au barbecue",
+			"body": "Tu tiens la pince comme un chef d’orchestre et tu consultes les braises en silence. On mange à seize heures, c’est noir d’un côté, et c’est le meilleur repas de l’année. Bonne fête des Pères au maître du feu."
+		},
+		{
+			"title": "Ta blague au restaurant",
+			"body": "Tu sais, celle que tu fais au serveur. Celle que je connais depuis toujours et qui me donnait envie de passer sous la nappe. Eh bien je l’ai faite, moi, mardi. Il a souri par politesse. Bonne fête, Papa, c’est héréditaire."
+		},
+		{
+			"title": "Ceci n’est pas une paire de chaussettes",
+			"body": "Ni un mug, ni une cravate, ni un tournevis qui fait aussi lampe. Pour la fête des Pères, j’ai voulu innover : des mots. Ils ne rétrécissent pas au lavage et tu peux les ranger au garage avec le reste."
+		}
+	],
+	"proud": [
+		{
+			"title": "Même derrière le meuble",
+			"body": "Là où personne n’ira jamais regarder, tu ponces quand même. « Moi, je le saurai. » J’ai gardé cette phrase, elle me sert dans des endroits où il n’y a pas de meubles. Bonne fête, Papa. Moi aussi, maintenant, je le sais."
+		},
+		{
+			"title": "Tu n’as pas dit « je te l’avais dit »",
+			"body": "Pourtant tu me l’avais dit. Deux fois. Tu as juste demandé de quoi j’avais besoin et tu as pris tes clés. Je n’ai jamais oublié cette élégance-là. Bonne fête des Pères à un très grand monsieur."
+		},
+		{
+			"title": "Tu m’as appris à perdre",
+			"body": "Tu ne trichais pas pour me faire plaisir. Tu me serrais la main, tu disais « belle partie », et tu remettais les pions en place. Le jour où j’ai gagné, j’ai su que c’était vrai. Merci, Papa. Bonne fête."
+		},
+		{
+			"title": "« Repose-moi la question demain »",
+			"body": "Quand tu ne savais pas, tu le disais. Et le lendemain, tu avais cherché, parfois jusque tard, un schéma au dos d’une enveloppe. Peu de gens prennent les questions d’un enfant autant au sérieux. Bonne fête à celui qui revenait avec la réponse."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Le bouquet final, vu de tes épaules",
+			"body": "Je tenais ton front à deux mains, le ciel pétait de partout, et je sentais ton rire monter à travers mes jambes. Le plus beau feu d’artifice de France, c’était toujours celui-là. Bonne fête, Papa."
+		},
+		{
+			"title": "Le barrage",
+			"body": "Un filet d’eau, des cailloux, les pantalons remontés jusqu’aux genoux. On devait rester dix minutes, on est rentrés à la nuit. L’eau a gagné, comme d’habitude. Je signe pour recommencer dès que tu veux. Bonne fête des Pères."
+		},
+		{
+			"title": "Quatre rebonds",
+			"body": "Tu choisissais la pierre longtemps, plate, ronde, froide, et tu la posais dans ma main comme un bijou. La tienne filait au bout du lac. La mienne faisait plouf. Tu disais « presque » avec un sérieux magnifique. Bonne fête, Papa."
+		},
+		{
+			"title": "Le bruit de tes clés",
+			"body": "Elles tombaient dans la coupelle, tu disais « il y a quelqu’un ? » alors que tu savais bien, et je déboulais en chaussettes dans le couloir. J’ai connu peu d’arrivées aussi réussies. Merci d’avoir posé la question chaque soir. Bonne fête."
+		}
+	],
+	"short": [
+		{
+			"title": "Bonne fête, Papa",
+			"body": "Tu ne liras pas ça à voix haute, mais je sais que tu le garderas."
+		},
+		{
+			"title": "Merci d’avoir couru derrière",
+			"body": "Le vélo, le bus, mes rêves. Bonne fête des Pères."
+		},
+		{
+			"title": "Mon père, ce type formidable",
+			"body": "Je n’exagère pas. J’ai des témoins. Bonne fête !"
+		},
+		{
+			"title": "La plus grande main",
+			"body": "La mienne tient toujours dedans. Bonne fête, Papa."
+		}
+	]
+}

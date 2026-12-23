@@ -7,9 +7,14 @@ import { Button } from "../../src/components/Button";
 import { Skeleton, useDelayed } from "../../src/components/Feedback";
 import { EmptyTreeIllustration } from "../../src/components/Illustrations";
 import { SectionHeader } from "../../src/components/List";
+import { NextCelebration } from "../../src/components/Celebrations";
 import { EventRow } from "../../src/components/People";
 import { Screen } from "../../src/components/Screen";
 import { Text } from "../../src/components/Text";
+import { useUpcomingCelebrations } from "../../src/hooks/useCelebrations";
+import { useC } from "../../src/i18n/celebrate";
+import { keyOf } from "../../src/lib/celebrate";
+import { useCelebrations } from "../../src/store/celebrations";
 import { useGraph, useIsOwner, usePictures, useToday } from "../../src/hooks/useTreeData";
 import { upcomingEvents } from "../../src/lib/upcoming";
 import { useSession } from "../../src/store/session";
@@ -42,6 +47,10 @@ export default function Home() {
 	const layout = useLayout();
 	const [detailId, setDetailId] = useState<string | null>(null);
 	const upcoming = useMemo(() => (graph ? upcomingEvents(graph.persons, today).slice(0, layout.isWide ? 8 : 3) : []), [graph, today, layout.isWide]);
+	const C = useC();
+	const { open: giftsOpen, sent } = useCelebrations();
+	const celebrations = useUpcomingCelebrations();
+	const next = celebrations.find((c) => c.daysUntil <= 30 && !sent.includes(keyOf(c)));
 	const loading = ((treesStatus === "loading" || treesStatus === "idle") && !trees.length) || (status === "loading" && !full);
 	const showSkeleton = useDelayed(loading);
 
@@ -139,6 +148,13 @@ export default function Home() {
 			</Pressable>
 	);
 
+	const celebrate = giftsOpen && !empty ? (
+			<View style={{ gap: 10 }}>
+				<SectionHeader title={C.title} action={T.home.seeAll} onAction={() => router.push("/celebrate")} />
+				{next ? <NextCelebration celebration={next} /> : null}
+			</View>
+	) : null;
+
 	const upcomingList = (
 			<View style={{ gap: 10 }}>
 				<SectionHeader title={T.home.upcoming} action={upcoming.length ? T.home.seeAll : undefined} onAction={() => router.navigate("/dates")} />
@@ -234,6 +250,7 @@ export default function Home() {
 				<View style={styles.split}>
 					<View style={[styles.col, { maxWidth: 560 }]}>
 						{searchField}
+						{celebrate}
 						{upcomingList}
 					</View>
 					<View style={styles.col}>
@@ -249,6 +266,7 @@ export default function Home() {
 		<Screen tabs maxWidth={LIST_MAX} onRefresh={activeTreeId ? () => load(activeTreeId, { silent: true }) : undefined}>
 			{header}
 			{searchField}
+			{celebrate}
 			{upcomingList}
 			{bottom}
 			<AdBanner placement="home" />

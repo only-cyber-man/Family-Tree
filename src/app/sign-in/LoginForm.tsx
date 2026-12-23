@@ -6,11 +6,13 @@ import { pb } from "@/lib";
 import { AlertIcon } from "@/components/Icons";
 import { PasswordInput } from "@/components/PasswordInput";
 import { useT } from "@/i18n/client";
+import { safePath } from "@/lib/celebrations/links";
 import styles from "@/components/auth.module.css";
 
 const saveSession = () => {
 	document.cookie = pb.authStore.exportToCookie({ httpOnly: false });
-	window.location.href = "/trees";
+	// Back to the gift they were on their way to, if any.
+	window.location.href = safePath(new URLSearchParams(window.location.search).get("next"), "/trees");
 };
 
 export const LoginForm = () => {

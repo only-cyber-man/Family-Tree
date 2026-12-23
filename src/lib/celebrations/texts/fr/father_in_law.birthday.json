@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Tu m’as montré l’atelier",
+			"body": "Le garage, le bureau, l’étagère, appelle ça comme tu veux : ton coin à toi. Tu m’as expliqué où tout se trouvait et tu m’as dit de me servir. J’ai compris que ce n’était pas une visite, c’était un accueil. Joyeux anniversaire."
+		},
+		{
+			"title": "« Allez, viens voir »",
+			"body": "Tu le dis en te levant de table, avec un mouvement de tête. C’est parfois une tomate, parfois un oiseau, parfois un bruit de chaudière. Je viens à chaque fois, et ce n’est pas pour la chaudière. Joyeux anniversaire."
+		},
+		{
+			"title": "Tu parles de moi",
+			"body": "On me l’a répété. Il paraît que tu l’as dit simplement, à un voisin, avec un hochement de tête : « c’est quelqu’un de bien ». Je marche un peu au-dessus du sol depuis. Bon anniversaire, et sache que je pense la même chose de toi."
+		},
+		{
+			"title": "Une amitié qui ne dit pas son nom",
+			"body": "On ne s’est pas choisis, et on n’en fait pas des tonnes. Mais quand j’arrive quelque part et que tu es là, je suis {content|contente}, tout bêtement. Je me suis dit que ton anniversaire était un bon jour pour l’écrire."
+		}
+	],
+	"funny": [
+		{
+			"title": "Tu m’as écrasé la main",
+			"body": "C’était notre première poignée. J’ai souri, j’ai dit enchanté, et j’ai senti chacun de mes doigts jusqu’au dessert. Depuis, je m’entraîne avec une balle en mousse. Bon anniversaire. À la prochaine, je suis {prêt|prête}."
+		},
+		{
+			"title": "La visite de la chaudière",
+			"body": "Elle a duré quarante minutes. J’ai hoché la tête aux bons endroits, j’ai dit « ah oui, quand même » devant un cadran. Tu m’as cru {passionné|passionnée} et tu m’as promis la fosse septique. Joyeux anniversaire à mon guide."
+		},
+		{
+			"title": "Je t’ai rendu ton tournevis",
+			"body": "Celui de mars. Je sais que tu sais. Je sais aussi que tu en avais un double au cas où, et un triple au cas où je reviendrais. Bon anniversaire au prêteur le plus patient de la région. Au fait, tu aurais une échelle ?"
+		},
+		{
+			"title": "Le plateau de fromages",
+			"body": "J’ai coupé le nez du brie. Un silence est tombé. Tu as posé ton couteau et tu m’as expliqué, avec beaucoup de douceur, ce que je venais de faire à la France. Je m’applique depuis. Joyeux anniversaire à mon professeur."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu ne cherches pas à impressionner",
+			"body": "Tu écoutes la fin des histoires, tu dis « je ne connaissais pas », et tu demandes qu’on t’explique. C’est justement ce qui m’impressionne. Joyeux anniversaire à un homme que j’ai beaucoup de plaisir à citer."
+		},
+		{
+			"title": "On retrouve ta patte",
+			"body": "La droiture, l’humour discret, cette manie de prévenir quand on a dix minutes de retard. Je vis avec tout ça au quotidien, et ça vient en bonne partie de toi. Je voulais remercier la source. Bon anniversaire."
+		},
+		{
+			"title": "Le premier levé, le dernier assis",
+			"body": "Quand il y a du monde, tu ne donnes pas d’ordres. Tu apportes les chaises, tu remplis les carafes, et tu manges tiède avec le sourire. J’ai rencontré des chefs moins dignes de ce nom. Joyeux anniversaire, avec mon admiration."
+		},
+		{
+			"title": "Tu m’as laissé faire à ma façon",
+			"body": "Ce n’était pas la tienne, et ça devait te démanger. Tu as mis les mains dans les poches et tu as dit « pourquoi pas ». À la fin, tu as même dit « pas mal ». J’ai gardé ce « pas mal » comme un diplôme. Bon anniversaire."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Notre première vraie conversation",
+			"body": "On était restés les derniers à table, au milieu des miettes et des serviettes. On parlait du temps, puis tout à coup on ne parlait plus du temps. Je suis {rentré|rentrée} avec un beau-père. Joyeux anniversaire, et à la prochaine fin de repas."
+		},
+		{
+			"title": "Le jour du canapé",
+			"body": "Toi en bas, moi en haut, et un virage d’escalier conçu par un ennemi du genre humain. « Pivote ! » On a pivoté. Il n’y a rien de tel qu’un meuble trop large pour faire connaissance. Bon anniversaire, collègue."
+		},
+		{
+			"title": "La photo avec ta moustache",
+			"body": "Ou ton pantalon rayé, ou ta première guitare, chacun son époque. On me l’a montrée en riant et tu as fait mine de protester. J’ai vu un gars que j’aurais suivi n’importe où. Joyeux anniversaire à lui, et à toi."
+		},
+		{
+			"title": "Tu m’as passé les clés",
+			"body": "De ta voiture, de la maison ou du portail, au fond peu importe. Tu les as lancées à travers la pièce comme si c’était normal, et je les ai rattrapées. J’étais plus {ému|émue} que je ne l’ai montré. Bon anniversaire."
+		}
+	],
+	"short": [
+		{
+			"title": "« Pas mal »",
+			"body": "Venant de toi, c’est immense. Alors voilà : bon anniversaire, tu es vraiment pas mal."
+		},
+		{
+			"title": "Ton tournevis t’embrasse",
+			"body": "Il va bien, il rentre bientôt. Joyeux anniversaire de nous deux."
+		},
+		{
+			"title": "{Content|Contente} de te connaître",
+			"body": "Vraiment. Bon anniversaire à toi."
+		},
+		{
+			"title": "Une poignée de main",
+			"body": "Et puis non, je t’embrasse. Joyeux anniversaire."
+		}
+	]
+}

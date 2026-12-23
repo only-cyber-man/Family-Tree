@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Los consejos que das de lado",
+			"body": "Nunca dices «deberías». Cuentas algo que te pasó, miras por la ventana y lo dejas caer cerca de mí. Lo recojo cuando no miras. Más de uno me ha servido mucho. Feliz Día del Padre, y sigue contando."
+		},
+		{
+			"title": "Te debía una felicitación",
+			"body": "Porque alguien le enseñó a cumplir lo que dice, a reírse de sí y a no irse a dormir con un enfado. Convivo con todo eso cada día y me hace feliz. Feliz Día del Padre a quien puso los cimientos."
+		},
+		{
+			"title": "Me llamaste para ver si había llegado",
+			"body": "No a casa, a mí. Fue una llamada de un minuto, con mucho «bueno» y mucho «nada, nada». Colgué y me quedé un rato con el teléfono en la mano, con una alegría rara. Feliz Día del Padre, de verdad."
+		},
+		{
+			"title": "Sabes estar cerca sin estorbar",
+			"body": "Te sientas en la otra punta, haces como que lees y levantas la vista justo cuando hace falta. Yo he llegado a buscarte con los ojos en alguna reunión difícil. Me calma verte ahí. Feliz Día del Padre."
+		}
+	],
+	"funny": [
+		{
+			"title": "Me has regalado una linterna",
+			"body": "Otra. Ya tengo una por habitación, una en la mochila y una de reserva para buscar las demás. Creo que es tu manera de decir que me aprecias, y la he entendido con total claridad, a trescientos lúmenes. Feliz Día del Padre."
+		},
+		{
+			"title": "¿Comprobaste el aceite?",
+			"body": "Sí. «¿Y los papeles?» Sí. «¿Y si llueve?» Llevamos paraguas, manta y víveres para una expedición. Íbamos a la playa, a media hora. Feliz Día del Padre al mejor jefe de operaciones que podía tocarme."
+		},
+		{
+			"title": "Has ganado la guerra de la cuenta",
+			"body": "Fingí ir al baño para pagar y ya estabas tú allí, saliendo de la barra con cara de inocente. Llevas ventaja, lo admito. Pero he hablado con el camarero para la próxima. Feliz Día del Padre. Uno de los dos caerá."
+		},
+		{
+			"title": "Tu técnica para poner nombre",
+			"body": "Tardaste un tiempo en acertar con el mío y probaste unos cuantos. A uno de ellos le tomé cariño y a veces todavía me giro. Feliz Día del Padre. Lo importante es que siempre me mirabas a mí mientras dudabas."
+		}
+	],
+	"proud": [
+		{
+			"title": "Se le nota al hablar de ti",
+			"body": "Cuando algo le sale bien dice «se lo voy a contar a mi padre» antes de soltar el abrigo. No creo que haya mejor resumen de lo que has hecho en la vida. Yo solo pasaba por allí y tomé nota. Feliz Día del Padre."
+		},
+		{
+			"title": "Dejaste que lo hicieran a su manera",
+			"body": "Tú lo habrías hecho distinto, se te notaba en las manos metidas en los bolsillos. No corregiste nada. Miraste el resultado y dijiste «pues ha quedado muy bien». Qué difícil es eso y qué bien se te da. Feliz Día del Padre."
+		},
+		{
+			"title": "Enseñaste a hacer, no solo a decir",
+			"body": "En casa hay quien sabe arreglar un enchufe, freír un huevo y dar la cara, y todo con la misma soltura. Pregunté dónde se aprendía eso y me dieron tu dirección. Feliz Día del Padre a la mejor escuela que conozco."
+		},
+		{
+			"title": "Fuiste a verlo todo",
+			"body": "Las funciones, los partidos perdidos, aquel concierto de flauta. Me han contado que aplaudías hasta cuando desafinaban. Quien crece con un público así pisa de otra manera, y yo lo veo cada mañana. Feliz Día del Padre."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Aquella avería que resolvimos los dos",
+			"body": "Tú decías «pásame la llave» y yo te pasaba otra. A la tercera nos dio la risa tumbados en el suelo, con las manos negras. No quedó perfecto y nadie se atrevió a decírnoslo. Feliz Día del Padre. ¿Aguanta?"
+		},
+		{
+			"title": "Me enseñaste tu lugar preferido",
+			"body": "Un mirador, un banco, un sitio sin cartel. Fuimos sin decir mucho y señalaste con la barbilla: «desde aquí se ve todo». Me gustó la vista y me gustó más que me llevaras. Feliz Día del Padre."
+		},
+		{
+			"title": "El baile de aquella fiesta",
+			"body": "Dijiste que tú no bailabas. Sonó una que te gusta, dejaste el vaso en la mesa y se abrió un círculo. Yo te vi hacer un giro que sigo comentando. Feliz Día del Padre. He pedido que la pongan otra vez."
+		},
+		{
+			"title": "Cuando nos despides en la puerta",
+			"body": "Le das dos toques al techo del auto, como quien da la salida, y dices «despacio, ¿eh?». Lo hiciste la primera vez que vine y no has fallado ninguna. Ya no me siento de viaje sin esos dos toques. Feliz Día del Padre."
+		}
+	],
+	"short": [
+		{
+			"title": "Gran padre, gran persona",
+			"body": "Lo vi en ese orden y con mis propios ojos. Feliz Día del Padre."
+		},
+		{
+			"title": "Gracias por el ejemplo",
+			"body": "Lo disfruto en casa a diario. Feliz Día del Padre."
+		},
+		{
+			"title": "Una palmada en la espalda",
+			"body": "Esta vez de mí para ti. Feliz Día del Padre."
+		},
+		{
+			"title": "Hoy la cuenta es mía",
+			"body": "Ya está pagada. No busques al camarero. Feliz Día del Padre."
+		}
+	]
+}

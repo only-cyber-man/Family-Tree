@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Pas besoin de jouer les durs",
+			"body": "Quelqu’un t’a sûrement déjà dit de serrer les dents. Moi, je te dis que tu peux les desserrer. Pleure si ça pique, ris si c’est drôle, appelle si c’est lourd. En cette journée de l’homme, mon fils, viens comme tu es."
+		},
+		{
+			"title": "Une épaule, ça se prête",
+			"body": "La tienne a déjà servi à d’autres, je l’ai vu. N’oublie pas que la mienne existe, qu’elle est un peu de travers et qu’elle n’a pas d’horaires. Belle journée de l’homme, mon fils. Je suis {assis|assise} juste là."
+		},
+		{
+			"title": "Le chemin que tu prends",
+			"body": "Ce n’est pas celui que j’aurais tracé, et c’est tant mieux : je n’aurais jamais pensé à un si beau paysage. Je marche un peu derrière, avec de l’eau et des biscuits. Belle journée à toi, mon fils, et va où tu dois."
+		},
+		{
+			"title": "Ta douceur se voit",
+			"body": "Dans ta façon de fermer une porte quand quelqu’un dort, de tenir un verre pour un enfant. Tu crois peut-être que ça passe inaperçu. Pas pour moi. Garde-la précieusement, mon fils. Belle journée de l’homme."
+		}
+	],
+	"funny": [
+		{
+			"title": "Notice d’utilisation de mon fils",
+			"body": "Ne pas parler avant le petit déjeuner. Nourrir toutes les trois heures. Pour obtenir de l’aide, demander une fois, attendre, demander encore, commencer à le faire soi-même : il arrive en courant. Belle journée de l’homme !"
+		},
+		{
+			"title": "J’en ai pour deux secondes",
+			"body": "Tu me l’as dit pour la poubelle. Elle et moi avons beaucoup parlé en t’attendant, nous sommes {devenus|devenues} proches. Belle journée de l’homme, mon fils. Elle t’embrasse et te rappelle qu’on est mardi."
+		},
+		{
+			"title": "Le gilet, dans le sac, au cas où",
+			"body": "Tu m’as dit que tu n’en aurais pas besoin. J’ai dit très bien. J’ai regardé le ciel. Le soir, tu es rentré avec le gilet sur le dos et nous n’en avons jamais parlé. Belle journée de l’homme à mon fils, qui n’a jamais froid."
+		},
+		{
+			"title": "Musée de la tasse",
+			"body": "Elles sont toutes dans ta chambre, à différents stades de leur évolution. J’en ai vu une qui respirait. Rends-m’en au moins deux pour la journée de l’homme, mon fils, qu’on puisse boire quelque chose à ta santé."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu as pris soin sans le dire",
+			"body": "Un appel, un repas déposé, une heure passée près de quelqu’un qui n’allait pas. J’ai tout appris par d’autres. Je t’en ai un peu voulu de ne rien raconter, puis j’ai compris. Je suis {fier|fière} de toi, mon fils."
+		},
+		{
+			"title": "Tu n’as pas ri",
+			"body": "Tout le monde riait et ce n’était pas drôle pour quelqu’un. Toi, tu es resté là, avec un visage tranquille. Ça demande plus de force que de soulever des montagnes. En cette journée de l’homme, je te tire mon chapeau."
+		},
+		{
+			"title": "Ta voix a tremblé",
+			"body": "Un tout petit peu, au milieu de ce que tu avais à dire. Tu as bu une gorgée d’eau et tu es allé jusqu’au bout. J’en avais oublié de respirer. Personne d’autre n’a remarqué, je crois. Belle journée de l’homme, mon fils."
+		},
+		{
+			"title": "Quelqu’un sur qui on peut s’appuyer",
+			"body": "Tu l’es, et je ne parle pas de déménagements, même si tu portes bien les cartons. Je parle de ta parole, de ton calme, de ta façon de rester jusqu’à la fin. Je suis {fier|fière} de toi. Belle journée de l’homme."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Ma cravate jusqu’aux genoux",
+			"body": "Ou mon écharpe, je ne sais plus, mais tu la portais avec une gravité de président. Tu m’as serré la main et tu m’as demandé si j’avais rendez-vous. J’attends encore ta réponse pour l’augmentation. Belle journée de l’homme."
+		},
+		{
+			"title": "« C’est moi qui porte »",
+			"body": "Le sac était plus grand que toi. Tu l’as traîné sur trois mètres, tu as dit que tu te reposais, et tu as repris. J’ai tenu une anse en cachette, du bout du doigt. Belle journée de l’homme à ces petits bras-là."
+		},
+		{
+			"title": "La cachette derrière le rideau",
+			"body": "Tes deux pieds dépassaient et le rideau riait. Je cherchais partout, sous les coussins, dans la théière, en demandant très fort où tu avais bien pu passer. Je t’aurais cherché toute la nuit. Belle journée à toi, mon fils."
+		},
+		{
+			"title": "Ta première blague",
+			"body": "Elle n’avait ni début ni chute, elle parlait d’un cochon, et tu t’es écroulé de rire avant la fin. Moi aussi. Personne n’a jamais compris. C’est toujours ma préférée, mon fils, et je la raconte mal. Belle journée de l’homme."
+		}
+	],
+	"short": [
+		{
+			"title": "Un gars bien",
+			"body": "Je le savais avant tout le monde. Belle journée de l’homme, mon fils."
+		},
+		{
+			"title": "Reste tendre",
+			"body": "C’est ce que tu as de plus fort. Belle journée de l’homme."
+		},
+		{
+			"title": "Mon fils, mon égal, mon petit",
+			"body": "Selon les heures. Belle journée de l’homme."
+		},
+		{
+			"title": "Rien à prouver",
+			"body": "Tu as déjà tout ce qu’il faut. Belle journée de l’homme, mon fils."
+		}
+	]
+}

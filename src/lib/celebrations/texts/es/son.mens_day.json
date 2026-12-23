@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Puedes llorar aquí",
+			"body": "En mi hombro, en la cocina, por teléfono sin decir palabra. A ningún hijo mío se le va a pedir que aguante. Te lo digo hoy, Día del Hombre, para que lo tengas por escrito cuando alguien te cuente otra cosa."
+		},
+		{
+			"title": "No tienes que ganar",
+			"body": "Me gustas cuando ganas y también con la camiseta sucia y el marcador en contra. Me gustas sin marcador. Fui a verte a ti, hijo, no al resultado, y volvería a ir con lluvia. Feliz Día del Hombre."
+		},
+		{
+			"title": "Lo tierno que eres",
+			"body": "Le hablas bajito a los animales. Guardas cosas que te dieron. Te preocupas por gente que ni lo sospecha. A lo mejor te han dicho que eso se esconde. No lo escondas, hijo, que es tu mejor parte. Feliz Día del Hombre."
+		},
+		{
+			"title": "El hombre que tú quieras",
+			"body": "Con flores o con herramientas, callado o cantando, de los que saltan de la cama o de los que gruñen hasta las once. No tengo un molde esperándote en el armario. Tengo una curiosidad enorme y dos brazos. Feliz Día del Hombre, hijo."
+		}
+	],
+	"funny": [
+		{
+			"title": "Hoy no se te pregunta nada",
+			"body": "Ni con quién, ni a qué hora, ni qué es esa mancha. Este silencio es mi regalo por el Día del Hombre y me está costando un esfuerzo físico. Llevo cuatro minutos. ¿Y esa mancha, hijo? Perdón. Empiezo otra vez."
+		},
+		{
+			"title": "Heredaste mis andares",
+			"body": "De espaldas somos la misma persona con distinta ropa. Me lo han dicho tres vecinos y una señora que me siguió media calle creyendo que eras tú. Lo siento y de nada. Feliz Día del Hombre, hijo. Endereza ese hombro, que es el mío."
+		},
+		{
+			"title": "Tu habitación, expediente abierto",
+			"body": "Entré a buscar un vaso y encontré siete, una cuchara de las buenas y una forma de vida que me saludó. He cerrado despacio. Feliz Día del Hombre, hijo. La ciencia pide tomar muestras y yo pido la cuchara."
+		},
+		{
+			"title": "Me ganas a todo y lo disimulo",
+			"body": "Digo que me duele la rodilla, que me daba el sol o que te he dejado. Hijo, no te he dejado. Llevo entrenando a escondidas desde el martes. Feliz Día del Hombre. La revancha, cuando quieras, pero avísame con tiempo."
+		}
+	],
+	"proud": [
+		{
+			"title": "Paraste tú",
+			"body": "La broma ya no tenía gracia para uno de los que estaban allí y lo viste antes que el resto. Dijiste «ya, déjalo» sin levantarte siquiera. Me lo contó otra persona, hijo. Tuve que hacer como que me ataba un zapato. Feliz Día del Hombre."
+		},
+		{
+			"title": "Te subiste a arreglar lo que rompiste",
+			"body": "Nadie te había señalado. Apareciste con el pegamento, la lengua fuera y la pieza en la mano, y dijiste «a ver si tiene solución». Quedó con una cicatriz muy visible, hijo, y no pienso cambiarlo por uno nuevo. Feliz Día del Hombre."
+		},
+		{
+			"title": "Tu palabra ya vale",
+			"body": "Me descubro diciendo «si lo ha dicho él, es así». Eso no se hereda ni se compra. Te lo has ido haciendo tú, a base de cumplir en cosas pequeñas que nadie aplaudía. Yo aplaudía por dentro, hijo. Feliz Día del Hombre."
+		},
+		{
+			"title": "Cuidas de los tuyos",
+			"body": "Te acuerdas de quién no come algo. Esperas al último. Miras atrás en las escaleras. Lo haces sin ponerte medallas, como quien se rasca una oreja. Si el mundo está en manos así, hijo, yo duermo tranquilamente. Feliz Día del Hombre."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Mis zapatos te quedaban como barcos",
+			"body": "Arrastrabas los pies por toda la casa, muy serio, camino de un trabajo importantísimo. Me diste un beso, dijiste «hasta la noche» y te fuiste al salón. Volviste a los dos minutos, cansadísimo. Feliz Día del Hombre, hijo."
+		},
+		{
+			"title": "Fuerza de superhéroe",
+			"body": "Empujabas la puerta con las dos manos mientras yo, por detrás, la empujaba con un dedo. «¡La he abierto!» Hoy abres muchas sin mí, hijo, y a veces echo de menos ser ese dedo. Feliz Día del Hombre."
+		},
+		{
+			"title": "Afinábamos la puntería con calcetines",
+			"body": "Hechos una bola, desde la cama, a la cesta de la ropa. Había reglas, comentaristas y un récord que nadie ha reconocido oficialmente. Algún calcetín sigue en lo alto del armario. Feliz Día del Hombre, hijo. ¿Una final?"
+		},
+		{
+			"title": "Tu primer secreto",
+			"body": "Me lo contaste pegado a la oreja, con tanto aire que no entendí ni una palabra. Dije «no se lo diré a nadie» y he cumplido. Llevo toda la vida protegiendo un secreto que no sé cuál es. Feliz Día del Hombre, hijo."
+		}
+	],
+	"short": [
+		{
+			"title": "Ser tu {padre|madre}",
+			"body": "Es lo que contesto si preguntan de qué presumo. Feliz Día del Hombre, hijo."
+		},
+		{
+			"title": "Sé bueno contigo",
+			"body": "Con los demás ya lo eres. Feliz Día del Hombre, hijo."
+		},
+		{
+			"title": "Qué grande eres",
+			"body": "Y no hablo de centímetros. Feliz Día del Hombre, hijo."
+		},
+		{
+			"title": "Aquí tienes un lado",
+			"body": "El mío. Siempre. Feliz Día del Hombre, hijo."
+		}
+	]
+}

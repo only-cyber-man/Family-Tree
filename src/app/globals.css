@@ -498,6 +498,17 @@ p {
 }
 
 /* App shell nav */
+/* The nav links are hidden on phones; this one stays reachable. */
+.celebrate-bar {
+	display: none;
+	padding: 13px 20px;
+	background: var(--accent-soft);
+	color: var(--on-accent-soft);
+	font-weight: 700;
+	text-align: center;
+	text-decoration: none;
+}
+
 .app-nav {
 	display: flex;
 	align-items: center;
@@ -560,6 +571,10 @@ p {
 
 	.hide-sm {
 		display: none !important;
+	}
+
+	.celebrate-bar {
+		display: block;
 	}
 }
 

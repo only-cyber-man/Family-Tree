@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "You promoted me", "body": "I’d been somebody’s friend, somebody’s neighbour, a person with a bicycle. Then you were born and I got a title. I’ve never had one I liked better. Happy birthday to the nephew who gave it to me." },
+		{ "title": "I’ve got the time", "body": "Whatever it’s about. A flat tyre, a broken heart, a form with too many boxes. I’m not very good at any of them, but I’ll come and be not very good at them with you. Happy birthday, dear nephew." },
+		{ "title": "You stood next to me in the photo", "body": "There was plenty of room elsewhere. You came all the way round the back row and squeezed in by my elbow. I’m looking at you in it instead of at the camera. Happy birthday." },
+		{ "title": "I still have your voicemail", "body": "You sang me happy birthday, forgot the words halfway and went off to ask someone. I’ve changed phones twice and taken it with me. This card is me singing back. Happy birthday, dear nephew." }
+	],
+	"funny": [
+		{ "title": "Never arm-wrestle a nephew", "body": "I used to let you win. I’d groan and pull faces and go down slowly. I couldn’t tell you when it stopped being acting. Happy birthday. My shoulder says hello, and it says it carefully." },
+		{ "title": "I fell off it", "body": "You said it was easy. You said a child could do it, and then a child went past doing it. I was on the board for about as long as it takes to say “look at me”. Happy birthday, nephew. Is there a video? Delete it." },
+		{ "title": "Do I tip you?", "body": "You took my coat, showed me to a chair and brought me water in the wrong sort of glass. You told me the kitchen was closed but you could do a cracker. Happy birthday to the finest waiter in the family." },
+		{ "title": "A gift for your ears", "body": "I asked what you’re listening to. You played it to me. I nodded, not in time, I’m told. I said it had energy. Happy birthday. I’m on my third go and I think I’ve found the tune." }
+	],
+	"proud": [
+		{ "title": "You kept your temper", "body": "I was watching from the other side of the room. He was wrong, he was rude, and you had such a good answer. I could see you having it. You let it go by like a bus. Happy birthday, nephew. That was a fine thing." },
+		{ "title": "You practised when it was boring", "body": "The same four bars, through the wall, again and again. I wasn’t going to mention it. But I was there on the day you didn’t have to think about them any more. Happy birthday to my persistent nephew." },
+		{ "title": "You changed my mind", "body": "I’d been certain about it for years. You asked me two small questions over lunch, and I had to throw out an entire opinion. I miss it a bit. I’m very impressed, though. Happy birthday." },
+		{ "title": "You were kind to the odd one out", "body": "That boy who only talked about pylons. You asked him about pylons. You went on asking. He went home beaming and so, quietly, did I. Happy birthday, dear nephew. I’m proud of you." }
+	],
+	"nostalgic": [
+		{ "title": "Stones in the pond", "body": "You wanted the biggest splash, so we went looking for the biggest stone, and it took both of us to roll it. We got it in. We got all of it, over all of us. Your face, dear nephew! Happy birthday." },
+		{ "title": "“Do the plane again”", "body": "Arms out, stomach on my feet, engine noises. I’d flown you to Peru and back and I could hardly feel my legs. “Again.” I’d recognise that word anywhere. Happy birthday." },
+		{ "title": "You wouldn’t let go of my leg", "body": "I was trying to leave. You sat on my shoe with your arms round my shin, and I walked to the door like that, with you as a sort of boot. I’ve rarely been so popular. Happy birthday, dear nephew." },
+		{ "title": "Our secret with the chips", "body": "It was twenty minutes before supper and we’d sworn we’d share a small one. You ate your supper that evening like a hero, every bit. I watched you do it, and I was suffering too. Happy birthday." }
+	],
+	"short": [
+		{ "title": "I’m in the front row", "body": "For whatever you do next. Happy birthday, dear nephew." },
+		{ "title": "Good to have you around", "body": "I’d say that even without the cake. Happy birthday." },
+		{ "title": "Bail, tea or a lift", "body": "You’ve got my number. Happy birthday, dear nephew." },
+		{ "title": "What a nephew", "body": "I looked at the others in the catalogue. Happy birthday." }
+	]
+}

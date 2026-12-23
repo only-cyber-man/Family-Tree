@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "You held me like a cake", "body": "I’ve seen the picture. Both arms out, elbows locked, not breathing. Somebody must have told you not to drop me and you’ve taken it seriously ever since. Happy birthday to my very careful godfather." },
+		{ "title": "You turn up at the back", "body": "At the concert, at the match, at the thing in the draughty hall. You’ve never said you were coming. I’d look along the last row and there’d be your coat. Happy birthday, dear godfather. I always looked." },
+		{ "title": "A voice for hard questions", "body": "There are some I’d ask a book, and some I’d ask a friend. There’s a third kind, and I keep those for you. You rub your chin, you say “well, now”, and I already feel better. Happy birthday." },
+		{ "title": "You’ve kept me in mind", "body": "It’s a funny phrase, that, as if there were a small room up there with a lamp. I’ve felt it, though, on some quite dark days, that you had a lamp on. Happy birthday, dear godfather, and thank you." }
+	],
+	"funny": [
+		{ "title": "Your speech at my big day", "body": "I’m told it was moving. I’m told you’d prepared four pages, and that I let you get as far as “dear friends” before I started to scream. Happy birthday, godfather. I’m ready now. Please go ahead." },
+		{ "title": "You taught me one bad word", "body": "It was an accident, with a mallet. I used it at lunch the next day, very clearly, and in the right place. You studied the ceiling for quite some time. Happy birthday. I never named you." },
+		{ "title": "A present you wanted yourself", "body": "You said the helicopter was for me. I got to hold the box. You flew it for two hours, explaining, and then it went over the roof. Happy birthday, godfather. I’ve got you one. I’ll be explaining it." },
+		{ "title": "You and the video camera", "body": "We’ve got the whole afternoon on film. Forty minutes of your shoes, a bit of hedge, and your voice saying, “Is it on? I don’t think it’s on.” It’s my favourite film. Happy birthday." }
+	],
+	"proud": [
+		{ "title": "You took me seriously", "body": "I’d tell you I was going to live in a lighthouse, or train lions. You never smiled. You asked how I’d get the shopping up. I’ve made better plans ever since because of questions like that. Happy birthday, godfather." },
+		{ "title": "You’re the same all the way through", "body": "With the bank manager, with a child, with somebody’s dog. I’ve watched for years and never seen the join. If I’ve picked up even some of that, then the job’s been done. Happy birthday." },
+		{ "title": "You didn’t have to stay in touch", "body": "People move, and get busy, and it’s nobody’s fault. You wrote it on the back of your hand and rang. I grew up thinking that grown men simply do that. I’m glad I thought so. Happy birthday, godfather." },
+		{ "title": "Someone to live up to", "body": "You’ve never asked me to. That’s what makes it work. I’ll be about to take the easy way out, and I’ll think of your eyebrows, and go back in and do it right. Happy birthday to my godfather and his eyebrows." }
+	],
+	"nostalgic": [
+		{ "title": "You could pull off your thumb", "body": "I screamed, I looked under the table for it, I asked you to do it again. I spent a whole week pulling at mine. When I found out how it was done I decided not to know. Happy birthday." },
+		{ "title": "Upside down by the ankles", "body": "The carpet on the ceiling, everybody’s feet in the air, my jumper over my face, and you asking the room if anyone had seen me. I’d like to register for another turn. Happy birthday, godfather." },
+		{ "title": "You let me steer", "body": "It was a rowing boat on a pond. You did all the work and I sat at the back in a big orange waistcoat, giving orders. We hit the jetty and you thanked the captain. Happy birthday." },
+		{ "title": "The penknife", "body": "You let me hold it, open, with your hand underneath. I peeled one stick down to nothing. It was the most trusted I’d ever felt. I’ve still got a sort of respect for sticks. Happy birthday, godfather." }
+	],
+	"short": [
+		{ "title": "The right man got the job", "body": "Happy birthday. I’d renew the contract." },
+		{ "title": "You haven’t dropped me yet", "body": "Happy birthday, godfather. Thank you for the grip." },
+		{ "title": "Reserved for my godfather", "body": "A big hug and the corner piece. Happy birthday." },
+		{ "title": "Well, now", "body": "Look whose birthday it is. All my love, dear godfather." }
+	]
+}

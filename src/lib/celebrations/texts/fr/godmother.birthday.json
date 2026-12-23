@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Quelqu’un a choisi ton nom",
+			"body": "Avant que je sache parler, on s’est demandé qui veillerait un peu sur moi, et on a pensé à toi. Je trouve que c’est la meilleure décision jamais prise à mon sujet sans me consulter. Joyeux anniversaire, Marraine."
+		},
+		{
+			"title": "Pas tous les jours, mais toujours",
+			"body": "On ne se voit pas chaque semaine et ça n’a aucune importance. Je sais qu’il y a quelque part une femme qui sourit quand elle entend parler de moi. C’est très confortable à savoir. Joyeux anniversaire, Marraine."
+		},
+		{
+			"title": "Tu me parles à moi",
+			"body": "Pas par-dessus ma tête, pas en demandant à quelqu’un d’autre si j’ai grandi. Tu t’es toujours tournée vers moi pour poser la question. On se sent exister, avec une marraine pareille. Bon anniversaire à toi."
+		},
+		{
+			"title": "La lampe de l’entrée",
+			"body": "C’est à ça que tu me fais penser. On ne la remarque pas chaque fois, mais on serait bien {embêté|embêtée} sans elle, et on est content de la voir de loin. Joyeux anniversaire, Marraine, avec toute ma tendresse."
+		}
+	],
+	"funny": [
+		{
+			"title": "Marraine, la bonne fée",
+			"body": "Je n’ai jamais reçu de carrosse. J’ai reçu en revanche un tambour, un sifflet et un kit de slime, et je crois que mes parents t’en parlent encore. C’est bien plus fort que la magie. Joyeux anniversaire, Marraine."
+		},
+		{
+			"title": "Demande d’asile",
+			"body": "Quand la situation se tendait à la maison, j’ai souvent pensé à toi, un petit baluchon à la main. Tu avais la réputation d’avoir du bon chocolat et peu de principes. Bon anniversaire, Marraine. L’offre tient toujours ?"
+		},
+		{
+			"title": "Ce que fait une marraine, au juste",
+			"body": "J’ai cherché. C’est assez flou. Dans ton cas : rire de mes histoires, garder les secrets, oublier l’heure du coucher. Si c’est un métier, tu mérites une augmentation. Joyeux anniversaire, Marraine."
+		},
+		{
+			"title": "Une carte en avance, pour une fois",
+			"body": "Enfin, le jour même. Bon, au moins dans la journée. Tu sais que j’ai une relation compliquée avec les timbres, mais jamais avec toi. Joyeux anniversaire, Marraine, de la part de ta tête en l’air préférée."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu as pris ton rôle au sérieux",
+			"body": "Tu aurais pu te contenter de la photo et des dragées. Tu es revenue, tu as posé des questions, tu as retenu le nom de mes amis. Une promesse tenue aussi discrètement, ça mérite d’être dit. Bon anniversaire, Marraine."
+		},
+		{
+			"title": "J’aime dire « ma marraine »",
+			"body": "Les gens imaginent une dame sévère avec un chapeau. Je les laisse croire, puis je raconte la vraie : libre, drôle, avec des idées bien à elle. Ils veulent tous la même. Joyeux anniversaire à la mienne."
+		},
+		{
+			"title": "Tu m’as {pris|prise} au sérieux très tôt",
+			"body": "Je t’ai montré quelque chose d’à moitié fini et tu l’as regardé longtemps. Tu n’as pas dit « c’est mignon ». Tu as dit « et après, tu fais quoi ? ». J’y pense chaque fois que je commence quelque chose. Bon anniversaire, Marraine."
+		},
+		{
+			"title": "Une autre façon d’être adulte",
+			"body": "En te regardant, j’ai compris qu’on pouvait payer ses factures et danser quand même dans le salon. Ça m’a énormément {rassuré|rassurée} sur la suite. Merci pour l’exemple, Marraine. Je te souhaite un anniversaire plein de musique."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Le paquet avec trop de ruban",
+			"body": "Je reconnaissais les tiens sous une pile. Il fallait des ciseaux, de la patience et un adulte. J’ai oublié certains cadeaux, jamais ces boucles de bolduc qui rebondissaient. Joyeux anniversaire, Marraine. Je te rends un peu de ruban."
+		},
+		{
+			"title": "Une journée avec toi",
+			"body": "Ce n’était pas mon anniversaire, juste un jour normal. Tu m’as demandé ce que je voulais faire et tu l’as fait. Tout, dans l’ordre. Je me suis {senti|sentie} comme un ministre en visite. Bon anniversaire, Marraine."
+		},
+		{
+			"title": "Le mot au dos de la photo",
+			"body": "On me voit minuscule dans tes bras, et derrière, tu as écrit la date et un petit commentaire. Je l’ai retournée tellement de fois que le coin est abîmé. Joyeux anniversaire, Marraine. Tu me tenais très bien."
+		},
+		{
+			"title": "Ta voiture sentait la vanille",
+			"body": "Ou les bonbons, ou la mer, je ne sais plus. Mais dès que je montais dedans, j’étais en vacances, même pour aller au bout de la ville. Merci pour toutes ces petites vacances, Marraine. Bon anniversaire à toi."
+		}
+	],
+	"short": [
+		{
+			"title": "Bon anniversaire, Marraine",
+			"body": "On t’a choisie pour moi. Je t’aurais choisie aussi."
+		},
+		{
+			"title": "Une marraine en or",
+			"body": "Et je n’ai même pas eu à perdre une chaussure. Joyeux anniversaire."
+		},
+		{
+			"title": "À ma complice officielle",
+			"body": "Avec signature au bas du registre. Joyeux anniversaire, Marraine."
+		},
+		{
+			"title": "Coucou, Marraine",
+			"body": "Je vais bien, je pense à toi, et je t’embrasse fort. Bon anniversaire."
+		}
+	]
+}

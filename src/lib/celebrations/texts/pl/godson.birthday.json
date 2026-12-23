@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Złapałeś mnie za sznurek",
+			"body": "Od kaptura, całą piąstką, i nie chciałeś puścić. Próbowali Cię odplątać, a ja {mówiłem|mówiłam}, żeby dali spokój. Tak się to między nami zaczęło, Chrześniaku. Ja też nie puszczam. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Wzruszasz ramionami",
+			"body": "Mówisz „wszystko jedno”, a ja patrzę Ci w oczy i widzę, że wcale nie. Nie będę dopytywać. Posiedzę obok, aż samo wyjdzie, a jak nie wyjdzie, to też dobrze. Wszystkiego najlepszego, Chrześniaku."
+		},
+		{
+			"title": "Jak poszło w czwartek?",
+			"body": "Pytam, bo {zapisałem|zapisałam} sobie, że to dla Ciebie ważne. Mam takich notatek więcej. Nie musisz mi opowiadać wszystkiego, Chrześniaku, ale wiedz, że w czwartki trzymam kciuki. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Sejf",
+			"body": "Jeśli będziesz miał kiedyś coś, czego nie da się nieść w pojedynkę, przyjdź. Wrzucisz do mnie, zamknę i nie powiem nikomu. Klucz masz tylko Ty, Chrześniaku. Sto lat i lekkich kieszeni."
+		}
+	],
+	"funny": [
+		{
+			"title": "Klocki od lat sześciu",
+			"body": "Tak jest napisane na pudełku. Mam więcej i nadal nie rozumiem strony czwartej. Ty złożyłeś całość bez instrukcji, a potem poprawiłeś moje koło. Chrześniaku, zostań moim kierownikiem budowy. Wszystkiego najlepszego!"
+		},
+		{
+			"title": "Zawody w jedzeniu cytryny",
+			"body": "Zasada: nie wolno się skrzywić. Ty wytrzymałeś osiem sekund, a ja {zobaczyłem|zobaczyłam} dźwięki. Na urodziny życzę Ci, Chrześniaku, wszystkiego słodkiego. Cytrynę też kładę na stół. Rewanż to rewanż."
+		},
+		{
+			"title": "Obiecuję nie śpiewać głośno",
+			"body": "Przy Twoich kolegach w ogóle nie, ustalone. Dlatego teraz wyobraź sobie pełne „Sto lat” na trzy głosy, wszystkie moje, z podniesioną ręką w finale. Skończyło się. Możesz otworzyć oczy, Chrześniaku."
+		},
+		{
+			"title": "Nie potrząsaj!",
+			"body": "Potrząsnąłeś, prawda? Grzechotało? To znaczy, że już są dwa prezenty zamiast jednego. Chrześniaku, podziwiam Twoją metodę badawczą i dołączam klej. Wszystkiego najlepszego!"
+		}
+	],
+	"proud": [
+		{
+			"title": "Nie śmiałeś się razem z innymi",
+			"body": "Ktoś się potknął na środku sali i zrobiło się głośno. Ty podniosłeś mu okulary i zapytałeś, czy cały. Nikt tego nie skomentował, więc robię to ja: tak wygląda klasa. Sto lat, Chrześniaku."
+		},
+		{
+			"title": "Umiesz robić coś długo",
+			"body": "Kawałek po kawałku, tygodniami, bez pytania, kiedy koniec. Wszyscy dziś chcą natychmiast, a Ty przykładasz jeden element i patrzysz pod światło. Bardzo mi to imponuje, Chrześniaku. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Jedno zdanie i po kłótni",
+			"body": "Dwie osoby przy stole nie odzywały się do siebie, a Ty zapytałeś, czy mogą pomilczeć w stronę soli, bo jest Ci potrzebna. Parsknęły obie. To wielki talent, Chrześniaku. Używaj go często. Sto lat."
+		},
+		{
+			"title": "Ledwo się nauczyłeś, a już uczysz",
+			"body": "Dopiero co sam nie umiałeś, a już stałeś przy kimś i mówiłeś „ja też się na początku bałem”. Nie wiem, czy da się to powiedzieć lepiej. Jestem z Ciebie {dumny|dumna}, Chrześniaku."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Dziewięć razy windą",
+			"body": "Dół, góra, dół, góra. Wciskałeś guziki z powagą maszynisty i pytałeś, na które piętro życzę. Do nikogo w końcu nie dojechaliśmy, a wizyta była wspaniała. Sto lat, Chrześniaku. Na dziesiąte poproszę."
+		},
+		{
+			"title": "Zgubieni w kukurydzy",
+			"body": "Wyższa ode mnie, a Ciebie nie było widać w ogóle, tylko głos: „Tędy!”. Nie było tędy. Wyszliśmy po godzinie, u obcych ludzi, na kompot. Z Tobą zawsze warto zabłądzić, Chrześniaku."
+		},
+		{
+			"title": "Szyszką do kosza",
+			"body": "Kto pierwszy trafi pięć razy, ten wybiera drogę. {Rzucałem|Rzucałam} jak umiem, czyli obok. Zawsze więc szliśmy Twoją drogą, tą dłuższą, przez błoto. Bardzo dobra była. Wszystkiego najlepszego, Chrześniaku."
+		},
+		{
+			"title": "Echo pod mostem",
+			"body": "Krzyknąłeś swoje imię i most odpowiedział. Potem krzyknąłeś moje. Staliśmy tam, aż pan z rowerem też krzyknął swoje, Zbigniew. Dobrze wtedy brzmieliśmy, Chrześniaku. Wszystkiego najlepszego."
+		}
+	],
+	"short": [
+		{
+			"title": "Chrześniaku",
+			"body": "Gdzie Ty idziesz, tam idą moje kciuki. Sto lat."
+		},
+		{
+			"title": "Dobry człowiek rośnie",
+			"body": "Widzę to z bliska i z zachwytem. Wszystkiego najlepszego, Chrześniaku."
+		},
+		{
+			"title": "{Dumny chrzestny|Dumna chrzestna} donosi",
+			"body": "Masz urodziny, a ja mam szczęście. Sto lat."
+		},
+		{
+			"title": "Dzwoń, choćby po to, żeby pomilczeć",
+			"body": "Mam dobry pakiet. Wszystkiego najlepszego."
+		}
+	]
+}

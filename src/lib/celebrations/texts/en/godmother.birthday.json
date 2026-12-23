@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "Nobody made you", "body": "Relatives are more or less obliged. You were asked, and you could have said you were busy. You said yes to somebody who couldn’t even hold their own head up. Happy birthday to the godmother who took a chance on me." },
+		{ "title": "You always bent down", "body": "Other grown-ups talked over my head. You’d crouch, hold your skirt out of the wet and ask me what I thought about it all. I’ve remembered that at some very tall gatherings. Happy birthday, dear godmother." },
+		{ "title": "A letter in the wrong season", "body": "It wasn’t my birthday and nothing had happened. You’d just seen something that made you think of me, and put it in an envelope. I still find that extraordinary. Happy birthday to my lovely godmother." },
+		{ "title": "You’ve never told me off", "body": "You’ve looked at me, now and then, with your head on one side. You’ve said “hm”. That “hm” has kept me out of more trouble than all the lectures put together. Happy birthday." }
+	],
+	"funny": [
+		{ "title": "Where’s the pumpkin?", "body": "I’d understood that a godmother came with a coach, some mice and a pair of shoes. I got jigsaws, sensible books and a really good scarf. I’ve thought about it, and I’d keep you anyway. Happy birthday." },
+		{ "title": "I was not at my best", "body": "The day we were introduced I was bald, I shouted throughout and I was sick on your good blouse. You told everybody I was delightful. Happy birthday, dear godmother. Standards have been low ever since, thank goodness." },
+		{ "title": "You gave me the noisy one", "body": "It had a siren and no off switch. You kissed me, you waved to everyone, and you were out of the door before I’d got the batteries in. I admire that more each time I think of it. Happy birthday." },
+		{ "title": "“You’ve grown”", "body": "You’ve said it every time we’ve ever met. By my calculations I should be about four metres tall and unable to use lifts. Happy birthday, dear godmother. I’m standing up straight so you can say it again." }
+	],
+	"proud": [
+		{ "title": "You keep your word for decades", "body": "It’s easy to promise something on a nice day with everybody dressed up. You’ve been keeping that one ever since, on perfectly ordinary Wednesdays. I’m proud to be what you promised. Happy birthday." },
+		{ "title": "I’ve shown you off", "body": "At school we once compared godmothers, the way others compared bicycles. I told them about you and what you’d said to that man at the ticket office. I won. Happy birthday to my godmother, still undefeated." },
+		{ "title": "You live as you like", "body": "You paint the door the colour you want, and you leave when you’re bored. I watched you as a sort of proof that it could be done. You’ve no idea how much courage I’ve had out of it. Happy birthday, godmother." },
+		{ "title": "You remember the small print of me", "body": "That I’m afraid of moths. That I don’t like the skin on milk. I mentioned those things once, long ago, and you’ve acted on them ever since. That’s real attention, godmother, and I admire it. Happy birthday." }
+	],
+	"nostalgic": [
+		{ "title": "Your parcels", "body": "You used so much sticky tape that they could have gone to sea. I’d sit on the floor and work at one corner, and everyone would shout “get the scissors”. I didn’t want the scissors. Happy birthday." },
+		{ "title": "I was allowed to choose", "body": "You took me to a café, gave me the grown-up menu and waited, as if I might order the fish. I had a cake as big as my head. The waiter asked if all was to my satisfaction, and I told him it was. Happy birthday." },
+		{ "title": "Your bracelets", "body": "I could hear you coming before I saw you. You’d let me slide them off one by one and wear them to my elbow until it was time to go. I always gave back one too few on purpose. Happy birthday, godmother." },
+		{ "title": "Best clothes, bare feet", "body": "It was some big family day, and I’d had enough of my shoes. You looked round, slipped yours off too, and we walked about on the cold grass behind everybody’s backs. Happy birthday to my godmother and accomplice." }
+	],
+	"short": [
+		{ "title": "You were very well chosen", "body": "I couldn’t have done better myself. Happy birthday." },
+		{ "title": "Fairy or not", "body": "You’ve got the knack. Happy birthday, dear godmother." },
+		{ "title": "Thank you for saying yes", "body": "I’d have asked you myself, if I could have talked. Happy birthday." },
+		{ "title": "Your godchild reporting", "body": "All’s well, and I’m thinking of you. Happy birthday." }
+	]
+}

@@ -107,15 +107,16 @@ export const MAX_SCHEDULED = 60;
 /**
  * Local reminders per the hand-off: birthdays 09:00 the day before,
  * remembrance 09:00 on the day, round ages a second reminder 7 days before.
- * Nearest first, capped at 60 (iOS keeps at most 64).
+ * Nearest first, capped at 60 (iOS keeps at most 64). The eves of people in
+ * `celebrated` are left to the celebration reminders (src/lib/celebrate.ts).
  */
-export function planReminders(events: DateEvent[], prefs: ReminderPrefs, now: Date, cap = MAX_SCHEDULED, L: Dict = en): PlannedReminder[] {
+export function planReminders(events: DateEvent[], prefs: ReminderPrefs, now: Date, cap = MAX_SCHEDULED, L: Dict = en, celebrated?: ReadonlySet<string>): PlannedReminder[] {
 	const E = L.events;
 	const out: PlannedReminder[] = [];
 	for (const e of events) {
 		const first = firstName(e.name);
 		if (e.kind === "birthday" && prefs.birthdays) {
-			out.push({
+			if (!celebrated?.has(e.personId)) out.push({
 				id: `${e.key}:eve`,
 				eventKey: e.key,
 				personId: e.personId,

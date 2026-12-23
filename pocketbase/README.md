@@ -1,0 +1,18 @@
+# Collections for celebrations
+
+`celebrations.json` holds the four collections and two views behind gifts. They
+are additional: nothing here changes an existing collection. Replace `_USERS_`
+with the id of `ft_users` before importing, and turn on "Merge with
+the existing collections" before importing: it is off by default, and without it the
+import deletes every other collection. The preview must list six additions only.
+
+| Name | What | Who |
+| --- | --- | --- |
+| `ft_gifts` | The gift and its photos, one year | The sender; anyone with the token (`?token=`), read only |
+| `ft_gift_stats` | Statistics without words, photos or names; same id as the gift | The sender and the admin |
+| `ft_gift_opens` | One record when a gift is first opened | Created with the gift's token |
+| `ft_gift_settings` | `open` = `1` opens the feature for everyone, `testers` = user ids, `off:<text key>` = a text that is switched off | Read by all, written by the admin |
+| `ft_gift_expired` | Ids of gifts past their year; anyone may delete those, and the web server does | Public |
+| `ft_admin_gifts` | Statistics with the sender's email and when it was opened | The admin |
+
+Deleting an account cascades to its gifts, statistics and opens.

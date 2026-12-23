@@ -497,7 +497,7 @@ export const en = {
 		offline: "You're offline — your account can't be deleted right now.",
 		permanently: "This permanently deletes:",
 		yourAccount: (email?: string) => `• your account${email ? ` (${email})` : ""}`,
-		everyTree: "• every tree you created, with all its people, photos and relationships",
+		everyTree: "• every tree you created, with all its people, photos and relationships\n• the gifts you sent, so their links stop working",
 		consequences: "People you invited lose access to those trees. Trees others shared with you are not affected. There is no undo.",
 		failed: (reason: string) => `Your account was not deleted. ${reason} Nothing was removed; try again.`,
 		deleteMine: "Delete my account",

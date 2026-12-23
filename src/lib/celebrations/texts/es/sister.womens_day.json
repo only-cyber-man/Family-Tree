@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "La mujer en que te has convertido",
+			"body": "Te conozco desde que discutías con los botones del abrigo. A veces te miro hablar con la gente y me cuesta creer que seas la misma. Luego arrugas la nariz y sí. Feliz Día de la Mujer, hermana. Me gustan las dos."
+		},
+		{
+			"title": "No tienes que ser la fuerte",
+			"body": "Todos te llaman cuando algo se rompe. Hoy te llamo yo para preguntar qué se te ha roto a ti, aunque sea pequeño. No voy a dar consejos. He comprado helado y tengo la tarde. Feliz Día de la Mujer, hermana."
+		},
+		{
+			"title": "Quererte me sale sin ensayar",
+			"body": "Con otra gente pienso qué decir y qué no. A ti te mando un audio masticando. Hay una clase de confianza que solo cabe en una hermana, y no sé cómo se apaña quien no la tiene. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Tu abrazo de lado",
+			"body": "Un brazo, dos segundos, un empujoncito con la cadera. No somos de grandes escenas. Pero el día que de verdad me hizo falta me diste uno de frente, largo, sin decir nada. No se me olvida, hermana. Feliz Día de la Mujer."
+		}
+	],
+	"funny": [
+		{
+			"title": "Tribunal de decisiones dudosas",
+			"body": "Sesión extraordinaria: tú, yo y un mensaje que no sé si enviar. Lees, suspiras y dictas sentencia: «ni se te ocurra». Ahí se acaba mi carrera de errores. Feliz Día de la Mujer, señoría. Casi siempre te hago caso."
+		},
+		{
+			"title": "«Estoy saliendo»",
+			"body": "Hermana, eso significa que has localizado un zapato. Llevo años calculando tu hora real con una fórmula propia y ya acierto con un margen de diez minutos. Hoy, por ser Día de la Mujer, te espero sin mandar ni un «¿dónde vas?». Bueno, uno."
+		},
+		{
+			"title": "Nadie cuenta las cosas como tú",
+			"body": "Fuiste a comprar una lechuga y lo narras en tres actos, con voces, villano y giro final. Yo estuve allí, hermana. No pasó casi nada. Y aun así quiero saber cómo acaba. Feliz Día de la Mujer a la mejor versión de los hechos."
+		},
+		{
+			"title": "Diagnóstico: hambre",
+			"body": "Te pones seria, el mundo es injusto y nadie te entiende. Deslizo una galleta por la mesa. A los tres minutos vuelve a haber futuro. Feliz Día de la Mujer, hermana. Llevo siempre una en la mochila, junto a las llaves."
+		}
+	],
+	"proud": [
+		{
+			"title": "Con las rodillas temblando",
+			"body": "Subiste, respiraste y hablaste. Yo te grababa y el video me salió movido, porque también temblaba. Luego dijiste que había sido un desastre. No lo fue, hermana. He estado en desastres y no aplauden así. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Lo que otros llaman carácter",
+			"body": "Yo lo llamo saber lo que vales. Lo has tenido siempre, y no siempre te lo pusieron fácil. Me gusta que no lo hayas limado para caber mejor en los sitios. Que se ensanchen los sitios, hermana. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Sabes empezar de nuevo",
+			"body": "Haces una lista, tiras media lista y te pones una canción. He visto cómo el lunes te levantabas del suelo del domingo sin pedirle permiso a nadie. Yo de ti copio poco en voz alta, hermana, y mucho en secreto. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Vas a buscar a la que falta",
+			"body": "Si una amiga deja de contestar, no te enfadas: te presentas en su puerta con sopa. No sé cuántas mujeres han pasado un mal invierno mejor gracias a ti. Yo conozco varias. Feliz Día de la Mujer, hermana, de su parte también."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Diario con candado",
+			"body": "El candado se abría con una horquilla, y no pienso decir cómo lo sé. Ponía «prohibido leer» y debajo, muy pequeñito, algo bonito sobre mí. Cerré enseguida y no dije nada hasta hoy. Feliz Día de la Mujer, hermana. Perdón y gracias."
+		},
+		{
+			"title": "Nuestra tienda de limonada imaginaria",
+			"body": "Vendíamos agua con piedrecitas a precios de lujo y los clientes éramos {nosotros|nosotras}. Tú llevabas las cuentas y yo la publicidad. Quebramos antes de la cena. Volvería a invertir en ti, hermana, con los ojos cerrados. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Jugar a ser mayores",
+			"body": "Un bolso prestado, una llamada muy seria a un plátano y prisa por llegar a ninguna parte. Decíamos «no me pasen llamadas» y nos daba la risa. Hoy lo decimos de verdad, hermana. Deja un rato el plátano. Feliz Día de la Mujer."
+		},
+		{
+			"title": "El baño, cinco minutos cada quien",
+			"body": "Tú dentro con la música, yo fuera golpeando la puerta con una toalla al hombro. «¡Ya voy!» Mentira histórica. He tenido después baños enteros para mí y les falta alguien a quien gritarle. Feliz Día de la Mujer, hermana. Tarda."
+		}
+	],
+	"short": [
+		{
+			"title": "Orgullo de hermana",
+			"body": "Del que se me nota en los hombros. Feliz Día de la Mujer."
+		},
+		{
+			"title": "A tu lado, ya sabes",
+			"body": "Y si hay que esconder pruebas, también. Feliz Día de la Mujer, hermana."
+		},
+		{
+			"title": "Hermana, no cambies ni una coma",
+			"body": "Feliz Día de la Mujer a mi texto favorito."
+		},
+		{
+			"title": "Tú primero, valiente",
+			"body": "Yo te guardo la espalda. Feliz Día de la Mujer, hermana."
+		}
+	]
+}

@@ -147,7 +147,7 @@ export const pl: Dict = {
 		deleteAccount: "Usuń konto",
 		signIn: "Zaloguj się",
 		privacyTitle: "Polityka prywatności",
-		privacyEffective: "Obowiązuje od 25 września 2026 r.",
+		privacyEffective: "Obowiązuje od 23 grudnia 2026 r.",
 		deleteTitle: "Usuwanie konta",
 		deleteAppliesTo:
 			"Dotyczy strony internetowej Family Tree oraz aplikacji Family Tree na Androida i iOS (pl.cyberman.familytree).",
@@ -326,7 +326,7 @@ export const pl: Dict = {
 		deleteBodyBefore:
 			"Usuwa Twoje konto i wszystkie utworzone przez Ciebie drzewa wraz ze wszystkimi osobami, zdjęciami i relacjami. Drzewa udostępnione Ci przez inne osoby pozostają bez zmian. Szczegóły znajdziesz w ",
 		deleteBodyLink: "polityce prywatności",
-		deleteBodyAfter: ".",
+		deleteBodyAfter: ". Linki do wysłanych przez Ciebie prezentów przestaną działać.",
 		failed: (error) => `Nie udało się usunąć konta (${error}). Nic nie zostało usunięte; spróbuj ponownie.`,
 		deleteButton: "Usuń konto…",
 		confirmTitle: "Usunąć konto?",

@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Le bruit que tu fais",
+			"body": "Tu ne poses pas les choses, tu les annonces. Le sac, les chaussures, la porte. J’ai rêvé de silence, puis je l’ai eu un week-end, et j’ai tourné en rond comme un poisson. Joyeux anniversaire, mon fils. Fais trembler les murs."
+		},
+		{
+			"title": "Ta tête contre mon bras",
+			"body": "Tu la poses comme par hasard, en regardant ailleurs, et je suis {prié|priée} de ne pas commenter. Alors je ne commente pas. Je respire un peu moins fort, c’est tout. Bon anniversaire, mon fils. Mon bras est libre."
+		},
+		{
+			"title": "Tu dis au revoir deux fois",
+			"body": "Une fois pour de bon, et puis tu repasses la tête par la porte : « au fait… ». Il n’y a jamais grand-chose après « au fait ». J’ai compris que c’était ta façon de rester un peu. Joyeux anniversaire, mon fils."
+		},
+		{
+			"title": "Je t’ai reconnu tout de suite",
+			"body": "Je ne savais rien de toi, ni tes colères ni tes fossettes, et pourtant je me suis dit : ah, c’est lui. Depuis, tu m’étonnes sans arrêt, et je n’ai jamais été {surpris|surprise} de t’aimer autant. Bon anniversaire."
+		}
+	],
+	"funny": [
+		{
+			"title": "Fouilles au fond de ton sac",
+			"body": "Couche supérieure : un gilet que l’on croyait perdu. Couche moyenne : une banane, époque incertaine. Tout au fond : un mot important à me donner. Il était important en octobre. Joyeux anniversaire à mon site archéologique préféré."
+		},
+		{
+			"title": "« Il n’y a rien à manger »",
+			"body": "Tu l’as dit devant un frigo plein, la main sur la porte, avec la tristesse d’un naufragé. On venait de sortir de table. Pour ton anniversaire, je t’ai prévu un gâteau, un second gâteau et de quoi tenir jusqu’au dessert."
+		},
+		{
+			"title": "Trente-deux chaussettes, aucun couple",
+			"body": "J’ai cherché une explication scientifique. J’en ai retrouvé une dans le canapé, une dans un gant et une dehors, seule, face à la mer de gravier. Bon anniversaire, mon fils. Ton cadeau n’est pas une paire, à quoi bon."
+		},
+		{
+			"title": "Rapport de ta journée",
+			"body": "« C’était bien. » Et à midi ? « Normal. » Et sinon ? « Ça va. » Puis à vingt-trois heures, quand je tombe de sommeil, tout sort d’un coup, avec les dialogues. Je ne raterais ça pour rien. Joyeux anniversaire, mon bavard."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu es revenu t’excuser",
+			"body": "Personne ne te l’avait demandé. Tu as fait demi-tour, les oreilles rouges, et tu as dit ce qu’il fallait dire. Je t’attendais avec un sermon tout prêt, je l’ai jeté. Il n’était pas aussi bon que toi. Bon anniversaire, mon fils."
+		},
+		{
+			"title": "Tu ne marches pas sur les escargots",
+			"body": "Tu les ramasses après la pluie et tu les poses dans l’herbe, du côté où ils allaient. Je t’ai vu le faire en croyant être seul. Tout ce que j’espérais de toi tient dans ce geste. Joyeux anniversaire, mon fils."
+		},
+		{
+			"title": "Tu tiens la distance",
+			"body": "Il y a eu des moments où j’aurais compris que tu abandonnes. Tu as soufflé, tu as râlé, tu as remis tes chaussures. Ce n’est pas le résultat qui me rend {fier|fière}, c’est le bruit des lacets. Bon anniversaire, mon fils."
+		},
+		{
+			"title": "Les petits te font confiance",
+			"body": "Un enfant, un chien, quelqu’un de timide : au bout d’un moment, ils sont tous assis à côté de toi. Tu ne fais rien de spécial. C’est justement ça, ton talent. Joyeux anniversaire à mon fils, qui a la main calme."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Des cailloux dans la machine",
+			"body": "Il y en avait dans chaque poche, avec un marron, une ficelle et un ticket. Je les entendais tourner. Tu voulais tous les récupérer, surtout le gris. J’en ai gardé un, mon fils. Le gris. Joyeux anniversaire."
+		},
+		{
+			"title": "Finale dans le couloir",
+			"body": "Une chaussette en boule, deux chaises pour les buts, et toi qui faisais aussi le commentateur et la foule en délire. Une lampe n’y a pas survécu. Le match, lui, est resté dans ma mémoire. Bon anniversaire, mon champion."
+		},
+		{
+			"title": "Le nom de tous les dinosaures",
+			"body": "Tu ne savais pas encore lacer tes chaussures, mais tu me corrigeais sur le tricératops. Tu avais raison, d’ailleurs. J’ai appris par cœur des monstres disparus, juste pour rester dans la conversation. Joyeux anniversaire, mon fils."
+		},
+		{
+			"title": "Sur le chemin de l’école",
+			"body": "Tu marchais sur les bandes blanches, sur les murets, jamais sur le trottoir comme tout le monde. On arrivait essoufflés pour cinq cents mètres. Et puis tu lâchais ma main juste avant la grille. Je la sens encore. Bon anniversaire."
+		}
+	],
+	"short": [
+		{
+			"title": "Joyeux anniversaire, mon grand",
+			"body": "Tu l’étais déjà quand tu tenais sur mon avant-bras."
+		},
+		{
+			"title": "Mon fils, ma fierté, mon frigo vide",
+			"body": "Je ne changerais rien. Bon anniversaire."
+		},
+		{
+			"title": "Au fait…",
+			"body": "Je t’aime. Voilà, tu peux y aller. Joyeux anniversaire, mon fils."
+		},
+		{
+			"title": "Le jour où tout a commencé",
+			"body": "Pour toi, et un peu pour moi aussi. Bon anniversaire, mon fils."
+		}
+	]
+}

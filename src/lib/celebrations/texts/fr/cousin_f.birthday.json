@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "On reprend où on s’était {arrêtés|arrêtées}",
+			"body": "Il peut se passer des mois, tu dis « bon, alors », et on y est. Pas de gêne, pas de résumé. Il n’y a qu’avec toi que le temps se plie aussi bien. Joyeux anniversaire, ma cousine."
+		},
+		{
+			"title": "Pas tout à fait une sœur",
+			"body": "Pas tout à fait une amie non plus. Il n’existe pas de mot pour cette chose-là, à part « cousine », et je trouve qu’il devrait briller un peu plus. Je le souligne donc pour ton anniversaire. Ma cousine."
+		},
+		{
+			"title": "Le premier visage que je cherche",
+			"body": "Quand la famille se réunit, je dis bonjour à tout le monde, poliment, et je regarde par-dessus les épaules pour voir si tu es là. Si oui, je peux enfin enlever mon manteau. Bon anniversaire, ma cousine."
+		},
+		{
+			"title": "Un message à minuit passé",
+			"body": "« Tu te souviens de… ? » Bien sûr que je me souviens. Et je ris {tout seul|toute seule} dans le noir avec mon téléphone. J’aime que tu penses à moi à des heures pareilles. Joyeux anniversaire, ma cousine."
+		}
+	],
+	"funny": [
+		{
+			"title": "Quarante-deux bises",
+			"body": "Le temps de faire le tour de la famille, l’apéritif était fini. Toi, tu avais trouvé la technique : un grand « coucou tout le monde » et droit sur les chips. Une visionnaire. Joyeux anniversaire, ma cousine, je t’en dois deux."
+		},
+		{
+			"title": "Qui est cette dame ?",
+			"body": "Elle nous a {embrassés|embrassées} très fort et elle connaît notre poids de naissance. On s’est {regardés|regardées}, on a dit « ça fait plaisir ! ». L’enquête reste ouverte. Bon anniversaire, ma cousine. Si tu trouves son prénom, appelle-moi."
+		},
+		{
+			"title": "La fève était dans ma part",
+			"body": "Tu étais sous la table pour distribuer, en toute impartialité. Bizarrement, tu as eu la couronne trois ans de suite. J’ai bien vu que la nappe bougeait. Joyeux anniversaire, ma cousine, Majesté, tricheuse."
+		},
+		{
+			"title": "« Prends exemple sur ta cousine »",
+			"body": "Je l’ai entendu souvent. Ils ne savaient pas, les pauvres. Moi, je savais, et je n’ai rien dit, parce que tu m’avais donné la moitié des preuves. Bon anniversaire à mon modèle officiel."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu as trouvé ta façon de vivre",
+			"body": "Elle ne ressemble pas à celle qu’on avait imaginée pour toi, à table, entre deux plats. Elle te va comme un gant. Je suis {fier|fière} de le dire à ceux qui demandent. Joyeux anniversaire, ma cousine."
+		},
+		{
+			"title": "Tu es la mémoire",
+			"body": "Les dates, les prénoms, qui aimait quoi, d’où vient la vieille soupière : tu as posé les questions pendant qu’on jouait dehors. Sans toi, on aurait perdu la moitié de l’histoire. Merci, ma cousine, et bon anniversaire."
+		},
+		{
+			"title": "Tu m’as parlé vrai",
+			"body": "Les autres disaient que tout allait s’arranger. Toi, tu as dit « c’est nul, je viens ». C’était nul, et tu es venue. Je n’ai jamais rien entendu d’aussi réconfortant. Joyeux anniversaire, ma cousine."
+		},
+		{
+			"title": "Je t’ai regardée de loin",
+			"body": "On ne se voit pas tout le temps, alors les changements se voient mieux. Chaque fois, tu es un peu plus toi. Un peu plus libre, un peu plus drôle. Bravo, ma cousine, et très bon anniversaire."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "La table des enfants",
+			"body": "Bancale, un peu basse, avec les assiettes en plastique. On enviait la grande. Quelle erreur : c’est chez nous qu’on riait. Si on me demandait où m’asseoir aujourd’hui, ma cousine, j’irais tout de suite. Joyeux anniversaire."
+		},
+		{
+			"title": "Notre pièce de théâtre",
+			"body": "Trois actes, deux acteurs et un drap. On avait obligé tout le monde à s’asseoir, et tu jouais la reine, l’orage et le cheval. Le cheval était bouleversant. Bon anniversaire, ma cousine. Les critiques attendent la suite."
+		},
+		{
+			"title": "Le matelas par terre",
+			"body": "On nous mettait dans la même chambre et on nous disait de dormir. On a refait le monde à voix basse, avec un paquet de gâteaux qui faisait un bruit terrible. Joyeux anniversaire, ma cousine. Chut, quelqu’un vient."
+		},
+		{
+			"title": "« On peut rester encore ? »",
+			"body": "On se cachait au fond du jardin ou derrière une porte dès qu’on entendait les manteaux. On gagnait dix minutes, parfois vingt. Je continue à trouver que nos visites sont trop courtes, ma cousine. Bon anniversaire."
+		}
+	],
+	"short": [
+		{
+			"title": "Bon anniversaire, cousine",
+			"body": "Je t’ai gardé une place à la table des enfants."
+		},
+		{
+			"title": "Vive la reine",
+			"body": "La fève est truquée, mais je m’incline. Joyeux anniversaire, ma cousine."
+		},
+		{
+			"title": "Cousine, le plus joli hasard",
+			"body": "De tout l’arbre, c’est ta branche que je préfère. Bon anniversaire."
+		},
+		{
+			"title": "Bon, alors ?",
+			"body": "Raconte. On est là pour ça. Joyeux anniversaire, ma cousine."
+		}
+	]
+}

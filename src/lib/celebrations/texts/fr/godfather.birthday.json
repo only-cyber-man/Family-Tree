@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Tu t’es mis à ma hauteur",
+			"body": "Tu t’accroupissais pour me dire bonjour, au risque de ne plus te relever. Vu d’en bas, le monde est rempli de genoux, et tout à coup il y avait un visage. J’y repense souvent. Joyeux anniversaire, Parrain."
+		},
+		{
+			"title": "Un numéro dans la poche",
+			"body": "Tu m’as dit un jour : « s’il y a quoi que ce soit, tu m’appelles, même la nuit ». Je ne l’ai peut-être jamais fait. Mais j’ai marché dans pas mal de nuits avec cette phrase sur moi. Bon anniversaire, Parrain."
+		},
+		{
+			"title": "Rien ne t’y obligeait",
+			"body": "Un parrain peut se contenter d’une carte à Noël. Toi, tu as pris l’habitude de demander, d’écouter, de passer. J’ai grandi avec ça sans le remarquer, et c’est peut-être le plus beau. Merci, Parrain. Joyeux anniversaire."
+		},
+		{
+			"title": "Ta main sur ma tête",
+			"body": "Tu m’ébouriffais les cheveux en passant, sans t’arrêter de parler aux autres. Je protestais pour le principe. En réalité, je repassais exprès devant toi. Je te devais bien cet aveu pour ton anniversaire, Parrain."
+		}
+	],
+	"funny": [
+		{
+			"title": "Une offre que je ne peux pas refuser",
+			"body": "Tu l’avais faite avec la voix, la joue gonflée et la main tendue pour le baisemain. J’étais {petit|petite}, je n’avais pas vu le film. J’ai juste compris qu’il y avait des glaces. Joyeux anniversaire, Parrain. J’accepte encore."
+		},
+		{
+			"title": "La mauvaise influence",
+			"body": "C’est toi qui m’as montré comment faire du bruit avec l’aisselle. Tu étais censé m’ouvrir les portes de la sagesse. J’ai gardé la technique et j’attends la sagesse avec confiance. Bon anniversaire, Parrain."
+		},
+		{
+			"title": "Le tour de la pièce",
+			"body": "Derrière mon oreille, à chaque fois, sans exception. J’ai passé des heures à y chercher de l’argent {tout seul|toute seule}. Rien. J’en déduis qu’il faut ta main. Joyeux anniversaire, Parrain. Mon oreille est à ta disposition."
+		},
+		{
+			"title": "Trop petit de trois tailles",
+			"body": "Tu m’offres toujours le vêtement que je portais il y a deux ans. J’en conclus que, pour toi, je ne grandis pas, et je trouve ça très flatteur. Le t-shirt au dinosaure habille maintenant une bouteille d’eau. Bon anniversaire, Parrain."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu dis ce que tu penses",
+			"body": "Jamais pour blesser, jamais pour plaire. Quand je t’ai demandé ton avis, tu m’as donné le vrai, avec un verre de grenadine. Je n’ai pas aimé tout de suite. Il m’a bien servi ensuite. Joyeux anniversaire, Parrain."
+		},
+		{
+			"title": "L’homme aux mille passions",
+			"body": "Une année les abeilles, une autre les cartes anciennes, puis le pain. Tu ne sais pas aimer les choses à moitié. À côté de toi, on se dit que la vie est trop courte et sacrément intéressante. Bon anniversaire, Parrain."
+		},
+		{
+			"title": "Un parrain, c’est quelqu’un qui croit en toi",
+			"body": "Sans raison valable, sans preuve, avant tout le monde. Tu m’as dit « toi, tu vas t’en sortir » un jour où j’en doutais sérieusement. J’ai décidé de te faire confiance. Merci, Parrain, et joyeux anniversaire."
+		},
+		{
+			"title": "Tu t’intéresses pour de vrai",
+			"body": "Tu avais lu un truc sur ma passion du moment, juste pour pouvoir m’en parler. Tu te trompais dans tous les noms. J’ai trouvé ça magnifique, et je suis {fier|fière} de t’avoir, Parrain. Bon anniversaire à toi."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "On a fait voler quelque chose",
+			"body": "Un cerf-volant, un avion en papier, peu importe, il a fini dans un arbre. Tu as essayé avec un bâton, puis avec ta chaussure. On est rentrés avec une chaussure en moins. Joyeux anniversaire, Parrain, quel après-midi."
+		},
+		{
+			"title": "L’histoire du loup dans ta version",
+			"body": "Chez toi, il était végétarien et il avait raté son permis. Je connaissais l’autre fin et je la trouvais nulle à côté. Je raconte encore la tienne, avec la voix. Bon anniversaire, Parrain, et merci pour le loup."
+		},
+		{
+			"title": "La place à côté de toi au repas",
+			"body": "C’était la meilleure. On y entendait des bêtises et on y échangeait les haricots contre des frites sous la nappe. Personne n’a jamais rien prouvé. Joyeux anniversaire, Parrain. J’ai encore des haricots à te proposer."
+		},
+		{
+			"title": "Notre photo tous les ans",
+			"body": "Même pose, même grimace, ou presque. Si on les met à la suite, on voit que je monte et que tu fais de plus en plus l’idiot. J’adore cette petite série. Il nous manque la prochaine, Parrain. Bon anniversaire."
+		}
+	],
+	"short": [
+		{
+			"title": "Joyeux anniversaire, Parrain",
+			"body": "Avec tout le respect dû à la Famille."
+		},
+		{
+			"title": "Le poste était fait pour toi",
+			"body": "Et je ne dis pas ça pour la grenadine. Bon anniversaire, Parrain."
+		},
+		{
+			"title": "Regarde derrière ton oreille",
+			"body": "J’y ai caché un bisou. Joyeux anniversaire, Parrain."
+		},
+		{
+			"title": "Mon parrain à moi",
+			"body": "Je le prête, mais je le compte en rentrant. Bon anniversaire."
+		}
+	]
+}

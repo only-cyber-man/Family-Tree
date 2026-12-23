@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "La parte de ti que no me incluye",
+			"body": "Tus paseos a solas, esa amiga a la que llamas en voz baja, el cuaderno que nunca abro. No me das explicaciones y me gusta que no hagan falta. Te quiero más por todo lo que eres cuando no miro. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Bailas mientras te lavas los dientes",
+			"body": "Sin música, con un hombro nada más. Paso por el pasillo y me hago {el distraído|la distraída} para que no pares. El mundo va muy serio, amor, y tú en el baño llevando el ritmo. Feliz Día de la Mujer a mi bailarina."
+		},
+		{
+			"title": "Lo que quieres tú",
+			"body": "No lo que conviene, ni lo que esperan, ni lo que resulta más cómodo para el resto. Hoy, Día de la Mujer, dímelo sin rebajarlo. Tengo papel, tengo lápiz y tengo ganas de verte conseguirlo. Yo preparo la cena mientras lo piensas."
+		},
+		{
+			"title": "Tu voz de los domingos",
+			"body": "Es más grave, más lenta, y dice cosas que entre semana no caben. Con ella me contaste a qué le tenías miedo, y luego pediste otra tostada. La guardo como quien guarda una llave. Feliz Día de la Mujer, mi amor."
+		}
+	],
+	"funny": [
+		{
+			"title": "Cuarenta y tres pestañas abiertas",
+			"body": "Una receta, un vuelo a Lisboa, cómo se cuida un cactus y un artículo sobre pulpos de hace un mes. No se puede cerrar ninguna. Tampoco tocar. Adoro tu cabeza, cariño, y le he pedido perdón al teléfono. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Discutes con el navegador",
+			"body": "«En doscientos metros, gire a la derecha.» «Ni hablar.» Y sigues recto, porque tú sabes. La pobre recalcula con un hilo de voz. Llegamos antes, claro. Feliz Día de la Mujer a la única que la ha dejado sin palabras."
+		},
+		{
+			"title": "Yo tenía un cajón",
+			"body": "Luego fue medio cajón. Hoy vivo en una percha y soy feliz, con vistas a tus suéteres. Si algún día necesitas también la percha, avísame con tiempo. Feliz Día de la Mujer, amor. Me quedo con el gancho de la puerta."
+		},
+		{
+			"title": "Una pregunta hipotética",
+			"body": "«¿Me querrías si fuera un caracol?» A la una y veinte de la madrugada. Dije que sí y quisiste saber dónde te pondría. Lo he pensado bien: en la maceta grande, con sombra. Feliz Día de la Mujer, mi caracol."
+		}
+	],
+	"proud": [
+		{
+			"title": "Terminaste la frase",
+			"body": "Te habían cortado dos veces. Esperaste, sonreíste y dijiste «como estaba diciendo». Se callaron todos. Yo seguí comiendo aceitunas para que no se me notara la cara de orgullo. Creo que se me notó. Feliz Día de la Mujer, amor."
+		},
+		{
+			"title": "Cuando algo te importa",
+			"body": "Se te suben las mangas solas. Preguntas, lees, llamas, vuelves a llamar. He visto montañas pedirte disculpas por estar en medio. No necesitas que te defienda nadie, y yo tengo asiento de primera fila. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Tu manera de alegrarte por otras",
+			"body": "Una amiga consigue algo y gritas en el pasillo como si fuera tuyo. No calculas, no comparas. Es una clase de grandeza que casi nadie aplaude porque hace poco ruido. Bueno, la tuya hace bastante. Feliz Día de la Mujer, amor."
+		},
+		{
+			"title": "Te fuiste de donde no te querían bien",
+			"body": "No sé si fue un sitio, una costumbre o una conversación. Sé que cerraste despacio y no volviste a mirar. De todas las cosas que admiro en ti, esa me sostiene cuando tengo que cerrar algo yo. Feliz Día de la Mujer."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "La primera vez que te oí reír",
+			"body": "No me estabas mirando a mí. Me di la vuelta para ver de quién era eso y me quedé con el vaso a medio camino. Aún no sabía tu nombre. Ya quería ser {gracioso|graciosa}. Feliz Día de la Mujer, mi amor. En eso sigo."
+		},
+		{
+			"title": "Tu cepillo junto al mío",
+			"body": "Un día apareció ahí, sin anuncio oficial. Me quedé mirándolo un buen rato. Dos cepillos en un vaso: la bandera más bonita que he visto. No te dije nada para que no te lo llevaras. Feliz Día de la Mujer, cariño."
+		},
+		{
+			"title": "Tu abrigo en mis hombros",
+			"body": "Aquella noche no hacía tanto frío, la verdad. Te vi quitártelo y me puse a tiritar. Caminamos hasta tu puerta por el camino más largo posible. Se lo devolví al día siguiente, para tener que verte. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Una canción entera sin hablar",
+			"body": "Compartíamos los auriculares, uno para cada oído, y el autobús iba lleno. Se acabó la canción y ninguna de las dos orejas se movió. He viajado con más espacio y nunca mejor. Feliz Día de la Mujer, amor de mis trayectos."
+		}
+	],
+	"short": [
+		{
+			"title": "Te elijo hoy también",
+			"body": "Con la misma cara de asombro. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Qué bien te queda ser tú",
+			"body": "No te cambies. Feliz Día de la Mujer, mi amor."
+		},
+		{
+			"title": "Fan número uno",
+			"body": "Tengo camiseta, bandera y beso reservado. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Mujer de mis días normales",
+			"body": "Que contigo no lo son nunca. Te quiero."
+		}
+	]
+}

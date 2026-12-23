@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Como você está mesmo?",
+			"body": "Você vai dizer “na correria”. Eu vou esperar. Você vai dizer “tudo certo”. Eu continuo esperando. Mano, hoje é Dia do Homem e eu tenho a tarde livre, um banco e dois sucos. Pode começar por onde quiser, ou pode só tomar o suco."
+		},
+		{
+			"title": "Você baixou a voz para falar comigo",
+			"body": "Eu estava daquele jeito, e você, que fala alto até em biblioteca, sentou e falou baixinho. Não lembro o que disse, mano. Lembro do volume. {Obrigado|Obrigada} por saber a hora de ser manso. Feliz Dia do Homem."
+		},
+		{
+			"title": "Carona até a porta",
+			"body": "Dava para me deixar na esquina. Você entrou na rua, deu a volta e parou certinho em frente, com o pisca ligado e cara de quem não fez nada. Mano, é por essas que eu gosto tanto de ter irmão. Um bom Dia do Homem para você."
+		},
+		{
+			"title": "Se der vontade de sumir um pouco",
+			"body": "Some para cá. Não precisa trazer nada, nem explicação. Tem um canto, tem comida esquentando e tem alguém que te conhece sem crachá. Feliz Dia do Homem, mano. O convite não vence."
+		}
+	],
+	"funny": [
+		{
+			"title": "Mudança às oito da manhã",
+			"body": "Você jurou que eram só umas caixinhas. Era um piano, mano. Um piano e uma escada em caracol. Paguei com a coluna e recebi em pizza. Feliz Dia do Homem. Quando for a minha vez de mudar, já aviso: vou comprar um piano."
+		},
+		{
+			"title": "Especialista em tudo",
+			"body": "Vinte minutos de documentário e você já fala em “nós, da navegação polar”. Mês passado eram abelhas. Mano, eu adoro, e já preparei minhas perguntas para esta semana. Feliz Dia do Homem. Qual é a nossa opinião sobre icebergs?"
+		},
+		{
+			"title": "Você não está perdido",
+			"body": "Está “conhecendo o bairro”. Faz quarenta minutos que passamos pela mesma farmácia, pelo mesmo cachorro, e agora o cachorro nos cumprimenta. Mano, feliz Dia do Homem. O cachorro também acha que você podia perguntar para alguém."
+		},
+		{
+			"title": "Bermuda em qualquer estação",
+			"body": "Oito graus, garoa, gente de luva no ponto de ônibus. E você de bermuda, com o joelho roxo, dizendo que “tá fresquinho”. Mano, eu sinto frio por você, literalmente, dá para dividir. Feliz Dia do Homem. O presente é uma calça."
+		}
+	],
+	"proud": [
+		{
+			"title": "Você ligou para acertar as contas",
+			"body": "Fazia tempo que vocês não se falavam, e você nem era o mais errado. Ligou assim mesmo. Vi você andando de um lado para o outro com o telefone, e depois vi você sorrir. Mano, que coisa bonita de testemunhar. Feliz Dia do Homem."
+		},
+		{
+			"title": "Você não faz piada disso",
+			"body": "Todo mundo na mesa estava fazendo. Você só disse “não achei graça” e continuou comendo. A mesa mudou de assunto. Mano, eu já ensaiei essa frase e nunca consegui. Tenho orgulho de sentar do seu lado. Feliz Dia do Homem."
+		},
+		{
+			"title": "Você se inscreveu na aula",
+			"body": "Era o único que nunca tinha feito aquilo, e foi com o caderno debaixo do braço e a camisa passada. Voltou empolgado, me mostrando com um cabo de vassoura como se fazia. Que bom ver você começando coisas, mano. Feliz Dia do Homem."
+		},
+		{
+			"title": "Seu combinado é documento",
+			"body": "“Sábado eu passo aí.” E passa, com chuva, com sono, com a ferramenta que eu esqueci de pedir. Você nem imagina quanta coisa na minha vida ficou de pé apoiada nesse “eu passo aí”. Feliz Dia do Homem, mano. Orgulho define."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "A bola caiu no vizinho",
+			"body": "Aí vinha a parte difícil: decidir quem ia tocar a campainha. Discutíamos em voz baixa, com argumentos de guerra, e acabávamos indo os dois, um empurrando o outro. Mano, até hoje eu enfrento melhor uma porta fechada quando você está perto."
+		},
+		{
+			"title": "Nós fundamos um clube",
+			"body": "Tinha carteirinha, senha e uma regra contra quase todo mundo. Reuniões, uma. Pauta: escolher o nome. Não chegamos a um acordo. Mano, tecnicamente ele continua aberto, e você é cinquenta por cento da diretoria. Feliz Dia do Homem."
+		},
+		{
+			"title": "O filme de terror",
+			"body": "Você disse que não dava medo nenhum. Eu também disse. Na hora de ir ao banheiro, fomos em comitiva, com as luzes todas acesas e cantando alto. Nunca comentamos o assunto. Mano, acho que já podemos. Feliz Dia do Homem."
+		},
+		{
+			"title": "Pão com manteiga na chapa",
+			"body": "Fim de tarde, fome de leão, e a gente disputando a primeira fatia que saía. Você amassava com a espátula, queimava um lado e chamava de “ao ponto”. Já provei muita comida séria, mano. Nenhuma me esperou com tanta fome. Feliz Dia do Homem."
+		}
+	],
+	"short": [
+		{
+			"title": "Tamo junto, mano",
+			"body": "Desde antes de a gente saber o que era isso. Feliz Dia do Homem."
+		},
+		{
+			"title": "Você deu certo",
+			"body": "Eu sempre desconfiei. Feliz Dia do Homem, mano."
+		},
+		{
+			"title": "Tem irmão que é sorte",
+			"body": "O meu, por exemplo. Feliz Dia do Homem."
+		},
+		{
+			"title": "Precisando, grita",
+			"body": "Eu largo o que for. Feliz Dia do Homem, mano."
+		}
+	]
+}

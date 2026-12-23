@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "La primera en llamar",
+			"body": "Cada cumpleaños mío empieza con tu nombre en la pantalla, antes de que se levante el sol y casi antes que yo. Cantas entera la canción, sin saltarte nada. Hoy he puesto el despertador yo, tía. Prepárate, que voy a cantar."
+		},
+		{
+			"title": "Cerca, pero con otra ventana",
+			"body": "Una tía ve lo mismo que en casa, solo que desde otro lado. Por eso me gusta contarte las cosas a ti: las giras un poco y de pronto tienen arreglo. Que pases un cumpleaños con muy buenas vistas, tía."
+		},
+		{
+			"title": "Me guardaste un trozo",
+			"body": "Yo llegaba tarde y pensaba que ya no quedaría. Tú fuiste a la cocina y volviste con un plato tapado con otro plato. «Esto es tuyo, que te conozco.» No era por la comida, tía. Feliz cumpleaños y muchas gracias."
+		},
+		{
+			"title": "Tu voz se parece a casa",
+			"body": "A veces dices una palabra y suena igual que en mi casa, con la misma música. Entonces, esté donde esté, tía, parece que han encendido una lámpara conocida. Me gusta mucho tener esa voz en el teléfono. Hoy la voz la pongo yo: ¡felicidades!"
+		}
+	],
+	"funny": [
+		{
+			"title": "«¡Pero cómo has crecido!»",
+			"body": "Me lo dijiste la primera vez, la segunda y hace dos semanas. A estas alturas, tía, o es cortesía o debería medir tres metros. No dejes de decirlo, por favor. Feliz cumpleaños. Estoy de pie, por si quieres volver a mirar."
+		},
+		{
+			"title": "Archivo general de la familia",
+			"body": "Sabes quién vendió la mesa, quién no fue a aquella boda y por qué dos primos no se sientan juntos. Todo lo cuentas «sin querer decir nada». Tía, dilo. Traigo libreta y pastel. Feliz cumpleaños a la hemeroteca viviente."
+		},
+		{
+			"title": "Una foto mía que nadie pidió",
+			"body": "La mandaste al grupo a las ocho de la mañana: yo, el flequillo cortado en casa y un helado en la frente. Once corazones en dos minutos. Tía, tengo una tuya con hombreras. Feliz cumpleaños. Hablemos como personas civilizadas."
+		},
+		{
+			"title": "«Te lo he comprado grande, para que te dure»",
+			"body": "Aquel suéter me llegaba a las rodillas y las mangas iban por libre. Me lo ponía cuando venías y barría el suelo sin querer. Tía, ha durado. Sigue siendo grande y ya le estoy tomando cariño. Feliz cumpleaños. Te he comprado algo de tu talla."
+		}
+	],
+	"proud": [
+		{
+			"title": "Abriste un camino raro y bonito",
+			"body": "En la familia todos sabían cómo se hacían las cosas y tú preguntaste si no había otra forma. La encontraste. Mirarte me dio permiso para buscar la mía, tía, aunque nunca lo habláramos. Feliz cumpleaños y gracias por pasar delante."
+		},
+		{
+			"title": "Llegas y se arregla la mesa",
+			"body": "Dos que no se hablaban acaban pasándose la salsa. No sé qué haces exactamente. Preguntas algo absurdo, te ríes primero y ya no hay quien siga de morros. Esa habilidad tuya vale una fortuna, tía. En tu cumpleaños te toca que te pasen la salsa a ti."
+		},
+		{
+			"title": "Te vi reírte de un mal día",
+			"body": "Todo había salido al revés y tú lo contabas haciendo las voces. No negabas nada, solo le quitabas la última palabra. Me acuerdo de esa tarde cuando me toca un día parecido, tía. Me ayuda mucho. Feliz cumpleaños."
+		},
+		{
+			"title": "La tía de la que hablo",
+			"body": "Cuando mis amigos cuentan cosas de los suyos, yo espero mi turno. Luego digo «pues mi tía…» y ya no habla nadie más. Tengo un repertorio buenísimo y todo es verdad, o casi. Feliz cumpleaños, tía. Sigue dándome material."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Tu casa tenía otras reglas",
+			"body": "Se podía cenar en una bandeja, saltar en una cama y elegir el canal. Volvía con el pelo revuelto y una canción que en casa no conocían. Todavía me sé la canción, tía. Feliz cumpleaños a la capital de mis fines de semana."
+		},
+		{
+			"title": "Me dejaste usar tu maquillaje de disfraz",
+			"body": "Necesitaba ser un tigre con urgencia. Me sujetaste la barbilla, sacaste el lápiz negro y no te reíste ni con el bigote torcido. «Ya está. Das miedo.» Rugí tres días, tía. Feliz cumpleaños de tu tigre."
+		},
+		{
+			"title": "Una postal tuya en la nevera",
+			"body": "Traía un mar muy azul y detrás ponías cuatro líneas con mi nombre subrayado. Yo la leía mientras esperaba el desayuno. Creo que las ganas de ver sitios me empezaron ahí, tía, entre dos imanes. Esta postal es mi respuesta. Felicidades."
+		},
+		{
+			"title": "La mesa de los pequeños",
+			"body": "Tú eras mayor y tenías sitio con los mayores, pero cada tanto te venías a la nuestra, te sentabas en una sillita y preguntabas «¿aquí de qué se habla?». Se hablaba mejor en cuanto llegabas, tía. Feliz cumpleaños."
+		}
+	],
+	"short": [
+		{
+			"title": "Tía, qué alegría de tía",
+			"body": "Me vino de serie y la habría elegido. Feliz cumpleaños."
+		},
+		{
+			"title": "Hoy te canto yo",
+			"body": "Desafino, pero llego hasta el final. Feliz cumpleaños, tía."
+		},
+		{
+			"title": "Besos con ruido para mi tía",
+			"body": "Uno por mejilla y otro de propina. Feliz cumpleaños."
+		},
+		{
+			"title": "Guárdame conversación",
+			"body": "Que voy con ganas, tía. Feliz cumpleaños."
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "You sound tired, brother", "body": "You said “busy, but good” and then you breathed out for a very long time. I know that breath. Come over. You can sleep on my sofa with the telly on. Happy Men’s Day." },
+		{ "title": "The hug at the station", "body": "It’s usually a slap and a joke with us. That time you put your bag down first. I felt your chin on my shoulder and neither of us made the joke. More of those, please. Happy International Men’s Day, brother." },
+		{ "title": "Tell me the second thing", "body": "The first thing you say is always about football or the traffic. Then there’s a gap, and if I’m patient there’s a second thing. I’m here for that one. I’ve got no plans. Happy Men’s Day, brother." },
+		{ "title": "You were frightened too", "body": "You told me years afterwards. At the time you said it’d be fine and gave me the seat by the wall. I’m glad you told me. I’d like to give you the seat by the wall now. Happy Men’s Day, brother." }
+	],
+	"funny": [
+		{ "title": "That was you talking", "body": "I heard you through the door and thought it was the man from the hardware shop. You were telling somebody that they don’t make them like that any more. It was a bucket. Happy Men’s Day, brother. It was a lovely speech." },
+		{ "title": "Two men and a sofa", "body": "“To me. To me. No, to you.” We’ve been in this stairwell since lunch. A neighbour has climbed over us twice. If they ever find us, brother, I’d like them to know it was your turn to pivot. Happy Men’s Day." },
+		{ "title": "Our longest conversation", "body": "“Good?” “Yeah. You?” “Yeah.” “Good.” I came home and they asked how you were, and I talked about you for an hour. I don’t know how we do it. Happy International Men’s Day, brother." },
+		{ "title": "You own one towel", "body": "I stayed over, I asked, and you went away and came back with it like a waiter with the last lobster. It had a cartoon shark on it. I was moved, brother. Happy Men’s Day. Guess what I’m giving you." }
+	],
+	"proud": [
+		{ "title": "You ring first", "body": "Two people haven’t spoken for ages and everybody knows whose fault it is. You don’t wait for it to be fair. You just pick up the phone and say, “It’s me, you idiot.” I admire that more than I can say. Happy Men’s Day." },
+		{ "title": "Big heart, badly hidden", "body": "You say you were passing anyway. You say it was going spare, that you’d only have thrown it out. Brother, it still had the ribbon on. Nobody’s fooled. Happy Men’s Day to the worst secret softie I know." },
+		{ "title": "You say you don’t know", "body": "There’ll be six men round an engine, all nodding. You’re the one who says, “I’ve no idea, shall we ask somebody?” That’s courage, brother. It’s also how we’ve always got home. Happy International Men’s Day." },
+		{ "title": "You show up with a van", "body": "I don’t mean it has to be a van. But when somebody’s life has to be moved from one place to another, you’re there at eight with gloves on, asking what’s first. Happy Men’s Day, brother. It’s a rare thing." }
+	],
+	"nostalgic": [
+		{ "title": "Our gang had two members", "body": "There was a password, an oath and a tin with a plaster in it. You were president and I was everybody else. I don’t remember us ever voting to end it. Happy International Men’s Day, Mr President." },
+		{ "title": "Walkie-talkies", "body": "“Are you there? Over.” You were behind the sofa. I could hear you with both ears. We talked for an hour like that and it felt like the far side of the world. I’m still here, brother. Over. Happy Men’s Day." },
+		{ "title": "Your hand-me-down jacket", "body": "I don’t remember who had it first, only that it had passed through both of us by the end, with a bus ticket still in the pocket. It always felt lucky. Happy Men’s Day, brother." },
+		{ "title": "Whoever laughs first", "body": "Nose to nose, no blinking, and you with that thing you did with one nostril. I never won. I’ve sat through terribly solemn meetings thinking of that nostril. Happy Men’s Day, brother." }
+	],
+	"short": [
+		{ "title": "All right?", "body": "Really asking, this time. Happy Men’s Day, brother." },
+		{ "title": "One call and I’m there", "body": "I’ll bring a spade or a pizza, you say which. Happy Men’s Day." },
+		{ "title": "Good man, my brother", "body": "I’ve checked with everyone. Happy International Men’s Day." },
+		{ "title": "You’re not on your own", "body": "You never were, I was just quiet. Happy Men’s Day, brother." }
+	]
+}

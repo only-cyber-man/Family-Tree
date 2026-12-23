@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Aprendiste cómo me gusta el café",
+			"body": "La segunda vez que fui a tu casa ya no lo preguntaste. Lo pusiste delante de mí, con la cantidad exacta de leche, y seguiste hablando. A mí me pareció una bienvenida en toda regla. Feliz cumpleaños, con muchísimo cariño."
+		},
+		{
+			"title": "Quisiste a quien yo quiero",
+			"body": "Mucho antes de que yo apareciera. Hay gestos suyos que me encantan y que, cuando te observo un rato, descubro que vienen de ti. Así que una parte de mi felicidad la empezaste tú. Gracias por eso, y feliz cumpleaños."
+		},
+		{
+			"title": "«Tú también, ven a la foto»",
+			"body": "Yo me había apartado un poco, por prudencia. Lo dijiste sin pensarlo, moviendo la mano, y me hiciste un hueco en medio. No sé si te acuerdas. Yo miro esa foto a menudo. Hoy, en la de tu cumpleaños, el centro es tuyo."
+		},
+		{
+			"title": "Preguntas y esperas la respuesta",
+			"body": "Por mi trabajo, por mi gente, por aquella tontería que te conté hace tiempo. Te acuerdas de los nombres. No tenías ninguna obligación de prestarme tanta atención, y la agradezco más de lo que digo. Que pases un cumpleaños precioso."
+		}
+	],
+	"funny": [
+		{
+			"title": "Me contaste lo del disfraz de calabaza",
+			"body": "Con fotos. Con fechas. Con una sonrisa que te llegaba a las orejas. Desde esa tarde tengo material para ganar cualquier discusión en casa y pienso administrarlo con sabiduría. Feliz cumpleaños a mi mejor fuente."
+		},
+		{
+			"title": "Tu receta y sus lagunas",
+			"body": "«Le echas un poco de esto, lo que pida, y cuando esté, lo sacas.» La he seguido con absoluta precisión y me pidió auxilio. Feliz cumpleaños. Este año me gustaría regalarte algo bonito y que a cambio me des una cifra. Una."
+		},
+		{
+			"title": "Me llevé el plato vacío",
+			"body": "Y volvió lleno. Lo devolví lavado y volvió lleno otra vez. No sé cómo empezó este intercambio internacional, pero no veo cómo salir sin ofender a nadie. Feliz cumpleaños. El plato va de camino, y trae tarta."
+		},
+		{
+			"title": "Dos versiones de la misma anécdota",
+			"body": "En casa me la contaron con héroe. Tú me la contaste con lágrimas, una vecina enfadada y un triciclo en el tejado. Me quedo con la tuya, que tiene mejor documentación. Feliz cumpleaños. ¿Qué pasó con el triciclo?"
+		}
+	],
+	"proud": [
+		{
+			"title": "El trabajo que se nota",
+			"body": "Conozco bien el resultado: alguien que pide las cosas con amabilidad, que recoge lo que tira y que sabe estar a las malas. Eso no crece solo. Hoy, en tu cumpleaños, te felicito también por algo que hiciste hace mucho y que disfruto yo."
+		},
+		{
+			"title": "Dejas la puerta sin empujar a nadie",
+			"body": "Opinas si te preguntan. Ayudas si hace falta. Y luego te vas a tus cosas, tan tranquila. No es nada fácil querer mucho y no invadir, y tú lo haces con una elegancia que me gustaría aprender. Feliz cumpleaños."
+		},
+		{
+			"title": "Tienes conversación para todos",
+			"body": "Te he visto pasar de una niña a un catedrático, y de ahí al que trae los refrescos, sin cambiar de tono. Todo el mundo se va creyendo que ha sido lo más interesante de tu tarde. Yo también. Feliz cumpleaños y mi admiración."
+		},
+		{
+			"title": "Te sigue apeteciendo aprender",
+			"body": "Un idioma, un punto de costura, una canción que está de moda. Lo cuentas con las dos manos y te da igual si te sale regular. Me contagias las ganas, y mira que las mías son perezosas. Un año más y tú con cuaderno nuevo. ¿Qué toca ahora?"
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Aquella primera comida",
+			"body": "Yo había ensayado tres temas de conversación y se me olvidaron en el ascensor. Se me cayó el tenedor y tú tiraste el tuyo a los dos segundos. Dijiste que hacía mucho aire. Nunca te lo agradecí. Feliz cumpleaños."
+		},
+		{
+			"title": "La caja de las fotos",
+			"body": "La sacaste después del postre, apartaste las tazas y me las fuiste pasando una por una. «Mira qué cara.» Fuera se hizo de noche. Yo entré esa tarde como visita y salí conociendo a todo el mundo. Feliz cumpleaños."
+		},
+		{
+			"title": "El delantal que me lanzaste",
+			"body": "El primer día no me dejaste levantar ni un vaso: «quieto todo el mundo, que estás de visita». Al tercero me tiraste un delantal desde la otra punta de la cocina. No he recibido condecoración que me hiciera más ilusión. Feliz cumpleaños."
+		},
+		{
+			"title": "La primera vez que me llamaste a mí",
+			"body": "Miré la pantalla y pensé que te habías equivocado. Pero no, querías hablar conmigo, de nada en concreto. Me quedé de pie en el pasillo, sonriendo como si me hubieran dado un premio. Feliz cumpleaños. Hoy te llamo yo."
+		}
+	],
+	"short": [
+		{
+			"title": "Una silla a tu lado, por favor",
+			"body": "Que de ahí salen las mejores historias. Feliz cumpleaños."
+		},
+		{
+			"title": "Qué suerte me tocó contigo",
+			"body": "Venías con quien yo quería y ahora te quiero también a ti. Feliz cumpleaños."
+		},
+		{
+			"title": "Con cariño del bueno",
+			"body": "Del que se elige. Feliz cumpleaños."
+		},
+		{
+			"title": "Hoy el café lo pongo yo",
+			"body": "Ya sé cómo te gusta. Feliz cumpleaños."
+		}
+	]
+}

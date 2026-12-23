@@ -499,7 +499,7 @@ export const es: Dict = {
 		offline: "Estás sin conexión: ahora mismo no se puede eliminar tu cuenta.",
 		permanently: "Esto elimina de forma permanente:",
 		yourAccount: (email) => `• tu cuenta${email ? ` (${email})` : ""}`,
-		everyTree: "• todos los árboles que creaste, con todas sus personas, fotos y relaciones",
+		everyTree: "• todos los árboles que creaste, con todas sus personas, fotos y relaciones\n• los regalos que enviaste, así que sus enlaces dejan de funcionar",
 		consequences: "Las personas que invitaste pierden el acceso a esos árboles. Los árboles que otros compartieron contigo no se ven afectados. No se puede deshacer.",
 		failed: (reason) => `Tu cuenta no se eliminó. ${reason} No se ha borrado nada; inténtalo de nuevo.`,
 		deleteMine: "Eliminar mi cuenta",

@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "“E aí” quer dizer muita coisa",
+			"body": "Você fala isso levantando o queixo e pronto, conversamos. Cabe um “senti sua falta”, um “comeu?”, um “se precisar me chama”. Hoje vou gastar mais palavras do que de costume, mano: gosto demais de você. Feliz aniversário. E aí?"
+		},
+		{
+			"title": "Você veio sem perguntar por quê",
+			"body": "Mandei a localização e um “dá para vir?”. Você respondeu “tô indo”. Só isso. No caminho comprou água e um salgado, porque não sabia se o caso era de fome. Mano, nunca me senti tão {seguro|segura}. Feliz aniversário."
+		},
+		{
+			"title": "Você finge que não se emociona",
+			"body": "Coça o nariz, olha para a lâmpada, pergunta se tem mais farofa. Eu te conheço, mano. Então faz assim: lê isto aqui no banheiro. Você é uma das melhores coisas que me aconteceram. Agora pode voltar e perguntar da farofa. Parabéns."
+		},
+		{
+			"title": "Sei que você está do outro lado",
+			"body": "Às vezes a gente passa um tempão sem se falar, e não muda nada. É como luz de corredor: não olho para ela, mas ando {tranquilo|tranquila} porque está acesa. Feliz aniversário, mano. {Obrigado|Obrigada} por ficar aceso."
+		}
+	],
+	"funny": [
+		{
+			"title": "Seu controle estava desligado",
+			"body": "Um de nós dois passou anos apertando botão com a maior dedicação, comemorando gol e tudo, sem estar no jogo. Não vou dizer quem. Mano, no seu aniversário só peço que hoje os dois controles tenham pilha. Eu conferi o meu."
+		},
+		{
+			"title": "Você responde na terça",
+			"body": "Perguntei no sábado se você vinha almoçar. Terça à noite chegou: “kkk boa”. Mano, o que isso quer dizer? O almoço já virou marmita, a marmita já virou história. Feliz aniversário. Aguardo seu agradecimento por volta do dia trinta."
+		},
+		{
+			"title": "Par ou ímpar pela última fatia",
+			"body": "Você pede par, põe a mão com meio segundo de atraso e ganha. Sempre meio segundo, mano. Tenho anos de fatias a receber, com juros e borda recheada. Como é seu aniversário, a de hoje é sua. Mas eu vi a mão."
+		},
+		{
+			"title": "Você me apresentou pelo apelido",
+			"body": "Aquele. Na frente de todo mundo que eu queria impressionar. Hoje tem gente que nem sabe que tenho nome. Mano, eu podia me vingar no seu aniversário contando de onde veio o seu, mas sou uma pessoa superior. Até a hora do bolo."
+		}
+	],
+	"proud": [
+		{
+			"title": "Você ficou para arrumar as cadeiras",
+			"body": "Festa acabou, todo mundo sumiu, e lá estava você empilhando de quatro em quatro e fazendo piada com o moço do som. Ninguém estava contando pontos. Mano, é nessas horas que eu olho e penso: tomara que falem que a gente se parece. Parabéns."
+		},
+		{
+			"title": "Você disse “não sei”",
+			"body": "Todos na roda tinham certeza de alguma coisa. Você, que entendia mais do que eles, pensou um pouco e disse que não sabia. Achei de uma elegância, mano. Tenho treinado em casa e ainda sai com dificuldade. Feliz aniversário."
+		},
+		{
+			"title": "Você torce por mim em voz alta",
+			"body": "Sem ironia, sem aquele tapinha de lado. Diz “cara, que incrível” e conta para os outros exagerando um pouco os números. Já cheguei em lugar achando que não ia conseguir e me lembrei da sua versão. Fui com ela, mano. Feliz aniversário."
+		},
+		{
+			"title": "Você levou o tombo e ficou melhor",
+			"body": "Não ficou amargo, que era o caminho mais curto. Ficou mais paciente, mais engraçado, mais fácil de abraçar. Não sei direito como fez isso, mano, mas acompanhei de perto e tiro o chapéu. Feliz aniversário, com muito orgulho."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Guerra de travesseiro",
+			"body": "Regra número um: no rosto não. Durava uns quatro segundos. Depois alguém ria tanto que perdia a força, caía uma coisa barulhenta e, quando a porta se abria, os dois estavam dormindo profundamente. Mano, a gente merecia um prêmio. Feliz aniversário."
+		},
+		{
+			"title": "Bafo no intervalo do almoço",
+			"body": "Figurinha virada para baixo, mão em concha, e aquele estalo que não virava nada. Você tinha uma técnica secreta que consistia em soprar. Mano, perdi umas brilhantes naquela época e só me arrependo de ter apostado a do goleiro. Parabéns."
+		},
+		{
+			"title": "Dois na mesma bicicleta",
+			"body": "Um pedalando, outro no cano, os dois dando opinião sobre o caminho. Freio, tínhamos em tese. Mano, não lembro aonde a gente ia. Lembro do vento, do joelho batendo e de rir sem ar. Feliz aniversário. Hoje eu pedalo."
+		},
+		{
+			"title": "Refrigerante medido na régua",
+			"body": "Dois copos lado a lado, os olhos na altura da mesa e uma precisão de laboratório. Se passasse um dedo, voltava. Hoje cada um pode comprar a sua garrafa, mano, e não tem a menor graça. Vem dividir uma comigo? Feliz aniversário."
+		}
+	],
+	"short": [
+		{
+			"title": "Parabéns, mano",
+			"body": "Pode vir para o abraço. Aquele com tapa, para disfarçar."
+		},
+		{
+			"title": "Você é insuportável",
+			"body": "E eu suporto com o maior prazer. Feliz aniversário, mano."
+		},
+		{
+			"title": "Meu irmão chegou",
+			"body": "Ainda é uma das minhas frases preferidas. Parabéns, mano."
+		},
+		{
+			"title": "Hoje eu deixo você ganhar",
+			"body": "Uma vez. Feliz aniversário, mano."
+		}
+	]
+}

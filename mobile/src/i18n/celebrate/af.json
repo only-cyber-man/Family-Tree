@@ -1,0 +1,68 @@
+{
+	"channel": "Familievierings",
+	"eve": {
+		"birthday": "{name} verjaar môre",
+		"mothers_day": "Môre is dit Moedersdag: {name}",
+		"fathers_day": "Môre is dit Vadersdag: {name}",
+		"grandmothers_day": "Môre is dit Oumadag: {name}",
+		"grandfathers_day": "Môre is dit Oupadag: {name}",
+		"womens_day": "Môre is dit Vrouedag: {name}",
+		"mens_day": "Môre is dit Mansdag: {name}",
+		"childrens_day": "Môre is dit Kinderdag: {name}"
+	},
+	"day": {
+		"birthday": "{name} verjaar vandag",
+		"mothers_day": "Dis Moedersdag: {name}",
+		"fathers_day": "Dis Vadersdag: {name}",
+		"grandmothers_day": "Dis Oumadag: {name}",
+		"grandfathers_day": "Dis Oupadag: {name}",
+		"womens_day": "Dis Vrouedag: {name}",
+		"mens_day": "Dis Mansdag: {name}",
+		"childrens_day": "Dis Kinderdag: {name}"
+	},
+	"eveMany": "Môre: {names}",
+	"dayMany": "Vandag: {names}",
+	"andMore": "{names} en nog {n}",
+	"eveBody": "Sal ons iets maak? Kies ’n toon, die woorde wag al.",
+	"dayBody": "Daar is nog tyd. Kies ’n toon, en ’n kaartjie is binne ’n minuut reg.",
+	"manyBody": "Kies iemand, die woorde wag al.",
+	"occasions": {
+		"birthday": "Verjaarsdag", "mothers_day": "Moedersdag", "fathers_day": "Vadersdag", "grandmothers_day": "Oumadag", "grandfathers_day": "Oupadag",
+		"womens_day": "Vrouedag", "mens_day": "Mansdag", "childrens_day": "Kinderdag"
+	},
+	"tones": { "tender": "Teer", "funny": "Snaaks", "proud": "Trots", "nostalgic": "Nostalgies", "short": "Kort" },
+	"toneHints": {
+		"tender": "Warm en stil, om twee keer te lees",
+		"funny": "Lag nog voor die koek gesny is",
+		"proud": "Wat jy bewonder, hardop gesê",
+		"nostalgic": "’n Klein toneel wat julle albei onthou",
+		"short": "Een sin wat alles sê"
+	},
+	"today": "Vandag",
+	"tomorrow": "Môre",
+	"inDays": "Oor {n} dae",
+	"turns": "Word {age}",
+	"title": "Vierings",
+	"upcoming": "Binnekort",
+	"upcomingEmpty": "Nog niemand om te vier nie. Kies “Dit is ek” in Instellings, en voeg geboortedatums by.",
+	"chooseTone": "Hoe wil jy dit sê?",
+	"chooseHint": "Elkeen maak ’n klaar kaartjie op ons webwerf oop. Jy kan alles verander voordat jy dit stuur.",
+	"make": "Maak ’n geskenk",
+	"sent": "Geskenk gestuur",
+	"myGifts": "My geskenke",
+	"beta": "Beta",
+	"opening": "Maak oop…",
+	"openError": "Die webwerf het nie oopgemaak nie. Kontroleer jou verbinding en probeer weer.",
+	"settings": {
+		"title": "Vierings",
+		"on": "Herinner my om te vier",
+		"onSub": "10:00 die dag vantevore, en 9:00 op die dag self as jy nog niks gestuur het nie",
+		"extended": "Breër familie",
+		"extendedSub": "Tannies, ooms, neefs, niggies en broers- en susterskinders",
+		"country": "Feesdatums",
+		"people": "Mense",
+		"peopleSub": "Skakel enigiemand af oor wie jy nie herinneringe wil kry nie",
+		"note": "Herinneringe word op hierdie foon beplan. Wanneer jy ’n geskenk maak, word dit op ons bediener gestoor sodat die skakel werk.",
+		"permission": "Kennisgewings is af vir Family Tree. Skakel hulle aan in jou foon se instellings."
+	}
+}

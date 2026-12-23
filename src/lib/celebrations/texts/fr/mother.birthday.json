@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "La porte entrouverte",
+			"body": "Le soir, tu laissais la porte ouverte de la largeur d’une main. J’ai longtemps cru que c’était pour la lumière. En fait, c’était pour t’entendre ranger, marcher, éteindre. Je m’endormais sur ces bruits-là. Joyeux anniversaire, Maman."
+		},
+		{
+			"title": "Tu avais un prénom avant moi",
+			"body": "J’ai mis des années à comprendre que tu ne t’appelais pas seulement Maman. Qu’il y avait eu une petite fille, des copines, des fous rires sans moi. C’est elle aussi que je fête aujourd’hui. Raconte-la-moi encore un peu."
+		},
+		{
+			"title": "Le col de mon manteau",
+			"body": "Tu le remontes toujours avant que je sorte. Il est déjà bien mis, on le sait très bien toi et moi. Je ne dis rien et je reste une seconde de plus sur le palier. Bon anniversaire à ces deux mains-là."
+		},
+		{
+			"title": "Le côté frais de l’oreiller",
+			"body": "Quand j’avais de la fièvre, tu le retournais sans me réveiller tout à fait. Aucun médicament n’a jamais fait mieux. Pour ton anniversaire, je te souhaite une année entière du côté frais, Maman."
+		}
+	],
+	"funny": [
+		{
+			"title": "« Allô, c’est maman »",
+			"body": "Oui, Maman. Ton nom s’affiche. Et même sans ça, je crois que j’aurais fini par trouver. Ne change rien, surtout : aujourd’hui c’est moi qui appelle, et je compte bien commencer par « allô, c’est ton enfant »."
+		},
+		{
+			"title": "Avis client : cinq étoiles",
+			"body": "Séjour de plusieurs années en pension complète. Linge rendu plié, petit déjeuner copieux, chauffeur disponible le soir. Seul bémol, la direction répétait sans cesse que ce n’était pas un hôtel. Je recommande. Joyeux anniversaire, Maman."
+		},
+		{
+			"title": "Un… deux… deux et demi…",
+			"body": "Je n’ai jamais su ce qui se passait à trois. Personne ne l’a jamais su. C’est sans doute le secret le mieux gardé de la famille, et si tu veux me le dire pour ton anniversaire, je crois que je suis {prêt|prête}."
+		},
+		{
+			"title": "Au fond de ton sac",
+			"body": "Des mouchoirs, un pansement, un stylo qui marche, une liste de courses d’un autre siècle, de quoi survivre trois jours en forêt. Et les clés, forcément, mais ça, on ne les trouve jamais du premier coup. Bon anniversaire à la femme la mieux équipée de France."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu connais le prénom de tout le monde",
+			"body": "La boulangère, le facteur, la dame de l’accueil. Tu demandes des nouvelles et tu te souviens de la réponse. Petit détail qui change la journée des gens, et que j’essaie de copier. Joyeux anniversaire, Maman. Je t’admire beaucoup."
+		},
+		{
+			"title": "La seule à prendre la défense de l’absent",
+			"body": "Dès qu’on dit du mal de quelqu’un qui n’est pas là, tu poses ta fourchette et tu trouves une bonne raison de l’aimer. Tout le monde râle, tout le monde se calme. Je suis {fier|fière} d’avoir grandi à côté de cette fourchette."
+		},
+		{
+			"title": "« Je ne sais pas, montre-moi »",
+			"body": "Tu le dis sans gêne, puis tu t’y mets, tu te trompes, tu recommences. Je connais peu de gens capables d’apprendre avec autant de curiosité et si peu d’orgueil. Bon anniversaire à la meilleure élève que je connaisse."
+		},
+		{
+			"title": "Non, merci",
+			"body": "Tu sais le dire calmement, sans t’excuser et sans fournir trois explications. Moi, je m’entraîne encore devant la glace. Pour ton anniversaire, je voulais t’avouer qu’à chaque fois que j’y arrive, je pense à toi et je me tiens plus droit."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Une baguette, moins le bout",
+			"body": "Elle arrivait toujours entamée à la maison. Tu regardais le pain, tu me regardais, et tu accusais une souris. J’avais des miettes jusque sur le menton. Joyeux anniversaire, Maman, de la part de la souris."
+		},
+		{
+			"title": "Un soir de rentrée",
+			"body": "La pile de livres neufs, le rouleau de plastique, les ciseaux, et toi qui lissais chaque couverture du plat de la main pour chasser les bulles. L’école pouvait commencer. Grâce à toi, j’avais l’air de quelqu’un de très sérieux. Bon anniversaire."
+		},
+		{
+			"title": "La fourchette ou le saladier ?",
+			"body": "C’était la grande question, quand tu faisais un gâteau. Tu laissais exprès de la pâte au fond, beaucoup trop pour que ce soit un oubli. Aujourd’hui le gâteau est pour toi, Maman, mais je réclame toujours le saladier."
+		},
+		{
+			"title": "La chanson sans fin",
+			"body": "Tu la fredonnais en étendant le linge, toujours les quatre mêmes notes, jamais le refrain. Je l’ai dans la tête depuis. Un jour, il faudra me dire comment elle se termine. Ou pas, je l’aime bien comme ça. Joyeux anniversaire."
+		}
+	],
+	"short": [
+		{
+			"title": "Maman, c’est ton tour",
+			"body": "D’être attendue, gâtée et bordée jusqu’au menton. Bon anniversaire."
+		},
+		{
+			"title": "Ma première adresse",
+			"body": "C’était toi. Joyeux anniversaire, Maman."
+		},
+		{
+			"title": "La plus grosse part est pour toi",
+			"body": "Et cette fois, tu ne la recoupes pas en deux. Joyeux anniversaire."
+		},
+		{
+			"title": "Je t’aime, voilà",
+			"body": "J’ai cherché plus original pour ton anniversaire. Il n’y a pas."
+		}
+	]
+}

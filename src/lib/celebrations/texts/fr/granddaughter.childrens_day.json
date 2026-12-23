@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Ne te dépêche pas",
+			"body": "On te dira souvent d’aller plus vite, de mettre tes chaussures, de finir ton assiette. Chez moi, tu peux regarder une fourmi pendant dix minutes. Je la regarde avec toi. Belle journée de l’enfance, ma petite-fille."
+		},
+		{
+			"title": "Mes genoux sont réservés",
+			"body": "Il y a ton nom dessus, même si personne ne le voit. Ils sont un peu durs et ils font un bruit bizarre, mais ils ont l’habitude des grands chagrins et des petites histoires. Viens quand tu veux. Bonne journée de l’enfance."
+		},
+		{
+			"title": "Tu m’as donné un caillou",
+			"body": "Tu l’avais choisi parmi des milliers et tu m’as dit qu’il était « pour quand tu t’ennuies de moi ». Il est sur ma table de nuit. Il travaille beaucoup, tu sais. Belle journée de l’enfance, ma petite-fille."
+		},
+		{
+			"title": "Je te souhaite des flaques",
+			"body": "Des profondes, avec des bottes. Et des cabanes, des croûtes aux genoux, des après-midi si longs qu’on en oublie l’heure. Tout le reste viendra bien assez tôt. Belle journée de l’enfance, ma petite-fille, et saute fort."
+		}
+	],
+	"funny": [
+		{
+			"title": "Douze barrettes sur ma tête",
+			"body": "Tu as dit que j’étais très chic, et j’ai ouvert la porte au facteur comme ça. Il n’a fait aucun commentaire. Il a juste souhaité bon courage. Bonne journée de l’enfance à ma coiffeuse, le salon est toujours ouvert."
+		},
+		{
+			"title": "Au restaurant chez toi",
+			"body": "J’ai pris la soupe de Lego, puis le gâteau en pâte à modeler. Le service était rapide, un peu autoritaire, et l’addition s’élevait à mille euros. J’ai laissé un pourboire en boutons. Bonne journée de l’enfance, madame la patronne."
+		},
+		{
+			"title": "Tu dois être sage",
+			"body": "Il paraît que c’est à moi de le dire. Bon. Je l’ai dit. Maintenant, viens voir, j’ai trouvé un carton énorme, une paire de ciseaux et tout un après-midi. Bonne journée de l’enfance, ma petite-fille. On rangera avant."
+		},
+		{
+			"title": "Quel âge a ta poupée ?",
+			"body": "Trois ans hier, neuf ans aujourd’hui, et ce soir elle passe son permis. Je n’arrive plus à suivre, mais j’ai promis de la garder samedi. Dis-lui de ne pas rentrer trop tard. Bonne journée de l’enfance, ma petite-fille."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu as dit « je peux t’aider ? »",
+			"body": "Tu avais les mains grandes comme des biscuits et tu as porté le sel. Tu l’as posé sur la table comme une couronne. Je n’ai jamais eu une aide aussi précieuse. Belle journée de l’enfance à ma petite-fille au grand cœur."
+		},
+		{
+			"title": "Ton idée était meilleure",
+			"body": "Je cherchais depuis une heure et toi, tu as regardé, tu as retourné la chose, et voilà. Les adultes oublient souvent de retourner les choses. N’oublie jamais, toi, ma petite-fille. Belle journée de l’enfance."
+		},
+		{
+			"title": "Tu as consolé un plus grand",
+			"body": "Il pleurait et personne ne savait quoi faire. Tu lui as apporté ton jouet préféré, sans rien dire, puis tu es repartie jouer. J’ai vu des médecins moins habiles. Belle journée de l’enfance à ma toute petite spécialiste."
+		},
+		{
+			"title": "« En fait, c’est bon »",
+			"body": "Tu avais décidé que non. Puis tu as fermé les yeux, tu as goûté, tu as mâché très longtemps, et tu as changé d’avis devant tout le monde. Il faut du cran, surtout pour un navet. Belle journée de l’enfance, ma petite-fille."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "La première fois que tu m’as {appelé|appelée}",
+			"body": "Il manquait la moitié des syllabes, et c’était pourtant bien moi. J’ai fait répéter tout le monde pour vérifier. J’ai eu plusieurs noms dans ma vie, celui-là est de loin mon préféré. Belle journée de l’enfance, ma petite-fille."
+		},
+		{
+			"title": "Cinq petits doigts",
+			"body": "Tu venais d’arriver et tu as attrapé mon pouce sans demander la permission. Je suis {resté penché|restée penchée} comme ça un bon moment, le dos en compote. Tu ne l’as pas vraiment lâché depuis. Belle journée de l’enfance."
+		},
+		{
+			"title": "Souffle, allez, encore !",
+			"body": "Des pissenlits, toute une prairie. Tu en avais dans les cheveux et tu courais après ceux qui s’envolaient. J’étais {chargé|chargée} de cueillir les suivants. C’était un bon métier. Belle journée de l’enfance, ma petite-fille."
+		},
+		{
+			"title": "Ta sieste chez nous",
+			"body": "La maison entière marchait sur la pointe des pieds. On n’osait plus poser une tasse. Et puis on entendait une petite voix parler à son ours, et chacun voulait y aller le premier. Belle journée de l’enfance, ma petite-fille."
+		}
+	],
+	"short": [
+		{
+			"title": "Bonne journée, petite reine",
+			"body": "Le trône est sur mes genoux. Belle journée de l’enfance."
+		},
+		{
+			"title": "Rire interdit après vingt heures",
+			"body": "C’est faux, chez moi c’est permis. Bonne journée de l’enfance."
+		},
+		{
+			"title": "Pour ma petite-fille",
+			"body": "Un baiser sur chaque genou écorché. Belle journée de l’enfance."
+		},
+		{
+			"title": "Prends ton temps pour grandir",
+			"body": "J’ai une chaise confortable et je regarde."
+		}
+	]
+}

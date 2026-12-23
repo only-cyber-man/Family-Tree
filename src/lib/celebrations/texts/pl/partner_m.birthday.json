@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Twoje ramię o szóstej rano",
+			"body": "Budzik dzwoni, ktoś go gasi, a potem jest jeszcze siedem minut, które do nikogo nie należą. Tylko do nas. {Oddałbym|Oddałabym} za nie wszystkie wakacje świata. Wszystkiego najlepszego, Kochany."
+		},
+		{
+			"title": "Bierzesz cięższą torbę",
+			"body": "Bez słowa, jakby tak się po prostu ułożyło. I idziesz od strony ulicy, i zostawiasz mi ostatni łyk. Myślisz, że nie widzę. Zbieram to wszystko od pierwszego dnia, Kochanie. Sto lat."
+		},
+		{
+			"title": "Przy Tobie robi się ciszej",
+			"body": "Nie w pokoju, bo gadasz sporo. Ciszej we mnie. Cokolwiek kręciło się w głowie od rana, siada wreszcie i zdejmuje buty. Nie wiem, jak to robisz. Dziękuję, że to robisz. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Czytam Cię po plecach",
+			"body": "Po tym, jak stoisz przy oknie, wiem już, jaki był dzień. Czasem podchodzę i opieram czoło między Twoimi łopatkami, i nic więcej nie trzeba. Dziś też podejdę. Sto lat, Ukochany."
+		}
+	],
+	"funny": [
+		{
+			"title": "Skarbie, gdzie jest masło?",
+			"body": "Za mlekiem. Nie, za drugim mlekiem. Kochanie, dziś są Twoje urodziny, więc wstanę, podejdę i wyjmę je zza tego, co masz przed nosem. Bez westchnienia. No, z bardzo małym. Sto lat!"
+		},
+		{
+			"title": "Śpiewasz pod prysznicem",
+			"body": "Repertuar szeroki, słowa autorskie, wysokie tony odważne. Sąsiedzi milczą, co uznaję za zachwyt. Dziś role się odwracają i to ja zaśpiewam Tobie. Uprzedzam, Kochany: {ćwiczyłem|ćwiczyłam} w windzie."
+		},
+		{
+			"title": "Jeszcze jedna runda i idę spać",
+			"body": "Mówisz to o dwudziestej drugiej. O pierwszej mówisz to samo, tylko szeptem. Kochanie, w urodziny masz ode mnie licencję na siedem ostatnich rund. Kanapkę postawię obok klawiatury."
+		},
+		{
+			"title": "Prezent: podpowiedzi nie było",
+			"body": "„Niczego nie potrzebuję”. Świetnie, bardzo pomocne. {Śledziłem|Śledziłam} Twoje spojrzenia w sklepach, {wypytywałem|wypytywałam} Twoich znajomych. Jeśli nie {trafiłem|trafiłam}, udawaj. Sto lat i powodzenia."
+		}
+	],
+	"proud": [
+		{
+			"title": "Dotrzymujesz też małych obietnic",
+			"body": "Że zadzwonisz w przerwie. Że oddasz książkę. Że obejrzysz to ze mną, choć nie lubisz. Wielkie słowa umie rzucić każdy, a Ty pamiętasz o drobiazgach. Za to Cię podziwiam, Kochany. Sto lat."
+		},
+		{
+			"title": "Mówisz, kiedy jest Ci źle",
+			"body": "Nie trzaskasz, nie znikasz, tylko siadasz i szukasz słów, nawet nieporadnych. Mało kto tak umie. To jedna z odważniejszych rzeczy, jakie u kogoś {widziałem|widziałam}. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Tak na Ciebie patrzę",
+			"body": "Kiedy tłumaczysz coś, co kochasz, machasz rękami i zapominasz o jedzeniu. Połowy nie rozumiem. A i tak {słuchałbym|słuchałabym} do rana, bo nikt nie jest wtedy piękniejszy. Sto lat dla mojego ulubionego zapaleńca."
+		},
+		{
+			"title": "Lepszy przy innych, najlepszy sam ze mną",
+			"body": "Wielu ludzi jest miłych, kiedy ktoś patrzy. Ty jesteś dobry także wtedy, gdy zostaje tylko zmęczony wieczór, zlew i ja. To rzadkie i mam to na co dzień. Wszystkiego najlepszego, Kochanie."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Udawałeś, że lubisz moją herbatę",
+			"body": "Była z saszetki pamiętającej poprzednią epokę. Wypiłeś całą i poprosiłeś o drugą. {Pomyślałem|Pomyślałam} wtedy, że albo nie masz smaku, albo Ci zależy. Dobrze, że to drugie. Sto lat, Kochany."
+		},
+		{
+			"title": "Pożyczona bluza",
+			"body": "Wieczór zrobił się chłodny, a Ty oddałeś mi swoją i twierdziłeś, że masz gorącą krew. Szczękałeś zębami do samego przystanku. Bluzy do dziś nie {oddałem|oddałam}. Ciebie też nie zamierzam. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Zostałeś na śniadanie",
+			"body": "Dwa jajka, jedna patelnia i chleb krojony ze strachem, żeby nie wyszło za romantycznie. Rozmawialiśmy tak długo, że zrobił się z tego obiad. W pewnym sensie trwa ten posiłek do dziś. Sto lat, Kochanie."
+		},
+		{
+			"title": "Pierwsze zdjęcie razem",
+			"body": "Ty z zamkniętymi oczami, ja z palcem przed obiektywem. Jest krzywe, prześwietlone i najlepsze, jakie mamy. Widać na nim {dwóch|dwoje} ludzi, którzy jeszcze nie wiedzą, ile mają szczęścia. Wszystkiego najlepszego, Kochany."
+		}
+	],
+	"short": [
+		{
+			"title": "Ty i nikt inny",
+			"body": "{Sprawdzałem|Sprawdzałam} w myślach, wychodzi zawsze to samo. Sto lat, Kochany."
+		},
+		{
+			"title": "Wróciłeś",
+			"body": "Mój ulubiony dźwięk to zamek w drzwiach, za którymi stoisz Ty. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Obok Ciebie nawet kolejka mija szybko",
+			"body": "{Postałbym|Postałabym} z Tobą i sto lat."
+		},
+		{
+			"title": "Dmuchaj, a ja zamknę oczy",
+			"body": "Swoje życzenie i tak trzymam za rękę."
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "Thank you for the early years", "body": "I wasn’t there for the coughs and the lost shoes and the first bad school report. You were. I get to share my life with how it all turned out. I think about that on Mother’s Day, and I’m thankful to you." },
+		{ "title": "You never made me choose", "body": "You said come when you can, and you meant it, and you were glad whenever it was. That sort of kindness is easy to miss because it doesn’t make any noise. I haven’t missed it. Happy Mother’s Day." },
+		{ "title": "Somebody taught them to say sorry", "body": "And to ring when they’re late, and to leave the last potato. I know these things don’t happen by themselves. I live among the results of your work, and it’s a lovely place. Happy Mother’s Day." },
+		{ "title": "You lent me your umbrella", "body": "I said I’d be fine and you said, “Take it, I’ve got you down as one of mine.” I don’t think you noticed what you’d said. I walked home in the dry, grinning at strangers. Happy Mother’s Day." }
+	],
+	"funny": [
+		{ "title": "I know what happened in the bath", "body": "I also know about the paint, the hamster and the school play. You told me everything, in order, with dates. I’ve won every argument since. Happy Mother’s Day to my secret weapon." },
+		{ "title": "You ring, and someone sits up straight", "body": "A fully grown person, mid-crisp. Shoulders back, feet off the table, “No, Mum, of course I have.” I love it. Could you ring more often? Happy Mother’s Day from the other end of the sofa." },
+		{ "title": "Was there a warranty?", "body": "I’ve found socks in the bread bin. I’m not blaming anyone. I only thought that you, with your long experience of this particular case, might know what it means. Happy Mother’s Day, and please advise." },
+		{ "title": "You both do that thing", "body": "The hand on the hip, the look at the ceiling, the “well, we’ll see”. You did it at the same moment, facing each other, and had no idea. I nearly choked on a carrot. Happy Mother’s Day to the original version." }
+	],
+	"proud": [
+		{ "title": "I’ve seen the way they look at you", "body": "The people you brought up, when you come in and don’t know that anybody’s watching. No one can order that, or insist on it. You must have earned it a bit at a time. Happy Mother’s Day, and hats off." },
+		{ "title": "You let go so gracefully", "body": "It must have been hard, seeing somebody you’d fed and dressed walk off with a stranger. You just waved, and told the stranger to drive carefully. The stranger’s never forgotten. Happy Mother’s Day." },
+		{ "title": "There’s always one more plate", "body": "I’ve brought friends, I’ve brought colleagues, I’ve brought people I’d only just met. You’ve never blinked. You put on more rice. I tell people about you, and then they want to come too. Happy Mother’s Day." },
+		{ "title": "You didn’t raise a prince", "body": "Or a princess. You raised a person who cleans the bath without being asked. Do you know how my friends look at me when I tell them that? Happy Mother’s Day, from me and from the bath." }
+	],
+	"nostalgic": [
+		{ "title": "The album on our knees", "body": "One half on yours, one on mine. You’d say who everyone was, and stop at one picture a bit longer than the others, and smooth down the corner. I was so glad you didn’t hurry. Happy Mother’s Day." },
+		{ "title": "The jar with last summer in it", "body": "You’d written the month on the lid. We opened it in the middle of winter, and the whole kitchen went quiet and then everyone wanted a spoon. That was the taste of being included. Happy Mother’s Day." },
+		{ "title": "You found me slippers", "body": "They were too big, or too small, I forget. They’d been somebody’s. You put them down in front of me without a word, and I shuffled about in them all evening, feeling at home. Happy Mother’s Day." },
+		{ "title": "Your lullaby, second-hand", "body": "I heard it hummed one evening over the ironing, by someone who had no idea they were doing it. I asked what it was. “Oh. Mum used to.” So I know it now, too. Happy Mother’s Day." }
+	],
+	"short": [
+		{ "title": "Thank you for sharing", "body": "You know who. Happy Mother’s Day." },
+		{ "title": "A mother I got as a bonus", "body": "I read the card twice to be sure. Happy Mother’s Day." },
+		{ "title": "Your best work", "body": "Is asleep on our sofa with its mouth open. Happy Mother’s Day." },
+		{ "title": "Flowers from both of us", "body": "But I chose the card. Happy Mother’s Day." }
+	]
+}

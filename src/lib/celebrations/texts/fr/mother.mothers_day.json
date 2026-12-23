@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Tu prenais toujours la part cassée",
+			"body": "Celle qui s’était effondrée en sortant du moule, tu la glissais dans ton assiette en disant que c’était la meilleure. Je t’ai crue pendant des années. Aujourd’hui, Maman, c’est moi qui prends la cassée. Bonne fête."
+		},
+		{
+			"title": "Le mot dans la trousse",
+			"body": "Un bout de papier plié en quatre, entre la gomme et les ciseaux : « bon courage, je pense à toi ». Je le relisais sous la table. Voici le mien, avec un peu de retard : bonne fête, Maman, je pense à toi aussi."
+		},
+		{
+			"title": "Sur le quai",
+			"body": "Tu restes jusqu’à ce que le train ait vraiment disparu. Je le sais, je regarde par la vitre. Chaque fois que je pars quelque part, j’emporte cette petite silhouette avec la main en l’air. Merci de me laisser partir comme ça. Bonne fête, Maman."
+		},
+		{
+			"title": "Quand tu souffles sur un genou",
+			"body": "Ça n’a aucune valeur médicale et ça marche à tous les coups. J’ai grandi avec l’idée que le mal s’en va si quelqu’un se penche dessus avec assez de tendresse. Je le crois encore. Bonne fête des Mères."
+		}
+	],
+	"funny": [
+		{
+			"title": "À propos du collier de nouilles",
+			"body": "Il grattait, il perdait ses coquillettes, et tu l’as porté devant des gens. Aucune mère n’a jamais subi une telle épreuve de style avec autant de dignité. Pour la fête des Mères, je te présente enfin des excuses officielles."
+		},
+		{
+			"title": "« Je ne veux rien, surtout »",
+			"body": "Traduction : un appel avant midi, des fleurs quand même, et qu’on ne parte pas juste après le café. J’ai mis des années à parler couramment la langue des mères. Bonne fête, Maman. J’ai bien noté que tu ne voulais rien."
+		},
+		{
+			"title": "« Allez, on y va »",
+			"body": "Et là, tu recommençais à parler avec la voisine. J’avais le manteau, le bonnet, trente degrés à l’ombre de l’écharpe. J’ai appris la patience, l’histoire complète de l’immeuble et la valeur du mot « allez ». Bonne fête des Mères."
+		},
+		{
+			"title": "Mon prénom en entier",
+			"body": "Tu l’as utilisé peu de fois, mais avec toutes les syllabes. À la deuxième, je savais. À la dernière, j’avais déjà rangé ma chambre. Bonne fête à la seule personne capable de me faire peur avec mon état civil."
+		}
+	],
+	"proud": [
+		{
+			"title": "La justice au couteau à gâteau",
+			"body": "Tu coupais des parts si égales qu’on aurait pu les faire vérifier par un huissier. Au millimètre, sans un mot. C’est comme ça que j’ai appris qu’être juste demande de l’attention. Je suis {fier|fière} de toi, Maman. Bonne fête."
+		},
+		{
+			"title": "Tu m’as laissé choisir mes habits",
+			"body": "Les rayures avec les pois, les bottes en plein été. Les gens te regardaient, tu regardais devant toi. Il en faut, du cran, pour laisser un enfant avoir l’air de lui-même. Merci pour ça. Bonne fête des Mères."
+		},
+		{
+			"title": "Huit heures moins dix",
+			"body": "Le papier à signer, la chaussure introuvable, le goûter, le rendez-vous à décaler, et tout le monde dehors à l’heure. Des ministres ont des équipes entières pour en faire moins. Toi, tu avais juste un stylo sur le frigo. Chapeau, Maman."
+		},
+		{
+			"title": "Tu écoutes jusqu’au bout",
+			"body": "Même quand l’histoire est longue, même quand tu connais déjà la fin. Tu ne coupes pas, tu ne corriges pas. Je me suis rendu compte en grandissant que presque personne ne sait faire ça. Bonne fête à celle qui sait."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Le poème appris à l’école",
+			"body": "Les mains derrière le dos, la voix qui partait trop vite, le trou au troisième vers. Tu remuais les lèvres pour m’aider alors que tu n’étais pas censée le connaître. J’ai oublié le texte. Ton visage, non. Bonne fête, Maman."
+		},
+		{
+			"title": "La lampe de poche sous la couette",
+			"body": "Encore un chapitre, puis encore un. Tu passais dans le couloir, tu ralentissais, tu toussais un peu, et tu continuais ton chemin. Tu savais. Merci pour toutes ces pages que tu as fait semblant de ne pas voir."
+		},
+		{
+			"title": "Avant de traverser",
+			"body": "Tu serrais ma main un peu plus fort, juste le temps du passage piéton, puis tu desserrais sur le trottoir d’en face. Ça m’arrive encore de sentir cette pression au bord d’une route. Bonne fête, Maman, et merci d’avoir regardé des deux côtés."
+		},
+		{
+			"title": "Petit déjeuner au lit",
+			"body": "Le bol trop plein, la tartine côté confiture sur le plateau, et moi qui avançais centimètre par centimètre dans le couloir. Tu faisais semblant de dormir avec un sourire énorme. Je refais le trajet dès que tu veux. Bonne fête des Mères."
+		}
+	],
+	"short": [
+		{
+			"title": "Bonne fête, Maman",
+			"body": "Le poème est court cette année, mais je le sais par cœur : je t’aime."
+		},
+		{
+			"title": "Un dimanche rien que pour toi",
+			"body": "Il en faudrait cinquante-deux. Bonne fête des Mères."
+		},
+		{
+			"title": "Merci d’avoir répondu",
+			"body": "À tous mes « Maman ? » criés depuis l’autre bout de la maison."
+		},
+		{
+			"title": "Moi aussi, je t’ai gardé un dessin",
+			"body": "Il est dans ma tête, et tu es au milieu. Bonne fête, Maman."
+		}
+	]
+}

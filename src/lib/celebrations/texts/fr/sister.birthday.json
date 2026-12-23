@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Tu connais la version longue",
+			"body": "Aux autres, je dois tout expliquer : qui est qui, pourquoi c’est drôle, pourquoi ça fait mal. Avec toi, je commence au milieu de la phrase et tu es déjà d’accord. Joyeux anniversaire, ma sœur. Tu m’économises énormément de mots."
+		},
+		{
+			"title": "Ta voix au bout du fil",
+			"body": "Tu dis « raconte », et j’entends que tu t’installes, que tu tires une couverture. Une heure plus tard, rien n’est réglé et tout va mieux. Pour ton anniversaire, c’est moi qui m’installe. Raconte."
+		},
+		{
+			"title": "Quelqu’un avec les mêmes souvenirs",
+			"body": "Si j’oublie, tu te rappelles, et quand on n’est pas d’accord, on choisit la version la plus drôle. J’aime savoir qu’une partie de ma vie est rangée chez toi, bien au sec. Bon anniversaire, ma sœur chérie."
+		},
+		{
+			"title": "Tu as ce geste",
+			"body": "Tu me remets une mèche ou un fil sur la manche sans t’arrêter de parler. Tu ne sais même pas que tu le fais. Moi, ça me remet d’aplomb pour la journée. Joyeux anniversaire à mes deux mains préférées, après les miennes."
+		}
+	],
+	"funny": [
+		{
+			"title": "La rue de la Paix avec un hôtel",
+			"body": "Tu étais à la banque et tu jouais aussi, ce qui aurait dû m’alerter. J’ai perdu mes maisons, mes gares et une partie de ma foi en l’humanité. Je réclame une révision du procès. En attendant, joyeux anniversaire, voleuse."
+		},
+		{
+			"title": "Ce pull m’appartient",
+			"body": "Je l’ai cherché six mois. Je l’ai retrouvé sur toi, en photo, avec la légende « nouveau look ». Il te va mieux, c’est le plus vexant. Pour ton anniversaire, je te le donne officiellement. Je reprends le tien, le vert."
+		},
+		{
+			"title": "Je n’ai rien dit aux parents",
+			"body": "Et tu sais très bien de quoi je parle. J’ai résisté aux interrogatoires, au chantage au dessert, à tout. Ce silence a un tarif, ma chère sœur, et les intérêts courent. Bon anniversaire. On reparlera du paiement."
+		},
+		{
+			"title": "Fou rire interdit",
+			"body": "Il suffit que ce soit sérieux et qu’on soit {assis|assises} côte à côte. Tu ne me regardes pas, je ne te regarde pas, et tes épaules commencent à trembler. On est {cuits|cuites}. Joyeux anniversaire à la pire voisine de cérémonie."
+		}
+	],
+	"proud": [
+		{
+			"title": "C’est ma sœur",
+			"body": "Je le dis dès que quelqu’un prononce ton prénom, un peu trop vite et un peu trop fort. Je veux être bien {sûr|sûre} qu’on fasse le lien. Tu as une façon de vivre qui me donne envie de me vanter. Bon anniversaire."
+		},
+		{
+			"title": "Tu ne m’as jamais fait la leçon",
+			"body": "Tu aurais eu de la matière. Tu m’as juste demandé ce que je comptais faire, et tu as attendu que je m’entende répondre. C’est redoutable, et très intelligent. Joyeux anniversaire à la plus fine psychologue que je connaisse."
+		},
+		{
+			"title": "Tu as tenu bon",
+			"body": "Il y a eu une période où tu portais trop, et tu trouvais encore le moyen de demander des nouvelles des autres. J’ai vu. Je ne t’ai peut-être pas assez dit à quel point je t’admirais. Alors voilà, ma sœur. Bon anniversaire."
+		},
+		{
+			"title": "Tu fais les choses à fond",
+			"body": "Un gâteau, un projet, une amitié : tu y vas avec les deux bras. Parfois tu en mets partout. Mais personne n’est resté tiède à côté de toi, et surtout pas moi. Joyeux anniversaire, ma sœur, ne baisse jamais le feu."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Des mots à travers le mur",
+			"body": "Un coup pour bonne nuit, deux coups pour « tu dors ? », trois coups parce que c’était amusant. On n’avait rien à se dire et on ne pouvait pas s’arrêter. Toc toc toc, ma sœur. Joyeux anniversaire."
+		},
+		{
+			"title": "La chorégraphie",
+			"body": "Elle avait demandé des jours de répétition, un public de coussins et une dispute sur qui serait devant. Je crois que je connais encore le début. Pour ton anniversaire, ma sœur, je suis {prêt|prête} à être derrière."
+		},
+		{
+			"title": "Moitié moitié",
+			"body": "L’une coupe, l’autre choisit : on a appliqué cette loi aux gâteaux, aux gommes et une fois à une pêche. On vérifiait à l’œil, sans aucune confiance. J’ai pourtant tout partagé de plus beau avec toi. Bon anniversaire."
+		},
+		{
+			"title": "Nos bouts de pied dans l’eau",
+			"body": "On s’asseyait au bord et on ne se baignait pas, parce qu’on avait trop de choses à se raconter. À la fin, on avait les doigts fripés sans avoir nagé. Je t’y retrouve quand tu veux. Joyeux anniversaire, ma sœur."
+		}
+	],
+	"short": [
+		{
+			"title": "Ma première copine",
+			"body": "Et ma première ennemie, certains mardis. Joyeux anniversaire, ma sœur."
+		},
+		{
+			"title": "Bon anniversaire, frangine",
+			"body": "Je garde le pull, tu gardes mon cœur. C’est équitable."
+		},
+		{
+			"title": "Toc toc",
+			"body": "C’est moi. Joyeux anniversaire, ma sœur chérie."
+		},
+		{
+			"title": "Même rire, même famille",
+			"body": "J’ai tiré le bon numéro. Bon anniversaire !"
+		}
+	]
+}

@@ -496,7 +496,7 @@ export const pl: Dict = {
 		offline: "Jesteś offline — nie można teraz usunąć konta.",
 		permanently: "Trwale usuniemy:",
 		yourAccount: (email) => `• Twoje konto${email ? ` (${email})` : ""}`,
-		everyTree: "• każde utworzone przez Ciebie drzewo ze wszystkimi osobami, zdjęciami i relacjami",
+		everyTree: "• każde utworzone przez Ciebie drzewo ze wszystkimi osobami, zdjęciami i relacjami\n• wysłane przez Ciebie prezenty; ich linki przestaną działać",
 		consequences: "Zaproszone osoby stracą dostęp do tych drzew. Drzewa udostępnione Tobie przez innych pozostaną bez zmian. Tego nie można cofnąć.",
 		failed: (reason) => `Konto nie zostało usunięte. ${reason} Nic nie zostało usunięte; spróbuj ponownie.`,
 		deleteMine: "Usuń moje konto",

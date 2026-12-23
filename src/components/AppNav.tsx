@@ -27,11 +27,14 @@ export const AppNav = ({
 	userName,
 	isAdmin = false,
 	current = "trees",
+	celebrate,
 }: {
 	userName: string;
 	/** Shows the link to /admin (only ever true for ADMIN_EMAIL). */
 	isAdmin?: boolean;
-	current?: "trees" | "admin";
+	current?: "trees" | "admin" | "celebrate";
+	/** Label of the link to /celebrate; left out while gifts are closed for this account. */
+	celebrate?: string;
 }) => {
 	const t = useT();
 	const link = (page: typeof current) => ({
@@ -46,6 +49,11 @@ export const AppNav = ({
 					<Link href="/trees" {...link("trees")}>
 						{t.nav.trees}
 					</Link>
+					{celebrate ? (
+						<Link href="/celebrate" {...link("celebrate")}>
+							{celebrate}
+						</Link>
+					) : null}
 					{isAdmin ? (
 						<Link href="/admin" {...link("admin")}>
 							Admin

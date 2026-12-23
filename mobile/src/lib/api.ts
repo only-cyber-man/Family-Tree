@@ -1,5 +1,6 @@
 import { getT } from "../i18n";
 import { toISODate } from "./dates";
+import { isNotFound } from "./errors";
 import { changedFields, createOnce, isIdTaken } from "./idempotent";
 import { pb } from "./pb";
 import type {
@@ -258,4 +259,33 @@ export async function listNodeRelationships(treeId: string, nodeId: string): Pro
 
 export async function deleteRelationship(id: string): Promise<void> {
 	await pb.collection("ft_relationships").delete(id);
+}
+
+// ---- gifts (../src/lib/celebrations/store.ts) ----
+
+/** Same account as the web's ADMIN_EMAIL (src/lib/adminStats.ts). */
+const OWNER_EMAIL = "ja@cyber-man.pl";
+
+/** Whether gifts are open to this account. False where the server has no gifts yet. */
+export async function giftsOpen(user: Pick<UserRecord, "id" | "email">): Promise<boolean> {
+	try {
+		const rows = await pb.collection("ft_gift_settings").getFullList<{ key: string; value: string }>({ filter: "key = 'open' || key = 'testers'", fields: "key,value" });
+		const value = (key: string) => rows.find((r) => r.key === key)?.value ?? "";
+		return value("open") === "1" || user.email === OWNER_EMAIL || value("testers").split(/[\s,]+/).includes(user.id);
+	} catch (e) {
+		if (isNotFound(e)) return false;
+		throw e;
+	}
+}
+
+/** Gifts this account has sent for days from `since` on. */
+export async function listSentGifts(userId: string, since: string): Promise<{ person: string; occasion: string; date: string }[]> {
+	return pb.collection("ft_gifts").getFullList({
+		filter: pb.filter("creator = {:user} && sent = true && date >= {:since}", { user: userId, since }),
+		fields: "person,occasion,date",
+	});
+}
+
+export function sessionToken(): string {
+	return pb.authStore.token;
 }

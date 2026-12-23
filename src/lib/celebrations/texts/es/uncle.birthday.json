@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Me hablabas de igual a igual",
+			"body": "Los demás me preguntaban por el colegio. Tú me preguntabas qué opinaba de los extraterrestres. Me escuchabas con el ceño serio y me llevabas la contraria con respeto. Salía de allí {convencido|convencida} de mi importancia, tío. Feliz cumpleaños."
+		},
+		{
+			"title": "Apareces cuando hace falta",
+			"body": "No sé quién te avisa. Una tarde complicada suena el timbre y eres tú, que «pasabas por aquí». Tío, nadie pasa por aquí. Gracias por esa casualidad tan bien organizada. Que pases un cumpleaños estupendo."
+		},
+		{
+			"title": "Un abrazo con golpecitos",
+			"body": "Tres, siempre tres, y luego te separas y me miras: «bueno, bueno». He tardado en aprender tu idioma, tío, pero ya lo hablo bastante bien. Eso quería decir muchas cosas. Bueno, bueno. Feliz cumpleaños."
+		},
+		{
+			"title": "Siempre preguntas por lo pequeño",
+			"body": "Si arreglé la persiana. Si volvió a molestarme aquel compañero. Cosas que comenté una vez y olvidé yo. Que alguien lleve cuenta de mis tonterías me hace sentir en muy buenas manos, tío. En tu cumpleaños pregunto yo: ¿arreglaste tú la tuya?"
+		}
+	],
+	"funny": [
+		{
+			"title": "«Tira de este dedo»",
+			"body": "No, tío. He madurado, tengo responsabilidades y sé perfectamente lo que va a pasar. … Está bien. Solo una vez y porque es tu cumpleaños. Felicidades. Abro la ventana y ya me contarás quién te enseñó eso."
+		},
+		{
+			"title": "Conoces a un tipo",
+			"body": "Para el tejado, para las gafas, para un piano de segunda mano. «Dile que vas de mi parte.» Lo dije, tío. El tipo me cobró igual y me dio recuerdos y un tomate. Feliz cumpleaños. ¿Conoces a alguien para tartas?"
+		},
+		{
+			"title": "La historia crece cada vez",
+			"body": "La primera vez era un perro pequeño que te ladró. En la boda ya era un lobo. Ayer eran tres, de noche y nevando. Feliz cumpleaños, tío. Yo no digo nada, pero estaba allí, era agosto y el perro llevaba un lacito."
+		},
+		{
+			"title": "Tus teorías",
+			"body": "Que el café frío despierta más. Que los semáforos te conocen. Que en realidad las palomas van a oficinas. No las comparto, tío, pero desde lo de las palomas las miro con otra cara. Feliz cumpleaños a nuestro científico."
+		}
+	],
+	"proud": [
+		{
+			"title": "Lo dejas todo mejor que estaba",
+			"body": "Una bici prestada vuelve con el timbre arreglado. Una conversación contigo acaba dos pisos más arriba de donde empezó. No lo anuncias, tío, pero algunos vamos detrás viendo la diferencia. Feliz cumpleaños y gracias."
+		},
+		{
+			"title": "Sigues teniendo cara de recreo",
+			"body": "Con todo lo que llevas encima, que lo llevas. Propones un partido a las siete de la tarde y nos levantas del sofá a todos. No conozco responsabilidad mejor llevada que la tuya, tío, con ese balón debajo del brazo. Feliz cumpleaños."
+		},
+		{
+			"title": "Me contaste tu error entero",
+			"body": "Para que yo no lo repitiera. No quedabas nada bien en la historia y la contaste igual, sin saltarte lo peor. Fue más útil que cien consejos, tío, y mucho más generoso. Lo tengo muy presente. Feliz cumpleaños."
+		},
+		{
+			"title": "Nunca fallas en una mudanza",
+			"body": "Llegas con cuerda, con guantes y con hambre. Subes lo que nadie quiere subir y a media escalera cuentas un chiste, que es de muy mal gusto con un sofá en la espalda. Eres de fiar, tío, y eso es enorme. Feliz cumpleaños."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Dabas vueltas conmigo en brazos",
+			"body": "Hasta que el jardín se convertía en rayas verdes. Me dejabas en el suelo y el suelo seguía. Los dos íbamos haciendo eses y chocando con las sillas. Todavía me mareo de contento al verte, tío. Feliz cumpleaños."
+		},
+		{
+			"title": "Me enseñaste un acorde",
+			"body": "Uno. Con eso, según tú, se podía tocar casi todo. Me dolían las yemas y estuve la tarde entera tocando casi todo. Los demás salieron a pasear. Tú te quedaste marcando el ritmo con el pie, tío. Feliz cumpleaños."
+		},
+		{
+			"title": "Aquel fuego en la playa",
+			"body": "Tú buscabas palos y yo buscaba palos más grandes. Costó encenderlo y olimos a humo una semana. Dijiste que las estrellas estaban puestas para nosotros y, durante un rato, yo lo di por seguro. Hoy hay velas en lugar de palos, tío. Felicidades."
+		},
+		{
+			"title": "El regalo envuelto en siete cajas",
+			"body": "Una dentro de otra, con más cinta que papel. Tú te secabas las lágrimas mientras yo abría y abría. Al final había una canica. La mejor canica de la historia, tío. Feliz cumpleaños. Hoy te toca a ti: suerte con la cinta."
+		}
+	],
+	"short": [
+		{
+			"title": "Bueno, bueno, tío",
+			"body": "Mira quién cumple años. Un abrazo de tres golpecitos."
+		},
+		{
+			"title": "Tío, no madures",
+			"body": "Contamos contigo. Feliz cumpleaños."
+		},
+		{
+			"title": "Para mi tío, que pasaba por aquí",
+			"body": "Pasa más a menudo. Feliz cumpleaños."
+		},
+		{
+			"title": "Tío, te aprecio un montón",
+			"body": "Ya está, dicho queda. Feliz cumpleaños."
+		}
+	]
+}

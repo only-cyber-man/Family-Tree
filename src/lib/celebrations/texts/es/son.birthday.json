@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "El día que me temblaron las manos",
+			"body": "Me dijeron «sujétale bien la cabeza» y yo pensé que nunca había tenido nada tan importante encima. Pesabas menos que una sandía y lo cambiaste todo. Todavía me tiemblan un poco al abrazarte, hijo. Feliz cumpleaños."
+		},
+		{
+			"title": "Tu abrazo que viene corriendo",
+			"body": "Chocas más que abrazas. No avisas, no calculas, y a veces me quitas el aire. No aprendas nunca a hacerlo con cuidado, hijo. Es la mejor colisión de mi semana. Feliz cumpleaños de quien te espera con los pies bien firmes."
+		},
+		{
+			"title": "Lo que dices a oscuras",
+			"body": "De día contestas «bien» y «nada». Con la luz apagada, en cambio, te sale la verdad de una en una. Me siento en el borde y no me muevo para no espantarla. Gracias por contármela, hijo. Feliz cumpleaños."
+		},
+		{
+			"title": "Me asomo y ahí estás",
+			"body": "Haciendo cualquier cosa, con la lengua un poco fuera de pura concentración. No digo nada, vuelvo sobre mis pasos y sigo con lo mío de mucho mejor humor. No te enteras de cuántas veces me salvas la tarde. Me asomo hoy también, hijo, y esta vez entro con tarta."
+		}
+	],
+	"funny": [
+		{
+			"title": "Aquí no ha sido nadie",
+			"body": "La pelota estaba dentro, el jarrón estaba fuera de sí y tú mirabas al techo silbando sin saber silbar. Aprecié mucho la actuación. Feliz cumpleaños, hijo. El caso prescribe hoy. Pero sé que fuiste tú."
+		},
+		{
+			"title": "Tengo hambre, segunda parte",
+			"body": "Acababas de levantarte de la mesa. Aún tenías la servilleta en la mano. Fuiste a la cocina a investigar qué había «para después de la comida». Feliz cumpleaños, hijo. He hecho dos tartas: una para la foto y otra para ti."
+		},
+		{
+			"title": "«Lo tengo controlado»",
+			"body": "Frase que has pronunciado siempre un segundo antes del estruendo. He aprendido a acercarme sin correr, con un trapo y el gesto neutro. Feliz cumpleaños, hijo. Confío plenamente en ti. El trapo es para otra cosa."
+		},
+		{
+			"title": "Dos palabras por minuto",
+			"body": "«¿Qué tal hoy?» «Bien.» «¿Qué has hecho?» «Cosas.» Llevo tiempo reconstruyendo tu vida con esas pistas, como un arqueólogo con tres trozos de vasija. Feliz cumpleaños, hijo. Me gustaría oír más sobre «cosas»."
+		}
+	],
+	"proud": [
+		{
+			"title": "Dejaste ganar al pequeño",
+			"body": "Lo hiciste tan bien que casi me lo creo. Fallaste a propósito y te llevaste las manos a la cabeza. Él dio tres vueltas al patio y tú lo mirabas sonriendo de lado. Ese día vi entero lo que llevas dentro, hijo. Feliz cumpleaños."
+		},
+		{
+			"title": "Me dijiste la verdad",
+			"body": "Y sabías que te iba a costar un disgusto. Te quedaste de pie, tragaste saliva y la soltaste entera. Me enfadé, claro. Luego me encerré en el baño a sonreír de orgullo. Creo que es hora de confesarlo, hijo. Feliz cumpleaños."
+		},
+		{
+			"title": "No sueltas lo que te gusta",
+			"body": "Puede que no le interese a nadie más. Tú le dedicas horas, le hablas, lo desmontas, te sabes hasta los tornillos. Quien quiere algo así va a estar siempre bien acompañado. Me encanta mirarte en eso, hijo. Feliz cumpleaños."
+		},
+		{
+			"title": "Tu mano en mi hombro",
+			"body": "Yo tenía mala cara y creía que se notaba poco. Pasaste por detrás, me la dejaste ahí dos segundos y seguiste tu camino. ¿Quién te enseñó eso? Fue exactamente lo que necesitaba. Feliz cumpleaños, hijo. Eres un tipo estupendo."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Dormido encima de mí",
+			"body": "Yo no sentía el brazo, tenía sed y el teléfono sonaba en otra habitación. No me moví en dos horas. Se te abría y se te cerraba la mano sobre mi camisa. Ninguna reunión mía ha sido más importante. Que cumplas muchos más, hijo. El brazo ya se me ha despertado."
+		},
+		{
+			"title": "La palabra que decías mal",
+			"body": "No te corregimos nunca porque la tuya era mejor. Se quedó en la familia y la usamos en serio, delante de desconocidos. Un día la dijiste bien y casi me pongo a llorar. Feliz cumpleaños, hijo. Aquí la seguimos diciendo a tu manera."
+		},
+		{
+			"title": "Tú y tu palo",
+			"body": "Fue espada, caña, micrófono, bastón de explorador. No hubo manera de que lo dejaras en la puerta. «Este es de los buenos.» Tenías razón, hijo. Aún miro los palos por el suelo y pienso cuáles te gustarían. Feliz cumpleaños."
+		},
+		{
+			"title": "La primera vez que dijiste mi nombre",
+			"body": "El que tengo para ti, el importante. Se lo dijiste a una lámpara, después al gato de un vecino y al final, por fin, a mí. Contesté igual. Llevo contestando desde entonces, hijo, y me sigue pareciendo un ascenso. Feliz cumpleaños."
+		}
+	],
+	"short": [
+		{
+			"title": "Hijo, qué alegría",
+			"body": "No hoy. En general. Feliz cumpleaños."
+		},
+		{
+			"title": "Donde vayas, cabe un beso mío",
+			"body": "No pesa y no ocupa. Feliz cumpleaños, hijo."
+		},
+		{
+			"title": "Me tocó el bueno",
+			"body": "Lo comprobé el primer día. Feliz cumpleaños, hijo."
+		},
+		{
+			"title": "Yo te vi primero",
+			"body": "Y sigo sin poder mirar a otro lado. Feliz cumpleaños, hijo."
+		}
+	]
+}

@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Meu café do jeito certo",
+			"body": "Pouco açúcar, leite quase nada, na caneca azul porque a outra esfria rápido. Nunca te expliquei nada disso. Você foi reparando. Amor, passei a vida achando que romance era discurso, e era uma caneca. Feliz aniversário."
+		},
+		{
+			"title": "Seu moletom não vai voltar",
+			"body": "Emprestado numa noite fria, já faz tempo. A manga cobre a minha mão, o capuz tem o seu cheiro, e quando você não está ele quebra um galho enorme. No seu aniversário eu te devolvo tudo, amor: beijo, abraço, atenção. O moletom, não."
+		},
+		{
+			"title": "Você espera a luz acender",
+			"body": "Me deixa na porta e não vai embora. Fica ali até a janela clarear, e só então vira a esquina. Eu acendo depressa e corro para te ver ir. Amor, nunca te contei que essa luzinha era um “eu também”. Feliz aniversário."
+		},
+		{
+			"title": "O lugar do seu ombro",
+			"body": "Tem uma curva ali, entre o pescoço e o braço, onde a minha cabeça encaixa como se tivessem tirado a medida. Já testei travesseiro caro. Não chega perto. Parabéns, amor. Hoje a festa é sua, mas à noite eu quero o meu lugar."
+		}
+	],
+	"funny": [
+		{
+			"title": "Onde você quer comer? “Tanto faz”",
+			"body": "Japonês? Hoje não. Pizza? De novo? Hambúrguer? Pesado. Amor, o seu “tanto faz” é o cardápio mais exigente que conheço. No seu aniversário a escolha é toda sua, sem tanto faz. Já reservei três lugares, por segurança."
+		},
+		{
+			"title": "“Tô chegando”",
+			"body": "Dava para ouvir o chuveiro, amor. Depois você estava “virando a esquina” durante vinte e cinco minutos, a esquina mais comprida do Brasil. Feliz aniversário. Marquei o seu jantar para as sete, ou seja, falei para você que é às seis."
+		},
+		{
+			"title": "“Ficou ótima, pode postar”",
+			"body": "Pedi uma foto. Você tirou catorze. Numa eu pisco, em outra falo, em três apareço só do joelho para baixo e na última tem um pombo lindo, em foco. Amor, você me ama de todos os ângulos, inclusive dos errados. Parabéns, meu fotógrafo."
+		},
+		{
+			"title": "Existe um jeito certo de encher o porta-malas",
+			"body": "E ele é o seu. Eu ponho a mochila, você tira a mochila, gira, suspira, põe a mochila no mesmo lugar. “Agora sim.” Amor, no seu aniversário não vou encostar em nada. Só vim trazer as malas e admirar o engenheiro em ação."
+		}
+	],
+	"proud": [
+		{
+			"title": "Minha notícia ficou maior com você",
+			"body": "Cheguei contando pela metade, quase pedindo desculpa por estar feliz. Você largou o que estava fazendo, me levantou do chão e quis saber desde o começo. Tem gente que encolhe diante da alegria dos outros. Você aumenta. Feliz aniversário, amor."
+		},
+		{
+			"title": "O sétimo pão deu certo",
+			"body": "O primeiro era pedra. O segundo, sola. No quarto pensei em esconder a farinha. Você anotava, coçava a cabeça e tentava mais uma vez, sem ficar bravo com o mundo. Não é sobre o pão, amor. É um orgulho ver como você não larga. Parabéns."
+		},
+		{
+			"title": "Você me contou do medo",
+			"body": "De luz apagada, olhando para o teto, depois de um silêncio comprido. Podia ter dito que estava tudo bem, e eu teria acreditado. Você escolheu me dizer. Amor, nunca te achei tão corajoso quanto naquela noite. Feliz aniversário."
+		},
+		{
+			"title": "Você faz e não avisa",
+			"body": "Descubro depois: a lâmpada trocada, a consulta marcada, a carona dada para quem ninguém lembrou. Quando pergunto, você diz “ah, passei por lá”. Hoje quem conta para todo mundo sou eu, amor. Tenho muito orgulho de você. Parabéns."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Os dois chegaram cedo demais",
+			"body": "Eu dei uma volta no quarteirão para disfarçar. Na esquina dei de cara com você, dando a mesma volta, no sentido contrário. Nosso primeiro encontro começou com meia hora de antecedência e uma vergonha danada. Feliz aniversário, amor. Valeu cada minuto."
+		},
+		{
+			"title": "Passou do ponto",
+			"body": "Era para eu descer três paradas antes. Eu vi. Você também viu e continuou falando. Fomos juntos até o final da linha e voltamos a pé, sem pressa nenhuma. Amor, foi o melhor lugar aonde já cheguei por engano. Parabéns."
+		},
+		{
+			"title": "Você guardou o guardanapo",
+			"body": "Aquele em que desenhei o mapa da minha rua, com um xis em cima de mim. Achei anos depois, dobrado num livro seu, com uma mancha de molho. Não falei nada e pus de volta no lugar. Falo hoje, amor: eu vi. Feliz aniversário."
+		},
+		{
+			"title": "Uma música, um fone para cada um",
+			"body": "O fio era curto, então a gente precisava ficar com a cabeça quase encostada. Você perguntou se eu gostava daquela. Não ouvi uma nota, amor. Eu só pensava em não respirar alto. Hoje é a música que mais conheço. Parabéns."
+		}
+	],
+	"short": [
+		{
+			"title": "Meu amor, meu melhor papo",
+			"body": "Feliz aniversário para quem me faz perder a hora."
+		},
+		{
+			"title": "Sorte tem nome",
+			"body": "E hoje faz aniversário. Parabéns, amor."
+		},
+		{
+			"title": "Fica comigo mais um pouquinho",
+			"body": "Digamos, sempre. Feliz aniversário, meu amor."
+		},
+		{
+			"title": "Meu lugar preferido no mundo",
+			"body": "Tem dois braços e faz aniversário hoje."
+		}
+	]
+}

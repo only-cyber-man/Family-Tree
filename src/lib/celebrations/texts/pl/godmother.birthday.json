@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Zapytali, a Ty powiedziałaś „tak”",
+			"body": "Nie {umiałem|umiałam} jeszcze nawet trzymać głowy, a ktoś już zapytał Cię, czy zechcesz być dla mnie kimś ważnym. Zechciałaś. I jesteś. Wszystkiego najlepszego, Chrzestna, to było bardzo dobre „tak”."
+		},
+		{
+			"title": "„A tak naprawdę?”",
+			"body": "Najpierw pytasz, co słychać, i dajesz mi odpowiedzieć, że wszystko dobrze. A potem pytasz drugi raz, ciszej. Na to drugie pytanie odpowiadam tylko Tobie. Dziękuję, że je zadajesz. Sto lat, Chrzestna."
+		},
+		{
+			"title": "Trzymasz mnie jak szkło",
+			"body": "Na tamtym zdjęciu {jestem zawinięty|jestem zawinięta} po czubek nosa, a Ty nie oddychasz ze strachu. Potem nauczyłaś się mnie trzymać inaczej: lekko, na odległość ręki, zawsze gdy trzeba. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Dorosła po mojej stronie",
+			"body": "Dobrze jest mieć w życiu kogoś, kto nie musi mnie wychowywać, a i tak się przejmuje. Z niektórymi sprawami szło się właśnie do Ciebie. Nadal się idzie. Wszystkiego najlepszego w dniu urodzin, Chrzestna."
+		}
+	],
+	"funny": [
+		{
+			"title": "Nie chodziło o rower",
+			"body": "Podobno chrzestna to przede wszystkim serce, mądrość i obecność. Zgadzam się w pełni. Rower był tylko miłym dodatkiem, i zegarek, i tamte klocki. Kocham Cię bezinteresownie, Chrzestna. Sto lat od Twojej inwestycji."
+		},
+		{
+			"title": "Podpisałaś bez czytania",
+			"body": "Małym drukiem było: płacz, plastelina we włosach, pytania o wszystko i telefony w dziwnych porach. Umowa na czas nieokreślony, bez wypowiedzenia. Chrzestna, wszystkiego najlepszego i dziękuję, że nie miałaś okularów."
+		},
+		{
+			"title": "Koncert do Twojego ucha",
+			"body": "Wszyscy byli wzruszeni i odświętni, a z moich ust wydobywał się ryk, od pierwszej do ostatniej minuty. Nikomu mnie nie oddałaś. Chrzestna, w Twoje urodziny zaśpiewam „Sto lat” w bardzo podobnej tonacji. Trzymaj się."
+		},
+		{
+			"title": "Miałaś mnie pilnować",
+			"body": "Tak brzmiało zadanie. A potem pokazałaś mi, jak się zjeżdża po poręczy, i zjechałaś pierwsza, z piskiem. Dorośli patrzyli na nas z góry, dosłownie. Sto lat, Chrzestna, mój ulubiony zły przykładzie!"
+		}
+	],
+	"proud": [
+		{
+			"title": "Rodzinę też się wybiera",
+			"body": "Ciebie wybrano, a potem Ty wybierałaś mnie co roku od nowa, choć nikt nie sprawdzał obecności. Dzięki Tobie wiem, że bliskość to nie nazwisko, tylko decyzja. Podziwiam Cię za to, Chrzestna. Sto lat."
+		},
+		{
+			"title": "Prawda z kostką cukru",
+			"body": "Mówisz mi rzeczy, których inni nie mają odwagi powiedzieć, i podajesz je tak, że da się przełknąć. Potem jeszcze dolewasz herbaty. To duża umiejętność i jeszcze większa życzliwość. Wszystkiego najlepszego, Chrzestna."
+		},
+		{
+			"title": "Nigdy nie udajesz, że wiesz lepiej",
+			"body": "„Też tego nie rozumiem”, powiedziałaś mi kiedyś, i to była najmądrzejsza rzecz, jaką tamtego dnia {usłyszałem|usłyszałam}. Od razu zrobiło się nas {dwoje|dwie} przeciwko światu. Dziękuję, Chrzestna. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Słowo dane komuś małemu",
+			"body": "Nie {mogłem|mogłam} go wtedy usłyszeć ani zapamiętać. Mogłaś o nim spokojnie zapomnieć. Pamiętasz do dziś i to mówi o Tobie więcej niż jakiekolwiek przemówienie. Jestem {dumny|dumna}, że mam Ciebie, Chrzestna."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "List na dnie koperty",
+			"body": "Najpierw {wyjmowałem|wyjmowałam} to, co wszyscy wyjmują. A potem kartkę, zapisaną Twoim okrągłym pismem aż po margines. Pieniądze dawno się rozeszły, a kartki leżą w pudełku. Dziś ja piszę do Ciebie, Chrzestna. Sto lat."
+		},
+		{
+			"title": "Prezent otwierany na końcu",
+			"body": "Ten od Ciebie {zostawiałem|zostawiałam} zawsze na deser, bo nigdy nie było wiadomo, co w nim jest. Raz był to kompas. Chrzestna, świat wydawał się przez to dużo większy. Wszystkiego najlepszego w dniu urodzin."
+		},
+		{
+			"title": "Inna pasta do zębów",
+			"body": "Nocowanie u Ciebie zaczynało się od tego smaku i już było wiadomo, że to przygoda. Inna pościel, inne światło z ulicy i śniadanie w dziwnej kolejności. Pamiętam wszystko. Sto lat, Chrzestna."
+		},
+		{
+			"title": "Zapisałaś, kim chcę zostać",
+			"body": "Na serwetce, z datą i z powagą notariusza. Było tam coś o kosmosie i o lodziarni jednocześnie. Mam nadzieję, że gdzieś ją masz, bo to najlepszy plan, jaki kiedykolwiek {zrobiłem|zrobiłam}. Sto lat, Chrzestna."
+		}
+	],
+	"short": [
+		{
+			"title": "Chrzestna z przydziału, bliska z wyboru",
+			"body": "Wszystkiego najlepszego i ogromne dziękuję."
+		},
+		{
+			"title": "Dobrze Cię wybrali",
+			"body": "{Sam bym lepiej nie wybrał|Sama bym lepiej nie wybrała}. Sto lat, Chrzestna."
+		},
+		{
+			"title": "Masz u mnie dożywotni etat",
+			"body": "Bez okresu próbnego. Sto lat, Chrzestna."
+		},
+		{
+			"title": "Twoje zdrowie, Chrzestna",
+			"body": "Wznoszę je herbatą, z cytryną i wdzięcznością."
+		}
+	]
+}

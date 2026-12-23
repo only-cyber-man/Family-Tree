@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "La chica de la foto en blanco y negro",
+			"body": "Mira a la cámara como si supiera algo que el fotógrafo no. He buscado esa mirada en tu cara de ahora y sigue ahí, abuela, sobre todo cuando ganas una discusión. Hoy es el día de las dos. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Cuando hablas de tus amigas",
+			"body": "Dices «las chicas» y se te ilumina la voz. Luego cuentas una travesura, te tapas la boca y miras si hay alguien escuchando. Estoy yo, abuela, y quiero oírlas todas. Feliz Día de la Mujer a ti y a las chicas."
+		},
+		{
+			"title": "Tu rato",
+			"body": "Ese café de media mañana, sentada de lado en la silla, con la radio y sin nadie. Lo defiendes desde siempre y me parece de una sabiduría enorme. Hoy, Día de la Mujer, te deseo ese rato multiplicado, abuela. Yo no llamo hasta las doce."
+		},
+		{
+			"title": "Eso que se te escapó una tarde",
+			"body": "Que te habría gustado cantar, o estudiar, o ver nevar en otro país. Cambiaste de tema enseguida, pero no se me ha olvidado, abuela. En el Día de la Mujer te propongo que elijas una y la empecemos. Yo te acompaño."
+		}
+	],
+	"funny": [
+		{
+			"title": "«Yo no digo nada, pero…»",
+			"body": "Y entonces lo dices todo, en orden, con testigos y con lo que pasó en aquella boda. En la ONU hace falta gente como tú, abuela, aunque las reuniones iban a durar poquísimo. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Regateas y me escondo",
+			"body": "Yo finjo mirar unos calcetines mientras tú le explicas a un señor por qué eso no lo vale. Diez minutos después te lo llevas a tu precio y él te pregunta por la familia. Feliz Día de la Mujer, abuela. Enséñame."
+		},
+		{
+			"title": "La mujer que iba a sentarse",
+			"body": "Dijiste que descansabas cinco minutos. Te encontré limpiando la parte de arriba de un armario «porque ya que estaba». No hay sofá capaz de retenerte, abuela. Feliz Día de la Mujer. Baja de esa silla. Ahora, por favor."
+		},
+		{
+			"title": "Secretos de peluquería",
+			"body": "Entras para un lavado y peinado y sales con información suficiente para gobernar el barrio. Luego me la cuentas con la condición de que yo no sepa nada. No sé nada, abuela. Feliz Día de la Mujer."
+		}
+	],
+	"proud": [
+		{
+			"title": "Algo que hoy hago sin pensar",
+			"body": "A alguna mujer le costó un disgusto y una cara muy seria conseguirlo. Cuando lo pienso, le pongo tu cara, abuela, con la barbilla alta. Me va tan bien que se me olvida dar las gracias. Hoy no: gracias, y feliz Día de la Mujer."
+		},
+		{
+			"title": "«Ya veremos»",
+			"body": "Te dijeron que eso no era para ti, contestaste esas dos palabras, agarraste el bolso y te fuiste a hacerlo. Las tengo guardadas para los días en que dudo. Me funcionan, abuela. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Tu currículum completo",
+			"body": "Podar, coser, calmar a alguien que llora, desmontar un enchufe, callar a tiempo. Nada de eso sale en un título colgado en la pared. Si saliera, abuela, no veríamos la pared. Mi admiración entera en este Día de la Mujer."
+		},
+		{
+			"title": "Tu firma",
+			"body": "Es grande, clara y ocupa todo el espacio, sin pedir perdón. Me fijo cada vez que firmas algo, abuela, y pienso que así habría que ir por la vida. La mía todavía es un garabato. Feliz Día de la Mujer."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Rojo abuela",
+			"body": "Te pintabas los labios sin espejo, en dos toques, y luego me dabas a mí uno en la nariz. Con eso ya se podía salir de paseo. He visto ese tono en una tienda y casi saludo. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Tu abanico",
+			"body": "Lo abrías de un golpe y aquel aire olía a flores. En las tardes de calor me dabas uno de cada tres movimientos, sin dejar de conversar. No he conocido mejor ventilación ni mejor compañía. Feliz Día de la Mujer, abuela."
+		},
+		{
+			"title": "Debajo del mantel",
+			"body": "Tus amigas de visita, hablando todas a la vez y entendiéndose todas. A mí me tocaba un beso de cada una y un sitio en el suelo, entre las patas de la mesa, desde donde las reconocía por los zapatos. Qué risas, abuela. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Del brazo por la avenida",
+			"body": "Caminabas despacio para que nos diera tiempo a verlo todo: escaparates, balcones, gente. Y comentabas. Me enseñaste a mirar, abuela, y a comentar bajito. Hoy te ofrezco el brazo otra vez. Feliz Día de la Mujer."
+		}
+	],
+	"short": [
+		{
+			"title": "Menuda mujer, mi abuela",
+			"body": "Lo digo mucho por ahí. Hoy te lo digo a ti."
+		},
+		{
+			"title": "Flores, porque sí",
+			"body": "Y porque es 8 de marzo, y porque eres tú, abuela."
+		},
+		{
+			"title": "Por tu carácter",
+			"body": "Que nadie ha conseguido planchar. Feliz Día de la Mujer, abuela."
+		},
+		{
+			"title": "Tú manda, abuela",
+			"body": "Que se te da de maravilla. Feliz Día de la Mujer."
+		}
+	]
+}

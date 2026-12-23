@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Não sou seu pai nem sua mãe",
+			"body": "É a graça do meu lugar: eu não preciso cobrar nada. Posso só gostar de você, de longe ou de perto, no dia bom e no dia de cara fechada. Sobrinho, faço isso com muita dedicação desde que você chegou. Feliz aniversário."
+		},
+		{
+			"title": "Você me cumprimenta como gente grande",
+			"body": "Agora é um aperto de mão, uma batidinha no ombro. Aí, na hora de ir embora, vem o abraço, rápido e forte, igualzinho ao de antigamente. Eu espero por ele a festa toda, sobrinho. Hoje vou pedir dois. Feliz aniversário."
+		},
+		{
+			"title": "Seu nome me deixa de bom humor",
+			"body": "Alguém comenta “sabe quem ligou?” e, quando é você, largo o que estou fazendo. Quero saber do que riu, do que reclamou, se ainda põe ketchup em tudo. Sobrinho, você é um dos meus assuntos preferidos. Muitas felicidades hoje."
+		},
+		{
+			"title": "Guardo um pedaço da sua torcida",
+			"body": "Não vou a tudo, às vezes nem fico sabendo na hora. Mas quando descubro que era dia importante para você, torço com atraso e com a mesma força. Acho que chega, sobrinho. Hoje estou no horário: um aniversário muito feliz para você."
+		}
+	],
+	"funny": [
+		{
+			"title": "Falei uma gíria e você tossiu",
+			"body": "Eu disse “tranquilo, meu brother, tá suave”. Você engasgou com a coxinha. Depois me pediu, com respeito, para nunca mais. Sobrinho, prometi, mas aniversário é aniversário. Muitos parabéns, meu brother. Que seja suave."
+		},
+		{
+			"title": "Você come em pé, ao lado da panela",
+			"body": "Diz que é só para provar. Prova uma concha, prova a segunda, prova o que ia ser o jantar de seis pessoas. Sobrinho, admiro o seu rigor. Feliz aniversário. Fiz duas panelas: uma para a festa e outra para o seu controle de qualidade."
+		},
+		{
+			"title": "“Rapidinho, só uma partida”",
+			"body": "Eu aceitei porque era aniversário. Quarenta minutos depois eu tinha um capacete com chifres, devia dinheiro a um dragão e você gritava “cura! cura!”. Sobrinho, até agora não sei quem estava doente. Feliz aniversário. Bora outra?"
+		},
+		{
+			"title": "Dinheiro ou surpresa?",
+			"body": "Você respondeu “surpresa em dinheiro” sem piscar. Sobrinho, fiquei tão {impressionado|impressionada} com a agilidade que quase aumentei o valor. Quase. Feliz aniversário. Está no envelope, dobrado em formato de barco, para eu também me divertir."
+		}
+	],
+	"proud": [
+		{
+			"title": "Você tem palavra",
+			"body": "Disse que ia ajudar na arrumação e às oito estava no portão, de cara amassada e luva na mão. Podia ter inventado uma desculpa, eu teria acreditado. Sobrinho, contei isso para três pessoas naquela mesma tarde. Feliz aniversário."
+		},
+		{
+			"title": "Você sabe perder tempo com os outros",
+			"body": "Parou para ouvir aquele senhor contar da época em que consertava rádios. Meia hora, com perguntas. Ele foi embora mais leve e você achou que não tinha feito nada. Sobrinho, fez, e eu vi. Feliz aniversário, com muito orgulho."
+		},
+		{
+			"title": "Você ficou bom sem ficar metido",
+			"body": "Todo mundo elogiando, e você explicando o que ainda queria melhorar e quem tinha te ajudado. Depois foi buscar cadeira para uma tia. Sobrinho, talento eu aplaudo da cadeira. Para isso aí eu me levanto. Parabéns."
+		},
+		{
+			"title": "Você mudou o time para o Léo jogar",
+			"body": "Ou era Theo, não lembro. Lembro que ele ficava sempre por último, e que você, que escolhia primeiro, disse o nome dele de cara. O menino correu como se tivesse motor. Sobrinho, isso vale mais que gol. Feliz aniversário."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Você derrubou o meu castelo",
+			"body": "Passei a manhã nele: torre, ponte, fosso com água. Você veio correndo com uma alegria enorme e atravessou tudo de barriga. Olhei para as ruínas, olhei para você, e a gente fez outro, só para derrubar de novo. Sobrinho, foi melhor. Parabéns."
+		},
+		{
+			"title": "Luta de espuma no quintal",
+			"body": "Eu tinha um macarrão de piscina, você tinha dois e nenhuma honra. Me acertava pelas costas e gritava “trégua!” quando cansava. Caí de todas as formas possíveis, sobrinho, sempre com última frase. Feliz aniversário, guerreiro."
+		},
+		{
+			"title": "Seu lugar na mesa das crianças",
+			"body": "Joelho batendo no tampo, você já meio grande demais para ela e comandando a operação guardanapo no copo. Passei por ali, você piscou para mim e eu fingi que não vi nada. Sobrinho, continuo sem ter visto. Feliz aniversário."
+		},
+		{
+			"title": "Pilha de gibis no banheiro",
+			"body": "Você entrava e desaparecia. A gente batia na porta e ouvia uma risada lá de dentro. Um dia passei um gibi novo por baixo, e a mão que o puxou foi a mais rápida que já vi. Sobrinho, tenho mais alguns aqui, se interessar. Parabéns."
+		}
+	],
+	"short": [
+		{
+			"title": "Sobrinho, você é demais",
+			"body": "Digo isso sem gíria, para não estragar. Feliz aniversário."
+		},
+		{
+			"title": "Tenho sobrinho e não nego",
+			"body": "Mostro foto para quem quiser. Parabéns."
+		},
+		{
+			"title": "Torcida organizada de uma pessoa",
+			"body": "Com bumbo e tudo. Feliz aniversário, sobrinho."
+		},
+		{
+			"title": "Pode deixar a bagunça comigo",
+			"body": "Hoje, sobrinho, você só sopra e ri. Parabéns."
+		}
+	]
+}

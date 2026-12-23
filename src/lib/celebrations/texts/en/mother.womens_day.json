@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "Before you were anybody’s mum", "body": "There was a girl with a favourite tree and a secret and a plan. I’d have liked to sit next to her on the bus. Happy Women’s Day, Mum, to all of you, including the parts that came before me." },
+		{ "title": "What would you like?", "body": "You can tell me what everyone in this family takes in their tea. Ask what you want and you have to stop and think. Take your time with it today, Mum. Nobody’s waiting. I really want to know. Happy Women’s Day." },
+		{ "title": "You, reading, not to be moved", "body": "Legs tucked under you, a finger on the line, miles away from all of us. I used to stand in the doorway and not ask for anything. It was lovely to see you somewhere of your own. Happy Women’s Day, Mum." },
+		{ "title": "Your real laugh", "body": "There’s the polite one, and there’s the one where you have to hold on to the furniture. I’d walk a long way for the second. I hope somebody gets it out of you today. Happy International Women’s Day, Mum." }
+	],
+	"funny": [
+		{ "title": "Your handbag, an expedition", "body": "I went in for a pen. I found a plug, a spoon, three single gloves and a pebble. I didn’t find the pen, but I believe I met another explorer. Happy Women’s Day, Mum. We’re fine. We’re living on the mints." },
+		{ "title": "“I’m just popping in”", "body": "You met somebody by the potatoes. Then somebody else by the bread. I’d grown out of my shoes by the time we reached the till. Happy Women’s Day to the best-connected woman in the supermarket." },
+		{ "title": "Your voice on the phone", "body": "You could be in the middle of telling us all off, and then it rang, and you’d say “Hello?” like a duchess. We used to freeze and stare. Happy Women’s Day, Mum. We know both of you. We love both of you." },
+		{ "title": "You don’t snoop", "body": "You merely happened to be dusting there. You happened to notice the envelope, the postmark and the general tone. Happy International Women’s Day, Mum. The secret service sends its regards and asks if you’re free." }
+	],
+	"proud": [
+		{ "title": "You still start new things", "body": "You come home from somewhere you’ve never been before with your cheeks pink, talking faster than any of us. I’m so proud I don’t know where to look. Whatever you fancy trying next, Mum, go and try it. Happy Women’s Day." },
+		{ "title": "Nobody interrupts you twice", "body": "They do it once. You wait, you let the silence get a bit uncomfortable, and then you finish your sentence. I’ve copied that in some very important rooms, Mum. Happy International Women’s Day." },
+		{ "title": "Your friends told me things", "body": "I’d only ever known you from my side. They told me what you were like when it mattered, whose hand you held, what you stood up and said. I’ve got quite a mother. Happy Women’s Day." },
+		{ "title": "You never joined in", "body": "When the talk turned nasty about some woman who wasn’t there, you’d say “she’s always been good to me” and cut the cake. That was the end of it, every time. I noticed, Mum. Happy Women’s Day." }
+	],
+	"nostalgic": [
+		{ "title": "Watching you get ready", "body": "I’d sit on the bed while you did your earrings by feel, looking somewhere past the mirror. You smelled of going out. You’d let me choose the scarf, and you’d actually wear it. Happy Women’s Day, Mum." },
+		{ "title": "Your friends in the kitchen", "body": "I was supposed to be asleep. I lay on the landing with my cheek on the carpet and listened to you all laughing, and you sounded about fifteen. I hope you ring one of them today. Happy Women’s Day." },
+		{ "title": "You in the sea", "body": "You’d said you’d only paddle. Then you handed someone your watch and went straight in, squealing, in your dress. We stood on the sand and stared. I think of that woman often, Mum. Happy Women’s Day." },
+		{ "title": "The shoes in the box", "body": "They lived at the back, in tissue paper, and once in a while you let me try them on. You’d say where you’d danced in them and stop halfway through. I never got the ending, Mum. Is today a good day for it?" }
+	],
+	"short": [
+		{ "title": "You had a name first", "body": "And it’s a lovely one. Happy Women’s Day, Mum." },
+		{ "title": "Go out, stay out late", "body": "I’ll wait up this time. Happy Women’s Day, Mum." },
+		{ "title": "If you weren’t my mum", "body": "I’d still want to know you. Happy International Women’s Day." },
+		{ "title": "Best company I know", "body": "And I got it free with my childhood. Happy Women’s Day, Mum." }
+	]
+}

@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Prometí algo el día que te conocí",
+			"body": "Lo dije por dentro, porque había mucha gente hablando de canapés. Prometí que ibas a tener siempre a alguien de tu parte que no estuviera obligado a estarlo. Sigo en ello, ahijado, y me encanta. Feliz cumpleaños."
+		},
+		{
+			"title": "Puedes venir con las manos vacías",
+			"body": "Sin buenas noticias, sin nada que contar, sin peinarte. Abro la puerta igual, saco lo que haya y ponemos los pies en la mesa. Eso también es ser {padrino|madrina}: tener una puerta con tu nombre. Felicidades, ahijado. No llames, entra."
+		},
+		{
+			"title": "Me fijo en ti desde lejos",
+			"body": "No siempre te lo digo ni siempre llamo cuando debería. Pero pregunto, me entero, me alegro en la cola del banco. Hay un hilo tuyo que llevo atado a un dedo, ahijado. Hoy tiro un poco de él para decirte feliz cumpleaños."
+		},
+		{
+			"title": "Me gusta oírte decir «¿te cuento?»",
+			"body": "Lo dices medio en serio, como dándome tiempo a escapar. Yo cierro lo que tenga abierto. Sea un sueño, un invento o la lista de lo que comiste, siempre hay algo tuyo ahí en medio que me llevo a casa. Cuéntame, ahijado. Y feliz cumpleaños."
+		}
+	],
+	"funny": [
+		{
+			"title": "Cumpliste con tu parte del ritual",
+			"body": "Yo te pregunto cómo va todo, tú dices «ahí va» y miramos los dos al frente asintiendo. Un antropólogo lloraría de emoción. Feliz cumpleaños, ahijado. Este año propongo añadir una pregunta. No te asustes: es sobre comida."
+		},
+		{
+			"title": "Soy {el padrino|la madrina} que baila",
+			"body": "Sé que hay grabaciones. Sé que las tienes tú. Quiero recordarte, ahijado, que tu regalo todavía está en mis manos y que ambos sabemos negociar. Feliz cumpleaños. Borra la del pasillo y te doy también el lazo."
+		},
+		{
+			"title": "Te regalé un rompecabezas de mil piezas",
+			"body": "Faltaba una y me miraste como si me la hubiera comido. La busqué debajo de todo. Ahijado, tengo que decirte algo: ha aparecido en mi abrigo. Te la adjunto envuelta. Feliz cumpleaños, por fin está acabado el barco."
+		},
+		{
+			"title": "Tus consejos de moda",
+			"body": "«¿Vas a salir con eso?» Pues iba, ahijado. Llevaba toda la mañana {contento|contenta} con eso. Me cambié en el acto y tenías razón. Feliz cumpleaños. Hoy te mando foto antes de salir de casa. Sé amable, que los zapatos son nuevos."
+		}
+	],
+	"proud": [
+		{
+			"title": "Haces lo que toca cuando nadie mira",
+			"body": "Volviste a apagar la luz del patio, cerraste la verja y recogiste algo que no era tuyo. Yo estaba detrás de la cortina, de casualidad. Me alegré de ser quien soy para ti, ahijado. Feliz cumpleaños y no pienso cambiar de cortina."
+		},
+		{
+			"title": "Te equivocas con mucho estilo",
+			"body": "Dices «pues no era así», te ríes, borras y pruebas de otra manera. No sabes la cantidad de gente que se queda años abrazada al error por no decir esa frase. Aprendo mucho mirándote, ahijado. Feliz cumpleaños."
+		},
+		{
+			"title": "Eliges bien a tus amigos",
+			"body": "Los conocí un día y se ayudaban sin llamarlo ayudar. Uno llevaba la mochila de otro y nadie comentaba nada. Dime con quién te ríes y ya sé todo lo que necesito saber, ahijado. Feliz cumpleaños a ti y saludos a la banda."
+		},
+		{
+			"title": "Se te pone la espalda recta",
+			"body": "Cuando hablas de algo que te importa de verdad. Dejas de jugar con la manga y miras de frente. Ahí se ve muy bien quién eres, ahijado, y yo me echo hacia atrás en la silla para disfrutarlo. Feliz cumpleaños."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Me manchaste la chaqueta buena",
+			"body": "La estrenaba ese día, por ti. Me dejaste en el hombro un recuerdo blanco con forma de isla y todos corrieron a buscar agua. Yo no me moví: estabas dormido. La isla no salió nunca, ahijado, y me alegro. Feliz cumpleaños."
+		},
+		{
+			"title": "Te enseñé a dar un buen saludo",
+			"body": "Mano firme, mirar a los ojos y decir tu nombre. Ensayamos con el sofá, con una escoba y con un vecino, que colaboró mucho. A la hora de la verdad me abrazaste la pierna. También valía, ahijado. Feliz cumpleaños."
+		},
+		{
+			"title": "Una cometa que no quería",
+			"body": "Corrimos por todo el descampado arrastrándola como a un perro sin ganas. Voló cuatro segundos, justo hasta el único árbol. Tú gritaste de alegría y yo también, como si hubiera sido el plan. Por tu cumpleaños, ahijado, te debo cuatro segundos más."
+		},
+		{
+			"title": "Tu cara cuando apagaron las luces",
+			"body": "Era tu primera película en pantalla grande. Me buscaste la manga sin apartar los ojos y abriste la boca hasta el final. Yo no vi ni una escena, ahijado. Estuve mirando la tuya. Feliz cumpleaños."
+		}
+	],
+	"short": [
+		{
+			"title": "Para mi ahijado, con todo",
+			"body": "Con abrazo, con tarta y con ganas. Feliz cumpleaños."
+		},
+		{
+			"title": "Me quedé con el mejor cargo",
+			"body": "Quererte sin tener que mandarte a la cama. Feliz cumpleaños, ahijado."
+		},
+		{
+			"title": "Cuenta conmigo",
+			"body": "Hasta cien, y vuelta a empezar. Feliz cumpleaños, ahijado."
+		},
+		{
+			"title": "Sigo de tu parte",
+			"body": "Me lo pongas fácil o no. Feliz cumpleaños, ahijado."
+		}
+	]
+}

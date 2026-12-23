@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "Off duty", "body": "You’ve been solid for everybody all week. Come and be a heap on the sofa with me. I’ll take the phone, the door and anything that needs a sensible answer. Happy International Men’s Day, my love." },
+		{ "title": "The way you say my name", "body": "Other people use it to get my attention. You say it as if you’d just found it in your pocket and were pleased. I’ve liked it a lot better since you started. Happy Men’s Day, my love." },
+		{ "title": "You check the lock twice", "body": "The second time is for me. You know I’ll lie there wondering, so you go back in bare feet, rattle the handle and say “locked” into the dark. I fall asleep on that word. Happy International Men’s Day." },
+		{ "title": "I know your tired from your sad", "body": "They look alike to most people. Tired rubs its eyes. Sad starts tidying the cutlery drawer. You never have to announce it, my love. I’ll just come and stand next to you and pass the forks." }
+	],
+	"funny": [
+		{ "title": "Sixty-three new messages", "body": "I thought there’d been an accident. It was your friends, and it was a photograph of a sausage. Then sixty-two replies about the sausage. Happy International Men’s Day to all of you. I hope it was delicious." },
+		{ "title": "The nod", "body": "You’ve never met that man. He’s never met you. And yet you passed each other on a footpath, and something was understood. I asked what it meant and you said, “Nothing. Just, you know.” Happy Men’s Day. I don’t know." },
+		{ "title": "Do not disturb the grill", "body": "You’re standing very still with the tongs. You’ve clicked them twice, to check. Three people have asked if it’s ready and been told that you can’t rush it. Happy Men’s Day, my love. I’ve made a sandwich." },
+		{ "title": "Clothes that live on the chair", "body": "Too worn for the wardrobe, too clean for the wash. You explained the system to me once and I laughed. My things are on there too now, and we can no longer see the chair. Happy International Men’s Day." }
+	],
+	"proud": [
+		{ "title": "You’re glad for people", "body": "Someone else gets the thing you wanted. You ring them first, and you mean it, and only afterwards do you go for a long walk. I don’t think I ever love you more than on those walks. Happy International Men’s Day." },
+		{ "title": "Your phone at midnight", "body": "There are people who’d ring you before anybody, and I understand it completely. You sit up, you say “no, no, I was awake”, and you feel around for your trousers. I’m proud to be woken by that. Happy Men’s Day." },
+		{ "title": "You changed your mind out loud", "body": "You’d thought it all your life, and then you listened to someone and said, “I hadn’t seen it that way.” No fuss, no sulk. I find that braver than any mountain, my love. Happy Men’s Day." },
+		{ "title": "You’ve never asked me to be less", "body": "Less loud, less certain, less in love with my own bad ideas. You hand me the drill and ask what we’re making. It suits you, that sort of strength. Happy International Men’s Day." }
+	],
+	"nostalgic": [
+		{ "title": "The night I met your friends", "body": "I’d learned their names like a poem. You kept a hand on my back the whole evening, and on the way home you said, “They’re keeping you.” I pretended I hadn’t been worried. Happy Men’s Day, my love." },
+		{ "title": "One suitcase, three wheels", "body": "It was our first trip anywhere. The case fell over every ten metres and you carried it up all those steps on your head, making elephant noises. I knew then I’d go anywhere with you. Happy Men’s Day." },
+		{ "title": "Track four", "body": "You made me a list of songs and said there was no particular order. I played it until I knew the silence between each one. There was an order. Track four was you telling me. Happy International Men’s Day." },
+		{ "title": "You came back for your scarf", "body": "We’d said goodnight. I’d closed the door and was leaning on it, grinning, and then you knocked. The scarf was round your neck. We’ve never discussed it. Happy International Men’s Day, my love." }
+	],
+	"short": [
+		{ "title": "Of all of them, you", "body": "It wasn’t even close. Happy Men’s Day, my love." },
+		{ "title": "Lean on me for once", "body": "I’ve been told I’m quite sturdy. Happy International Men’s Day." },
+		{ "title": "I like you", "body": "On top of all the love. Happy Men’s Day." },
+		{ "title": "Your elbow, my ribs", "body": "And still nowhere I’d rather sleep. Happy Men’s Day." }
+	]
+}

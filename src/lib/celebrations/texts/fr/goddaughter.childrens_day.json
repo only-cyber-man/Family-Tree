@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Raconte-moi ta journée à l’envers",
+			"body": "Commence par le soir et remonte jusqu’au petit déjeuner. Je veux tout, même la partie avec la colle. Tu as le don de rendre passionnant un mercredi. Belle journée de l’enfance, ma filleule. Je t’écoute avec les deux oreilles."
+		},
+		{
+			"title": "Si un jour tu as un secret",
+			"body": "Un petit qui chatouille ou un gros qui pèse, tu peux me l’apporter. Pour les petits, je sais me taire. Pour les gros, on cherchera de l’aide ensemble. C’est à ça que je sers, ma filleule. Belle journée de l’enfance."
+		},
+		{
+			"title": "Ce que je te souhaite",
+			"body": "Une amie qui rit des mêmes choses que toi. Un arbre facile à grimper. Un adulte qui répond pour de vrai quand tu demandes. Pour le dernier, je me porte candidat{|e}. Belle journée de l’enfance, ma filleule."
+		},
+		{
+			"title": "Dessine-moi comme tu me vois",
+			"body": "Avec les grandes oreilles si tu y tiens. J’aime savoir la taille que j’ai dans ton monde, et si je suis près du soleil ou près de la porte. Belle journée de l’enfance, ma filleule. Dans mon dessin, tu prends toute la page."
+		}
+	],
+	"funny": [
+		{
+			"title": "Glace avant le repas",
+			"body": "La science dit que ça coupe l’appétit. Nous allons vérifier, en toute rigueur, avec deux boules {chacun|chacune}. Il faudra sûrement refaire l’expérience demain. Bonne journée de l’enfance, chère collègue et filleule."
+		},
+		{
+			"title": "J’ai demandé une princesse",
+			"body": "On m’a envoyé un requin en tutu. Il m’a mordu{|e} au mollet, il a réclamé une compote et il a fait la révérence. Je n’échangerais ma filleule contre aucune princesse du monde. Bonne journée de l’enfance, le requin."
+		},
+		{
+			"title": "Quelque chose de vert dans l’assiette",
+			"body": "Tu m’as expliqué que tu étais allergique à cette couleur, sauf pour les bonbons. J’ai transmis au monde médical. En attendant leur réponse, mange-moi un haricot, un seul, pour la science. Bonne journée de l’enfance, ma filleule."
+		},
+		{
+			"title": "Une question avant de dormir",
+			"body": "Puis une autre, et un verre d’eau, et l’autre peluche, pas celle-là. Au bout d’une heure, c’est moi qui bâillais et toi qui m’as bordé{|e}. Bonne journée de l’enfance à ma filleule, qui n’a pas dormi mais qui a gagné."
+		}
+	],
+	"proud": [
+		{
+			"title": "Ta question au dentiste",
+			"body": "Tu lui as demandé s’il avait peur, lui aussi, quand c’était son tour. Il a réfléchi et il a dit oui. Vous vous êtes serré la main, et tu as ouvert la bouche en grand. Belle journée de l’enfance, ma filleule. Quelle allure."
+		},
+		{
+			"title": "« Je n’en connais pas encore assez »",
+			"body": "C’est ce que tu as répondu quand on t’a demandé ton animal préféré. Les grands ont ri. Moi, j’ai trouvé ça très sérieux et très beau, d’attendre d’avoir rencontré tout le monde. Belle journée de l’enfance, ma filleule."
+		},
+		{
+			"title": "Le plus haut barreau",
+			"body": "Tu as regardé en bas, tu as regardé en haut, tu m’as dit de ne pas te tenir. Je me suis contenté{|e} de retenir mon souffle. Et tu y es arrivée, ma filleule. J’ai vu une montagne, ce jour-là. Belle journée de l’enfance."
+		},
+		{
+			"title": "Tu as écrit une histoire",
+			"body": "Il y a un âne, une tempête et une fin très soudaine parce que c’était l’heure du goûter. Je l’ai lue trois fois. J’ai déjà lu des romans de six cents pages avec moins d’idées. Belle journée de l’enfance, ma filleule."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Ton chausson",
+			"body": "Tu l’avais perdu dans la rue, et je l’ai retrouvé plus tard au fond de ma poche. Il tient sur deux doigts. Je me demande encore comment quelqu’un d’aussi grand a pu y loger. Belle journée de l’enfance, ma filleule."
+		},
+		{
+			"title": "Coucou, c’est moi",
+			"body": "Je cachais mon visage derrière mes mains, je réapparaissais, et tu riais comme si c’était un miracle. J’ai recommencé cent fois. Je n’ai jamais retrouvé un public aussi conquis. Belle journée de l’enfance."
+		},
+		{
+			"title": "La bulle géante",
+			"body": "Elle est passée au-dessus de la haie et tu lui as dit au revoir. On a discuté tout l’après-midi de l’endroit où elle était partie. Toi, tu pensais à la mer. J’y crois encore. Belle journée de l’enfance, ma filleule."
+		},
+		{
+			"title": "Les mains peintes en bleu",
+			"body": "On devait en faire deux sur une feuille. Il y en a eu sur la table, sur le mur et une très nette dans le dos de ma chemise. Je l’ai gardée, tu sais, je ne l’ai jamais lavée. Belle journée de l’enfance, ma filleule."
+		}
+	],
+	"short": [
+		{
+			"title": "Deux boules, et on ne dit rien",
+			"body": "Bonne journée de l’enfance, ma filleule."
+		},
+		{
+			"title": "À ma filleule, avec un clin d’œil",
+			"body": "Les deux yeux se ferment, mais l’intention y est."
+		},
+		{
+			"title": "Reste curieuse",
+			"body": "Et dis-moi tout. Belle journée de l’enfance, ma filleule."
+		},
+		{
+			"title": "Un jour pour grimper partout",
+			"body": "Je suis en bas, les bras ouverts. Belle journée de l’enfance."
+		}
+	]
+}

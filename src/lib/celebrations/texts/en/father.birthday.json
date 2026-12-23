@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "You waited until the light came on", "body": "You’d drop me off and stay there with the engine running until you saw my window light up. Then two flashes of the headlamps, and you’d go. I’ve felt that light on my back my whole life, Dad. Happy birthday." },
+		{ "title": "I’ve got you, keep pedalling", "body": "You’d let go of the saddle long before you admitted it. I was halfway down the road, balancing on nothing but your voice behind me. A lot of my life has worked that way, Dad. Happy birthday." },
+		{ "title": "You rang about the radiators", "body": "You wanted to know if I’d bled them. Then whether I was eating, then whether it was cold at my end. I know which question you were really asking, Dad. I’m well. I love you too. Happy birthday." },
+		{ "title": "Hold this a minute", "body": "Whenever something was wrong with me, you’d find a job that needed two people. We’d both look at the shelf, and I’d tell the shelf everything. It was a very good way to listen. Happy birthday, Dad." }
+	],
+	"funny": [
+		{ "title": "“Right then”", "body": "You slap both knees, you stand up, you announce that we’re off. Forty minutes later you’re still in the hall, explaining a roundabout. Happy birthday, Dad. Take your time. We never had a choice." },
+		{ "title": "I was watching that", "body": "Your eyes were shut, Dad. You were breathing like the sea. Yet the second my hand went near the remote, you knew the plot, the score and my intentions. Happy birthday to the lightest sleeper in television." },
+		{ "title": "Nobody touched the thermostat", "body": "I walked past it. I may have looked at it. You heard that from the garden. As a birthday present I’m giving you a whole evening in which I put on a jumper first and don’t say a single word about it." },
+		{ "title": "The drawer of cables", "body": "Forty leads, no known devices, and you won’t part with one. “You’ll be glad of it one day.” Last month I needed one, Dad. I bought it rather than tell you. Consider this confession your birthday present." }
+	],
+	"proud": [
+		{ "title": "The same voice for everybody", "body": "You talk to the person mopping the floor exactly as you talk to the person who owns the building. I was small when I noticed, and I’ve judged people by it ever since. You set the bar high, Dad. Happy birthday." },
+		{ "title": "If you said Saturday, it was Saturday", "body": "I didn’t know that was unusual. I thought a promise was simply a thing that then happened, like weather. I’m proud to have grown up under yours, Dad. Happy birthday." },
+		{ "title": "“I got that wrong”", "body": "I’ve heard you say it, out loud, at the table, without anybody making you. I’ve met very few people strong enough for that sentence. Happy birthday, Dad. I’m still learning it from you." },
+		{ "title": "The screw that doesn’t match", "body": "Half the things I own have been mended by you: a dab of glue, one odd screw, a bit of tape that will outlive us all. I’d never replace them. They’re signed, Dad. Happy birthday." }
+	],
+	"nostalgic": [
+		{ "title": "The view from your shoulders", "body": "I could see over every hedge and every head. I had two fistfuls of your hair for steering and I was the tallest person at the fair. Nothing has ever looked quite as good from the ground. Happy birthday, Dad." },
+		{ "title": "Dancing on your feet", "body": "My socks on your shoes, my nose at your belt, once round the kitchen and mind the table. You did all the steps and told everyone I was a natural. Happy birthday to my first dance teacher." },
+		{ "title": "Before the others were up", "body": "Whispering, burnt toast, one lamp on. It felt as if the whole morning had been opened early just for the two of us. I still like that hour best, and I always think of you in it. Happy birthday, Dad." },
+		{ "title": "“Swim to me”", "body": "You stood in the water with your arms out, and each time I got close you took one more quiet step backwards. I was furious. I was also swimming. Happy birthday, Dad. I see now what you did there." }
+	],
+	"short": [
+		{ "title": "Still looking up", "body": "To you, Dad, whatever the tape measure says. Happy birthday." },
+		{ "title": "Leave all the lights on", "body": "It’s your birthday. Nobody will say a word about the electricity." },
+		{ "title": "Not socks", "body": "I hope the effort has been noticed. Happy birthday, Dad." },
+		{ "title": "Do it once, do it properly", "body": "I heard you every time. Happy birthday, Dad." }
+	]
+}

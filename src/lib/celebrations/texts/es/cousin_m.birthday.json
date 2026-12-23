@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "No hablamos nunca y hablamos siempre",
+			"body": "Pueden pasar meses sin un mensaje y no se enfría nada. Un día digo «primo, ¿tienes un rato?» y dejas lo que estabas haciendo. No sé cómo se llama eso, pero descansa mucho tenerlo. Feliz cumpleaños."
+		},
+		{
+			"title": "Me esperabas en la entrada",
+			"body": "De las fiestas, sentado en el bordillo, haciendo como que mirabas otra cosa. Llegar así era más fácil, primo, porque ya no llegaba a un sitio lleno de gente, llegaba donde estabas tú. Que tengas un gran cumpleaños."
+		},
+		{
+			"title": "Los que quedamos en la mesa",
+			"body": "Se van levantando todos y al final siempre hay dos vasos, un montón de migas y nosotros. Ahí se dicen las cosas. No sé si te das cuenta de cuánto me gusta esa última hora, primo. Feliz cumpleaños."
+		},
+		{
+			"title": "Tu gente es la mía",
+			"body": "Nos reímos de los mismos nombres y nos emociona la misma canción mala. Eso no lo tengo con casi nadie más. Es como llevar en el bolsillo media infancia que guarda otro. Cuídala, primo, y cuídate tú. Feliz cumpleaños."
+		}
+	],
+	"funny": [
+		{
+			"title": "Mira tu primo, qué bien se porta",
+			"body": "Me lo dijeron tantas veces que te investigué. Primo, tengo un dosier. Tú rompiste la figurita, tú metiste el zapato en la fuente. Feliz cumpleaños. Tu reputación me ha costado cara y hoy exijo ración doble."
+		},
+		{
+			"title": "«Tengo una idea»",
+			"body": "Con esa frase tuya empiezan casi todas mis cicatrices y las mejores tardes que recuerdo. Yo decía «no» con la boca mientras me ataba las zapatillas. Feliz cumpleaños, primo. ¿Cuál es la idea? No. Vale. Voy."
+		},
+		{
+			"title": "Reto aceptado, por desgracia",
+			"body": "Quién aguantaba más un limón en la boca. Quién saltaba el seto. No había premio y pusimos en ello una entrega de atletas olímpicos. El seto no volvió a ser el mismo, primo. Feliz cumpleaños. Tengo dos limones."
+		},
+		{
+			"title": "Tu mensaje de las tres de la mañana",
+			"body": "«Primo, ¿los pingüinos tienen rodillas?» Sin más. Me desveló, lo busqué y sí, las tienen. Llevas años ampliando mi cultura de la peor manera posible. Feliz cumpleaños. ¿Y las jirafas, qué? Ahora te toca a ti no dormir."
+		}
+	],
+	"proud": [
+		{
+			"title": "Te has hecho a ti y ha quedado bien",
+			"body": "Me acuerdo de cuando dudabas de todo y te sentabas en la esquina. Te vi el otro día hablando con calma, la mano en el bolsillo, muy tú. Me dieron ganas de darle un codazo a alguien, primo. Hoy, por tu cumpleaños, te lo doy a ti."
+		},
+		{
+			"title": "Haces reír a los que no se ríen",
+			"body": "Hay un pariente que no sonríe ni en las fotos. Te sentaste con él diez minutos y se oyó una carcajada desde la cocina. Fuimos todos a ver si pasaba algo. Pasabas tú, primo. Eso no lo hace cualquiera. Feliz cumpleaños."
+		},
+		{
+			"title": "Sigues siendo el mismo",
+			"body": "Te han pasado cosas, buenas y de las otras, y sigues compartiendo las papas fritas sin contarlas. Me tranquiliza ver que lo esencial aguanta, primo. Feliz cumpleaños. Hoy te dejo a ti el fondo de la bolsa."
+		},
+		{
+			"title": "Fuiste el que habló",
+			"body": "Había que decir unas palabras y todos nos mirábamos los zapatos. Te pusiste de pie, sin papel, y dijiste tres cosas verdaderas. Te temblaba la servilleta. Aún hoy me las sé, primo. Qué valiente estuviste. Feliz cumpleaños."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Una bici para dos",
+			"body": "Uno pedaleaba de pie y el otro iba detrás con las piernas abiertas, dando instrucciones. Los frenos eran una opinión. Llegábamos a todas partes, despellejados y felices. Feliz cumpleaños, primo. Me pido no pedalear."
+		},
+		{
+			"title": "Aquella expedición sin permiso",
+			"body": "Llevábamos una botella de agua, media galleta y un mapa dibujado por ti. Fuimos hasta el final de la calle y nos pareció otro continente. Volvimos antes de que nadie preguntara. Feliz cumpleaños, primo, y buen mapa."
+		},
+		{
+			"title": "Fuegos artificiales desde la azotea",
+			"body": "O desde una silla, o desde un muro: donde nos dejaran subir. Tú contabas los segundos hasta el ruido y yo me tapaba los oídos un poco tarde. Con cada uno decíamos «ese». Feliz cumpleaños, primo. Ese."
+		},
+		{
+			"title": "Un circuito de tiza",
+			"body": "Lo pintábamos en la acera y corríamos con tapones de botella hasta que no se veía. Tú soplabas la tuya antes de tirar, por si daba suerte. Se borró con la primera lluvia y lo volvimos a pintar. Felicidades, primo. Traigo tiza."
+		}
+	],
+	"short": [
+		{
+			"title": "Primo, aquí sigo",
+			"body": "Por si se te ocurre otra idea. Feliz cumpleaños."
+		},
+		{
+			"title": "Eres de los míos",
+			"body": "Por sangre y por gusto. Feliz cumpleaños, primo."
+		},
+		{
+			"title": "Un primo como tú",
+			"body": "Debería venir con cada familia. Feliz cumpleaños."
+		},
+		{
+			"title": "Dos vasos y la última hora",
+			"body": "Cuando quieras, primo. Feliz cumpleaños."
+		}
+	]
+}

@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Me asomo a la ventana antes de tiempo",
+			"body": "Dijiste a las cinco y a las cuatro ya he mirado dos veces. No es impaciencia, nieto. Es que esperarte también es un plan, y hay que disfrutarlo. Feliz cumpleaños. Cuando gires la esquina, saluda, que estoy ahí."
+		},
+		{
+			"title": "Te pareces a alguien cuando te ríes",
+			"body": "Llevo tiempo intentando saber a quién, y hoy me he dado cuenta: a la alegría que hay en esta casa cuando estás. Es un parecido muy grande, nieto. Feliz cumpleaños. Ríete hoy un poco más, que quiero comprobarlo."
+		},
+		{
+			"title": "Guardé la primera manta",
+			"body": "Es amarilla y tiene una esquina mordida. La saco a veces para airearla, o eso digo. Todavía me acuerdo de cómo cabías ahí entero y sobraba tela. Hoy cumples años, nieto, y yo desdoblo otra vez la manta. Te quiero."
+		},
+		{
+			"title": "No hace falta que me cuentes nada",
+			"body": "Puedes venir y quedarte mirando el teléfono en mi sillón. Yo sigo con mis cosas, tú con las tuyas, y de vez en cuando nos miramos por encima. La casa respira distinto si estás tú. Que cumplas muchos más, nieto mío, y que alguno sea en ese sillón."
+		}
+	],
+	"funny": [
+		{
+			"title": "Has crecido desde el jueves",
+			"body": "Te lo digo siempre y siempre pones los ojos en blanco. Pero un día vas a rozar la lámpara, nieto, de una forma u otra, y yo estaré ahí para decir que lo avisé. Feliz cumpleaños. Levántate, que te vea. ¿Lo ves? Otra vez."
+		},
+		{
+			"title": "Me ganaste a las damas y lo publicaste",
+			"body": "Se enteró hasta la señora de la farmacia. Quiero aclarar que tenía el sol en los ojos, que las fichas eran tuyas y que me distraje sirviéndote merienda. Feliz cumpleaños, nieto. Esta tarde, revancha. He comprado mis propias fichas."
+		},
+		{
+			"title": "Servicio técnico familiar",
+			"body": "«¿Qué has tocado?» Nada, nieto. Ha sido el aparato. «¿Y esto?» Eso ya estaba. Vienes, aprietas dos botones, suspiras como un cirujano y todo revive. Feliz cumpleaños. No pienso volver a apagarlo nunca, por si acaso."
+		},
+		{
+			"title": "Lo tuyo con mis galletas",
+			"body": "Guardo la caja en lo alto del armario, detrás del arroz. Vuelve a su sitio cada vez más ligera y con migas delatoras. No he dicho nada porque compro el doble desde que me di cuenta. Feliz cumpleaños, nieto. Buen provecho."
+		}
+	],
+	"proud": [
+		{
+			"title": "Me diste el brazo sin decir nada",
+			"body": "Había un escalón alto y seguiste contándome lo tuyo, como si el brazo se hubiera puesto ahí solo. Eso es educación, nieto, y no la de los modales. Se nace un poco con ella y tú la cuidas. Feliz cumpleaños."
+		},
+		{
+			"title": "Llevas bien el apellido",
+			"body": "No por lo que ganes ni por dónde salga escrito. Por cómo devuelves lo que te prestan y hablas bien del que no está. Si me preguntan qué he dejado yo en este mundo, nieto, señalo hacia ti y me callo. Feliz cumpleaños."
+		},
+		{
+			"title": "Te interesa cómo funciona",
+			"body": "Le das la vuelta al juguete, a la noticia y a la respuesta que te han dado. No te conformas con «porque es así». Cuánta falta hace gente que mire por debajo, nieto. Yo te presto la lupa y me aparto. Feliz cumpleaños."
+		},
+		{
+			"title": "Perdiste y diste la mano",
+			"body": "Te brillaban los ojos, y aun así cruzaste el campo entero para dársela. El que ganó algo ese día fue mi corazón, desde la grada. De los marcadores no se acuerda nadie. De esa mano, nieto, me acuerdo yo por todos. Feliz cumpleaños."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Dabas de comer a los gorriones",
+			"body": "Con una miga para ellos y tres para ti. Les hablabas en serio y les pedías que hicieran fila. Uno te hizo caso y no hubo manera de volver a casa. Siguen viniendo, nieto, y yo les doy recuerdos tuyos. Feliz cumpleaños."
+		},
+		{
+			"title": "Bajo la mesa, durante la comida",
+			"body": "Los mayores hablando arriba y tú abajo, cambiando los zapatos de dueño. Yo te pasaba aceitunas por el costado, a escondidas. Nunca supieron quién era tu contacto, nieto. No lo digas ahora tampoco. Feliz cumpleaños."
+		},
+		{
+			"title": "«Cuéntame uno de cuando eras {malo|mala}»",
+			"body": "Así me lo pedías, ya con el pijama. Yo contaba travesuras mías y algunas que le robé a un primo. Te dormías justo antes de la moraleja, que era lo mejor para todos. Me quedan muchas, nieto. Feliz cumpleaños."
+		},
+		{
+			"title": "Un charco con tu nombre",
+			"body": "Sale siempre en el mismo sitio, al lado de mi puerta. Decidiste que era tuyo, le pusiste un palito y prohibiste pisarlo. Hace mucho que no llueve sin que piense en ti. Lo rodeo, nieto, como mandaste. Feliz cumpleaños."
+		}
+	],
+	"short": [
+		{
+			"title": "Mi nieto cumple años",
+			"body": "Lo sabe ya todo el barrio. Felicidades, campeón."
+		},
+		{
+			"title": "Un nieto de los buenos",
+			"body": "No los hacen mejores, he preguntado. Feliz cumpleaños."
+		},
+		{
+			"title": "Con verte me basta",
+			"body": "Y con darte de comer, también. Feliz cumpleaños, nieto."
+		},
+		{
+			"title": "Ven, que te estruje",
+			"body": "Será breve, lo prometo. Mentira. Feliz cumpleaños, nieto."
+		}
+	]
+}

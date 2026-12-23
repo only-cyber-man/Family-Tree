@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Najpierw opowiem Tobie",
+			"body": "Kiedy w ciągu dnia dzieje się coś śmiesznego, układam to w głowie w zdania dla Ciebie. Dopóki Ci nie opowiem, to się jeszcze do końca nie wydarzyło. Wszystkiego najlepszego, Kochanie. Jesteś drugą połową każdej mojej historii."
+		},
+		{
+			"title": "Zasypiasz w środku zdania",
+			"body": "Mówisz „a wiesz, że…” i już Cię nie ma. Leżę potem i zastanawiam się, czego {miałem|miałam} się dowiedzieć. To moja ulubiona zagadka i mogę jej nie rozwiązać nigdy. Sto lat, śpiochu. Kocham Cię."
+		},
+		{
+			"title": "Drugi kubek",
+			"body": "Wyjmuję go z szafki odruchowo, zanim pomyślę. Potem stoją obok siebie, uszkami w różne strony, i już wiadomo, że dzień się zaczął. Tyle potrzebuję do szczęścia. W Twoje urodziny kawa oczywiście do łóżka."
+		},
+		{
+			"title": "Patrzę, jak czytasz",
+			"body": "Marszczysz nos przy złych fragmentach i nie wiesz, że ktoś to widzi. {Mógłbym|Mogłabym} wtedy zawołać, że herbata stygnie, ale szkoda mi psuć. Wszystkiego najlepszego, moja ulubiona historio bez końca."
+		}
+	],
+	"funny": [
+		{
+			"title": "Muszę Ci coś wyznać",
+			"body": "{Obejrzałem|Obejrzałam} odcinek bez Ciebie. Jeden. No dobrze, trzy. Potem przy tym wspólnym {udawałem|udawałam} zaskoczenie i chyba należy mi się nagroda. Sto lat, Kochanie. Dziś wybierasz serial i nie wolno mi nic zdradzić."
+		},
+		{
+			"title": "Kołdra: raport nocny",
+			"body": "Godzina druga: stan posiadania po połowie. Trzecia: moje biodro na wolności. Czwarta: zawinięta jesteś jak krokiet. Z okazji Twoich urodzin zrzekam się roszczeń do reszty. I tak grzejesz najlepiej ze wszystkiego."
+		},
+		{
+			"title": "Nie, dziękuję, nie chcę frytek",
+			"body": "{Zamówiłem|Zamówiłam} sałatkę, a potem {zjadłem|zjadłam} połowę Twojej porcji. Za każdym razem tak samo i za każdym razem przysuwasz talerz bliżej. Tak właśnie wygląda miłość. Dziś dostajesz dwie porcje. Obie Twoje. Prawie."
+		},
+		{
+			"title": "Słucham Cię uważnie",
+			"body": "Tak jest. Zdecydowanie. Masz rację, to do niej niepodobne. Kochanie, nie mam pojęcia, o kim mówimy od dziesięciu minut, ale kocham sposób, w jaki się oburzasz. Sto lat! Od której to było koleżanki?"
+		}
+	],
+	"proud": [
+		{
+			"title": "Widzę Cię w drzwiach przed ważnym dniem",
+			"body": "Poprawiasz rękaw, bierzesz oddech i idziesz, choć w nocy się bałaś. Nikt tam nie wie, ile Cię to kosztuje. Ja wiem. I nikogo nie podziwiam tak jak Ciebie. Wszystkiego najlepszego, Kochana."
+		},
+		{
+			"title": "Stajesz po stronie słabszego",
+			"body": "W kolejce, w tramwaju, przy rodzinnym stole. Ja się dopiero zastanawiam, czy coś powiedzieć, a Ty już mówisz. Potem trzęsą Ci się ręce, ale tylko ja je trzymam. Jestem z Ciebie {dumny|dumna} jak nikt. Sto lat."
+		},
+		{
+			"title": "Zaczynasz od nowa bez obrażania się",
+			"body": "Wykipiało, odwołali, przepadło. Siadasz na podłodze, mówisz jedno brzydkie słowo, a potem podwijasz rękawy. Uczę się od Ciebie tego drugiego. Pierwsze już umiem. Wszystkiego najlepszego, Kochanie."
+		},
+		{
+			"title": "To jest ona",
+			"body": "Tak o Tobie mówię, kiedy pokazuję zdjęcie, i zawsze sekundę za długo trzymam telefon w górze. Niech popatrzą. Do dziś nie mogę uwierzyć, że to ja mogę tak powiedzieć. Sto lat, moja najpiękniejsza."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Odprowadzę Cię kawałek",
+			"body": "Do rogu. No, do przystanku. A potem {przegapiliśmy|przegapiłyśmy} cztery autobusy i nikt nie był smutny. Dziś też {odprowadziłbym|odprowadziłabym} Cię kawałek, najlepiej taki do końca świata. Wszystkiego najlepszego, Kochanie."
+		},
+		{
+			"title": "Pierwsza wiadomość od Ciebie",
+			"body": "{Czytałem|Czytałam} ją w przedpokoju, w jednym bucie. Potem {pisałem|pisałam} odpowiedź przez godzinę, żeby wyglądała na napisaną w minutę. Wyszło „hej, spoko”. Dziękuję, że mimo to odpisałaś. Sto lat."
+		},
+		{
+			"title": "Tamta ulewa",
+			"body": "Jeden parasol, wywinięty na drugą stronę, i Twoje mokre włosy przyklejone do policzka. {Powinienem|Powinnam} szukać daszku, a {stałem|stałam} i {patrzyłem|patrzyłam}. Od tamtej pory lubię deszcz. W Twoje urodziny niech pada, ile chce."
+		},
+		{
+			"title": "{Zgubiliśmy|Zgubiłyśmy} się w obcym mieście",
+			"body": "Mapa mówiła swoje, Ty swoje, a kolację {zjedliśmy|zjadłyśmy} na schodach, z papierowej torebki. Nie pamiętam ani jednego zabytku. Pamiętam, jak się śmiałaś z pełnymi ustami. Zgubmy się znowu, Kochanie. Sto lat."
+		}
+	],
+	"short": [
+		{
+			"title": "Dzień dobry, Ty",
+			"body": "Moje dwa ulubione słowa rano. Dziś dodam trzecie: sto lat. No dobrze, czwarte."
+		},
+		{
+			"title": "Z milionów okien",
+			"body": "Najbardziej lubię to, w którym widać Ciebie. Wszystkiego najlepszego, Kochanie."
+		},
+		{
+			"title": "Wybieram Ciebie",
+			"body": "Dziś, w poniedziałek i we wszystkie dni bez nazwy. Sto lat."
+		},
+		{
+			"title": "Pomyśl życzenie",
+			"body": "Moje już siedzi naprzeciwko. Kocham Cię."
+		}
+	]
+}

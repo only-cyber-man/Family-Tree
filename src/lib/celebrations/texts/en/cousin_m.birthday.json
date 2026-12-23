@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "Outside, by the bins", "body": "It’s where we always end up when it gets too loud in there. Two plates, one wall to sit on, and somehow you ask me the thing nobody’s asked all day. Happy birthday, cousin. Keep me a bit of wall." },
+		{ "title": "You knew me back then", "body": "With other people I have to begin at the beginning. You remember the haircut, the shouting and the year I would only wear one jumper, and you’ve never used any of it against me. Happy birthday." },
+		{ "title": "Both arms up, bellowing", "body": "It’s the name only family use, and you shout it across an entire crowd of people. I pretend not to know you for about a second. I’m never so glad to be embarrassed. Happy birthday, cousin." },
+		{ "title": "I don’t ring enough", "body": "I think of you when I see a certain kind of lorry, and when anyone gets the giggles at a bad moment. I ought to tell you each time. Here’s one card for all of them. Happy birthday." }
+	],
+	"funny": [
+		{ "title": "It was my cousin’s idea", "body": "I said it at once, before they’d even asked. The wheelbarrow, the hill, the pond. You looked at me with your mouth open and duckweed on your ear. It was my idea. Happy birthday, cousin. There, I’ve said it." },
+		{ "title": "You and the buffet", "body": "Other people take a plate. You take a walk round first, hands behind you, like a general. Then you go in from the side where the prawns are. Happy birthday. I just follow you. I’ve never gone hungry." },
+		{ "title": "The family group chat", "body": "Forty-one people wished somebody good morning with a sunrise. Then you wrote “who’s this?” and you’ve been in it for six years. I laughed so much I had to pull over. Happy birthday, cousin. It’s me." },
+		{ "title": "You ate the decoration", "body": "It was wax. We all saw. You’d gone too far to turn back, so you chewed, and you told our hostess that it was very light. Happy birthday. I’ve ordered you a cake, and I’ve checked it." }
+	],
+	"proud": [
+		{ "title": "You do it in your own time", "body": "Everyone in the family had a view on when you ought to have done it. You said “I’ll get there”, had another potato, and then you got there. I’ve borrowed that sentence, cousin. Happy birthday." },
+		{ "title": "You fix it for them", "body": "You come as a guest, in a clean shirt. By the pudding you’re lying under somebody’s sink with a spoon in your mouth, asking for a bit more light. I’m always proud to hold the lamp. Happy birthday, cousin." },
+		{ "title": "They all run to you", "body": "Put you down in any garden, and within five minutes there’s a child on each arm and somebody else’s dog. They know something. I’ve always thought so too. Happy birthday to a very good man and cousin." },
+		{ "title": "You talk to the driver", "body": "I’m busy being cross about the delay. You’ve gone up to the front, found out he’s been on since five and given him your sandwich. I sit down again quite quietly. I learn a lot on trips with you. Happy birthday." }
+	],
+	"nostalgic": [
+		{ "title": "Whose turn on the bike?", "body": "One bike, two of us, and a lap that got a bit longer each time you had it. I’d stand by the wall and count out loud. You’d come round the corner with no hands, not sorry at all. Happy birthday, cousin." },
+		{ "title": "We dammed the stream", "body": "It took all day, with our trousers rolled up for no reason at all. It held for about a minute. Then it went, with a noise I can still hear, and we cheered it. Happy birthday." },
+		{ "title": "Four in a bed, head to toe", "body": "There were too many cousins and not enough mattresses. Somebody’s heel was in my ear and I think it was yours. We laughed until they banged on the wall. Happy birthday, cousin. How’s the heel?" },
+		{ "title": "The apples weren’t ours", "body": "You were on the wall, I was the lookout, and I was looking the wrong way. I’ve never run so fast with a jumper so full. They were terribly sour. I had three. Happy birthday." }
+	],
+	"short": [
+		{ "title": "Partner in most of it", "body": "I’ll say nothing if you won’t. Happy birthday, cousin." },
+		{ "title": "See you by the food", "body": "Usual place. Happy birthday." },
+		{ "title": "Glad you’re one of ours", "body": "Every family should have a you. Ours does. Happy birthday, cousin." },
+		{ "title": "Cousin, you’ve been missed", "body": "Come and fix that. Happy birthday." }
+	]
+}

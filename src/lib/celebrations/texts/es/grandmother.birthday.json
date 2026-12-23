@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Un trocito de tu planta",
+			"body": "Me diste un tallo envuelto en papel mojado y me dijiste «háblale». Ha echado hojas, abuela. Cada vez que la riego estoy un poco contigo. Así repartes tú el cariño: en trocitos que agarran en cualquier tierra. Feliz cumpleaños."
+		},
+		{
+			"title": "Tus zapatillas de visita",
+			"body": "Las que sacas para mí en cuanto entro, para que no pise el suelo frío. Me quedan pequeñas y no pienso decírtelo jamás. En ningún otro lugar del mundo me esperan unas zapatillas. Feliz cumpleaños, abuela."
+		},
+		{
+			"title": "Mi cara entre tus manos",
+			"body": "Antes de saludar, antes de preguntar nada. Me miras un segundo entero, como comprobando que he llegado {completo|completa}, y luego viene el beso. A veces voy a verte solo por ese segundo. Que cumplas muchos más, abuela."
+		},
+		{
+			"title": "Sábanas planchadas",
+			"body": "Tirantes, frías, con olor a jabón y a tu armario. Las ponías cuando yo iba a dormir, como si llegara un ministro. He dormido en sitios con más estrellas y ninguno se ha acercado. Feliz cumpleaños, abuela, de tu huésped {agradecido|agradecida}."
+		}
+	],
+	"funny": [
+		{
+			"title": "Cuatro nombres y luego el mío",
+			"body": "Pasas lista a la familia entera antes de acertar conmigo, y para entonces yo ya he contestado a todos. No te preocupes, abuela, me doy por {aludido|aludida} siempre. Feliz cumpleaños de… espera, que lo tienes en la punta de la lengua."
+		},
+		{
+			"title": "Videollamada con tu frente",
+			"body": "Tu frente está estupenda, abuela. La lámpara del techo también. En algún momento he visto media oreja y me ha emocionado. No muevas nada, que hoy quiero cantarle el cumpleaños feliz a lo que salga en pantalla."
+		},
+		{
+			"title": "Las tijeras de la cocina",
+			"body": "Con ellas te he visto cortar pescado, un pantalón, un ramo de flores y una pizza. Nunca hemos preguntado en qué orden. Feliz cumpleaños, abuela. Hemos salido todos fortísimos."
+		},
+		{
+			"title": "«Yo no veo esa novela»",
+			"body": "Solo la tienes puesta de fondo. Casualmente sabes quién es el padre, quién miente y por qué la del pelo corto no es de fiar. A esa hora no se te puede llamar, pero no es por la novela. Feliz cumpleaños, abuela. ¿Se casan o no?"
+		}
+	],
+	"proud": [
+		{
+			"title": "«¿Quién es la última?»",
+			"body": "Entras en el mercado y en un minuto conoces el orden de la cola, el precio de ayer y qué tomates no se pueden comprar. Nadie se cuela y nadie se enfada. He visto a presidentes con menos autoridad. Hoy la cola es para felicitarte a ti, abuela, y yo soy de los primeros en llegar."
+		},
+		{
+			"title": "Aprendiste a mandarme corazones",
+			"body": "Primero uno, luego once seguidos y un tractor que no venía al caso. Podías haber dicho que esos aparatos no eran para ti. Dijiste «a ver, trae». Esa curiosidad es lo que más envidio de ti, abuela. Feliz cumpleaños."
+		},
+		{
+			"title": "Las cuentas, de cabeza",
+			"body": "Yo saco el teléfono, busco la calculadora y para cuando la encuentro tú ya has dicho el resultado y has guardado el monedero. Nunca presumes. Pues presumo yo por ti, abuela, y bastante a menudo. Felicidades."
+		},
+		{
+			"title": "Lo que contaste pelando manzanas",
+			"body": "Una decisión que tomaste cuando casi nadie te entendía. Lo dijiste como quien habla del tiempo, sin levantar la vista. A mí se me quedó quieto el cuchillo. Algo de eso llevo yo dentro, abuela, y ese día me enteré. Feliz cumpleaños."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Las sillas en la puerta",
+			"body": "Las noches de verano se sacaban a la calle y allí se hablaba hasta que refrescaba. Yo me dormía sobre tus rodillas a mitad de una historia ajena. Nunca supe cómo acababan. Feliz cumpleaños, abuela. Un día de estos sacamos las sillas."
+		},
+		{
+			"title": "La hora sagrada de la siesta",
+			"body": "Persianas abajo, rayitas de sol en la pared y la orden de no hacer ruido. Yo aguantaba sin moverme, contando rayas y oyendo el ventilador. Me parecía eterno y ahora pagaría por una. Feliz cumpleaños, abuela, bajito, por si duermes."
+		},
+		{
+			"title": "Subirme a la banqueta",
+			"body": "Me atabas un delantal que daba dos vueltas y me dejabas hundir las manos en la masa. Había harina hasta en el teléfono. Decías que me había quedado mejor que a ti. Qué bien mentías, abuela, y cuánto me sirvió. Felicidades."
+		},
+		{
+			"title": "La libreta de los teléfonos",
+			"body": "La de las tapas gastadas, con la gente apuntada a tu manera: «la del tercero», «el de la luz». Me dejabas marcar a mí, y yo ponía voz de persona importante. Todavía me sé tu número, abuela. Feliz cumpleaños."
+		}
+	],
+	"short": [
+		{
+			"title": "Voy para allá, abuela",
+			"body": "Con hambre y con ganas de verte. Feliz cumpleaños."
+		},
+		{
+			"title": "Mi persona de los domingos",
+			"body": "Y de los lunes difíciles. Feliz cumpleaños, abuela."
+		},
+		{
+			"title": "Sopla despacito",
+			"body": "Que quiero mirarte un rato con esa luz. Feliz cumpleaños, abuela."
+		},
+		{
+			"title": "Abuela, me abrigué",
+			"body": "Es mi regalo. De nada y feliz cumpleaños."
+		}
+	]
+}

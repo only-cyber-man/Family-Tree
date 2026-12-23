@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "We don’t need a run-up", "body": "Months can go by, and then you say “so, anyway” and we’re off, as if one of us had only been to put the bins out. I don’t have that with many people. Happy birthday, dear cousin." },
+		{ "title": "I look for your coat", "body": "At every family do, I check the pile on the bed first. If yours is there, I know it’s going to be all right. I go in with quite a different face. Happy birthday." },
+		{ "title": "Not quite a sister", "body": "You got the good parts of the job. No sharing a bathroom, no fighting over the window. You just arrived with your bag and your laugh and I had somebody. Happy birthday to my dear cousin." },
+		{ "title": "You wrote back", "body": "I’d sent a long, sad, badly spelled message, and I regretted it straight away. You answered every single line of it, in order. I’ve read yours more than once. Happy birthday, dear cousin." }
+	],
+	"funny": [
+		{ "title": "Exactly how are we related to him?", "body": "You whispered it to me over the ham. I said I thought he was yours. We’ve waved at that man for years now. He sends us both cards. Happy birthday. I think he may be the photographer." },
+		{ "title": "The children’s table", "body": "The wobbly one, by the door, with the paper cloth and the short chairs. We ran it like a pirate ship. I’ve been moved up since, and frankly the talk’s much worse. Happy birthday, cousin. Meet me back there?" },
+		{ "title": "Emergency signal", "body": "If I touch my ear, come and rescue me. You saw it. You looked straight at me, you raised your glass of juice, and you left me with the caravan story for forty minutes. Happy birthday. I’ll remember." },
+		{ "title": "They compared us", "body": "“Your cousin’s already walking. Your cousin eats her greens.” I didn’t know you yet and I already wanted a word with you. Then we met, and you had a pea up your nose. Happy birthday. It was love at first sight." }
+	],
+	"proud": [
+		{ "title": "I name-drop you", "body": "“My cousin does that, actually.” I said it at a dinner about something I don’t even understand. They all turned to me with respect. I had to go and hide in the kitchen. Happy birthday to my impressive cousin." },
+		{ "title": "You did it first", "body": "You left, or you stayed, or you cut it all off and began again. Whatever it was, the family had only just got its breath back when I said I’d like to do something too. Happy birthday, cousin. Thank you for going ahead." },
+		{ "title": "You keep us all together", "body": "Somebody has to say “right, who’s free in August?” and then deal with nineteen answers. We’d all be strangers with the same nose if it weren’t for you. Happy birthday. I’m free in August." },
+		{ "title": "You laughed at yourself", "body": "It had gone completely wrong, in front of everyone. You looked down at it, you looked up, and you bowed. I’ve never seen anybody win a room so fast. Happy birthday to my cousin, who’s made of rubber and gold." }
+	],
+	"nostalgic": [
+		{ "title": "Behind the long tablecloth", "body": "It was a forest of legs. We had a stolen bread roll and we knew everybody by their shoes. Nobody came looking for us for an hour, and we heard all sorts. Happy birthday, cousin. I’ve still told no one." },
+		{ "title": "“Can she stay? Please?”", "body": "We’d both do the hands and the eyes. The grown-ups already had their coats on. Sometimes they looked at each other and sighed, and we knew we’d done it. Best sigh in the world. Happy birthday." },
+		{ "title": "Sunburn and card games", "body": "One of those summers when it was too hot to go out, and we lay on the tiles in front of a fan and played until the cards went soft. You kept your own score. I had my doubts. Happy birthday, dear cousin." },
+		{ "title": "Matching outfits", "body": "I don’t know whose idea it was, but it was yellow and it itched. There’s one picture, and we’re both looking at the camera like hostages. I’d wear it again if you would. Happy birthday." }
+	],
+	"short": [
+		{ "title": "A friend I’m related to", "body": "What are the odds? Happy birthday, cousin." },
+		{ "title": "You make family parties a party", "body": "Happy birthday. Sit by me." },
+		{ "title": "So, anyway", "body": "Happy birthday, cousin. Ring me, I’ve got lots to tell you." },
+		{ "title": "Same tree, better branch", "body": "I’m waving from mine. Happy birthday." }
+	]
+}

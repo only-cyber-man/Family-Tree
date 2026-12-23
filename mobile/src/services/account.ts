@@ -1,6 +1,7 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import * as Notifications from "expo-notifications";
 import { bumpEpoch } from "../store/epoch";
+import { useCelebrations } from "../store/celebrations";
 import { useSettings } from "../store/settings";
 import { TREE_CACHE_PREFIX, useTree } from "../store/tree";
 import { useTrees } from "../store/trees";
@@ -25,6 +26,7 @@ export async function wipeAccountData(): Promise<void> {
 	const s = useSettings.getState();
 	s.setActiveTree(null);
 	s.clearAccount();
+	useCelebrations.getState().clearAccount();
 	try {
 		const keys = await AsyncStorage.getAllKeys();
 		await AsyncStorage.multiRemove(keys.filter((k) => k.startsWith(TREE_CACHE_PREFIX) || k === "ft.trees"));

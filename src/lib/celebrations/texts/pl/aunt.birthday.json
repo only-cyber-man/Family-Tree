@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Dostawiłaś mi krzesło",
+			"body": "Do dużego stołu, tego dla dorosłych, i powiedziałaś, że przecież też mam coś do powiedzenia. {Milczałem|Milczałam} potem przez cały wieczór ze szczęścia. Dziękuję Ci za to krzesło, Ciociu. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Sekundę dłużej, niż trzeba",
+			"body": "Tyle trwa Twój uścisk na powitanie. Niby nic, a cała podróż od razu schodzi z człowieka razem z kurtką. Dziś przesyłam Ci taki sam, z tą jedną sekundą. Wszystkiego najlepszego, Ciociu."
+		},
+		{
+			"title": "Nie pytasz „a kiedy wreszcie”",
+			"body": "Pytasz, co mnie ostatnio ucieszyło, i czekasz na odpowiedź. Nawet nie wiesz, Ciociu, jak bardzo można za coś takiego kogoś lubić. To teraz ja: co Ciebie ostatnio ucieszyło? Sto lat."
+		},
+		{
+			"title": "Pamiętasz o pietruszce",
+			"body": "Nie lubię jej, a Ty nalewasz mi zupę z osobnego garnuszka i nie robisz z tego sprawy. Są ludzie, którzy znają mnie lepiej na papierze. Ty znasz mnie na talerzu, Ciociu. Wszystkiego najlepszego."
+		}
+	],
+	"funny": [
+		{
+			"title": "Miłej środy, Ciociu",
+			"body": "Codziennie dostaję od Ciebie obrazek: filiżanka, róża, brokat i życzenia na dany dzień tygodnia. Bez nich nie wiem, czy to już czwartek. Dziś odpowiadam własnym: tort, sto lat i bardzo dużo brokatu!"
+		},
+		{
+			"title": "„Tylko nie wiesz tego ode mnie”",
+			"body": "Tak zaczynają się najlepsze wiadomości w tej rodzinie. Ciociu, telewizja mogłaby Ci pozazdrościć źródeł i tempa. Podobno ktoś ma dziś urodziny. Tylko nie wiesz tego ode mnie. Wszystkiego najlepszego!"
+		},
+		{
+			"title": "Jeszcze jedno, bo ktoś mrugnął",
+			"body": "Zdjęcie grupowe z Tobą trwa krócej niż obiad, ale niewiele. Wujek mruga zawodowo, ja mam otwarte usta, a za nami stygnie rosół. Ciociu, w Twoje urodziny będę patrzeć w obiektyw bez mrugnięcia. Sto lat!"
+		},
+		{
+			"title": "Bez cukru, więc można",
+			"body": "Ten argument {usłyszałem|usłyszałam} przy trzecim kawałku i od razu {poczułem|poczułam} się zdrowiej. Ciociu, Twoja nauka o żywieniu powinna trafić do szkół. Na urodziny życzę Ci samych ciast, które się nie liczą."
+		}
+	],
+	"proud": [
+		{
+			"title": "Powiedziałaś to za mnie",
+			"body": "{Stałem|Stałam} i {szukałem|szukałam} słów, a Ty weszłaś spokojnie w tę ciszę i wszystko było jasne. Potem mrugnęłaś do mnie nad salaterką. Tak wygląda odwaga w eleganckiej bluzce. Wszystkiego najlepszego, Ciociu."
+		},
+		{
+			"title": "Zawsze coś zaczynasz",
+			"body": "A to hiszpański, a to rzeźbienie w mydle, a to pomidory na parapecie. Nie wszystko kończysz i świetnie Ci z tym. Uczysz mnie, Ciociu, że ciekawość nie potrzebuje zaświadczenia. Sto lat."
+		},
+		{
+			"title": "Centrala rodzinna",
+			"body": "Dzięki Tobie wiemy, kto ma imieniny, kto się pogodził i że trzeba zadzwonić do Poznania. Gdyby nie Ty, bylibyśmy zbiorem ludzi o podobnych nosach. Dziękuję za tę robotę, Ciociu. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Śmiejesz się całą sobą",
+			"body": "Głowa do tyłu, ręka na stole, szklanki podskakują. Przy Tobie nawet sztywni goście luzują krawaty. {Chciałbym|Chciałabym} kiedyś umieć tak zarażać radością. Wszystkiego najlepszego, Ciociu, i nie zakrywaj ust."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Twoje buty w przedpokoju",
+			"body": "{Wracałem|Wracałam} ze szkoły, {widziałem|widziałam} je na wycieraczce i już {wiedziałem|wiedziałam}: będzie ciasto i będzie głośno. Rzucało się plecak i biegło do kuchni. Do dziś lubię ten widok, Ciociu. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Słoik z moim imieniem",
+			"body": "Śliwkowe, z krzywą etykietą, tylko dla mnie. Inni mieli zakaz. {Jadłem|Jadłam} łyżeczką, prosto ze środka, i {czułem|czułam} się jak właściciel zamku. Wszystkiego najlepszego, Ciociu, i dziękuję za tamten majątek."
+		},
+		{
+			"title": "Koszulki w wiadrze",
+			"body": "Miały wyjść w słoneczne wzory, a wyszły w kolorze burzy. Tak samo jak nasze ręce, przez tydzień. Nosiło się je z dumą, bo zrobione z Tobą. Ciociu, sto lat i zero żalu za ścierkami."
+		},
+		{
+			"title": "Opowieści o moich rodzicach",
+			"body": "Od Ciebie {dowiedziałem|dowiedziałam} się, że też wagarowali i że ktoś spadł z dachu altanki. Nagle zrobili się bardziej ludzcy. Ciociu, opowiadaj dalej, będę udawać, że słyszę to pierwszy raz. Sto lat."
+		}
+	],
+	"short": [
+		{
+			"title": "Ciociu kochana",
+			"body": "Te dwa słowa od dawna się nie rozstają. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Z Tobą każda impreza ma sens",
+			"body": "Dziś jest Twoja. Sto lat, Ciociu."
+		},
+		{
+			"title": "Buziak w oba policzki",
+			"body": "I trzeci, bo Ty zawsze dajesz trzy. Wszystkiego najlepszego, Ciociu."
+		},
+		{
+			"title": "Dobra ciocia to skarb",
+			"body": "Ja {trafiłem|trafiłam} szóstkę. Sto lat."
+		}
+	]
+}

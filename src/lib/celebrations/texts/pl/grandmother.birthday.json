@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Najcieplejsze miejsce w rodzinie",
+			"body": "Każdy potrzebuje kogoś, kto po prostu się cieszy, że wszedł do pokoju. Bez pytań o oceny i plany, samo to spojrzenie. Dla mnie to Ty, Babciu. Sto lat od kogoś, kto cieszy się na Twój widok tak samo."
+		},
+		{
+			"title": "Ty zawsze masz czas",
+			"body": "Wszyscy, których znam, się spieszą. Ty wstawiasz wodę, a zegar w Twojej kuchni zwalnia, żeby z nami posiedzieć. Nikt nie dał mi lepszego prezentu. Dziś chcę Ci trochę tego czasu oddać. Sto lat, Babciu."
+		},
+		{
+			"title": "Kochasz po raz drugi",
+			"body": "Najpierw kochałaś swoje dziecko, a potem, już z całym doświadczeniem, mnie. Trafiła mi się wersja z cierpliwością i z ciastem. Wiem, jakie to szczęście. Wszystkiego najlepszego, Babciu."
+		},
+		{
+			"title": "Twoja dłoń na mojej",
+			"body": "Tak uczyłaś mnie małych rzeczy: mieszać, przyszywać, trzymać ołówek. Niektóre kroki już mi uciekły, ale ręka nigdy. Sto lat, Babciu. Kocham Cię."
+		}
+	],
+	"funny": [
+		{
+			"title": "„Tylko mały kawałeczek”",
+			"body": "Babciu, musimy porozmawiać o Twoich jednostkach miary. Mały kawałeczek nie przechyla talerza. Odrobinkę zupy da się unieść jedną ręką. Z okazji urodzin obiecuję zjeść wszystko i pogodzić się z dokładką."
+		},
+		{
+			"title": "Oficjalnie: {ulubiony wnuk|ulubiona wnuczka} to ja",
+			"body": "Wiem, mówisz, że kochasz nas wszystkich jednakowo. Bardzo ładnie to mówisz. Ale my wiemy swoje i nikomu nie powiem, jeśli Ty nie powiesz. Sto lat życzy Numer Jeden."
+		},
+		{
+			"title": "Babciu, zmizerniałaś",
+			"body": "Jesz coś? Weź ciasta. Jeszcze kawałek. I do domu weź, już {zapakowałem|zapakowałam}. No i proszę, teraz wiesz, jak to jest. Sto lat od kogoś, kogo doskonale wyszkoliłaś."
+		},
+		{
+			"title": "Strażniczce pudełka po ciastkach",
+			"body": "Tego, w którym są nici. Nabieram się na nie od zawsze i jutro {otworzyłbym|otworzyłabym} je znowu. Sto lat dla kobiety, która nauczyła mnie, czym jest nadzieja."
+		}
+	],
+	"proud": [
+		{
+			"title": "Wszystko zaczyna się od Ciebie",
+			"body": "Wystarczy pójść po dowolnej nitce naszej rodziny i na drugim końcu stoisz Ty. Śmiech, upór i to, że mówimy wszyscy naraz: po Tobie. Jestem {dumny|dumna}, że wyrastam z tego drzewa. Sto lat, Babciu."
+		},
+		{
+			"title": "Widziałaś już wszystko",
+			"body": "A i tak cieszysz się z pierwszych truskawek. To właśnie najbardziej chcę po Tobie mieć. Nie serwis, Babciu. To. Wszystkiego najlepszego."
+		},
+		{
+			"title": "O takich kobietach powinny być książki",
+			"body": "Z rozdziałem o tym, jak z niczego zrobić obiad dla ośmiu osób, i o tym, jak wstać mimo wszystko. {Przeczytałbym|Przeczytałabym} dwa razy. A zanim ktoś ją napisze, opowiadaj, Babciu. Sto lat."
+		},
+		{
+			"title": "Solidna robota",
+			"body": "Wokół nas wszystko się zmienia, a Ty stoisz z podwiniętymi rękawami i mówisz, że jakoś to będzie. I zwykle jest, właśnie dzięki Tobie. Chcę mieć kiedyś choć połowę Twojej siły. Sto lat."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Trzeci schodek skrzypi",
+			"body": "Wciąż to pamiętam. I szum Twojej lodówki, i ciężar tamtej pierzyny. Niczego w życiu nie {byłem tak pewny|byłam tak pewna} jak tego, że rano obudzę się u Babci. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Długie popołudnie",
+			"body": "Deszcz w szybę, karty na stole, a Ty dajesz mi wygrać i udajesz wściekłą. Nic się tamtego dnia nie wydarzyło. Myślę o nim bez przerwy. Sto lat, Babciu."
+		},
+		{
+			"title": "„Tylko mamie nie mów”",
+			"body": "I zamykałaś mi w dłoni parę złotych. Na całej ulicy nie było nikogo bogatszego ode mnie. Nigdy nie chodziło o te pieniądze. Sto lat, moja pierwsza wspólniczko."
+		},
+		{
+			"title": "Furtka, ścieżka, Ty",
+			"body": "{Biegłem|Biegłam}, zanim auto na dobre stanęło. A Ty już szłaś, wycierając ręce w fartuch. W mojej głowie zawsze właśnie wychodzisz z tamtych drzwi. Wszystkiego najlepszego, Babciu."
+		}
+	],
+	"short": [
+		{
+			"title": "Babcia wie",
+			"body": "I niech wie też, że jest kochana. Sto lat."
+		},
+		{
+			"title": "Kolejny rok z Tobą",
+			"body": "Najlepsza wiadomość roku. Sto lat, Babciu."
+		},
+		{
+			"title": "Zajmij mi miejsce",
+			"body": "To obok Ciebie. Sto lat, Babciu."
+		},
+		{
+			"title": "Moje ulubione drzwi",
+			"body": "Te, do których zawsze można zapukać. Sto lat, Babciu."
+		}
+	]
+}

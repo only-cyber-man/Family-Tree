@@ -5,6 +5,7 @@ import { initPocketBase } from "@/lib/ssr";
 import { AppNav } from "@/components/AppNav";
 import { isAdmin, type AdminNodeRow, type AdminRelationshipRow, type AdminTreeRow } from "@/lib/adminStats";
 import { buildCanvas } from "@/lib/stains";
+import { AdminTabs } from "./AdminTabs";
 import { StainCanvas } from "./StainCanvas";
 import s from "./admin.module.css";
 
@@ -75,7 +76,8 @@ export default async function AdminPage() {
 
 	return (
 		<div className={s.page}>
-			<AppNav userName={userName} isAdmin current="admin" />
+			<AppNav userName={userName} isAdmin current="admin" celebrate="Celebrate" />
+			<AdminTabs current="trees" />
 			{canvas && canvas.stains.length > 0 ? (
 				<StainCanvas stains={canvas.stains} emptyTrees={canvas.emptyTrees} />
 			) : (

@@ -1,0 +1,482 @@
+{
+	"mother": {
+		"masthead": "MÃE",
+		"coverLead": "Ela sabia que ia esfriar",
+		"coverSub": "E levou um casaco a mais, por acaso do seu tamanho. Exclusivo de {from}",
+		"who": ["Quem é", "aquela", "mulher?"],
+		"profile": "Reconhece uma mentira pelo barulho dos passos no corredor. Não diz nada. Espera, põe a mesa e pergunta, como quem não quer nada, se por acaso aconteceu alguma coisa.",
+		"profile2": "Nossa reportagem acompanha a personagem desde o primeiro minuto, no começo pelo colo, depois pela barra da saia e hoje por telefone. Procuramos alguém capaz de falar dela com imparcialidade. A busca foi encerrada por falta de candidatos.",
+		"news": "{from} informa: há fortes emoções no local e sinais de bolo. “Não precisava de nada disso”, declarou {name}, já trazendo os pratinhos.",
+		"science": "Copiamos o tempero, a panela e o fogo. O gosto não veio. Concluímos que o ingrediente que falta é ela.",
+		"comic": "Enquanto isso, na cozinha…",
+		"saying": "Leva um casaco.",
+		"tree": "Cada nome daqui tem alguma coisa sua. Em geral, a teimosia.",
+		"memory": "Tem lembrança que não vem com data. A luz da cozinha acesa, sua voz no outro cômodo e a certeza de que alguém estava cuidando de tudo. Era você. Guardei todas.",
+		"coupons": [
+			["Ligação sem pressa", "proibido dizer “depois te ligo”"],
+			["Almoço de domingo", "você não encosta no fogão"],
+			["“Você tinha razão”", "em voz alta e com testemunhas"]
+		],
+		"back": "Próxima edição: ano que vem, na mesma data. A gente não perde por nada."
+	},
+	"grandmother": {
+		"masthead": "VÓ",
+		"coverLead": "“É só uma provinha” e outras lendas",
+		"coverSub": "Investigação completa, com direito a repetir. Por {from}",
+		"who": ["A lenda", "que chamamos", "de vó"],
+		"profile": "Há relatos de pessoas que tentaram sair da casa dela sem levar nada. Nenhum foi confirmado. O último visitante partiu com meio bolo, uma muda de planta e um pano de prato.",
+		"profile2": "Nossa reportagem observou tudo do melhor lugar da casa, que é ao lado dela. Constatou que ali o relógio anda mais devagar, que o café tem outro gosto e que qualquer pessoa, por mais que almoce, é considerada abatida.",
+		"news": "{from} confirma, direto da mesa: o lanchinho anunciado tinha três bolos e um pudim. “Era o que tinha em casa”, explicou {name}.",
+		"science": "A receita manda pôr “um tiquinho” e assar “até ficar bom”. Três laboratórios desistiram. O quarto pediu para repetir.",
+		"comic": "Enquanto isso, perto do forno…",
+		"saying": "Come mais um pouquinho.",
+		"tree": "Olha só até onde uma pessoa sozinha consegue chegar.",
+		"memory": "Não sei o ano. Sei do seu portão, de um cheiro doce no ar e de você já vindo, enxugando as mãos. Eu nem tinha tocado a campainha. É aí que volto quando preciso.",
+		"coupons": [
+			["Visita comprida", "sem olhar o celular"],
+			["Prato cheio, sem reclamar", "e sem deixar nada no canto"],
+			["Aquela história, de novo", "com cara de primeira vez"]
+		],
+		"back": "Próxima edição: ano que vem. Guarda um pedaço para a redação."
+	},
+	"father": {
+		"masthead": "PAI",
+		"coverLead": "“Não precisa de manual”",
+		"coverSub": "A trajetória de um homem e suas ferramentas. Reportagem de {from}",
+		"who": ["O homem", "que tem", "a chave certa"],
+		"profile": "Descobre o defeito do carro pelo som e o nosso pelo silêncio. No primeiro caso, abre o capô. No segundo, pergunta se já jantamos e fica por perto.",
+		"profile2": "Pedimos uma entrevista e ele disse que não tinha nada para contar. Contou por duas horas, enquanto apertava uma dobradiça. Fontes próximas revelam que ele se despede em três etapas: na sala, no portão e batendo duas vezes no teto do carro.",
+		"news": "Um barulhinho foi ouvido esta manhã. {name} foi averiguar. “Não é nada”, garantiu a {from}, com metade das peças já espalhadas no chão.",
+		"science": "A mesma piada foi contada quarenta vezes em ambiente controlado. Ele riu nas quarenta. A ciência acabou rindo também.",
+		"comic": "Enquanto isso, debaixo da pia…",
+		"saying": "Quem deixou essa luz acesa?",
+		"tree": "Toda essa gente, em algum momento, já segurou a lanterna para você.",
+		"memory": "Não tenho a data desta. Eu andava ao seu lado, dando dois passos para cada um dos seus, sem a menor ideia de para onde a gente ia. E sem a menor preocupação.",
+		"coupons": [
+			["Tarde na ferragem", "sem perguntar se falta muito"],
+			["Risada na sua piada", "inclusive naquela"],
+			["Filme inteiro em paz", "de olhos abertos ou fechados"]
+		],
+		"back": "Próxima edição: quando ficar pronta. Serviço bem feito leva tempo."
+	},
+	"grandfather": {
+		"masthead": "VÔ",
+		"coverLead": "Ele tinha um pedaço de barbante no bolso",
+		"coverSub": "E era justamente do que a gente precisava. Por {from}",
+		"who": ["Mãos", "para trás,", "vida em ordem"],
+		"profile": "Sai para dar uma voltinha e inspeciona o bairro. Aprova o muro novo, reprova a poda da calçada e volta com três notícias, das quais duas são confiáveis.",
+		"profile2": "Nossa equipe ganhou um banquinho, meia laranja e ordem de prestar atenção. Foi o melhor curso de jornalismo que já fizemos. Aprendemos a medir duas vezes, a cumprimentar todo mundo e a nunca interromper um homem que está chegando na melhor parte.",
+		"news": "A ida à esquina durou a manhã toda, relata {from}. Havia uma obra, e {name} parou para acompanhar. “Está indo bem”, avaliou, de braços cruzados.",
+		"science": "Cronometramos um “no meu tempo”. O cronômetro cansou primeiro. A plateia, em cima do tapete, pediu mais um.",
+		"comic": "Enquanto isso, no portão…",
+		"saying": "Senta aqui que eu te conto.",
+		"tree": "Você começou tudo isso e depois puxou uma cadeira para olhar.",
+		"memory": "Não lembro o ano. Você tinha alguma coisa na mão fechada e disse “adivinha”. Já esqueci o que era. Lembro que eu não queria acertar depressa, para aquilo não acabar.",
+		"coupons": [
+			["Caminhada sem relógio", "com parada em toda obra"],
+			["Partida do que você quiser", "com as suas regras, claro"],
+			["Tarde de perguntas", "todas as que nunca fiz"]
+		],
+		"back": "Próxima edição: no mesmo banco, na mesma hora. A laranja é por nossa conta."
+	},
+	"partner_f": {
+		"masthead": "AMOR",
+		"coverLead": "Ela entrou, e a frase ficou pela metade",
+		"coverSub": "Até hoje ninguém sabe o que {from} ia dizer",
+		"who": ["Ela sorriu", "e perdi", "o ônibus"],
+		"profile": "Diz que não está com frio e está vestindo o nosso casaco. Diz que não está com sono e dorme antes da abertura. Em todos os outros assuntos é de inteira confiança.",
+		"profile2": "Este perfil deveria ser neutro. A primeira versão tinha quatro páginas sobre o jeito como ela morde a tampa da caneta quando pensa. O editor pediu fatos. Aqui vai um: qualquer lugar melhora mais ou menos um minuto depois que ela chega.",
+		"news": "Alguém viu {from} sorrindo para o celular na rua. Pedimos explicações e a resposta foi virar a tela. A mensagem de {name} dizia: “traz pão”.",
+		"science": "Medimos os batimentos antes e depois de ela entrar. O aparelho perguntou se estava tudo bem. Está tudo ótimo.",
+		"comic": "Enquanto isso, na minha coberta…",
+		"saying": "Vem cá, deixa eu te mostrar.",
+		"tree": "Tudo isso porque duas pessoas não conseguiam desligar o telefone.",
+		"memory": "Não acho no calendário. A gente não estava fazendo nada. Você levantou os olhos, falou uma bobagem e voltou para o que fazia. Pensei: é isto, por favor, pelo maior tempo possível.",
+		"coupons": [
+			["Café na cama", "os farelos são problema meu"],
+			["Noite sem celular", "só você, eu e velas demais"],
+			["Dança na cozinha", "música sua, sapato opcional"]
+		],
+		"back": "Próxima edição: amanhã de manhã. E em todas as manhãs seguintes."
+	},
+	"partner_m": {
+		"masthead": "MEU BEM",
+		"coverLead": "Ele diz que não é romântico. Temos provas",
+		"coverSub": "Um dossiê organizado com muito carinho por {from}",
+		"who": ["Aquele ali,", "no canto da festa?", "É meu"],
+		"profile": "Não encontra a manteiga que está bem na frente dele, mas encontra a nossa mão embaixo da mesa de primeira. Especialistas foram chamados e saíram suspirando.",
+		"profile2": "As evidências são muitas. Um ingresso antigo guardado na carteira. O último pão de queijo deixado no prato, de propósito. Três quadras a mais só para passar na padaria boa. Diante de tudo isso, o suspeito coçou a nuca e ofereceu um café.",
+		"news": "O trânsito ficou lento ontem: {name} passou com aquela camiseta velha que lhe cai tão bem. {from} pede que a peça seja tombada pelo patrimônio.",
+		"science": "Um abraço dele baixou pela metade o barulho do mundo. Repetimos o teste a noite toda, por puro rigor.",
+		"comic": "Enquanto isso, no mesmo sofá…",
+		"saying": "Deixa que eu faço.",
+		"tree": "E pensar que tudo começou com “tem alguém sentado aqui?”.",
+		"memory": "Não existe foto. A gente voltava a pé, você contava uma coisa sem importância, e reparei que os nossos passos estavam iguais. Na hora não falei nada. Estou falando agora.",
+		"coupons": [
+			["Manhã na cama até tarde", "com guarda na porta do quarto"],
+			["Massagem", "até o meu polegar pedir arrego"],
+			["Noite do seu jeito", "aceito até o filme de três horas"]
+		],
+		"back": "Próxima edição: já fiz a assinatura vitalícia."
+	},
+	"daughter": {
+		"masthead": "FILHA",
+		"coverLead": "Ela já chegou com planos",
+		"coverSub": "Os bastidores de uma pessoa extraordinária, por {from}, que estava lá",
+		"who": ["Sapato", "pequeno,", "opinião enorme"],
+		"profile": "Desde o primeiro dia olhou para tudo como quem vai fazer perguntas mais tarde. Fez. Algumas ainda estão sendo analisadas pela nossa equipe, que pede mais prazo.",
+		"profile2": "Esta revista teve acesso total à personagem, inclusive às madrugadas. Podemos revelar que ela nunca, em tempo algum, foi “só dar uma olhadinha”. E que uma casa com ela dentro tem outro som. A gente prefere muito esse som.",
+		"news": "Uma coroa de papelão foi achada no fundo do armário. {from} nega que seja brinquedo. {name} deve reassumir o trono ainda hoje.",
+		"science": "O coração esticou com a chegada dela e não voltou ao tamanho antigo. Pediram para suspender as medições.",
+		"comic": "Enquanto isso, diante do espelho…",
+		"saying": "Eu sei, eu sei!",
+		"tree": "Um dia você precisou de uma mão na escada. Olha quantas mãos agora.",
+		"memory": "Procurei a data e não achei. Você entrou correndo, com o rosto vermelho, gritou alguma coisa sobre um cachorro e saiu de novo. A porta ficou aberta. Fiquei ali, sorrindo para a porta.",
+		"coupons": [
+			["Passeio só nosso", "você escolhe, eu levo as sacolas"],
+			["Resgate a qualquer hora", "sermão não incluído"],
+			["Seu prato preferido", "aquele de sempre"]
+		],
+		"back": "Próxima edição: o que ela decidir. Já aprendemos a esperar para ver."
+	},
+	"son": {
+		"masthead": "FILHO",
+		"coverLead": "“Quando eu cheguei já estava assim”",
+		"coverSub": "Declarações escolhidas e comentadas por {from}",
+		"who": ["Quem comeu", "tudo isto?", "Um retrato"],
+		"profile": "Dorme com trovão, com obra, com festa no vizinho. Acorda na hora se alguém abrir um pacote de biscoito a dois cômodos de distância, por mais que se tome cuidado.",
+		"profile2": "Testemunhas falam em muita correria, numa panela usada como capacete e numa promessa de ter cuidado feita já no ar. Falam também que ele parava, voltava tudo e conferia se todo mundo vinha. Essa parte continua valendo.",
+		"news": "Um pé de meia apareceu atrás do sofá e encerrou longas buscas. “Eu falei que não tinha perdido”, disse {name}. {from} mandou emoldurar a peça.",
+		"science": "Perguntamos qual é o melhor dia do ano. Todos os entrevistados deram a mesma data. Era uma pessoa só, e a data é hoje.",
+		"comic": "Enquanto isso, na geladeira…",
+		"saying": "Já vou!",
+		"tree": "O menino que não parava quieto criou raízes.",
+		"memory": "Você dormia na posição mais desconfortável que já vi, com um braço pendurado e um carrinho na mão. Entrei para apagar o abajur e esqueci completamente o que tinha ido fazer.",
+		"coupons": [
+			["Carona para qualquer lugar", "a música é você quem escolhe"],
+			["Segundo prato", "e o terceiro, sejamos sinceros"],
+			["Ajuda para carregar peso", "com palpites meus, sem custo"]
+		],
+		"back": "Próxima edição: já vai. E você sabe bem o que isso quer dizer."
+	},
+	"sister": {
+		"masthead": "MANA",
+		"coverLead": "O que ela sabe dava uma revista",
+		"coverSub": "Deu. Publicada com um certo medo por {from}",
+		"who": ["Juíza,", "cúmplice,", "irmã"],
+		"profile": "Encerra uma discussão levantando uma sobrancelha. Começa outra levantando a segunda. No intervalo, empresta o último elástico de cabelo e nunca mais o vê.",
+		"profile2": "Nossa reportagem passou longos anos em campo e ainda tem as marcas. Perguntamos sobre aquela famosa tarde da tinta. Ela sorriu e disse “qual das versões você quer?”. O departamento jurídico achou melhor mudarmos de assunto.",
+		"news": "Fracassou mais uma rodada de negociações sobre a jaqueta. {from} alega que foi presente. {name} tem fotos. As partes saíram juntas para tomar açaí.",
+		"science": "Duas pessoas em salas separadas deviam completar a mesma frase. As duas disseram uma bobagem igual e caíram na risada.",
+		"comic": "Enquanto isso, na outra linha…",
+		"saying": "Não conta para ninguém, mas…",
+		"tree": "Uma multidão que nunca vai ganhar uma discussão de você.",
+		"memory": "A data a gente nunca vai saber. Tinham pedido silêncio, e por isso mesmo ficou mais engraçado. Você mordia a manga da blusa. Nunca mais ri daquele jeito com outra pessoa.",
+		"coupons": [
+			["Noite de reclamações", "vou concordar com tudo"],
+			["Empréstimo de roupa", "devolução a perder de vista"],
+			["Álibi", "um uso, sem perguntas"]
+		],
+		"back": "Próxima edição: assim que os advogados dela liberarem esta."
+	},
+	"brother": {
+		"masthead": "MANO",
+		"coverLead": "Está tudo tranquilo, segundo ele",
+		"coverSub": "O que existe por trás dessa frase? {from} foi descobrir",
+		"who": ["Barulhento,", "leal", "e atrasado"],
+		"profile": "Tem duas velocidades: dormindo e “bora”. Nega que sinta cócegas. A redação dispõe de fontes seguras sobre o assunto, e as fontes somos nós.",
+		"profile2": "Seguimos o personagem durante um sábado comum. Ajudou três pessoas, não contou a ninguém e reclamou longamente do preço do estacionamento. Quando dissemos que estávamos escrevendo uma coisa bonita sobre ele, perguntou o que a gente tinha quebrado.",
+		"news": "Terminou empatada a lutinha que era “só brincadeira”. {from} reivindica o título. {name} diz que deixou. O abajur não quis comentar.",
+		"science": "Contamos quantas palavras ele usa para dizer que se importa. Nenhuma. Mas apareceu à meia-noite com o cabo da bateria.",
+		"comic": "Enquanto isso, na última fatia…",
+		"saying": "Confia, vai dar certo.",
+		"tree": "Em algum galho aí já tem alguém dizendo “olha o que eu sei fazer”.",
+		"memory": "Tinha acabado tudo o que havia para fazer, então a gente jogava uma bola na parede, uma vez cada um, sabe-se lá por quantas horas. Ninguém ganhou. Queria me entediar assim de novo com você.",
+		"coupons": [
+			["Banco da frente", "ida e volta"],
+			["Desculpa muito atrasada", "você sabe de quê"],
+			["Pizza com a última fatia", "registrado em cartório"]
+		],
+		"back": "Próxima edição: ele disse que chega em cinco minutos. Até daqui a uma hora."
+	},
+	"granddaughter": {
+		"masthead": "MINHA NETA",
+		"coverLead": "A mais fotografada da nossa estante",
+		"coverSub": "E a estante já está ficando pequena. Texto e fotos de {from}",
+		"who": ["Já conhece", "a minha", "neta?"],
+		"profile": "Ao chegar, foi examinada por especialistas, que declararam nunca ter visto nada igual. Os especialistas eram os avós. Eles mantêm a conclusão até hoje.",
+		"profile2": "Quem escreve é da família e prometeu ser breve. Isso foi há três cadernos. Ela acena com o braço inteiro. Ela cantarola quando está pensando. Ela transforma uma campainha qualquer no melhor som da semana. Vamos parar por aqui. Não, só mais uma coisa.",
+		"news": "Um vizinho perguntou “e a neta, como vai?” e foi liberado duas horas depois. {from} não se arrepende e tem mais fotos. {name} já foi avisada.",
+		"science": "Uma visita dela faz efeito por uma semana. Vestígios de purpurina foram encontrados bem depois disso.",
+		"comic": "Enquanto isso, na lata de doce…",
+		"saying": "Posso ajudar?",
+		"tree": "Eu era a ponta desta árvore. Gosto mais da vista daqui.",
+		"memory": "Você me mostrava uma coisa que tinha feito e explicava qual lado era para cima. O sol batia na mesa. Eu dizia que sim com a cabeça e olhava para você, não para a coisa. Acho que você percebeu.",
+		"coupons": [
+			["Tarde de bolo", "você raspa a tigela, eu lavo"],
+			["Carta de verdade", "com envelope e selo"],
+			["Segredo bem guardado", "até daquelas pessoas"]
+		],
+		"back": "Próxima edição: tem página reservada para você. E lugar à mesa também."
+	},
+	"grandson": {
+		"masthead": "MEU NETO",
+		"coverLead": "Ele abraça com o corpo inteiro",
+		"coverSub": "E a gente se segura no batente. Relato orgulhoso de {from}",
+		"who": ["O menino", "que entrou", "pela janela"],
+		"profile": "Tira um sapato na sala e o outro no quintal. Um minuto depois de chegar, já fez funcionar um aparelho que estava parado havia anos, e ninguém sabe dizer como.",
+		"profile2": "É nosso dever ouvir os dois lados, então saímos em busca de críticas. Uma pessoa mencionou um portão. As outras falaram do sorriso dele e do jeito de agradecer com a boca cheia, porque não aguenta esperar. O portão foi perdoado.",
+		"news": "Uma travessa de pastéis sumiu pouco antes do meio-dia. {from}, que fritou todos para isso mesmo, está radiante. {name} colabora com a investigação.",
+		"science": "Testamos se dá para reconhecer os passos dele entre outros cem. Deu. E a porta já estava aberta antes do fim do teste.",
+		"comic": "Enquanto isso, em cima do muro…",
+		"saying": "Olha o que eu achei!",
+		"tree": "Deixei um espaço para você, e olha o que você fez com ele.",
+		"memory": "Não sei dizer quando foi. A gente estava no degrau dos fundos, de pé no chão, sem falar muito, e você se encostou em mim como quem se encosta numa parede. Nunca gostei tanto de ser parede.",
+		"coupons": [
+			["Pescaria, com ou sem peixe", "sanduíche garantido"],
+			["Uma ferramenta antiga", "com a história que vem junto"],
+			["Pastel sem limite", "quem diz chega é você"]
+		],
+		"back": "Próxima edição: a porta dos fundos está aberta, como sempre."
+	},
+	"mother_in_law": {
+		"masthead": "QUERIDA",
+		"coverLead": "Vim por causa de uma pessoa e fiquei para o almoço",
+		"coverSub": "Confissões de {from}, que teve muita sorte com a família",
+		"who": ["A mulher", "por trás da", "minha sorte"],
+		"profile": "Criou alguém que diz bom dia ao motorista e deixa a xícara do outro pronta de manhã. Muita gente já pediu o método. Ela garante que não tinha nenhum.",
+		"profile2": "Nossa reportagem entrou naquela casa pela primeira vez com as mãos suadas e um vasinho de violeta. A violeta vai bem, e a acolhida também. Colegas que esperavam uma história picante ficaram sem pauta. Só achamos gentileza, café passado na hora e pudim.",
+		"news": "Uma visita disse que não aguentava mais nada e saiu com uma marmita. {from} já acumula dezenove potes. {name} gostaria de rever o de tampa azul.",
+		"science": "Rastreamos a boa educação de certa pessoa até a origem. Gostaríamos de agradecer à origem.",
+		"comic": "Enquanto isso, na hora de repetir…",
+		"saying": "Senta, acabei de passar um café.",
+		"tree": "Eu sou quem pulou o muro do quintal ao lado.",
+		"memory": "A gente arrumava tudo depois de um dia de casa cheia e você começou a rir de uma coisa que tinha acontecido mais cedo. Não conseguia explicar. Então ri junto. Senti que tinha chegado.",
+		"coupons": [
+			["Tarde à sua disposição", "carrego, conserto e provo"],
+			["Histórias de quem você sabe", "troca justa, uma por uma"],
+			["Devolução dos potes", "todos, e com as tampas"]
+		],
+		"back": "Próxima edição: a gente leva a sobremesa. Finge que fomos nós que fizemos."
+	},
+	"father_in_law": {
+		"masthead": "CRAQUE",
+		"coverLead": "Ele me mostrou a caixa de ferramentas",
+		"coverSub": "Como {from} passou no exame mais simpático do mundo",
+		"who": ["Aperto firme,", "piada boa,", "melhor cadeira"],
+		"profile": "No primeiro encontro fala pouco. No segundo, mostra a horta. Quem o conhece sabe o tamanho dessa honra e recomenda elogiar os tomates.",
+		"profile2": "Fomos preparados para perguntas difíceis. Veio uma só: “quer ver como eu resolvi a calha?”. Quisemos. É uma calha muito bem resolvida. Quando descemos, alguém tinha posto mais um prato na mesa, e esse prato nunca mais foi retirado.",
+		"news": "{from} recebeu permissão para acender o carvão. {name} observou de longe e só mexeu em um pedacinho. Analistas falam em avanço histórico.",
+		"science": "Deixamos duas pessoas que mal se conheciam a sós com um ventilador quebrado. Uma hora depois, eram parentes.",
+		"comic": "Enquanto isso, na horta…",
+		"saying": "Vai com cuidado, hein.",
+		"tree": "Tem um galho aqui pelo qual sou especialmente {grato|grata}.",
+		"memory": "Você me passou um copo, encostou no muro ao meu lado e ficamos olhando a mesma rua por um tempo. Ninguém precisou dizer nada inteligente. Pensei: com esta família eu me acostumo fácil.",
+		"coupons": [
+			["Um par de mãos a mais", "meio desajeitadas, muito dispostas"],
+			["Jogo ou museu", "você decide, eu levo"],
+			["Visita guiada à horta", "com perguntas inteligentes"]
+		],
+		"back": "Próxima edição: vamos pela estrada de baixo, como você aconselhou."
+	},
+	"godmother": {
+		"masthead": "MADRINHA",
+		"coverLead": "Sem asas, sem varinha, resultado excelente",
+		"coverSub": "A verdade sobre uma escolha muito acertada. Por {from}",
+		"who": ["Ela disse", "sim", "e era sério"],
+		"profile": "Quando procuraram alguém para amar por toda a vida uma pessoinha barulhenta, ela largou a bolsa e abriu os braços. Nunca perguntou pelas letras miúdas.",
+		"profile2": "A descrição do cargo é vaga. Apuramos que inclui lembrar datas, fazer a pergunta certa na hora certa e se encantar com um desenho que talvez seja um cavalo. Ela superou todas as metas. Não há processo seletivo aberto nem previsão de haver.",
+		"news": "Foi encerrada a busca pela madrinha ideal: {from} já ficou com ela. {name} recebeu a notícia com espanto e ofereceu bombom a todos.",
+		"science": "Procuramos sinais de magia. Só achamos um conselho, dado de passagem, que começou a funcionar três anos depois.",
+		"comic": "Enquanto isso, entre os laços…",
+		"saying": "Me conta tudo.",
+		"tree": "Você já tinha essa gente toda e ainda abriu espaço para mais um coração.",
+		"memory": "Eu usava uma roupa que pinicava e só via pernas. Aí veio a sua mão, lá de cima, com uma bala. Acho que é a minha primeira lembrança de alguém me entender.",
+		"coupons": [
+			["Café com conversa longa", "eu conto, você faz “hum”"],
+			["Desenho feito à mão", "um cavalo, ou quase isso"],
+			["Favor a pedir", "estou devendo vários"]
+		],
+		"back": "Próxima edição: novas aventuras. Você vai ser a primeira a saber."
+	},
+	"godfather": {
+		"masthead": "PADRINHO",
+		"coverLead": "Pediram só uma foto. Ele ficou para sempre",
+		"coverSub": "Um olhar demorado sobre um homem de palavra, por {from}",
+		"who": ["Terno passado,", "braço firme,", "coração mole"],
+		"profile": "Recebeu uma única missão: segurar o bebê e parecer calmo. A primeira parte ele cumpriu com perfeição. Sobre a segunda, existem fotografias.",
+		"profile2": "Dizem que padrinho aparece duas vezes por ano, com um embrulho. Este apareceu também nos outros dias, com uma bomba de encher pneu, um mapa ou um chapéu ridículo, conforme a necessidade. Perguntamos por quê. Ele deu de ombros: “ué, eu disse que vinha”.",
+		"news": "{from} enfim perguntou para que serve um padrinho. {name} pensou, comprou dois sorvetes e disse acreditar que fosse principalmente para isso.",
+		"science": "Uma promessa ficou anos exposta ao sol e à chuva. Na vistoria, não apresentou nenhum ponto de ferrugem.",
+		"comic": "Enquanto isso, de terno…",
+		"saying": "E aí, qual é o plano?",
+		"tree": "Eu não estou nesta árvore. Sou quem se balança nela.",
+		"memory": "Você conversava com os adultos e eu dava voltas ao seu redor, sem soltar o seu paletó. Você não me mandou parar. Só ia girando um pouquinho de cada vez, para eu não me enroscar.",
+		"coupons": [
+			["Sorvete para dois", "quem escolhe ainda é você"],
+			["Relatório da minha vida", "resumido, só com as partes boas"],
+			["Abraço de dois braços", "não precisa parecer calmo"]
+		],
+		"back": "Próxima edição: ele disse que vem. Então está resolvido."
+	},
+	"goddaughter": {
+		"masthead": "AFILHADA",
+		"coverLead": "Com tanta gente no mundo, me deram ela",
+		"coverSub": "Um texto de {from}, que ainda não acredita na sorte",
+		"who": ["Uma estrela", "vista", "da primeira fila"],
+		"profile": "Logo no começo da carreira, examinou quem ia torcer por ela a vida toda com um olhar longo e pensativo. Do lado de cá, tentamos merecer esse olhar desde então.",
+		"profile2": "Para quem vê de fora chegam só as manchetes, então juntamos o perfil com áudios, visitas e o que ela deixou escapar entre um brigadeiro e outro. Mesmo assim o retrato é nítido: repara em tudo, é mais corajosa do que diz e tem uma risada que se ouve da calçada.",
+		"news": "{from} comprou um presente “para pessoas espertas” e não conseguiu abrir a caixa. {name} resolveu com a unha e já oferece aulas particulares.",
+		"science": "Detectamos orgulho em alguém que não fez nada além de segurá-la no colo uma vez. O estudo continua, com bolo.",
+		"comic": "Enquanto isso, no meio das fitas…",
+		"saying": "Você não sabe o que aconteceu!",
+		"tree": "Eu conheci esta árvore quando ela era só você e um chocalho.",
+		"memory": "Tinham te dado um balão e você segurava o barbante com as duas mãos, muito séria, como se o balão dependesse de você. Lembro de ter pensado que ele podia confiar.",
+		"coupons": [
+			["Passeio com direito a tudo", "sapato confortável é opcional"],
+			["Voto a seu favor", "em qualquer debate de família"],
+			["Pacote surpresa", "numa hora que ninguém espera"]
+		],
+		"back": "Próxima edição: já estamos apontando o lápis."
+	},
+	"godson": {
+		"masthead": "AFILHADO",
+		"coverLead": "Minha parte no sucesso dele: guardei a mochila",
+		"coverSub": "Um depoimento modesto, assinado por {from}",
+		"who": ["Fica de olho", "nesse aí,", "ele vai longe"],
+		"profile": "No primeiro encontro dormiu, bocejou e agarrou um dedo que não era dele. As negociações para a devolução foram abandonadas em poucos minutos.",
+		"profile2": "Temos o privilégio de acompanhá-lo em capítulos. Em cada um ele está mais parecido consigo mesmo, com uma paixão nova e pelo menos um arranhão a explicar. Comparamos todos os capítulos. A bondade está em cada um deles, quase sempre onde ele acha que ninguém vai ver.",
+		"news": "{from} prometeu “cinco minutinhos” com o novo jogo de montar e ao anoitecer continuava no tapete. {name} já tinha ido fazer coisa mais séria.",
+		"science": "Pedimos a quem o conhece desde o berço que citasse um defeito. A entrevista continua. Já trocamos o café duas vezes.",
+		"comic": "Enquanto isso, em duas rodas…",
+		"saying": "Quer ver uma coisa?",
+		"tree": "Prometi ficar de olho em você. Vou precisar de mais olhos.",
+		"memory": "Você me explicava como uma coisa funcionava, com as mãos, porque as palavras eram lentas demais. Não entendi nada. Fiquei olhando o seu rosto, e foi uma das melhores explicações que já recebi.",
+		"coupons": [
+			["Aventura de porte médio", "de volta para o jantar, mais ou menos"],
+			["Resposta sincera", "para a pergunta que quiser"],
+			["Torcida na beira do campo", "com gritos na hora errada"]
+		],
+		"back": "Próxima edição: a mochila continua comigo. Com muito gosto."
+	},
+	"aunt": {
+		"masthead": "TIA",
+		"coverLead": "“Só passei para dar um beijo”",
+		"coverSub": "Isso foi há quatro horas. Cobertura ao vivo de {from}",
+		"who": ["Bolsa grande,", "riso grande,", "notícia fresca"],
+		"profile": "A gente ouve antes de ver, em geral pedindo desculpa ao vaso por ter estacionado em cima dele. A casa inteira se ajeita, e alguém corre para buscar os copos bons.",
+		"profile2": "Nenhuma reunião de família começa oficialmente antes de ela pousar a bolsa e dizer “e então, o que foi que eu perdi?”. Ela lembra o que você queria ser na infância e pergunta como está indo. Como teste, contamos um segredo a ela. Nunca mais foi visto.",
+		"news": "O lado sério da mesa caiu na gargalhada às 15h15. {from} seguiu a pista até {name}, que olhava com muita inocência para o saleiro.",
+		"science": "Comparamos o abraço dela com banho quente, feriado e sono bom. Ganhou o abraço, e o júri saiu com marca de batom.",
+		"comic": "Enquanto isso, no espelho da sala…",
+		"saying": "Olha só quem está aqui!",
+		"tree": "Dá para achar a sua turma em qualquer lugar. É só seguir o barulho.",
+		"memory": "Estava todo mundo ocupado, e você puxou um banquinho para perto e disse “esta parte é sua”. Não lembro qual era a parte. Lembro que depois você não foi conferir.",
+		"coupons": [
+			["Fofoca colhida no dia", "nomes trocados, muito mal"],
+			["Passeio na feirinha", "eu carrego o que você achar"],
+			["Despedida completa", "sala, portão e calçada"]
+		],
+		"back": "Próxima edição: ela só vai dar uma passadinha. Reservamos o fim de semana."
+	},
+	"uncle": {
+		"masthead": "TIO",
+		"coverLead": "“Segura meu prato que eu mostro como se faz”",
+		"coverSub": "História ilustrada, com curativos. Por {from}",
+		"who": ["Chegou", "a bagunça,", "e trouxe doce"],
+		"profile": "Ensinou uma geração inteira a arrotar o começo do alfabeto. Ele nega até hoje, mas, quando nega, para exatamente na letra F.",
+		"profile2": "Os pais contavam as crianças quando ele chegava e de novo quando ia embora. Não faltava nenhuma, só estavam mais sujas e falando mais depressa. Nas horas sérias, ele vai e fica do lado de quem mais precisa, com dois pratos na mão. Essa parte quase ninguém conta. Devia.",
+		"news": "Uma demonstração de que “qualquer um planta bananeira” foi feita após o almoço. {from} deu as notas. Segundo {name}, o canteiro estava no lugar errado.",
+		"science": "Pedimos a ele uma cara séria diante da mesa cheia. Durou nove segundos, seu melhor resultado até agora.",
+		"comic": "Enquanto isso, atrás do canteiro…",
+		"saying": "Quer ver uma mágica?",
+		"tree": "Metade deles tem o seu senso de humor. Nossos sentimentos.",
+		"memory": "Você chegou sem avisar ninguém. Só ouvimos a buzina, e todo mundo correu para fora do jeito que estava, um de nós com a escova de dentes na boca. Não sei que dia era. Parecia feriado.",
+		"coupons": [
+			["Plateia para um truque", "espanto sem custo adicional"],
+			["Pelada no quintal", "com almofadas no intervalo"],
+			["Sanduíche caprichado", "do seu jeito, sem perguntas"]
+		],
+		"back": "Próxima edição: assim que o canteiro se recuperar."
+	},
+	"niece": {
+		"masthead": "SOBRINHA",
+		"coverLead": "Guarde este nome. Avisamos primeiro",
+		"coverSub": "Elogios adiantados de alguém sem nenhuma dúvida: {from}",
+		"who": ["Esperta,", "curiosa,", "parente minha"],
+		"profile": "Entrou para a família e subiu a média na hora. Quem era conhecido como “o engraçado” ou “a inteligente” teve de procurar, com discrição, outra especialidade.",
+		"profile2": "Este perfil foi escrito da melhor distância que existe: perto o bastante para querer bem, longe o bastante para não perguntar do quarto. Daqui já a vimos brigar com um quebra-cabeça, conquistar um casamento inteiro e dizer a verdade a um chapéu. Queremos ver o resto.",
+		"news": "{from} tentou parecer por dentro das músicas novas e acabou precisando de uma cadeira. {name} preparou uma lista curta. Vai cair na prova.",
+		"science": "Pesamos as ideias dela. A balança pediu folga, e uma das ideias agora dirige o laboratório.",
+		"comic": "Enquanto isso, três ideias depois…",
+		"saying": "Espera, tive uma ideia.",
+		"tree": "Brotos novos, o mesmo brilho. Estou acenando do galho ao lado.",
+		"memory": "Você me pegou pela mão para mostrar uma coisa no fundo do quintal e foi na frente, então tive que ir atrás, com as costas dobradas ao meio. Eu teria ido assim até o mar.",
+		"coupons": [
+			["Almoço a dois", "sobremesa antes, se quiser"],
+			["Segunda opinião", "parcial, sempre a seu favor"],
+			["Cama de visita", "e conversa até tarde"]
+		],
+		"back": "Próxima edição: ela na capa outra vez. Não consultamos ninguém."
+	},
+	"nephew": {
+		"masthead": "SOBRINHO",
+		"coverLead": "“Olha isso aqui!”, relato de quem olhou",
+		"coverSub": "Escrito de trás do sofá, por segurança, por {from}",
+		"who": ["Metade foguete,", "metade", "cavalheiro"],
+		"profile": "Aprendeu a correr e, algum tempo depois, a parar. Várias das melhores histórias da família começam com ele garantindo que dava para passar.",
+		"profile2": "Mandaram um parente ficar de olho nele, e o parente voltou com grama no joelho e um passatempo novo. Costuma ser assim. Ele explica, divide, empresta o controle bom, e no fim a gente se diverte mais do que tinha planejado. Recomendamos com entusiasmo.",
+		"news": "{from} desafiou {name} para uma corrida “só de brincadeira” e depois pediu que ela fosse apagada dos registros. A desculpa do cadarço foi usada duas vezes.",
+		"science": "Provamos que ele não resiste a chutar uma bola parada. Os pesquisadores, o porteiro e uma guarda de trânsito também não.",
+		"comic": "Enquanto isso, na mangueira…",
+		"saying": "Duvido você fazer isso.",
+		"tree": "De um redemoinho só, olha quanto vento.",
+		"memory": "Você tinha construído uma coisa com caixas e me chamou para sentar dentro, porque eu era “do tamanho certo para passageiro”. Já me ofereceram lugares melhores. Nenhum convite me deixou tão contente.",
+		"coupons": [
+			["Revanche", "andei treinando, mais ou menos"],
+			["Reunião de cúpula com x-tudo", "todos os assuntos permitidos"],
+			["Conversa com os seus pais", "vou falar bem de você"]
+		],
+		"back": "Próxima edição: com replay em câmera lenta, se ele deixar."
+	},
+	"cousin_f": {
+		"masthead": "PRIMA",
+		"coverLead": "Enfim, alguém normal na festa da família",
+		"coverSub": "Palavras de alívio da cadeira ao lado, por {from}",
+		"who": ["Mesma árvore,", "mesmo riso,", "piada melhor"],
+		"profile": "Traduz qualquer discussão de família para linguagem simples, ao vivo e sem mexer os lábios. Aos recém-chegados, sugerimos sentar perto dela e levar amendoim.",
+		"profile2": "Um dia mandaram a gente ir brincar direitinho. Fizemos o possível no tempo disponível. Desde então, é ela quem nos conta quem disse o quê, em qual festa, e por que ninguém fala da canoa. Ela pediu para não publicarmos. Está na página 40.",
+		"news": "Dupla saiu para “tomar um ar” na hora dos discursos e foi achada ao lado do bolo. {from} culpa {name}. {name} culpa a cobertura.",
+		"science": "Mapeamos as piadas internas da família. Todos os caminhos levam a um canto da sala onde duas pessoas choram de rir.",
+		"comic": "Enquanto isso, durante o discurso…",
+		"saying": "Você não vai acreditar.",
+		"tree": "A próxima geração da bagunça. Precisamos apresentar todos aos meus.",
+		"memory": "Os adultos estavam no terceiro café e a gente foi se sentar no muro. Você me ensinou uma brincadeira de bater palmas, e ficou tão rápido que não dava para parar. Voltei para casa com a mão ardendo.",
+		"coupons": [
+			["Resgate de qualquer parente", "senha: colher caindo no chão"],
+			["Fim de semana comigo", "a gente dorme na segunda"],
+			["Nossas fotos antigas", "queimar ou emoldurar, você decide"]
+		],
+		"back": "Próxima edição: depois da próxima festa. Traga suas anotações."
+	},
+	"cousin_m": {
+		"masthead": "PRIMO",
+		"coverLead": "A outra pessoa suspeita resolve falar",
+		"coverSub": "Casos antigos reabertos e, infelizmente, solucionados. Por {from}",
+		"who": ["Parente,", "mas do tipo", "divertido"],
+		"profile": "É o da última fileira em toda foto de família, o único olhando para o lado errado. Quando se amplia a imagem, vê-se que ele está rindo de alguma coisa que fizemos.",
+		"profile2": "A ficha dele é longa e tem manchas de manga. Cita uma jangada, uma escada emprestada e uma vaca que “já estava solta”. Cita também que, quando a coisa complicava, era ele quem dizia “deixa que eu vou lá contar”. Caso encerrado. É dos bons.",
+		"news": "Convidado a dizer umas palavras no almoço de família, {name} disse “bora comer” e foi aplaudido. Para {from}, foi o melhor discurso em anos.",
+		"science": "Pusemos na mesma sala dois parentes que não se viam havia tempos. Em quatro segundos já tinha gravata e cascudo.",
+		"comic": "Enquanto isso, na última fileira…",
+		"saying": "Lembra daquela vez?",
+		"tree": "Qualquer um destes pode aparecer com uma jangada. Fica o aviso.",
+		"memory": "Tinham mandado a gente sair de baixo dos pés dos outros. Já escurecia, e ficamos na grama disputando quem via a primeira estrela. Você insistia que a sua era um avião. Era um avião.",
+		"coupons": [
+			["Partida de qualquer coisa", "sinuca, damas, pedra na lata"],
+			["Churrasco comigo", "você está proibido de ajudar"],
+			["Silêncio sobre a vaca", "renovável todo ano"]
+		],
+		"back": "Próxima edição: quando você olhar para a câmera."
+	}
+}

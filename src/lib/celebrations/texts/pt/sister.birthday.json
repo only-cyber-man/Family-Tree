@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Você descobre pelo meu “oi”",
+			"body": "Eu digo que está tudo ótimo e você responde “tá, agora fala”. Uma sílaba e você já sabe o tamanho do problema. Mana, é um descanso ter uma pessoa no mundo para quem eu não preciso montar a cara. Feliz aniversário."
+		},
+		{
+			"title": "Metade das minhas histórias",
+			"body": "Começa com “uma vez a minha irmã”. Percebi isso outro dia, contando a terceira seguida para gente que nem te conhece. Já perguntam de você pelo nome. Mana, você é a melhor personagem da minha vida. Feliz aniversário."
+		},
+		{
+			"title": "Você ligou na hora certa",
+			"body": "Eu não tinha contado a ninguém. Estava olhando para o teto, e o telefone tocou, e era você perguntando se eu ainda tinha aquela receita. Nem existia receita, né? Nunca te perguntei. {Obrigado|Obrigada}, mana. E parabéns pelo seu dia."
+		},
+		{
+			"title": "Mana é um lugar",
+			"body": "Tem porta sempre encostada, um cantinho do sofá que já é meu e zero necessidade de cerimônia. Chego de qualquer jeito, falo de qualquer coisa, vou embora mais leve. Feliz aniversário para o lugar aonde vou quando quero ser eu."
+		}
+	],
+	"funny": [
+		{
+			"title": "Vou contar para a mãe",
+			"body": "Cinco palavras que já resolveram mais conflitos do que qualquer tribunal. Você usava sem dó, eu usava sem provas. Mana, prescreveu tudo. Menos aquilo do vaso, que eu ainda guardo para uma emergência. Feliz aniversário. Se comporte."
+		},
+		{
+			"title": "Aquela blusa que você nunca viu",
+			"body": "“Que blusa?” A que você está usando na foto, mana. A verde. A que tinha o meu cheiro e agora tem o seu perfume. No seu aniversário decidi te dar de presente uma coisa que você já tem. Está nesta mensagem: a posse oficial da blusa."
+		},
+		{
+			"title": "Não olha para mim agora",
+			"body": "É almoço de família, alguém disse aquilo, e se os nossos olhos se cruzarem acabou. Já saí da mesa fingindo tosse. Você já se escondeu atrás de um guardanapo. Mana, feliz aniversário. Na hora do parabéns, por favor, olha para o bolo."
+		},
+		{
+			"title": "“Não conta para ninguém, mas…”",
+			"body": "Mana, o áudio tinha onze minutos e envolvia oito pessoas. Eu não contei. Só comentei por alto com alguém que já sabia, que era você, porque liguei na hora para discutir os detalhes. Feliz aniversário para a minha redação inteira."
+		}
+	],
+	"proud": [
+		{
+			"title": "Você não virou o que esperavam",
+			"body": "Tinham um plano para você, com moldura e tudo. Você agradeceu e foi viver outro, do seu jeito, errando de cara limpa. Eu olhava e pensava: então dá. Mana, muita porta na minha vida eu abri porque você já tinha empurrado uma. Parabéns."
+		},
+		{
+			"title": "No meio da confusão, você ri",
+			"body": "Deu tudo errado, está todo mundo falando ao mesmo tempo, e aí vem aquela sua risada absurda. De repente o problema fica do tamanho que ele tem. Ninguém ensina isso, mana. É seu, e a gente vive disso. Feliz aniversário."
+		},
+		{
+			"title": "Você lembra de quem todo mundo esqueceu",
+			"body": "Separa um prato, manda uma mensagem, pergunta como ficou aquele exame. Faz sem alarde e muda de assunto se alguém percebe. Eu percebo, mana, há muito tempo. Só espero o seu aniversário para poder dizer sem você fugir."
+		},
+		{
+			"title": "Terminou o que começou",
+			"body": "Quantas vezes você disse “desisto” com a boca cheia de pipoca, e no dia seguinte estava lá de novo? Contei umas nove. Na décima deu certo e você gritou tanto que eu ouvi sem telefone. Que orgulho, mana. Feliz aniversário."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Daqui para lá é seu",
+			"body": "A linha era imaginária, mas a fronteira era séria. Um cotovelo do lado errado e estava declarada a guerra. Dez minutos depois já dividíamos o mesmo biscoito. Mana, hoje pode passar para o meu lado à vontade. Feliz aniversário."
+		},
+		{
+			"title": "Grande espetáculo na sala",
+			"body": "Entrada gratuita, saída proibida. Tinha coreografia, figurino de lençol e uma discussão sobre quem ficava na frente. A plateia aplaudia por cansaço. Mana, ainda sei os passos. Se tocar a música hoje, você faz a sua parte?"
+		},
+		{
+			"title": "Você já dormiu?",
+			"body": "“Não.” Então começava a melhor parte do dia. Luz apagada, voz baixinha, uma pergunta importantíssima sobre fantasmas ou sobre o futuro. A gente ria com a cara no travesseiro. Mana, se um dia não conseguir dormir, pergunta. Parabéns."
+		},
+		{
+			"title": "Três batidas na mesa",
+			"body": "Queriam dizer “vamos embora daqui”. Duas eram “olha a cara dele”. Acho que uma não significava nada, só era gostoso bater. Mana, faz tempo que não usamos o código, mas aposto que você entenderia. Toc, toc, toc, toc: feliz aniversário."
+		}
+	],
+	"short": [
+		{
+			"title": "Eu não te escolhi",
+			"body": "Que sorte, porque podia ter errado. Feliz aniversário, mana."
+		},
+		{
+			"title": "Você primeiro, mana",
+			"body": "Só hoje. Amanhã volta ao normal. Parabéns."
+		},
+		{
+			"title": "Testemunha das minhas franjas",
+			"body": "Pelo seu silêncio, muito {obrigado|obrigada}. Feliz aniversário, mana."
+		},
+		{
+			"title": "Irmã, amiga, cúmplice",
+			"body": "Hoje, aniversariante. Bom currículo, mana."
+		}
+	]
+}

@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Este puesto no caduca",
+			"body": "El de hija mía. No depende de la estatura ni de quién abroche los abrigos. Aunque un día me lleves tú del brazo, para mí seguirá siendo el Día del Niño y tú, la homenajeada. Ve buscando sitio en tu agenda para muchos años."
+		},
+		{
+			"title": "Todavía miro si te has tapado",
+			"body": "Es más fuerte que yo. Si estás en casa, paso por tu puerta; si no estás, miro qué frío hace donde estás. Me dirán que exagero. Es el Día del Niño, hija, y hoy tengo permiso. Tápate bien."
+		},
+		{
+			"title": "Con la mano abierta al cruzar",
+			"body": "Llego al borde de la acera y mi mano sale a buscar la tuya sin preguntarme. Me ha pasado hasta estando a solas. Creo que ese gesto ya no se me va a quitar nunca, hija, ni quiero. Feliz Día del Niño."
+		},
+		{
+			"title": "Me hiciste {padre|madre}",
+			"body": "La gente te felicita a ti en el Día del Niño, y yo quiero darte las gracias. Antes de ti yo era alguien que dormía muy bien y no sabía de cuántas maneras se puede querer. Me quedo con lo de ahora, hija, ojeras incluidas."
+		}
+	],
+	"funny": [
+		{
+			"title": "Certificado oficial de niña",
+			"body": "Por la presente se reconoce a la titular el derecho a la última galleta, a no recoger hoy y a preguntar cuánto falta. Validez: ilimitada. Firma: la autoridad que te cortaba la carne. Feliz Día del Niño, hija. Consérvalo."
+		},
+		{
+			"title": "¿Llevas un pañuelo? ¿Has hecho pis?",
+			"body": "Son las preguntas de la casa antes de salir y no pienso retirarlas del catálogo. Tengas la edad que tengas, hija, me vas a mirar con esa cara y vas a ir al baño por si acaso. Feliz Día del Niño."
+		},
+		{
+			"title": "Aquí hay un monstruo menos",
+			"body": "He vuelto a revisar debajo de la cama. Nada, una pelusa y un calcetín que dabas por muerto. El servicio de vigilancia sigue activo, hija, y no se cobra. Feliz Día del Niño. Si oyes ruidos esta noche, soy yo buscando chocolate."
+		},
+		{
+			"title": "Te hice un sándwich con forma de oso",
+			"body": "Una oreja se cayó por el camino y un ojo es una aceituna, así que parece un oso que sabe demasiado. Da igual los años que tengas, hija: el Día del Niño se come con cara. Míralo, que ha hecho un esfuerzo."
+		}
+	],
+	"proud": [
+		{
+			"title": "Sigues saltando en los charcos",
+			"body": "De una manera o de otra. Hay algo en ti que ve el agua y no piensa en los zapatos. Ojalá no lo pierdas nunca, hija, porque a mucha gente se lo quitaron pronto. Yo te llevo la toalla. Feliz Día del Niño."
+		},
+		{
+			"title": "Preguntaste si le dolía al árbol",
+			"body": "Alguien le había arrancado una rama y tú te quedaste acariciando el sitio. Me explicaron muchas veces qué era tener buen corazón y no lo entendí hasta esa tarde. Guárdatelo así, hija. Feliz Día del Niño."
+		},
+		{
+			"title": "Tu manera de estrenar el mundo",
+			"body": "Pruebas una fruta nueva con los ojos cerrados. Saludas a los barcos. Te parece increíble que existan las escaleras mecánicas. Tengo por hija a una experta en asombro y aprendo a tu lado lo que puedo. Feliz Día del Niño."
+		},
+		{
+			"title": "Yo crezco contigo",
+			"body": "Cada etapa tuya me ha pillado sin preparar, hija, y tú has tenido una paciencia infinita. Me explicaste las reglas del juego, me repetiste el nombre del muñeco. En el Día del Niño, mi felicitación a quien me está criando."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Te quedabas en la bañera hasta arrugarte",
+			"body": "Con una barba de espuma y un vaso que servía para todo: sopa, lluvia, sombrero. «Un poquito más.» El suelo, un lago. Yo sentía prisa y ahora no recuerdo para qué. Feliz Día del Niño, hija. Un poquito más."
+		},
+		{
+			"title": "La canción inventada",
+			"body": "Era para que te durmieras y no tenía rima, ni orden, ni final. Hablaba de un pato con sueño. La canté tanto que un día me encontré tarareándola en el banco. Si no duermes, hija, llámame. Aún me la sé. Feliz Día del Niño."
+		},
+		{
+			"title": "Casas con sábanas",
+			"body": "Dos sillas, cuatro pinzas y un letrero que prohibía la entrada a los grandes. A mí me diste un pase. Cabía hasta la cintura y se me durmió una pierna, y no he estado en mejor sitio. Feliz Día del Niño, hija. ¿Me lo renuevas?"
+		},
+		{
+			"title": "Mi bolsillo lleno de piedras",
+			"body": "Me las ibas dando por la calle para que te las guardara. Todas eran especiales. Meses después metía la mano en el abrigo, sacaba una y se me paraba el día entero. Todavía tengo varias, hija. Feliz Día del Niño."
+		}
+	],
+	"short": [
+		{
+			"title": "Mi niña, y punto",
+			"body": "Diga lo que diga el calendario. Feliz Día del Niño."
+		},
+		{
+			"title": "Hoy se cena postre",
+			"body": "Y se juega después. Feliz Día del Niño, hija."
+		},
+		{
+			"title": "Tamaño hija",
+			"body": "Así sigue siendo el hueco de mis brazos. Feliz Día del Niño."
+		},
+		{
+			"title": "Una vez te llevé dentro del abrigo",
+			"body": "De ahí no has salido. Feliz Día del Niño, hija."
+		}
+	]
+}

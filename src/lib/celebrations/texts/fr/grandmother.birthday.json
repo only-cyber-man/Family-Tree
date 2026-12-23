@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Tu dis « mon petit » comme personne",
+			"body": "J’ai beau grandir, changer de coiffure et d’avis, ces deux mots tiennent bon. Quand tu les prononces, mes épaules descendent de trois centimètres. Joyeux anniversaire, Mamie. Je serai ton petit aussi longtemps que tu voudras."
+		},
+		{
+			"title": "La serviette avec mon rond",
+			"body": "Chez toi, j’ai ma place, mon bol et mon rond de serviette. Tu ne l’as jamais annoncé, tu les as juste posés là. Je ne connais pas de plus belle façon de dire à quelqu’un qu’on l’attend. Bon anniversaire, Mamie."
+		},
+		{
+			"title": "Les yeux par-dessus les lunettes",
+			"body": "Tu lèves la tête de tes mots croisés, tu me regardes, et tu sais. Tu ne demandes rien. Tu pousses seulement la boîte de chocolats vers moi. Joyeux anniversaire, Mamie, et merci de deviner si délicatement."
+		},
+		{
+			"title": "Ta joue toute douce",
+			"body": "La bise chez toi dure plus longtemps qu’ailleurs. Il y a la joue, le parfum, la main qui reste sur mon bras. Je t’en envoie quatre pour ton anniversaire, à la mode de chez nous, et j’en garde une pour bientôt."
+		}
+	],
+	"funny": [
+		{
+			"title": "Le mot compte triple",
+			"body": "Mamie, « wu » est un mot chinois, « ka » vient d’Égypte, et toi tu les poses avec un petit air innocent. Je vérifie, c’est dans le dictionnaire, je m’incline. Joyeux anniversaire à la joueuse la plus dangereuse de la famille."
+		},
+		{
+			"title": "Le congélateur de l’abondance",
+			"body": "De la soupe de poireaux, des boîtes de glace sans glace dedans, trois gratins datés au feutre. S’il arrive quelque chose au pays, je viens chez toi. Bon anniversaire, Mamie. Je prendrai la soupe et un peu d’espoir pour la glace."
+		},
+		{
+			"title": "« C’est rien, c’est un petit billet »",
+			"body": "Je refuse. Tu insistes. Je refuse mieux. Tu le glisses dans ma poche avec la technique d’un prestidigitateur. Aujourd’hui c’est ton anniversaire, Mamie, alors vérifie la tienne, on ne sait jamais."
+		},
+		{
+			"title": "Avis à la population",
+			"body": "Tu m’as montré en photo à la pharmacienne, au monsieur du deuxième et à une dame dans le bus. Je suis une célébrité dans un rayon de huit cents mètres. Joyeux anniversaire à mon attachée de presse."
+		}
+	],
+	"proud": [
+		{
+			"title": "Au marché, on te garde les bonnes",
+			"body": "Les meilleures pêches sont sous l’étal et elles sont pour toi. Ce n’est pas du hasard : voilà des années que tu dis bonjour en premier. Je te suis avec le panier et je suis {fier|fière} comme tout. Bon anniversaire, Mamie."
+		},
+		{
+			"title": "Tu as recommencé",
+			"body": "Il y a eu des jours difficiles dans ta vie, tu n’en parles pas beaucoup. Moi, je vois surtout que tu as gardé la main légère et le rire facile. Ça s’appelle du courage, Mamie. Joyeux anniversaire avec toute mon admiration."
+		},
+		{
+			"title": "Tu te souviens des autres",
+			"body": "Un examen, une opération, un premier jour quelque part : tu appelles la veille. Les gens n’oublient pas ça. Tu as tissé autour de toi un réseau plus solide que n’importe quelle antenne. Bon anniversaire, Mamie."
+		},
+		{
+			"title": "Tu as toujours une opinion",
+			"body": "Et tu la donnes, bien coiffée, bien droite, en resservant le café. On n’est pas toujours d’accord et j’adore ça. Reste vive, reste drôle, contredis-moi encore. Je suis très {fier|fière} de discuter avec toi. Joyeux anniversaire, Mamie."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "La lettre et les chiffres",
+			"body": "L’émission commençait, on ne parlait plus. Tu écrivais au dos d’une enveloppe, tu trouvais sept lettres, tu disais « oh, j’ai rien ». Le tic-tac et l’odeur de soupe, c’était toute la soirée. Bon anniversaire, Mamie."
+		},
+		{
+			"title": "Les draps rêches",
+			"body": "Ils sentaient le soleil et la lavande, ils étaient bordés si serré qu’il fallait se glisser dedans comme une lettre dans une enveloppe. J’y ai fait les meilleures nuits de ma vie. Joyeux anniversaire, Mamie."
+		},
+		{
+			"title": "Quatre heures",
+			"body": "Le pain, le carré de chocolat, la toile cirée à carreaux qui collait un peu aux coudes. Tu t’asseyais en face, tu ne mangeais rien, tu me regardais mâcher. Je crois que c’était ton goûter à toi. Bon anniversaire, Mamie."
+		},
+		{
+			"title": "Tes confitures, année par année",
+			"body": "Une étiquette, ton écriture penchée, le mois de juillet enfermé dedans. J’avais le droit de choisir le pot, et je prenais tout mon temps. J’aimerais bien en ouvrir un aujourd’hui avec toi. Joyeux anniversaire, Mamie."
+		}
+	],
+	"short": [
+		{
+			"title": "Bon anniversaire, Mamie",
+			"body": "Le monde est plus doux avec toi dedans."
+		},
+		{
+			"title": "À ma grand-mère préférée",
+			"body": "J’ai étudié la question. Longuement. Joyeux anniversaire."
+		},
+		{
+			"title": "Quatre bises",
+			"body": "Et une cinquième parce que c’est ton anniversaire, Mamie."
+		},
+		{
+			"title": "J’ai gardé ton rire",
+			"body": "Il me sert tous les jours. Joyeux anniversaire, Mamie."
+		}
+	]
+}

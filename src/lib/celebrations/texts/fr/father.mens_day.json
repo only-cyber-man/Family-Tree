@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Et toi, ça va ?",
+			"body": "On te demande où est la perceuse, si tu peux passer dimanche, comment on purge un radiateur. Je me rends compte qu’on te demande rarement le reste. Alors, pour cette journée de l’homme : comment tu vas, Papa ? J’ai tout mon temps."
+		},
+		{
+			"title": "Le garçon que tu as été",
+			"body": "J’ai vu une vieille photo de toi, le genou écorché, l’air de préparer une bêtise. J’aurais voulu l’avoir comme copain. En cette journée de l’homme, je lui fais signe de loin. Il est devenu quelqu’un de très bien."
+		},
+		{
+			"title": "Ta voix quand elle baisse",
+			"body": "Tu parles plus doucement quand c’est important. Pas besoin de hausser le ton, tout le monde se penche un peu pour ne rien perdre. J’aime cette voix-là plus que toutes les autres. Belle journée à toi, Papa."
+		},
+		{
+			"title": "Tu as le droit de t’asseoir",
+			"body": "Le robinet peut goutter, la haie peut attendre, rien ne va s’écrouler d’ici ce soir. Personne ne tient les comptes, à part toi. Pour la journée de l’homme, je t’offre une chaise au soleil et aucun objectif."
+		}
+	],
+	"funny": [
+		{
+			"title": "Je ne suis pas {perdu|perdue}, j’explore",
+			"body": "Tu vois, moi non plus je ne demande pas mon chemin. J’ai fait trois fois le tour du rond-point hier en hochant la tête d’un air connaisseur. Tu aurais été très fier. Belle journée de l’homme, Papa."
+		},
+		{
+			"title": "Parti acheter une seule vis",
+			"body": "Revenu deux heures plus tard avec une bâche, une promotion sur les chevilles et une théorie sur les prises. Sans la vis. J’aime profondément cet homme. Bonne journée à toi, Papa, le magasin ferme à dix-neuf heures."
+		},
+		{
+			"title": "Ton téléphone, tenu à bout de bras",
+			"body": "Un seul doigt, beaucoup de concentration, et ce message pour finir : « ok ». J’ai appris à y lire la joie, l’inquiétude et parfois même un compliment. Pour la journée de l’homme, je te réponds dans ta langue : ok, Papa."
+		},
+		{
+			"title": "Expert du bruit suspect",
+			"body": "Tu coupes la radio, tu penches la tête, tu lèves un doigt. « Tu entends ? » Non, Papa, je n’entends rien, je n’ai jamais rien entendu. Mais je me tais toujours avec énormément de respect. Belle journée de l’homme."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu as dit « j’ai eu tort »",
+			"body": "Trois mots, au milieu d’un repas, sans tousser ni changer de sujet. Je crois que c’est la chose la plus courageuse que je t’aie vu faire. La journée de l’homme devrait servir à saluer ces phrases-là. Je suis {fier|fière} de toi."
+		},
+		{
+			"title": "La force tranquille avec un bébé",
+			"body": "Je t’ai vu tenir un tout-petit comme si le monde entier pesait trois kilos. Tu respirais à peine. Si quelqu’un me demande à quoi ressemble un homme solide, je raconte ça. Belle journée à toi, Papa."
+		},
+		{
+			"title": "Tu n’écrases personne",
+			"body": "Tu pourrais avoir le dernier mot plus souvent, tu en as les moyens. Tu préfères laisser à l’autre la place de changer d’avis sans perdre la face. C’est très élégant, et je l’ai remarqué. Bonne journée de l’homme, Papa."
+		},
+		{
+			"title": "La même personne partout",
+			"body": "Avec un directeur, avec un gamin, avec le type qui débouche l’évier, tu parles exactement pareil. J’ai cherché longtemps le mot, c’est la droiture. Je suis {fier|fière} de porter un peu de toi. Belle journée, Papa."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "De la mousse jusqu’aux oreilles",
+			"body": "Tu te rasais, je me rasais à côté, avec le manche d’une brosse à dents. On rinçait, on se tapotait les joues, on se regardait dans la glace comme deux collègues. C’était une belle façon de commencer la journée."
+		},
+		{
+			"title": "Un tour en tête à tête",
+			"body": "Une course de rien du tout, du pain ou du terreau, et tu demandais qui venait. J’enfilais mes chaussures sans les lacer. On parlait peu, on revenait avec un secret, en général au chocolat. Belle journée de l’homme, Papa."
+		},
+		{
+			"title": "Le brin d’herbe entre les pouces",
+			"body": "Tu soufflais dedans et ça hurlait jusqu’au bout du champ. Moi, ça ne faisait que du vent et de la bave. Tu m’as montré cent fois, sans t’énerver. J’y arrive maintenant, tu sais. En ce jour de l’homme, je siffle pour toi."
+		},
+		{
+			"title": "Ton pull trop grand",
+			"body": "Je te l’empruntais sans le demander et il te revenait avec les manches étirées. Il sentait le bois, le savon et le dehors. Tu râlais pour la forme, puis tu en mettais un autre. Bonne journée à toi, Papa."
+		}
+	],
+	"short": [
+		{
+			"title": "Un homme bien",
+			"body": "J’ai pu vérifier de très près. Belle journée, Papa."
+		},
+		{
+			"title": "Journée de l’homme",
+			"body": "J’ai tout de suite pensé à toi, et j’étais {content|contente}."
+		},
+		{
+			"title": "Ok, Papa",
+			"body": "Comprendre : je t’aime très fort. Tu connais le code."
+		},
+		{
+			"title": "Salut, chef",
+			"body": "Repos pour toi aujourd’hui. C’est un ordre, pour une fois."
+		}
+	]
+}

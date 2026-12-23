@@ -1,0 +1,68 @@
+{
+	"channel": "Familienfeste",
+	"eve": {
+		"birthday": "{name} hat morgen Geburtstag",
+		"mothers_day": "Morgen ist Muttertag: {name}",
+		"fathers_day": "Morgen ist Vatertag: {name}",
+		"grandmothers_day": "Morgen ist Omatag: {name}",
+		"grandfathers_day": "Morgen ist Opatag: {name}",
+		"womens_day": "Morgen ist Frauentag: {name}",
+		"mens_day": "Morgen ist Männertag: {name}",
+		"childrens_day": "Morgen ist Kindertag: {name}"
+	},
+	"day": {
+		"birthday": "{name} hat heute Geburtstag",
+		"mothers_day": "Heute ist Muttertag: {name}",
+		"fathers_day": "Heute ist Vatertag: {name}",
+		"grandmothers_day": "Heute ist Omatag: {name}",
+		"grandfathers_day": "Heute ist Opatag: {name}",
+		"womens_day": "Heute ist Frauentag: {name}",
+		"mens_day": "Heute ist Männertag: {name}",
+		"childrens_day": "Heute ist Kindertag: {name}"
+	},
+	"eveMany": "Morgen: {names}",
+	"dayMany": "Heute: {names}",
+	"andMore": "{names} und noch {n}",
+	"eveBody": "Wollen wir etwas vorbereiten? Wähl einen Ton, die Worte liegen schon bereit.",
+	"dayBody": "Du schaffst das noch. Wähl einen Ton, und in einer Minute ist eine Karte fertig.",
+	"manyBody": "Such jemanden aus, die Worte liegen schon bereit.",
+	"occasions": {
+		"birthday": "Geburtstag", "mothers_day": "Muttertag", "fathers_day": "Vatertag", "grandmothers_day": "Omatag", "grandfathers_day": "Opatag",
+		"womens_day": "Frauentag", "mens_day": "Männertag", "childrens_day": "Kindertag"
+	},
+	"tones": { "tender": "Liebevoll", "funny": "Lustig", "proud": "Stolz", "nostalgic": "Nostalgisch", "short": "Kurz" },
+	"toneHints": {
+		"tender": "Warm und leise, zum zweimal Lesen",
+		"funny": "Für einen Lacher noch vor dem Kuchen",
+		"proud": "Was du bewunderst, endlich ausgesprochen",
+		"nostalgic": "Eine kleine Szene, die ihr beide noch kennt",
+		"short": "Ein Satz, und alles ist gesagt"
+	},
+	"today": "Heute",
+	"tomorrow": "Morgen",
+	"inDays": "In {n} Tagen",
+	"turns": "Wird {age}",
+	"title": "Feiern",
+	"upcoming": "Demnächst",
+	"upcomingEmpty": "Noch niemand zu feiern. Wähle „Das bin ich“ in den Einstellungen und trag Geburtsdaten ein.",
+	"chooseTone": "Wie möchtest du es sagen?",
+	"chooseHint": "Jede Auswahl öffnet eine fertige Karte auf unserer Website. Vor dem Verschicken kannst du alles ändern.",
+	"make": "Geschenk gestalten",
+	"sent": "Geschenk verschickt",
+	"myGifts": "Meine Geschenke",
+	"beta": "Beta",
+	"opening": "Wird geöffnet…",
+	"openError": "Die Website ließ sich nicht öffnen. Prüfe deine Internetverbindung und versuch es noch einmal.",
+	"settings": {
+		"title": "Familienfeste",
+		"on": "Ans Feiern erinnern",
+		"onSub": "Um 10:00 Uhr am Vortag und um 9:00 Uhr am Tag selbst, falls du noch nichts verschickt hast",
+		"extended": "Weitere Verwandte",
+		"extendedSub": "Tanten, Onkel, Cousins, Cousinen, Nichten und Neffen",
+		"country": "Feiertage nach Land",
+		"people": "Personen",
+		"peopleSub": "Schalte alle aus, an die du nicht erinnert werden möchtest",
+		"note": "Die Erinnerungen werden auf diesem Telefon geplant. Wenn du ein Geschenk gestaltest, wird es auf unserem Server gespeichert, damit der Link funktioniert.",
+		"permission": "Benachrichtigungen für Family Tree sind aus. Schalte sie in den Einstellungen deines Telefons ein."
+	}
+}

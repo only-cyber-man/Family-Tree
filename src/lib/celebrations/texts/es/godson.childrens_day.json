@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Me gusta tu despeine",
+			"body": "Y el cordón suelto, y la mancha en el codo, y que llegues oliendo a patio. Significa que has tenido un día de los buenos. Ojalá te esperen montones como ese, ahijado. Feliz Día del Niño con todo mi cariño."
+		},
+		{
+			"title": "Tú habla, que yo entiendo",
+			"body": "Aunque lo digas con la boca llena. Aunque sea sobre un juego que no conozco y empieces por el nivel siete. Me gusta la música que hace tu voz cuando algo te emociona, ahijado. Feliz Día del Niño."
+		},
+		{
+			"title": "Mi hombro para ver mejor",
+			"body": "Para el desfile, para el mono del zoológico, para el gol. Cuando quieras altura, me avisas y me agacho. Hoy, Día del Niño, y todos los días en que haya algo que ver por encima de la gente, ahijado."
+		},
+		{
+			"title": "Ser pequeño también cuenta",
+			"body": "Lo que te preocupa hoy es importante hoy. El muñeco perdido, el amigo que no te habló, la pieza que no encaja. No te voy a decir que son cosas de niños, ahijado. Te voy a ayudar a buscar el muñeco. Feliz Día del Niño."
+		}
+	],
+	"funny": [
+		{
+			"title": "Me has congelado",
+			"body": "Con el rayo ese. Han pasado diez minutos, tú estás merendando y yo sigo en mitad del salón con un pie en el aire. ¿Ahijado? Creo que se te ha olvidado descongelarme. Feliz Día del Niño. En serio, el pie."
+		},
+		{
+			"title": "Tenías un chiste nuevo",
+			"body": "«¿Qué hace un pato en el espacio?» No lo sé, ahijado, ¿qué hace? «¡Pato!» Y te caíste al suelo de la risa. Llevo días intentando entenderlo y cada vez me gusta más. Feliz Día del Niño. Cuéntamelo otra vez."
+		},
+		{
+			"title": "Fui caballo, camión y montaña",
+			"body": "Todo en la misma tarde y con la misma espalda. De caballo pediste más velocidad. De montaña, menos cosquillas. Feliz Día del Niño, ahijado. He pedido un aumento y me has ofrecido una pegatina. Acepto, claro."
+		},
+		{
+			"title": "Escondiste las zanahorias en mi plato",
+			"body": "Con una técnica impecable: señalaste la lámpara, tosiste y cuando volví a mirar tenía un huerto. Me lo comí entero, ahijado, porque un gran plan merece un final feliz. Feliz Día del Niño. Hoy traigo yo la lámpara."
+		}
+	],
+	"proud": [
+		{
+			"title": "Te tiraste del trampolín bajito",
+			"body": "Subiste, miraste, bajaste. Subiste, miraste, bajaste. A la tercera te tapaste la nariz y saltaste. Lo que más me gustó fueron las dos primeras veces, ahijado: tenías miedo y volviste a la fila. Feliz Día del Niño."
+		},
+		{
+			"title": "Consolaste a alguien más pequeño",
+			"body": "Se había caído y lloraba a gritos. Te agachaste, le soplaste la rodilla y le enseñaste una herida tuya mucho mejor. Se le pasó en el acto. Yo no lo habría hecho tan bien ni de lejos, ahijado. Feliz Día del Niño."
+		},
+		{
+			"title": "Leíste el cartel tú solo",
+			"body": "Letra por letra, con el dedo en el aire, en mitad de la acera. «Pes… ca… de… rí… a.» Y me miraste como quien ha abierto una caja fuerte. La gente nos esquivaba. Yo aplaudí, ahijado. Feliz Día del Niño."
+		},
+		{
+			"title": "Contaste hasta cien",
+			"body": "Entero, en voz alta, en la sala de espera. En el sesenta y nueve hubo un momento difícil y una señora te ayudó con los labios. Al llegar al final te aplaudieron tres desconocidos y tú seguiste con el ciento uno. Feliz Día del Niño, ahijado."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Tu gorro con orejas",
+			"body": "Eras una cosa redonda, abrigadísima, con dos orejas de oso y unos ojos enormes en medio. No podías doblar los brazos. Te llevé así toda la tarde y me paraban a cada paso. Feliz Día del Niño, ahijado. Qué bien me quedaba ese oso."
+		},
+		{
+			"title": "Aquel cochecito rojo",
+			"body": "No te separabas de él ni en la bañera. Me lo pasaste por el brazo, por la cabeza y dentro de la sopa, haciendo «brum». Luego me lo dejaste una noche entera, por si me aburría. Feliz Día del Niño, ahijado. Qué honor aquel."
+		},
+		{
+			"title": "Aplaudías cuando llegaba yo",
+			"body": "Aún no hablabas. Me veías entrar y chocabas las manos, a veces una contra otra y a veces contra el plato. Nunca me han recibido con tanto éxito en ningún sitio. Hoy aplaudo yo, ahijado. Feliz Día del Niño."
+		},
+		{
+			"title": "El castillo llevaba mi zapato",
+			"body": "Te pareció que a la torre le faltaba altura y se lo pusiste encima. Vino una ola, se llevó el castillo, casi se lleva el zapato, y tú te reíste tanto que te sentaste en el agua. Volví a casa con un pie mojado y feliz, ahijado. Feliz Día del Niño."
+		}
+	],
+	"short": [
+		{
+			"title": "Choca esos cinco, ahijado",
+			"body": "Y los otros cinco. Feliz Día del Niño."
+		},
+		{
+			"title": "Hoy el postre va primero",
+			"body": "Lo he hablado con quien manda. Feliz Día del Niño, ahijado."
+		},
+		{
+			"title": "Tengo pilas nuevas",
+			"body": "En el juguete y en mí. Feliz Día del Niño, ahijado."
+		},
+		{
+			"title": "Enséñame tu mejor salto",
+			"body": "Yo pongo la boca abierta. Feliz Día del Niño, ahijado."
+		}
+	]
+}

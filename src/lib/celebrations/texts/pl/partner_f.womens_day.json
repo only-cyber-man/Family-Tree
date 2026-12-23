@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Tulipany, jeszcze zamknięte",
+			"body": "Do jutra się rozchylą, a Ty rano powiesz „patrz, otworzyły się”, jakby to była wiadomość dnia. Dla mnie jest. Kocham Cię za to, że zauważasz takie rzeczy. Wszystkiego najlepszego w Dniu Kobiet."
+		},
+		{
+			"title": "Twoja cisza też jest ładna",
+			"body": "Ta po ciężkim dniu, kiedy zdejmujesz kolczyki, kładziesz je na brzegu umywalki i przez chwilę nic nie mówisz. Nie musisz. Usiądź przy mnie, a reszta świata niech dziś radzi sobie bez Ciebie."
+		},
+		{
+			"title": "Poznaję Cię po śmiechu",
+			"body": "W pełnej sali, przez dwa pokoje i ścianę. Rozmawiam z kimś, kiwam głową, a słucham tylko tego. Życzę Ci dziś mnóstwa powodów. Kilka spróbuję dostarczyć osobiście."
+		},
+		{
+			"title": "Dziś bez listy",
+			"body": "Bez „trzeba by”, bez „kto pójdzie”, bez karteczki na lodówce. Jest ciepły koc, jest Twoja muzyka i jestem ja, z obietnicą, że sobie poradzę. Dobrego Dnia Kobiet, Kochanie."
+		}
+	],
+	"funny": [
+		{
+			"title": "W kwiaciarni ósmego marca",
+			"body": "Kolejka na czterdzieści osób, wszyscy patrzą w telefony i udają, że planowali to od miesiąca. Ja też {stałem|stałam} tam z miną {romantyka|romantyczki}. Kochanie, te kwiaty zostały zdobyte w boju. Wszystkiego najlepszego!"
+		},
+		{
+			"title": "Gdzie jest moja ładowarka?",
+			"body": "U Ciebie. Podobnie jak moja bluza, moja poduszka i moje serce. O to ostatnie nie będę się awanturować. Ale bluzę, Kochanie, {chciałbym|chciałabym} czasem odwiedzać. Udanego Dnia Kobiet!"
+		},
+		{
+			"title": "Umiem gotować jedną rzecz",
+			"body": "I dziś ją {ugotowałem|ugotowałam}. Dym zaraz się rozejdzie, sąsiad już wie, że to nic takiego. Kochanie, z okazji Twojego święta zapraszam na makaron w wersji chrupiącej. Kwiaty na szczęście {kupiłem|kupiłam} gotowe."
+		},
+		{
+			"title": "Roślina, której nie zabijesz",
+			"body": "Pani w sklepie przysięgała, że wystarczy raz na dwa tygodnie. Patrzę na nasz parapet weteranów i niczego nie obiecuję. Ale Tobie, Kochanie, będę podlewać kawę codziennie. Wszystkiego najlepszego w Dniu Kobiet."
+		}
+	],
+	"proud": [
+		{
+			"title": "Masz własne zdanie i dobrze",
+			"body": "Nie zgadzasz się ze mną w połowie spraw i zwykle po godzinie widzę, dlaczego. Nie chcę obok siebie echa. Chcę Ciebie, z tą uniesioną brwią i z „a pomyśl tak”. Dobrego Dnia Kobiet, Kochanie."
+		},
+		{
+			"title": "Twoje przyjaciółki dzwonią po północy",
+			"body": "Bo wiedzą, że odbierzesz i że nie powiesz „weź się w garść”. Słyszę przez ścianę ten Twój spokojny głos i myślę, jakie mają szczęście. I jakie mam ja. Wszystkiego najlepszego, Kochana."
+		},
+		{
+			"title": "Nie zmalej dla nikogo",
+			"body": "Śmiej się głośno, zajmuj miejsce, chciej więcej. Kiedy mówisz o tym, co naprawdę Cię obchodzi, robi się jaśniej w pokoju. Będę klaskać z pierwszego rzędu. Dziś, w Dniu Kobiet, i w każdy zwykły czwartek."
+		},
+		{
+			"title": "Robisz to po swojemu",
+			"body": "Bez instrukcji, wbrew radom cioci z internetu, czasem trzy razy od początku. A potem wychodzi coś, czego nikt inny by nie wymyślił. Uwielbiam patrzeć, jak to robisz. Wszystkiego dobrego, Kochanie."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Pierwsze kwiaty ode mnie",
+			"body": "{Trzymałem|Trzymałam} je jak ktoś, komu kazano nieść cudze dziecko. Zapytałaś, czy to dla Ciebie, a ja {powiedziałem|powiedziałam} „chyba tak”. Dziś mówię pewniej: dla Ciebie, Kochanie. Zawsze były dla Ciebie."
+		},
+		{
+			"title": "Sukienka czy sweter",
+			"body": "Na jedno z pierwszych spotkań przyszłaś w ogromnym swetrze i przepraszałaś, że tak zwyczajnie. A ja {zapomniałem|zapomniałam}, co {miałem|miałam} powiedzieć. Do dziś to mój ulubiony strój świata. Dobrego Dnia Kobiet."
+		},
+		{
+			"title": "Bilet do kina w portfelu",
+			"body": "Wytarł się tak, że nie widać tytułu. Filmu też nie pamiętam, bo cały seans {myślałem|myślałam} tylko o tym, że nasze łokcie stykają się na oparciu. Noszę go dalej, Kochanie. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Mój kawałek Twojej szafki",
+			"body": "Zrobiłaś mi miejsce w łazience: pół półki, jedna szczoteczka i kwiatek, żeby było ładnie. Nic nie {mówiliśmy|mówiłyśmy}, a to było wielkie wyznanie. {Zauważyłem|Zauważyłam}. Dziś w podziękowaniu cały bukiet."
+		}
+	],
+	"short": [
+		{
+			"title": "Dla Ciebie, bez okazji",
+			"body": "Okazja jest, ale {kupiłbym|kupiłabym} je i tak."
+		},
+		{
+			"title": "Ósmy marca",
+			"body": "Jeden z trzystu sześćdziesięciu pięciu dni, w które Cię uwielbiam."
+		},
+		{
+			"title": "Moja ulubiona kobieta",
+			"body": "Konkurencji nie było, odkąd weszłaś. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Dziś ja zmywam",
+			"body": "Najbardziej romantyczne zdanie, jakie znam. A zaraz po nim: kocham Cię."
+		}
+	]
+}

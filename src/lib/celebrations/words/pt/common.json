@@ -1,0 +1,102 @@
+{
+	"heading": {
+		"birthday": "Feliz aniversário",
+		"mothers_day": "Feliz Dia das Mães",
+		"fathers_day": "Feliz Dia dos Pais",
+		"grandmothers_day": "Feliz Dia dos Avós",
+		"grandfathers_day": "Feliz Dia dos Avós",
+		"womens_day": "Feliz Dia da Mulher",
+		"mens_day": "Feliz Dia do Homem",
+		"childrens_day": "Feliz Dia das Crianças"
+	},
+	"from": "de {from}",
+	"open": "Toque para abrir",
+	"pull": "Puxe para fora",
+	"openCard": "Abrir o cartão",
+	"closeCard": "Fechar o cartão",
+	"prev": "Página anterior",
+	"next": "Próxima página",
+	"page": "{n} de {total}",
+	"openings": {
+		"letter": ["Vire a carta", "Quebre o lacre", "Tire da carta"],
+		"cake": ["Sopre as velinhas", "Pegue seu presente"],
+		"bouquet": ["Toque para florescer", "Pegue seu presente"],
+		"doorstep": ["Toque a campainha", "Rasgue a fita", "Tire da caixa"]
+	},
+	"years": { "one": "{n} ano", "many": "{n} de anos", "other": "{n} anos" },
+	"onWeekday": ["num domingo", "numa segunda-feira", "numa terça-feira", "numa quarta-feira", "numa quinta-feira", "numa sexta-feira", "num sábado"],
+	"issue": "Edição {age}",
+	"issueNoAge": "Edição especial",
+	"since": "Uma edição por ano desde {year}",
+	"sinceNoYear": "Tiragem: um exemplar",
+	"coverTree": "{n} pessoas, um só começo",
+	"coverTreeSub": "A família que [ele|ela] começou, numa página só",
+	"coverSaying": "A frase do ano",
+	"born": "{name} chegou {weekday}, {date}. Nada mais foi como antes.",
+	"bornUnknown": "{name}. Você acha que conhece essa pessoa. Leia até o fim.",
+	"traits": "Em detalhes",
+	"gallery": ["A", "coleção"],
+	"captions": ["(bem quente)", "(sempre acesa)", "(em flor)", "(o caminho de casa)"],
+	"sayingIntro": "Como [ele|ela] sempre diz",
+	"facts": ["coisas que", "são verdade sobre você"],
+	"factsHint": "Toque em um número",
+	"tree": ["Tudo começou", "com você"],
+	"memory": "A que eu guardo",
+	"letter": "Carta ao leitor",
+	"coupons": "Recorte na linha",
+	"couponTitle": "Vale um",
+	"couponSmall": "Sem prazo de validade. Pessoal e intransferível.",
+	"factList": {
+		"weekday": "Você chegou {weekday}. Desde então, é o nosso dia preferido da semana.",
+		"days": "dias de você no mundo até agora. Dava para achar um obrigado para cada um.",
+		"cups": "xícaras de café e chá, mais ou menos. Metade esfriou porque alguém precisou de você.",
+		"moons": "luas cheias já olharam aqui para baixo. Nenhuma teve vista melhor.",
+		"seasons": [
+			"verões vieram para o seu aniversário. Nenhum chegou atrasado.",
+			"outonos até agora. Com você, nenhum deles foi tão frio.",
+			"invernos já passaram por você. Depois de cada um, alguma coisa floriu.",
+			"primaveras voltaram para o seu aniversário. A gente faz igualzinho."
+		],
+		"family": "pessoas existem por sua causa. Contamos na árvore da família e conferimos duas vezes.",
+		"letters": "letras no seu nome. Tentamos tirar uma. Não era mais você.",
+		"dayOfYear": "é o número deste dia no ano. Aqui a gente chama de dia seu.",
+		"one": "é quantos existem de você. Procuramos com muita atenção."
+	},
+	"covers": {
+		"news": {
+			"paper": "Folha da Família",
+			"price": "Preço: uma ligação",
+			"birthday": "{name} faz {years}",
+			"birthdayNoAge": "{name} faz aniversário",
+			"other": "{name} consegue de novo",
+			"sub": "Família inteira a favor. Nenhum voto contra foi registrado.",
+			"caption": "Nossa redação procurou defeitos. Voltou sem nada.",
+			"column": "Última hora",
+			"quote": "Frase do dia",
+			"weather": "Tempo",
+			"weatherText": "Leve um casaquinho."
+		},
+		"sport": { "kicker": "Edição dos campeões", "head": "É [campeão|campeã]!", "season": "Temporada {age}", "seasonNoAge": "Nesta temporada", "line": "Em casa, nunca perdeu" },
+		"science": {
+			"journal": "Anais de Pesquisa",
+			"field": "sobre uma única pessoa",
+			"title": "{name}: um fenômeno que a ciência não explica",
+			"since": "As observações começaram em {year}.",
+			"figure": "Fig. 1. Tudo gira em torno [dele|dela].",
+			"reviewed": "Revisado pela família inteira, por unanimidade"
+		},
+		"comic": { "issue": "Edição", "hero": "Super {name}", "burst": "Pou!", "price": "Não tem preço", "foot": "A capa está no varal" },
+		"film": { "intro": "{from} apresenta", "tag": "Baseado em fatos reais", "credits": "Com {names}", "season": "Em cartaz desde {year}" },
+		"travel": { "top": "Me leva de volta para", "topNoYear": "Próxima parada", "bottom": "Onde tudo começou", "bottomNoYear": "O melhor lugar para estar", "small": "Não vendemos só a ida. Daqui a gente sempre volta." },
+		"storybook": { "top": "Só existe uma pessoa assim", "by": "contado por {from}" }
+	},
+	"card": {
+		"office": "Cartório de Assuntos de Família",
+		"certificate": "Certidão nº",
+		"issuedTo": "concedida a",
+		"signed": "assinado, a autoridade",
+		"pressed": "Em catálogo desde {year}",
+		"pressedNoYear": "Prensagem limitada",
+		"sideA": "LADO A"
+	}
+}

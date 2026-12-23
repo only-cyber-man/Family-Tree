@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Me guardas la parte crujiente",
+			"body": "De la pizza, del pan, del pollo. La apartas a un lado del plato sin decir nada, y si te miro dices que ya no tenías hambre. Hay poemas enteros que dicen menos. Feliz cumpleaños, amor. Hoy la parte crujiente va para ti."
+		},
+		{
+			"title": "Tu mano me busca dormida",
+			"body": "A media noche te das la vuelta, tanteas hasta dar con mi brazo y sigues roncando bajito, ya tranquilo. Tú no te acuerdas. Yo a veces me despierto un poco antes, para que me encuentres. Que pases un cumpleaños precioso, mi amor. Mi brazo ya está avisado."
+		},
+		{
+			"title": "Se me pasa contigo",
+			"body": "Llego con la cabeza hecha un ruido y tú no propones soluciones. Haces sitio en el sofá, me pones los pies encima de tus rodillas y sigues con lo tuyo. A los diez minutos hay silencio también por dentro. Feliz cumpleaños, amor mío."
+		},
+		{
+			"title": "Me conoces la lista de la compra",
+			"body": "El yogur que me gusta, el jabón que no me pica, las galletas que digo que no quiero. Vuelves con todo y ni lo comentas. A mí me declararon amor en el pasillo cuatro, y a mucha honra. Feliz cumpleaños, cariño."
+		}
+	],
+	"funny": [
+		{
+			"title": "«¿Has visto mi…?»",
+			"body": "Sí. Está delante de ti, amor. Más abajo. Ahí, donde tienes la mano. Llevo el control aéreo de tus llaves, tu cargador y un calcetín, y no pienso pedir el traslado. Feliz cumpleaños. Tu regalo está encima de la mesa. De esa no."
+		},
+		{
+			"title": "Estornudas y tiembla el edificio",
+			"body": "Sin previo aviso, con eco y con réplica a los tres segundos. He derramado café, he perdido el hilo de reuniones y una vez te aplaudieron. Feliz cumpleaños, mi amor. Avísame antes de soplar las velas y sujeto la mesa."
+		},
+		{
+			"title": "Tú y tu «ahora lo hago»",
+			"body": "Hemos hecho un estudio en casa. «Ahora» son cuarenta minutos, «ahora mismo» es mañana y «en eso estoy» significa que se te había olvidado. Te quiero en todos los horarios. Feliz cumpleaños, cariño. Abre el regalo ahora. Pero ahora de los míos."
+		},
+		{
+			"title": "Una tortilla, once cacharros",
+			"body": "Cocinaste para mí y estaba buenísimo. Luego entré en la cocina y había una olla en el suelo, harina en la lámpara y un colador que ni sabía que teníamos. ¿Para qué era el colador, amor? Feliz cumpleaños. Hoy cocino yo, con una sartén."
+		}
+	],
+	"proud": [
+		{
+			"title": "Dices «no pasa nada» y no pasa",
+			"body": "Tienes una manera de entrar en un lío que le baja el volumen a todo el mundo. No prometes milagros, solo te arremangas. Te he visto hacerlo por gente que apenas conocías. Feliz cumpleaños, amor. Estoy con el mejor y lo sé."
+		},
+		{
+			"title": "Me lo contaste llorando",
+			"body": "Y no te tapaste la cara. Me dejaste verte así, con la voz rota y todo, y fue como si abrieras una habitación nueva de la casa. No he conocido valor más grande que ese. Feliz cumpleaños, mi amor. Aquí tienes mis hombros."
+		},
+		{
+			"title": "Lo intentas otra vez sin contarlo",
+			"body": "Me enteré de que habías vuelto a empezar porque vi la luz encendida tarde. Ni una queja, ni un anuncio. Te llevé algo caliente y me quedé un rato mirando tu espalda. Qué hombre tan terco y tan bonito. Feliz cumpleaños."
+		},
+		{
+			"title": "Cuando hablas de lo que te apasiona",
+			"body": "Mueves las manos, te olvidas de la comida y explicas cosas que yo no entiendo en absoluto. Hago preguntas solo para que sigas. Me pasaría la vida así, sin entender nada y con el plato frío. En tu cumpleaños hablas tú, amor, y yo pregunto."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Fingí que necesitaba ayuda",
+			"body": "Sabía perfectamente abrir aquel paraguas. Pero estabas ahí al lado y me pareció una oportunidad. Lo abriste, se dio la vuelta con el viento y nos mojamos igual. No me arrepiento de nada. Feliz cumpleaños, mi amor."
+		},
+		{
+			"title": "Todavía guardo la entrada",
+			"body": "Fila doce. De la película recuerdo que era larga y que tu codo estaba en el mismo reposabrazos que el mío. Ninguno lo movió en dos horas. Si me preguntan de qué trataba, digo que de nosotros. Por tu cumpleaños he comprado dos entradas, cariño. Fila doce."
+		},
+		{
+			"title": "Hablamos hasta que cerraron",
+			"body": "Subieron las sillas a las mesas, apagaron media luz, y tú seguías con «espera, la última cosa». Salimos y todavía quedaban muchas últimas cosas en la esquina. Aún no las hemos terminado, amor. Feliz cumpleaños."
+		},
+		{
+			"title": "Aquella foto movida",
+			"body": "Salimos borrosos, con los ojos medio cerrados, y se ve sobre todo un dedo. Es la única que tengo de aquel día y no la cambio por ninguna buena. Así se nos veía: riéndonos tanto que no cabíamos en la cámara. Feliz cumpleaños."
+		}
+	],
+	"short": [
+		{
+			"title": "Quédate toda la fiesta",
+			"body": "Y cuando se vayan todos, también. Feliz cumpleaños, amor."
+		},
+		{
+			"title": "Me gustas de lunes a lunes",
+			"body": "Hoy un poco más, por ser tu cumpleaños."
+		},
+		{
+			"title": "Si me preguntas otra vez",
+			"body": "Sí. Otra vez, sí. Feliz cumpleaños, mi vida."
+		},
+		{
+			"title": "El mejor plan eres tú",
+			"body": "Lo demás es decorado. Feliz cumpleaños, cariño."
+		}
+	]
+}

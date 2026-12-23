@@ -1,0 +1,102 @@
+{
+	"heading": {
+		"birthday": "Feliz cumpleaños",
+		"mothers_day": "Feliz Día de la Madre",
+		"fathers_day": "Feliz Día del Padre",
+		"grandmothers_day": "Feliz Día de los Abuelos",
+		"grandfathers_day": "Feliz Día de los Abuelos",
+		"womens_day": "Feliz Día de la Mujer",
+		"mens_day": "Feliz Día del Hombre",
+		"childrens_day": "Feliz Día del Niño"
+	},
+	"from": "de {from}",
+	"open": "Toca para abrir",
+	"pull": "Sácalo",
+	"openCard": "Abrir la tarjeta",
+	"closeCard": "Cerrar la tarjeta",
+	"prev": "Página anterior",
+	"next": "Página siguiente",
+	"page": "{n} de {total}",
+	"openings": {
+		"letter": ["Dale la vuelta", "Rompe el sello", "Saca la carta"],
+		"cake": ["Sopla las velas", "Abre tu regalo"],
+		"bouquet": ["Toca para que florezca", "Abre tu regalo"],
+		"doorstep": ["Toca el timbre", "Quita la cinta", "Mira qué hay dentro"]
+	},
+	"years": { "one": "{n} año", "many": "{n} de años", "other": "{n} años" },
+	"onWeekday": ["un domingo", "un lunes", "un martes", "un miércoles", "un jueves", "un viernes", "un sábado"],
+	"issue": "Número {age}",
+	"issueNoAge": "Número especial",
+	"since": "Sale una vez al año desde {year}",
+	"sinceNoYear": "Tirada: un ejemplar",
+	"coverTree": "{n} personas, un solo comienzo",
+	"coverTreeSub": "La familia que empezó con [él|ella], en una página",
+	"coverSaying": "La frase del año",
+	"born": "{name} llegó {weekday}, {date}. Desde entonces nada ha sido del todo igual.",
+	"bornUnknown": "{name}. Quizá creas que ya conoces a esta persona. Sigue leyendo.",
+	"traits": "De cerca",
+	"gallery": ["Colección", "privada"],
+	"captions": ["(calentito)", "(siempre encendida)", "(en flor)", "(el camino a casa)"],
+	"sayingIntro": "Como [él|ella] dice siempre",
+	"facts": ["cosas que", "son verdad sobre ti"],
+	"factsHint": "Toca un número",
+	"tree": ["Todo empezó", "contigo"],
+	"memory": "El recuerdo que me quedo",
+	"letter": "Carta de la redacción",
+	"coupons": "Recorta por la línea",
+	"couponTitle": "Vale por",
+	"couponSmall": "Sin fecha de caducidad. Personal e intransferible.",
+	"factList": {
+		"weekday": "Llegaste {weekday}. Desde entonces es nuestro día favorito de la semana.",
+		"days": "días contigo en el mundo, por ahora. Se nos ocurre un gracias para cada uno.",
+		"cups": "tazas de café y de té, taza arriba, taza abajo. La mitad se enfrió porque alguien te necesitaba.",
+		"moons": "lunas llenas te han visto desde arriba. Ninguna tuvo nunca mejores vistas.",
+		"seasons": [
+			"inviernos a la espalda, y después de cada uno floreció algo.",
+			"primaveras han vuelto por tu cumpleaños. Nosotros hacemos lo mismo.",
+			"veranos se han presentado en tu cumpleaños. Ninguno llegó tarde.",
+			"otoños por ahora. Contigo dentro, todos abrigan más."
+		],
+		"family": "personas estamos aquí gracias a ti. Contadas en el árbol, y vueltas a contar.",
+		"letters": "letras tiene tu nombre. Probamos a quitar una y ya no eras tú.",
+		"dayOfYear": "es el número que le toca a este día en el año. Nosotros decimos que es el tuyo.",
+		"one": "como tú. Hemos buscado a conciencia."
+	},
+	"covers": {
+		"news": {
+			"paper": "La Voz de Casa",
+			"price": "Precio: una llamada",
+			"birthday": "{name} cumple {age}",
+			"birthdayNoAge": "{name} cumple años",
+			"other": "{name} lo ha vuelto a hacer",
+			"sub": "La familia, a favor por unanimidad. No constan protestas.",
+			"caption": "La redacción buscó defectos. Volvió con las manos vacías.",
+			"column": "Última hora",
+			"quote": "La frase del día",
+			"weather": "El tiempo",
+			"weatherText": "Por si acaso, llévate algo de abrigo."
+		},
+		"sport": { "kicker": "Especial campeones", "head": "[Campeón|Campeona]", "season": "Temporada {age}", "seasonNoAge": "Esta temporada", "line": "Nadie le gana en casa" },
+		"science": {
+			"journal": "Anales de Ciencia",
+			"field": "de una sola persona",
+			"title": "{name}: el fenómeno que la ciencia no logra explicar",
+			"since": "Se observa desde {year}.",
+			"figure": "Fig. 1. Todo gira alrededor de [él|ella].",
+			"reviewed": "Revisado por toda la familia, sin votos en contra"
+		},
+		"comic": { "issue": "N.º", "hero": "Súper {name}", "burst": "¡Zas!", "price": "No tiene precio", "foot": "La capa está en la lavadora" },
+		"film": { "intro": "{from} presenta", "tag": "Basada en hechos muy reales", "credits": "Con {names}", "season": "En todas las casas desde {year}" },
+		"travel": { "top": "Llévame de vuelta a", "topNoYear": "Próxima parada", "bottom": "Donde empezó todo", "bottomNoYear": "El mejor lugar del mundo", "small": "No se vende solo la ida. Siempre se vuelve." },
+		"storybook": { "top": "Había una vez [un único|una única]", "by": "contado por {from}" }
+	},
+	"card": {
+		"office": "Oficina de Asuntos de Familia",
+		"certificate": "Certificado n.º",
+		"issuedTo": "expedido a nombre de",
+		"signed": "firma la autoridad",
+		"pressed": "En circulación desde {year}",
+		"pressedNoYear": "Edición limitada",
+		"sideA": "CARA A"
+	}
+}

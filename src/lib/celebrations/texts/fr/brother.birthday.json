@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Tu arrives sans poser de questions",
+			"body": "J’ai dit « j’ai un souci » et tu as répondu « j’arrive ». Pas « lequel », pas « maintenant ? ». Juste le bruit de tes clés. Je voulais que tu saches, pour ton anniversaire, que je l’ai entendu. Merci, mon frère."
+		},
+		{
+			"title": "Un coup d’épaule",
+			"body": "C’est notre façon à nous. Un petit choc en marchant, sans se regarder, et ça veut dire à peu près tout ce qu’on n’ose pas mettre dans une phrase. Voici le mien, sur papier. Joyeux anniversaire, mon frère."
+		},
+		{
+			"title": "Je dors mieux quand tu es là",
+			"body": "C’est idiot, je sais. Mais quand tu passes la nuit dans la même maison, il y a quelque chose qui se détend, comme avant, quand les bruits du noir étaient moins gros à deux. Bon anniversaire à toi, mon frère."
+		},
+		{
+			"title": "On ne se dit pas ces choses-là",
+			"body": "Alors je vais aller vite, et tu pourras faire une blague juste après. Je t’aime, tu comptes énormément, et ma vie serait beaucoup moins bien sans toi. Voilà. À toi pour la blague. Joyeux anniversaire."
+		}
+	],
+	"funny": [
+		{
+			"title": "La place de devant",
+			"body": "Tu avais une règle pour chaque trajet, et toutes te donnaient raison. J’ai grandi à l’arrière, avec vue sur ta nuque. Pour ton anniversaire, je te la laisse encore une fois. Mais je choisis la musique, et je pousse ton siège."
+		},
+		{
+			"title": "Crevaison, encore",
+			"body": "J’étais à 950 bornes. Neuf cent cinquante. Et tu as posé ta carte tout doucement, avec ce sourire-là. Je n’ai rien oublié, et j’ai une roue de secours maintenant. Joyeux anniversaire, mon frère, et revanche quand tu veux."
+		},
+		{
+			"title": "« C’est pas moi »",
+			"body": "Ta première phrase complète, je crois. Elle a servi pour le vase, pour la vitre et pour un incident avec la confiture. Le pire, c’est qu’une fois c’était vrai. Pardon pour cette fois-là. Bon anniversaire, mon frère."
+		},
+		{
+			"title": "La télécommande est sous toi",
+			"body": "Tu l’as cherchée, tu nous as tous fait lever, tu as accusé des innocents. Elle était sous ta cuisse, encore tiède. Quarante minutes, mon frère. Bon anniversaire. J’en ris encore, et je n’ai jamais retrouvé le début du film."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu es resté le même",
+			"body": "Il t’est arrivé des bonnes choses et des moins bonnes, et tu continues à tenir la porte et à rire trop fort au cinéma. Je connais peu de gens que rien n’a abîmés. Reste comme ça, mon frère. Joyeux anniversaire."
+		},
+		{
+			"title": "Tu as pris le coup à ma place",
+			"body": "Une fois au moins, tu as laissé croire que c’était toi. Tu ne m’en as jamais reparlé et tu n’as rien demandé en échange. Depuis, je sais ce que ça veut dire, être élégant. Bon anniversaire, mon frère."
+		},
+		{
+			"title": "Tu te lances",
+			"body": "Moi, je fais la liste des problèmes. Toi, tu es déjà dans l’eau et tu cries qu’elle est bonne. Elle est glacée, à chaque fois. Mais j’ai fait mes plus belles choses en te suivant. Joyeux anniversaire à mon éclaireur."
+		},
+		{
+			"title": "Tu écoutes en faisant autre chose",
+			"body": "Tu bricoles, tu conduis, tu as l’air ailleurs. Et trois semaines plus tard, tu me demandes comment s’est passé ce truc dont j’avais parlé à moitié. Rien ne t’échappe. J’admire ça, mon frère. Bon anniversaire."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "La bagarre du salon",
+			"body": "Les coussins par terre, le tapis de travers, l’arbitre absent. Ça finissait toujours pareil : l’un des deux riait, et l’autre ne pouvait plus se battre. Je ne sais plus qui a gagné. On était bien, là. Joyeux anniversaire."
+		},
+		{
+			"title": "Le vase recollé",
+			"body": "On avait travaillé en silence, avec toute la colle de la maison. De face, on ne voyait presque rien. On l’a tourné contre le mur et on a prié pour qu’il n’y ait pas de fleurs. Bon anniversaire, mon frère de crime."
+		},
+		{
+			"title": "Jusqu’au lampadaire",
+			"body": "Le premier arrivé avait gagné. On ne savait pas quoi, mais on y laissait nos poumons. Tu partais à « deux » au lieu de « trois », et tu jurais que non. Un, deux… Joyeux anniversaire, mon frère. Tricheur, va."
+		},
+		{
+			"title": "Ton vieux vélo",
+			"body": "Il avait une sonnette qui ne sonnait pas et des freins à faire peur. Tu m’as {laissé|laissée} l’essayer dans la descente en me disant que c’était facile. J’ai encore une petite marque au coude. J’y tiens. Bon anniversaire."
+		}
+	],
+	"short": [
+		{
+			"title": "Bon anniversaire, frangin",
+			"body": "Je t’ai gardé le bout du gâteau avec le plus de glaçage. Presque."
+		},
+		{
+			"title": "Mon frère",
+			"body": "Le mot est court, la liste des bêtises est longue. Joyeux anniversaire."
+		},
+		{
+			"title": "Même équipe",
+			"body": "Depuis toujours, même quand on jouait l’un contre l’autre. Bon anniversaire."
+		},
+		{
+			"title": "Trois, deux, un",
+			"body": "Joyeux anniversaire ! Et cette fois, je suis {parti premier|partie première}."
+		}
+	]
+}

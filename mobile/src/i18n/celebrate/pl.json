@@ -1,0 +1,68 @@
+{
+	"channel": "Urodziny i święta rodzinne",
+	"eve": {
+		"birthday": "Jutro urodziny: {name}",
+		"mothers_day": "Jutro Dzień Matki: {name}",
+		"fathers_day": "Jutro Dzień Ojca: {name}",
+		"grandmothers_day": "Jutro Dzień Babci: {name}",
+		"grandfathers_day": "Jutro Dzień Dziadka: {name}",
+		"womens_day": "Jutro Dzień Kobiet: {name}",
+		"mens_day": "Jutro Dzień Chłopaka: {name}",
+		"childrens_day": "Jutro Dzień Dziecka: {name}"
+	},
+	"day": {
+		"birthday": "{name} ma dziś urodziny",
+		"mothers_day": "Dziś Dzień Matki: {name}",
+		"fathers_day": "Dziś Dzień Ojca: {name}",
+		"grandmothers_day": "Dziś Dzień Babci: {name}",
+		"grandfathers_day": "Dziś Dzień Dziadka: {name}",
+		"womens_day": "Dziś Dzień Kobiet: {name}",
+		"mens_day": "Dziś Dzień Chłopaka: {name}",
+		"childrens_day": "Dziś Dzień Dziecka: {name}"
+	},
+	"eveMany": "Jutro: {names}",
+	"dayMany": "Dziś: {names}",
+	"andMore": "{names} i jeszcze {n}",
+	"eveBody": "Zrobimy coś miłego? Wybierz ton, słowa już czekają.",
+	"dayBody": "Jeszcze zdążysz. Wybierz ton, a kartka będzie gotowa w minutę.",
+	"manyBody": "Wybierz osobę, słowa już czekają.",
+	"occasions": {
+		"birthday": "Urodziny", "mothers_day": "Dzień Matki", "fathers_day": "Dzień Ojca", "grandmothers_day": "Dzień Babci", "grandfathers_day": "Dzień Dziadka",
+		"womens_day": "Dzień Kobiet", "mens_day": "Dzień Chłopaka", "childrens_day": "Dzień Dziecka"
+	},
+	"tones": { "tender": "Czule", "funny": "Z humorem", "proud": "Z dumą", "nostalgic": "Z nostalgią", "short": "Krótko" },
+	"toneHints": {
+		"tender": "Ciepło i cicho, do czytania dwa razy",
+		"funny": "Żeby był śmiech jeszcze przed tortem",
+		"proud": "To, co podziwiasz, powiedziane na głos",
+		"nostalgic": "Mała scena, którą pamiętacie razem",
+		"short": "Jedno zdanie, które wystarczy"
+	},
+	"today": "Dziś",
+	"tomorrow": "Jutro",
+	"inDays": "Za {n} dni",
+	"turns": "{age}. urodziny",
+	"title": "Życzenia",
+	"upcoming": "Najbliższe",
+	"upcomingEmpty": "Na razie nie ma komu składać życzeń. Wybierz „To ja” w Ustawieniach i dodaj daty urodzenia.",
+	"chooseTone": "Jak chcesz to powiedzieć?",
+	"chooseHint": "Każdy wybór otwiera gotową kartkę na naszej stronie. Przed wysłaniem możesz zmienić wszystko.",
+	"make": "Zrób prezent",
+	"sent": "Prezent wysłany",
+	"myGifts": "Moje prezenty",
+	"beta": "Beta",
+	"opening": "Otwieranie…",
+	"openError": "Strona się nie otworzyła. Sprawdź połączenie i spróbuj ponownie.",
+	"settings": {
+		"title": "Życzenia",
+		"on": "Przypominaj o życzeniach",
+		"onSub": "O 10:00 dzień wcześniej i o 9:00 tego dnia, jeśli nic jeszcze nie wysłano",
+		"extended": "Dalsza rodzina",
+		"extendedSub": "Ciocie, wujkowie, kuzynostwo, siostrzeńcy i bratankowie",
+		"country": "Daty świąt",
+		"people": "Osoby",
+		"peopleSub": "Wyłącz tych, o których nie chcesz przypomnień",
+		"note": "Przypomnienia są planowane na tym telefonie. Kiedy robisz prezent, zapisujemy go na naszym serwerze, żeby link działał.",
+		"permission": "Powiadomienia dla Family Tree są wyłączone. Włącz je w ustawieniach telefonu."
+	}
+}

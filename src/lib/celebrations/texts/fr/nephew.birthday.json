@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Un petit poids sur mon bras",
+			"body": "On t’a posé là en me disant « attention à la tête ». Depuis, je fais attention à la tête, de loin, sans en avoir l’air. C’est devenu une seconde nature. Joyeux anniversaire, mon neveu, et couvre-la s’il fait froid."
+		},
+		{
+			"title": "Tu m’as gardé une chaise",
+			"body": "Il y avait du monde, tu as mis ton blouson dessus et tu as tenu bon jusqu’à ce que j’arrive. Je n’ai rien dit parce que j’avais la gorge un peu serrée. Merci, mon neveu. Je t’en garde une aussi. Bon anniversaire."
+		},
+		{
+			"title": "Chez moi, tu es chez toi",
+			"body": "Tu sais où sont les biscuits, tu sais que la poignée se tourne vers le haut, tu sais que je suis {content|contente}. Tu n’as donc même pas besoin de sonner. Joyeux anniversaire, mon neveu."
+		},
+		{
+			"title": "Je t’écoute grandir",
+			"body": "Pas les centimètres. Les phrases qui changent, les silences qui viennent, les blagues qui s’améliorent, un peu. J’ai une place de choix pour assister à tout ça, et je n’en perds pas une miette. Bon anniversaire, mon neveu."
+		}
+	],
+	"funny": [
+		{
+			"title": "Le château de six mille pièces",
+			"body": "Je te l’ai offert. J’ai ensuite passé un week-end à plat ventre à chercher une pièce grise parmi les grises. Je l’ai trouvée avec le pied. Joyeux anniversaire, mon neveu. Cette année, j’ai pris quelque chose de mou."
+		},
+		{
+			"title": "Tu m’as mis échec et mat",
+			"body": "En quatre coups, la bouche pleine, tout en suivant un dessin animé ou un match. J’avais un plan sur vingt coups, moi, il était superbe. Bon anniversaire, mon neveu. La prochaine fois, on joue aux dominos."
+		},
+		{
+			"title": "C’était censé rester entre nous",
+			"body": "La limonade, la descente en caddie, le petit incident avec la fontaine. Tu as tout raconté à table, avec les bruitages. J’ai regardé mon assiette avec beaucoup d’intérêt. Joyeux anniversaire, mon neveu, mon cher traître."
+		},
+		{
+			"title": "Le chatouilleur chatouillé",
+			"body": "J’étais imbattable. Et puis un jour tu as trouvé le point faible, juste sous les côtes, et mon règne a pris fin sur le tapis. Je signe la capitulation. Bon anniversaire, mon neveu, et pitié."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu m’as posé la bonne question",
+			"body": "Tout le monde parlait de moi au passé, à propos d’un projet que j’avais laissé tomber. Toi, tu as demandé : « et tu reprends quand ? » J’ai repris le lendemain. Merci, mon neveu. Joyeux anniversaire à toi."
+		},
+		{
+			"title": "Tu es resté pour ranger",
+			"body": "La fête était finie, les autres avaient disparu, et tu empilais les chaises en sifflant. On apprend beaucoup sur quelqu’un à cette heure-là. J’ai pris l’autre pile et je n’ai rien dit. Bon anniversaire, mon neveu."
+		},
+		{
+			"title": "Tu ris de toi le premier",
+			"body": "Tu tombes, tu te trompes de mot, tu mets du sel dans le café, et tu en fais une histoire qui tient la soirée. C’est une forme de courage, tu sais. Joyeux anniversaire, mon neveu, et à la prochaine catastrophe."
+		},
+		{
+			"title": "J’ai changé grâce à toi",
+			"body": "Tu m’as demandé pourquoi je faisais toujours comme ça, et je n’ai trouvé aucune réponse. Alors j’ai essayé autrement. Il n’y a pas tant de gens qui m’ont fait bouger. Bon anniversaire, mon neveu, et continue tes « pourquoi »."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Un géant dans le jardin",
+			"body": "Tu étais debout sur mes pieds, je marchais, et tu donnais les ordres. À gauche, à droite, écrase le château. J’ai eu mal aux orteils pendant trois jours. Joyeux anniversaire, mon neveu. Le géant se porte bien, il te salue."
+		},
+		{
+			"title": "Tu m’attendais à la fenêtre",
+			"body": "Je voyais d’abord deux mains, puis un nez écrasé contre la vitre, puis plus rien, parce que tu courais déjà vers la porte. Il restait la marque du nez. On ne m’a jamais mieux accueilli{|e}. Bon anniversaire, mon neveu."
+		},
+		{
+			"title": "Le bonnet péruvien",
+			"body": "Je te l’avais rapporté, il était bien trop grand et il grattait. Tu l’as gardé pour manger, pour dormir et pour le bain. J’ai compris ce jour-là que je pouvais encore t’épater. Joyeux anniversaire, mon neveu."
+		},
+		{
+			"title": "Les deux derniers sur la plage",
+			"body": "Ou au parc, ou à la fête, on finissait toujours les derniers, toi et moi. On disait « encore cinq minutes » d’une seule voix, et on ne savait plus lequel était l’adulte. Moi non plus. Bon anniversaire, mon neveu."
+		}
+	],
+	"short": [
+		{
+			"title": "Bon anniversaire, mon neveu",
+			"body": "La poignée se tourne toujours vers le haut."
+		},
+		{
+			"title": "Salut, mon géant",
+			"body": "C’est moi qui monterai sur tes pieds un jour. Joyeux anniversaire."
+		},
+		{
+			"title": "Un neveu comme toi",
+			"body": "J’aurais signé tout de suite, même sans lire. Joyeux anniversaire."
+		},
+		{
+			"title": "Rien que pour toi",
+			"body": "Une part de gâteau, et un secret que tu ne raconteras pas à table."
+		}
+	]
+}

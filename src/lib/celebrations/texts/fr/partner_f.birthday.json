@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Je dors de ton côté",
+			"body": "Quand tu n’es pas là, je change de place dans le lit. L’oreiller sent toi, et le livre est ouvert à la page où tu t’es endormie. Je ne te l’avais jamais dit. Joyeux anniversaire, mon amour. C’est bien mieux quand je dois te rendre la place."
+		},
+		{
+			"title": "Tu ris toute seule en lisant",
+			"body": "Je lève les yeux, tu dis « non, rien », et tu continues. Je passerais des soirées entières à attendre le prochain « non, rien ». Pour ton anniversaire, je te souhaite des livres très drôles, et moi dans le fauteuil d’à côté."
+		},
+		{
+			"title": "Le petit mot « nous »",
+			"body": "Un jour je l’ai dit au téléphone sans y penser : « nous, on viendra dimanche ». J’ai raccroché et je suis {resté|restée} là, avec un sourire idiot. Bon anniversaire à toi, qui tiens la meilleure moitié de ce mot."
+		},
+		{
+			"title": "Ta main cherche la mienne",
+			"body": "Dans la rue, au cinéma, au milieu d’une phrase adressée à quelqu’un d’autre. Tu ne regardes même pas, tu trouves. À chaque fois, quelque chose se range en moi. Joyeux anniversaire, mon cœur."
+		}
+	],
+	"funny": [
+		{
+			"title": "« Non merci, je ne prends pas de frites »",
+			"body": "Puis une. Puis « juste celle-là, elle dépasse ». J’ai fini par commander une grande sans rien dire, pour la paix du ménage. Bon anniversaire à la femme de ma vie, qui n’avait pas faim."
+		},
+		{
+			"title": "Opération pieds froids",
+			"body": "Tu attends que je sois bien au chaud, presque {endormi|endormie}, et là, sans sommation, deux glaçons contre mes mollets. J’ai crié plusieurs fois. Je recommencerais tous les soirs. Joyeux anniversaire, ma banquise."
+		},
+		{
+			"title": "Qu’est-ce qu’on mange ce soir ?",
+			"body": "« Comme tu veux. » Des pâtes ? « Pas des pâtes. » Une omelette ? « Bof. » Pour ton anniversaire, je prends enfin une décision {tout seul, comme un grand|toute seule, comme une grande}. Ce sera un gâteau, et c’est non négociable."
+		},
+		{
+			"title": "Quatorze photos du même plat",
+			"body": "Mes pâtes ont refroidi pendant que tu cherchais la lumière. Je tenais la bougie, puis la serviette, puis ma langue. Je dois admettre qu’elles étaient très belles. Bon anniversaire à mon artiste, et bon appétit, un jour."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu vas vers celui qui est seul",
+			"body": "Dans chaque soirée, il y a quelqu’un près du buffet qui fait semblant de lire son téléphone. En dix minutes, tu l’as fait rire. Je te regarde de loin et je me dis : je rentre avec elle. Joyeux anniversaire, mon amour."
+		},
+		{
+			"title": "Tu avais peur et tu y es allée",
+			"body": "Je t’ai vue respirer un grand coup, vérifier ton sac trois fois et passer la porte. Les autres ont vu quelqu’un de sûr de soi. Moi, j’ai vu tout le courage. Bon anniversaire, mon amour. Je t’attendais de l’autre côté, tu sais."
+		},
+		{
+			"title": "Tu tiens à tes idées",
+			"body": "J’adore le moment où tu te redresses sur ta chaise et que tu dis « attends, non ». Tu m’as fait changer d’avis plus souvent que je ne l’avoue. Joyeux anniversaire à la tête que j’aime le plus."
+		},
+		{
+			"title": "Rien n’est petit pour toi",
+			"body": "Tu choisis un ruban, un mot, un fruit, avec la même attention que si la journée en dépendait. Du coup, avec toi, un mardi ordinaire a de l’allure. Je ne m’y habitue pas, et c’est tant mieux. Bon anniversaire, ma belle."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Quatre brouillons pour deux lignes",
+			"body": "Mon premier message, je l’ai réécrit, relu, et envoyé en fermant les yeux. Ensuite j’ai retourné le téléphone sur la table, comme s’il allait mordre. Tu as répondu. Tu ne sauras jamais à quel point tu as répondu. Joyeux anniversaire."
+		},
+		{
+			"title": "Le chemin le plus long",
+			"body": "Au début, on faisait des détours absurdes pour ne pas arriver trop vite. On a dû passer trois fois devant la même pharmacie. Je refais ce détour quand tu veux, ma chérie. Bon anniversaire, et prends une veste, ça va être long."
+		},
+		{
+			"title": "La première fois que tu as ri",
+			"body": "Pas le rire poli, l’autre, celui qui te plie en deux et qui fait un drôle de bruit à la fin. J’ai su que j’étais {perdu|perdue}. Depuis, je dis des bêtises à plein temps pour l’entendre. Joyeux anniversaire, mon amour."
+		},
+		{
+			"title": "Notre premier dîner",
+			"body": "J’avais prévu quelque chose d’élégant. C’était trop cuit, ou pas assez, je ne l’ai jamais su, parce qu’on n’arrêtait pas de parler. C’est encore ma référence en matière de grande cuisine. Bon anniversaire, mon amour. Je resservirais bien la même chose."
+		}
+	],
+	"short": [
+		{
+			"title": "Joyeux anniversaire, mon amour",
+			"body": "Fais un vœu. Le mien est en train de lire cette carte."
+		},
+		{
+			"title": "Encore toi",
+			"body": "C’est ma réponse à toutes les questions. Bon anniversaire, mon cœur."
+		},
+		{
+			"title": "Tu peux piquer dans mon assiette",
+			"body": "Aujourd’hui et toute la vie. Joyeux anniversaire."
+		},
+		{
+			"title": "Il était une fois toi",
+			"body": "Et je veux connaître toute la suite. Bon anniversaire, ma chérie."
+		}
+	]
+}

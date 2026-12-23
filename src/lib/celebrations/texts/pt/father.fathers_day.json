@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "O lado de fora da calçada",
+			"body": "Você sempre trocava de lugar comigo, sem falar nada, para ficar do lado dos carros. Achei que fosse mania. Era você inteiro, pai, resumido num passo para a esquerda. Feliz Dia dos Pais."
+		},
+		{
+			"title": "Eu conhecia o seu assobio",
+			"body": "Podia ter cem crianças na praça. Vinham duas notas e só uma levantava a cabeça. Não era bronca, era “hora de ir”, e eu ia correndo. Queria que hoje você ouvisse o meu, pai: duas notas, do mesmo jeito, dizendo que te amo."
+		},
+		{
+			"title": "Você não sabia o que dizer",
+			"body": "Então sentou do meu lado e ficou. Depois de um tempo ofereceu metade de uma tangerina. Foi o melhor conselho que já recebi, pai. Neste Dia dos Pais, {obrigado|obrigada} por nunca ter ido embora só porque faltavam as palavras."
+		},
+		{
+			"title": "Sua camiseta era meu pijama",
+			"body": "Batia no joelho, tinha a gola frouxa e o seu cheiro. Dentro dela não entrava pesadelo nenhum. Acho que foi a primeira coisa que herdei de você, pai, e continua sendo a que me serve melhor. Feliz Dia dos Pais."
+		}
+	],
+	"funny": [
+		{
+			"title": "Este ano não é meia",
+			"body": "Nem carteira, nem kit com sabonete, nem caneca de melhor pai do mundo, que você já tem três e só uma é verdadeira. Pensei muito, pai, e decidi te dar o que você sempre diz que quer: nada. Mas embrulhado com carinho. Feliz Dia dos Pais."
+		},
+		{
+			"title": "“Já está saindo”",
+			"body": "Você falou isso ao meio-dia, com o pegador na mão. Às duas ainda estava saindo. Às três a gente já tinha almoçado pão de alho e perdido a esperança. Aí a carne chegou, perfeita, e ninguém lembrou de reclamar. Feliz Dia dos Pais, mestre da brasa."
+		},
+		{
+			"title": "Sobraram quatro parafusos",
+			"body": "“O fabricante manda a mais.” Claro, pai. O manual ainda está fechado no plástico, a estante inclina levemente para o norte e você olha para ela com um orgulho que me emociona. Feliz Dia dos Pais. Ninguém encosta nela."
+		},
+		{
+			"title": "Vira onde era a padaria",
+			"body": "Segue até a casa que foi do seu Osmar, passa a árvore que cortaram e pergunta. Pai, você me explica o caminho por uma cidade que não existe mais, e o incrível é que eu chego. Feliz Dia dos Pais para o meu GPS de memória."
+		}
+	],
+	"proud": [
+		{
+			"title": "“{Esse é meu filho|Essa é minha filha}”",
+			"body": "Você me apresenta para todo mundo, do vizinho ao moço do gás, com a mesma cara de quem ganhou um prêmio. Queria te contar que faço igual quando você não está. “Meu pai”, eu digo, e estufo o peito. Feliz Dia dos Pais."
+		},
+		{
+			"title": "Você mudou de opinião por minha causa",
+			"body": "A gente discutiu feio, você saiu, deu uma volta e voltou dizendo “pensei no que você falou”. Nunca esqueci, pai. Muita gente prefere perder a pessoa a perder a discussão. Você preferiu ficar comigo. É disso que me orgulho."
+		},
+		{
+			"title": "Você bateu palma para o outro time",
+			"body": "Eu tinha perdido, estava de cara amarrada, e você ali aplaudindo quem ganhou de mim. Fiquei uma fera. Hoje entendo a aula inteira que cabia naquelas palmas. Feliz Dia dos Pais para quem me ensinou a perder sem virar perdedor."
+		},
+		{
+			"title": "Você nunca disse que foi difícil",
+			"body": "Descobri aos poucos, juntando uma conversa daqui, um silêncio dali. Quanta coisa você carregou sem fazer barulho, pai, só para eu achar que a vida era leve. Eu achei. Missão cumprida. E tenho um orgulho enorme de você."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "“Segura a lanterna direito”",
+			"body": "Eu apontava para a sua mão, para a parede, para o gato imaginário, menos para o parafuso. Você bufava, eu segurava o riso e nenhum de nós ia embora. Entendo zero de encanamento, pai. Mas sei exatamente onde eu queria estar. Feliz Dia dos Pais."
+		},
+		{
+			"title": "Gravata de cartolina",
+			"body": "Feita na escola, com guache que não secou direito e elástico apertado demais. Você passou o domingo inteiro com ela no pescoço, almoçou com ela, recebeu visita com ela. Pai, nunca vi homem mais elegante. Feliz Dia dos Pais."
+		},
+		{
+			"title": "Espuma de barbear na ponta do nariz",
+			"body": "Eu ficava na porta do banheiro só para assistir. Você fazia careta de um lado, careta do outro, e no fim sujava meu nariz como quem carimba um documento. Pronto, eu estava {liberado|liberada} para o dia. Saudade desse carimbo, pai."
+		},
+		{
+			"title": "Eu perguntava, você narrava",
+			"body": "“Quem é aquele? Por que apitou? Já acabou?” Você perdeu metade daquele jogo me explicando o impedimento com dois copos e um saleiro. Continuo sem entender muito bem. Mas pergunta de novo se quero ver com você, pai. Quero sempre."
+		}
+	],
+	"short": [
+		{
+			"title": "Pai, deu certo",
+			"body": "Seja lá o que você estava tentando fazer comigo. {Obrigado|Obrigada}."
+		},
+		{
+			"title": "Ainda procuro você na arquibancada",
+			"body": "Em tudo o que faço. Feliz Dia dos Pais."
+		},
+		{
+			"title": "Seu lugar no sofá está garantido",
+			"body": "O do meu lado também. Feliz Dia dos Pais."
+		},
+		{
+			"title": "Puxei a você",
+			"body": "Reclamam de mim com frequência. Eu agradeço. Feliz Dia dos Pais."
+		}
+	]
+}

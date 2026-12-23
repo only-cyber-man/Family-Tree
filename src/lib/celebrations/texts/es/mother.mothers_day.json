@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Hasta oír la llave",
+			"body": "Yo entraba de puntillas, con los zapatos en la mano, y desde el fondo del pasillo llegaba tu voz: «¿ya estás?». Ya estoy, mamá. No sé cuántas horas de sueño te debo. Hoy, Día de la Madre, duerme la siesta entera, que estamos todos."
+		},
+		{
+			"title": "La naranja, sin un solo hilo blanco",
+			"body": "Me la dabas pelada, en gajos, limpia del todo. Tardabas más en prepararla que yo en comérmela. He tenido que pelar muchas naranjas para darme cuenta de lo que había en aquel plato. Feliz Día de la Madre."
+		},
+		{
+			"title": "La segunda vez que preguntas",
+			"body": "«¿Estás bien?» «Sí.» Pausa. «¿Seguro?» La primera la hace cualquiera, por educación. La segunda es solo tuya, y casi siempre es la que me hace falta. Gracias por no quedarte nunca con mi primer sí, mamá."
+		},
+		{
+			"title": "Esa foto de tu cartera",
+			"body": "La que tiene las esquinas gastadas y yo salgo con el flequillo torcido. Te he dado otras mejores y nunca la has cambiado. Me gusta saber que voy contigo a todas partes, también a la farmacia. Feliz Día de la Madre."
+		}
+	],
+	"funny": [
+		{
+			"title": "La bolsa de las bolsas",
+			"body": "Prometí que en mi casa no habría una. Hoy la he abierto para guardar una bolsa y he sentido tu mirada de aprobación desde la distancia. Has ganado, mamá. Feliz Día de la Madre. Es de las grandes y tiene bolsas de las buenas."
+		},
+		{
+			"title": "Extravío de recipientes",
+			"body": "Según tus registros, me he llevado nueve con su tapa y he devuelto tres, uno de ellos sin tapa. Reconozco los hechos. Solicito, por el Día de la Madre, un indulto. Y si pudiera ser, unas lentejas para el camino."
+		},
+		{
+			"title": "Si todos se tiran por un puente",
+			"body": "He tenido años para pensar en tu pregunta, mamá, y ya puedo contestar: depende de la altura, de si hay agua y de quién va delante. No era la respuesta que querías. Feliz Día de la Madre de parte de tu caso más difícil."
+		},
+		{
+			"title": "Siete llamadas perdidas",
+			"body": "Se me cae el alma. Marco temblando. Y tú, tan tranquila: «nada, ¿cómo era lo de quitar el sonido?». Feliz Día de la Madre, mamá. Es ese botón del lado. No, el otro. Ahora no me oyes, claro."
+		}
+	],
+	"proud": [
+		{
+			"title": "Todo eso cabía en tu cabeza",
+			"body": "El día de gimnasia, la autorización firmada, la talla de cada zapato, quién no se hablaba con quién y qué había en la nevera. Sin agenda y sin avisar a nadie de lo que pesaba. Hoy te lo reconozco en voz alta, mamá. Menuda cabeza."
+		},
+		{
+			"title": "Sabes decir que no",
+			"body": "Lo dices tranquila, sin tres excusas detrás, y luego sigues poniendo la mesa. Antes me desesperaba. Ahora ensayo tus noes delante del espejo antes de ciertas reuniones. Feliz Día de la Madre a mi referencia en la materia."
+		},
+		{
+			"title": "«¿Y ahora qué hacemos?»",
+			"body": "Yo traía a casa una mala nota, un disgusto, algo roto. Tú pasabas por alto el sermón y hacías esa pregunta, en plural. Nunca me dejaste a solas con un problema, ni siquiera con los que me busqué. Estoy {orgulloso|orgullosa} de ti, mamá."
+		},
+		{
+			"title": "No fue instinto",
+			"body": "La gente dice que a las madres les sale solo, y yo te vi buscar, dudar, probar otra cosa al día siguiente. Lo tuyo fue trabajo, y del fino. Quitarle mérito llamándolo magia sería injusto. Feliz Día de la Madre, mamá. Qué bien lo hiciste."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Te encontraba entre el público",
+			"body": "Salía al escenario con mi disfraz de árbol y no veía a nadie, solo luces. Hasta que daba contigo, tercera fila, moviendo los labios con mi frase. Era una frase corta. Te la sabías mejor que yo. Feliz Día de la Madre."
+		},
+		{
+			"title": "Colonia y para la calle",
+			"body": "Raya al lado, el cuello bien puesto y aquel chorro frío en la cabeza que me hacía encoger los hombros. «Ahora sí.» Alguien ha pasado hoy con ese olor y me he dado la vuelta por si eras tú. Feliz Día de la Madre."
+		},
+		{
+			"title": "Un martes con fiebre",
+			"body": "Sin colegio, con el sofá hecho cama y la tele de la mañana, que era otro mundo. Venías a cada rato a tocarme la cara con el dorso de la mano. Me encontraba fatal y no quería que se acabara. Gracias por aquellos martes, mamá."
+		},
+		{
+			"title": "La merienda en papel de aluminio",
+			"body": "Tú en el banco del parque y yo viniendo a dar un mordisco y marchándome otra vez, sin parar de correr. Guardabas lo que quedaba en la mano hasta la siguiente vuelta. Siempre estaba ahí. Feliz Día de la Madre, mamá."
+		}
+	],
+	"short": [
+		{
+			"title": "Mamá, dos cosas",
+			"body": "Que te quiero y que ya he comido. Feliz Día de la Madre."
+		},
+		{
+			"title": "Me has salido buenísima",
+			"body": "Ya que nunca lo dice nadie en esta dirección. Feliz Día de la Madre."
+		},
+		{
+			"title": "Hoy no recojas nada",
+			"body": "Ni el plato, ni la mesa, ni a mí. Feliz Día de la Madre."
+		},
+		{
+			"title": "Mi palabra más antigua",
+			"body": "Mamá. La sigo diciendo cada vez que algo me sale bien."
+		}
+	]
+}

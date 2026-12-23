@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Hoy celebro que existes",
+			"body": "Que se te caen las medias, que cantas en el pasillo, que me cuentas los sueños aunque duren más que la noche. No tienes que hacer nada especial para que te quiera, ahijada. Basta con que sigas ahí. Feliz Día del Niño."
+		},
+		{
+			"title": "Un sitio secreto en mi casa",
+			"body": "Es el tercer cajón. Ahí hay ceras, papel y algo dulce, y nadie lo abre sin tu permiso. Me gusta verlo cerrado y saber para quién es. Feliz Día del Niño, ahijada. Ven a revisarlo pronto."
+		},
+		{
+			"title": "Cuéntamelo desde el principio",
+			"body": "Con lo que dijo ella, lo que dijiste tú y la cara que puso la maestra. No voy a mirar el reloj ni a terminarte las frases. Que haya siempre alguien escuchándote así es mi deseo para ti. Feliz Día del Niño, ahijada."
+		},
+		{
+			"title": "Si un día te da miedo algo",
+			"body": "Me lo dices y lo miramos entre {los dos|las dos}, despacio, primero de lejos. Yo también tengo unos cuantos, ahijada, y los miedos en compañía se vuelven bastante enanos. Feliz Día del Niño y un abrazo de los que aprietan."
+		}
+	],
+	"funny": [
+		{
+			"title": "Me pintaste las uñas",
+			"body": "Las uñas, los dedos y un poco la silla. Cada una de un color, porque «así combinas con todo». Tenía una reunión al día siguiente, ahijada, y fui el centro de atención. Feliz Día del Niño. ¿Hay hueco esta semana?"
+		},
+		{
+			"title": "Restaurante de barro",
+			"body": "Pedí sopa de hojas y me trajiste pastel de tierra, porque la sopa se había acabado. Comí fingiendo muchísimo. Luego pasaste la cuenta: mil millones. Feliz Día del Niño, ahijada. ¿Aceptas que te pague con un helado de verdad?"
+		},
+		{
+			"title": "Tus normas de circulación",
+			"body": "Por las rayas blancas, sí. Por las negras, cocodrilos. Me tuviste saltando un paso de peatones delante de toda la calle, con el maletín en la mano. Llegué {vivo|viva} al otro lado gracias a ti. Feliz Día del Niño, ahijada."
+		},
+		{
+			"title": "Mi examen de princesas y dinosaurios",
+			"body": "Confundí dos nombres y me miraste con una mezcla de pena y cariño. Me dejaste repetir. He estudiado toda la semana, ahijada, y creo que ya distingo la del vestido azul del triceratops. Feliz Día del Niño."
+		}
+	],
+	"proud": [
+		{
+			"title": "Le prestaste tu juguete preferido",
+			"body": "Te costó. Lo apretaste una última vez, le explicaste cómo se agarraba de la oreja y se lo diste. Lo vigilaste un rato, claro. Yo vi en ti una generosidad enorme, de las que cuestan, ahijada. Feliz Día del Niño."
+		},
+		{
+			"title": "Pones nombre a lo que sientes",
+			"body": "«Estoy enfadada, pero más bien triste.» Hay personas enteras que no han llegado nunca a esa frase. Tú la dijiste con migas en la barbilla. Me quedé sin palabras, ahijada, y mira que hablo. Feliz Día del Niño."
+		},
+		{
+			"title": "Saliste al escenario de lechuga",
+			"body": "Era un papel corto y lo hiciste con toda el alma. No he visto lechuga con más presencia. Cuando saludaste con las hojas, me levanté yo y se levantó el de al lado, que no te conocía. Feliz Día del Niño, ahijada."
+		},
+		{
+			"title": "Quieres saberlo todo",
+			"body": "Cuánto pesa una nube. Si las sombras se cansan. Me lo preguntas a mí, con una confianza que no merezco, y luego corremos a buscarlo. He aprendido más contigo que en muchos libros gordos, ahijada. Feliz Día del Niño."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Tu primer helado",
+			"body": "Pusiste cara de haber sido engañada, luego de estar pensándolo y luego metiste la nariz entera. Tengo la servilleta en la memoria, porque hizo falta un paquete. Feliz Día del Niño, ahijada. Hoy pedimos dos bolas y babero."
+		},
+		{
+			"title": "Empujar aquel carrito",
+			"body": "Me lo dejaron un rato y yo miraba más dentro que hacia delante. Me choqué con un banco y con una señora. Tú seguías despierta, muy atenta, como quien evalúa al chófer. Creo que aprobé, ahijada. Feliz Día del Niño."
+		},
+		{
+			"title": "Sabías decir solo media palabra",
+			"body": "Me señalaste y soltaste algo parecido a mi nombre, sin las consonantes. Di dos vueltas al salón contándoselo a todos. Desde entonces es mi nombre oficial en tu casa, ahijada, y me lo pondría en el pasaporte. Feliz Día del Niño."
+		},
+		{
+			"title": "Tu manita dentro del guante",
+			"body": "Tardábamos diez minutos en meter cada dedo en su casa, y siempre había dos viviendo juntos en la misma. Salíamos así, qué más daba. Todavía me acuerdo de esos dos vecinos. Feliz Día del Niño, ahijada."
+		}
+	],
+	"short": [
+		{
+			"title": "Vale por una tarde conmigo",
+			"body": "El plan lo eliges tú, ahijada. Feliz Día del Niño."
+		},
+		{
+			"title": "Que hoy no te toque sopa",
+			"body": "Y, si te toca, llámame. Feliz Día del Niño, ahijada."
+		},
+		{
+			"title": "Mil saltos para ti",
+			"body": "Yo doy tres y tú los demás. Feliz Día del Niño, ahijada."
+		},
+		{
+			"title": "Pompas de jabón y nada más",
+			"body": "Así te deseo el Día del Niño, ahijada: ligero y con brillo."
+		}
+	]
+}

@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Descansa de ser fuerte",
+			"body": "Apoya aquí la cabeza y no me cuentes nada, o cuéntamelo todo, o quédate dormido a mitad de una palabra. Yo vigilo el teléfono y la puerta. Hoy es el Día del Hombre, amor, y el mío tiene la tarde libre."
+		},
+		{
+			"title": "Cómo tratas las cosas pequeñas",
+			"body": "Sacas las arañas a la calle en un vaso. Enderezas la planta que se tuerce. Me subes la cremallera del abrigo hasta arriba y le das un golpecito. Me enamoré de esas manos por lo que hacen cuando nadie las mira. Feliz Día del Hombre."
+		},
+		{
+			"title": "Tu cara cuando lees mis mensajes",
+			"body": "Te vi una vez sin que lo supieras, de pie en la calle, esperándome. Sonreíste a la pantalla y era algo mío, una tontería sobre un pato. Desde entonces me esfuerzo más con las tonterías. Feliz Día del Hombre, mi amor."
+		},
+		{
+			"title": "El hombre con quien no actúo",
+			"body": "Contigo no ensayo la cara ni cuido la frase. Puedo estar de mal humor, cantar fatal o quedarme en blanco, y tú sigues pelando la mandarina y me das la mitad. No sabía que se podía vivir tan suelto. Feliz Día del Hombre."
+		}
+	],
+	"funny": [
+		{
+			"title": "Estás resfriado, no naufragado",
+			"body": "Me has dictado tus últimas voluntades con treinta y siete y dos. Te he llevado sopa, te he buscado el pañuelo bueno y he prometido cuidar de tu bicicleta. Vas a salir de esta, mi amor. Feliz Día del Hombre. Suénate."
+		},
+		{
+			"title": "Todas las bolsas en un viaje",
+			"body": "Cuatro en cada brazo, los dedos morados y las llaves en la boca. Puedo ayudarte, amor. Podemos bajar otra vez. No existe la medalla que crees que existe. Pero qué entrada tan triunfal. Feliz Día del Hombre a mi campeón."
+		},
+		{
+			"title": "Tu camiseta histórica",
+			"body": "Tiene tres agujeros, ninguno previsto para la cabeza, y «todavía está buena». La he escondido y ha vuelto. La he tendido lejos y ha vuelto. Creo que ya es de la familia. Feliz Día del Hombre, mi amor, a ti y a ella."
+		},
+		{
+			"title": "Cuentas la película mientras la vemos",
+			"body": "«Ese es el malo.» «Fíjate en la maleta.» «Yo esto lo habría hecho de otra forma.» Pagamos una entrada y me llevo dos películas, y la tuya tiene mejor final. Feliz Día del Hombre, cariño. Ahora calla, que es el malo."
+		}
+	],
+	"proud": [
+		{
+			"title": "Preguntas «¿y tú qué necesitas?»",
+			"body": "Y lo preguntas de verdad, con el tenedor quieto. Muchos vienen con la solución en la mano antes de oír la mitad. Tú esperas. Me sigue sorprendiendo la paz que da vivir al lado de alguien así. Feliz Día del Hombre, amor."
+		},
+		{
+			"title": "Dijiste que ibas y fuiste",
+			"body": "Era lejos, era tarde y era por alguien que ya no lo esperaba. Volviste cansado y dijiste que había sido «un ratito». Yo te calenté la cena y te miré comer con todo mi orgullo sentado a la mesa. Feliz Día del Hombre."
+		},
+		{
+			"title": "Tratas bien al que no conoces",
+			"body": "Al que llama por error le deseas buen día. Al camarero nuevo le dices que no pasa nada, con la sopa todavía en la manga. Yo pongo cara de normalidad, amor, pero por dentro doy volteretas. Feliz Día del Hombre."
+		},
+		{
+			"title": "Vas cambiando y te das cuenta",
+			"body": "«Eso antes lo hacía mal», me dices, y te encoges de hombros, y ya lo haces de otra manera. Yo celebro que te guste más crecer que tener razón. Pocas cosas me parecen más atractivas. Feliz Día del Hombre, mi amor."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Lo que llevabas puesto",
+			"body": "La camisa azul, arrugada en el lado izquierdo, y un hilo suelto en la manga. No escuché ni tu apellido por estar mirando el hilo. Luego me lo tuviste que repetir. Repítemelo hoy, si quieres. Feliz Día del Hombre, cariño."
+		},
+		{
+			"title": "El primer «nosotros»",
+			"body": "Se te escapó hablando con el camarero: «nosotros vamos a compartir el postre». Yo me puse a estudiar la carta para disimular. No me acuerdo del postre. De la palabra, sí. Feliz Día del Hombre, amor mío."
+		},
+		{
+			"title": "Te quedaste cinco minutos más",
+			"body": "Eso dijiste, ya con el abrigo. Se hizo de día y hablábamos en el suelo de la cocina, con una taza cada uno y las piernas dormidas. Creo que esos cinco minutos no han terminado todavía. Feliz Día del Hombre, mi amor."
+		},
+		{
+			"title": "Tu olor en una bufanda",
+			"body": "Te la olvidaste en mi casa las primeras semanas. Yo dije que no la encontraba. Estaba debajo de mi almohada, y me declaro culpable. La puedes recuperar cuando quieras, a condición de que vengas dentro. Feliz Día del Hombre."
+		}
+	],
+	"short": [
+		{
+			"title": "Mi hombre preferido",
+			"body": "Y mira que te conozco. Feliz Día del Hombre."
+		},
+		{
+			"title": "Ven, que te despeino",
+			"body": "Es mi forma de felicitarte. Feliz Día del Hombre, amor."
+		},
+		{
+			"title": "Tú pones la siesta",
+			"body": "Yo pongo el hombro. Feliz Día del Hombre, mi amor."
+		},
+		{
+			"title": "Lo nuestro me gusta",
+			"body": "Y tú, más. Feliz Día del Hombre, cariño."
+		}
+	]
+}

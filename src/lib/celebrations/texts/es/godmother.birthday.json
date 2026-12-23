@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Alguien pensó en ti para mí",
+			"body": "Yo no pude opinar, tenía otras preocupaciones, como dormir y babear. Pero si me hubieran dejado elegir madrina con conocimiento de causa, habría señalado con el dedito hacia el mismo sitio. Feliz cumpleaños, madrina."
+		},
+		{
+			"title": "Estabas sin estar encima",
+			"body": "Una postal, una llamada, una pregunta que nadie más me hacía. Nunca pediste cuentas y siempre te enteraste de lo importante. Me gusta tener en la vida a alguien así, un poco de reojo y siempre a favor. Hoy, que es tu cumpleaños, te miro yo de frente, madrina."
+		},
+		{
+			"title": "Con mi nombre escrito a mano",
+			"body": "Tus sobres llevaban mi nombre con una letra muy cuidada, como si yo fuera alguien. Los abría despacio para no romperla. Hoy te escribo yo y he puesto la mejor letra que tengo. Feliz cumpleaños, madrina querida."
+		},
+		{
+			"title": "A ti te lo cuento de otra manera",
+			"body": "Sin la prisa de casa y sin miedo al «¿ves?». Haces una pausa, dices «¿y tú qué quieres?» y se me ordena todo. Una madrina debe de ser eso: alguien con quien uno se oye mejor. Feliz cumpleaños."
+		}
+	],
+	"funny": [
+		{
+			"title": "Se buscan zapatos de cristal",
+			"body": "He leído los cuentos y me consta que las madrinas traen carroza, vestido y calabaza. Yo tengo un paraguas que me regalaste y funciona estupendamente. No lo cambio. Feliz cumpleaños, madrina. ¿La varita la tienes en revisión?"
+		},
+		{
+			"title": "En aquella foto salgo gritando",
+			"body": "Tú, impecable, sonriendo a la cámara con un ser furioso y rojo en brazos. No soltaste la sonrisa ni un segundo. Ahí demostraste que valías para el puesto. Feliz cumpleaños, madrina. Prometo no gritar durante la tarta."
+		},
+		{
+			"title": "Regalos que hacían ruido",
+			"body": "Un tambor. Un silbato. Un pato con ruedas que graznaba. Los elegías con cariño y luego te ibas a tu casa, en silencio. Hoy entiendo el plan entero, madrina, y te admiro todavía más. Feliz cumpleaños. El tuyo no suena."
+		},
+		{
+			"title": "Guardaespaldas con pendientes",
+			"body": "Alguien insinuó que yo tenía la culpa y tú dejaste la taza en el plato, muy despacito. Con eso bastó. Creo que la tenía, por cierto. Feliz cumpleaños, madrina, y gracias por no preguntar demasiado."
+		}
+	],
+	"proud": [
+		{
+			"title": "Dijiste que sí",
+			"body": "A un título sin sueldo, sin horario y sin fecha de fin. Mucha gente lo acepta por la foto. Tú te lo tomaste en serio y se ha notado en cada año de mi vida. Qué {orgulloso|orgullosa} voy por ahí diciendo «mi madrina». Felicidades."
+		},
+		{
+			"title": "Vives a tu manera",
+			"body": "Cuando crecemos miramos cómo viven los demás y toma ideas. Yo te miraba a ti: tus libros, tus viajes contados, tu forma de no pedir perdón por reírte alto. Algo se me quedó, madrina. Ojalá mucho. Feliz cumpleaños."
+		},
+		{
+			"title": "Me tomaste en serio muy pronto",
+			"body": "Te dije lo que quería ser y no te reíste. Preguntaste por dónde iba a empezar. Era un plan disparatado, madrina, y tú buscaste un lápiz. De aquella pregunta he vivido muchos años. Feliz cumpleaños."
+		},
+		{
+			"title": "Tu consejo tenía razón y paciencia",
+			"body": "Me lo diste una vez y no lo repetiste. Tardé lo mío en llegar al mismo sitio por el camino largo, y al llegar no dijiste «te lo dije». Dijiste «qué bien, ¿comemos?». Cuánta clase, madrina. Feliz cumpleaños."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "El día que me sacabas a mí",
+			"body": "Solo a mí. Elegíamos algo pequeño: una película, un helado enorme, un paseo por una librería. Me preguntabas cosas como si yo fuera alguien de otro país. Volvía a casa andando distinto. ¿Y si por tu cumpleaños te saco yo, madrina?"
+		},
+		{
+			"title": "Tu perfume en mi abrigo",
+			"body": "Después de una visita tuya se quedaba allí hasta la semana siguiente. Yo hundía la nariz en la solapa por el camino al colegio. Hay olores que dicen «alguien ha venido a verte». El tuyo sigue siendo ese, madrina. Feliz cumpleaños."
+		},
+		{
+			"title": "Me leíste la dedicatoria en voz alta",
+			"body": "Fue el primer libro sin dibujos que me regalaron. Yo dije «gracias» con cierta sospecha. Luego lo leí de un tirón debajo de la manta y salí de allí con los ojos hinchados. Feliz cumpleaños, madrina. Lo conservo."
+		},
+		{
+			"title": "Una cadenita en una caja azul",
+			"body": "O una cucharilla, o una pulsera: algo diminuto que me guardaron «para cuando seas mayor». De vez en cuando lo pedía solo para mirarlo. Me hacía gracia tener ya un pasado. Feliz cumpleaños a quien me lo regaló."
+		}
+	],
+	"short": [
+		{
+			"title": "Madrina, qué buena elección",
+			"body": "Felicito a quien te nombró y, sobre todo, a ti. Feliz cumpleaños."
+		},
+		{
+			"title": "Tu {ahijado|ahijada} te piensa",
+			"body": "Hoy y muchos otros días sin avisar. Feliz cumpleaños, madrina."
+		},
+		{
+			"title": "Sin varita y con acierto",
+			"body": "Así haces tú la magia, madrina. Feliz cumpleaños."
+		},
+		{
+			"title": "Me tocó madrina de las buenas",
+			"body": "Lo digo cada vez que puedo. Feliz cumpleaños."
+		}
+	]
+}

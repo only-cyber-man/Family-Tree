@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Ich wurde befördert",
+			"body": "Ich hatte gar nichts dafür getan. Jemand rief an, und auf einmal war ich {Onkel|Tante}, mitten auf der Straße, mit einer Einkaufstüte in der Hand. Es ist bis heute der schönste Titel, den ich je bekommen habe. Alles Liebe zum Geburtstag, meine liebe Nichte."
+		},
+		{
+			"title": "Bei mir steht ein Fenster offen",
+			"body": "Ich mische mich nicht ein, dafür hast du andere. Aber falls du einmal jemanden brauchst, der dich gut kennt und trotzdem ein bisschen Abstand hat, dann ruf einfach hoch. Ich bin meistens da und mache Tee. Alles Liebe zum Geburtstag, liebe Nichte."
+		},
+		{
+			"title": "Ein bekanntes Gesicht, ganz neu",
+			"body": "Manchmal guckst du, und ich sehe jemanden aus unserer Familie. Dann sagst du etwas, und es ist jemand, den es noch nie gegeben hat. Ich freue mich an beidem. Herzlichen Glückwunsch zum Geburtstag, liebe Nichte, du schöne Mischung."
+		},
+		{
+			"title": "Dein Sprung in meine Richtung",
+			"body": "Du kündigst ihn nicht an. Tür auf, zwei Schritte Anlauf, und ich muss sehen, wo ich meine Tasche lasse. Falls du irgendwann damit aufhörst, weil man das so macht, dann sag mir bitte vorher Bescheid. Ich bin noch nicht so weit. Alles Liebe zum Geburtstag."
+		}
+	],
+	"funny": [
+		{
+			"title": "Vierzehn Bilder von uns beiden",
+			"body": "Auf dreizehn habe ich die Augen zu. Auf dem letzten habe ich sie offen, aber wie. Du hast natürlich dieses eine verschickt, an alle. Zum Geburtstag habe ich auch ein paar von dir herausgesucht, meine liebe Nichte. Lass uns verhandeln."
+		},
+		{
+			"title": "Ich habe dein Wort benutzt",
+			"body": "Dieses neue, das ihr jetzt alle sagt. Ich habe es beim Bäcker versucht, mit viel Selbstvertrauen. Es wurde still, und dann hat mir jemand einen Stuhl angeboten. Bitte erklär es mir noch mal, liebe Nichte. Zum Geburtstag sage ich lieber klassisch: Glückwunsch!"
+		},
+		{
+			"title": "Rückgabe am Abend, bestens gelaunt",
+			"body": "Das ist das Schöne an Nichten: Man füllt sie mit Limonade und Ideen ab, bringt sie nach Hause und fährt winkend davon. Was danach passiert, erfahre ich immer erst am nächsten Tag, in Großbuchstaben. Alles Gute zum Geburtstag, meine kleine Rakete!"
+		},
+		{
+			"title": "Stadt, Land, Fluss, Nichte",
+			"body": "Beruf mit Q: Quallendompteuse. Tier mit X: Xaver, der Hamster. Du argumentierst wie ein ganzes Gericht, und am Ende gebe ich dir zwanzig Punkte, nur damit wir weiterkommen. Etwas Liebes mit N? Da habe ich sofort was. Herzlichen Glückwunsch zum Geburtstag!"
+		}
+	],
+	"proud": [
+		{
+			"title": "Du liest das Kleingedruckte",
+			"body": "Du fragst nach, wenn alle anderen schon nicken. „Moment, wie genau?“ Damit hältst du manchmal den ganzen Verkehr auf, und meistens stellt sich heraus, dass es sich gelohnt hat. Bitte lass dir das nie abgewöhnen, liebe Nichte. Alles Liebe zum Geburtstag."
+		},
+		{
+			"title": "Meine Nichte hat das gemacht",
+			"body": "Ich habe es fotografiert, vergrößert und aufgehängt. Besuch wird bei mir erst einmal daran vorbeigeführt. Die Leute sagen „schön“, und ich sage: „Schauen Sie mal genauer.“ Dann schauen sie, und dann sagen sie es richtig. Herzlichen Glückwunsch, du Talent."
+		},
+		{
+			"title": "Laut sein, wenn es zählt",
+			"body": "Sonst bist du eher eine von den Leisen und guckst dir alles erst mal in Ruhe an. Aber als es ungerecht wurde, warst du auf einmal zu hören, und wie. Alle haben sich umgedreht, ich auch. Mir war ganz warm vor Stolz. Alles Liebe zum Geburtstag, liebe Nichte."
+		},
+		{
+			"title": "Du hast weitergeübt",
+			"body": "Ich habe es am Anfang gehört und innerlich gelitten, das darf ich heute zugeben. Du hast es auch gehört. Du hast trotzdem weitergemacht, Tag für Tag, denselben Takt. Und neulich saß ich da und hatte Tränen in den Augen, diesmal aus guten Gründen."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Fasching als halber Tiger",
+			"body": "Für die Hose hat der Stoff nicht mehr gereicht. Wir haben beschlossen, dass du ein Tiger bist, der gerade in einen Eimer Farbe steigt, und du hast das allen genau so erklärt. Den ersten Preis bekam eine Prinzessin. Das ist noch nicht vergessen. Alles Liebe, liebe Nichte."
+		},
+		{
+			"title": "Kirschkerne weit spucken",
+			"body": "Wir haben eine Linie auf den Boden gemalt und mit Schritten gemessen. Du hast geübt, bis die Bluse aussah wie nach einem Verbrechen. Weltmeisterin bist du bis heute, zumindest in unserer Liga. Herzlichen Glückwunsch zum Geburtstag, liebe Nichte. Titelverteidigung?"
+		},
+		{
+			"title": "Der Eintrag im Freundebuch",
+			"body": "Du hast mich gefragt, ob ich auch etwas hineinschreibe, zwischen lauter Kindern aus deiner Gruppe. Lieblingstier, Lieblingsessen, „Was ich mal werden will“. Ich habe selten so lange über etwas nachgedacht. Danke für die Seite, liebe Nichte. Alles Gute zum Geburtstag."
+		},
+		{
+			"title": "Eine Nacht mit zu vielen Fragen",
+			"body": "Du hast bei mir übernachtet und wolltest im Dunkeln wissen, ob Fische schlafen, ob ich mal verliebt war und ob Knochen wachsen. Ich habe drei Mal ehrlich geantwortet. Am Morgen wusstest du nur noch das mit den Fischen. Zum Glück. Alles Liebe zum Geburtstag."
+		}
+	],
+	"short": [
+		{
+			"title": "Für meine Nichte",
+			"body": "Mit Schleife, mit Glitzer und mit sehr viel Zuneigung. Alles Liebe zum Geburtstag."
+		},
+		{
+			"title": "Du hast was gut bei mir",
+			"body": "Einmal Eis, einmal alles. Herzlichen Glückwunsch, liebe Nichte."
+		},
+		{
+			"title": "Ganz die Familie",
+			"body": "Nur in besser. Alles Gute zum Geburtstag, liebe Nichte."
+		},
+		{
+			"title": "Dein Tag, dein Tempo",
+			"body": "Feier ihn, wie du magst. Ich freue mich von hier aus mit, liebe Nichte."
+		}
+	]
+}

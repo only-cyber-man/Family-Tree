@@ -1,0 +1,319 @@
+/* Sizes inside a card are in cqw, so one design works as a thumbnail and full screen. */
+.front {
+	position: absolute;
+	inset: 0;
+	overflow: hidden;
+	container-type: inline-size;
+	text-align: center;
+	color: #2a2420;
+}
+.front h2 {
+	position: relative;
+	margin: 0;
+	line-height: 1.04;
+	text-wrap: balance;
+	overflow-wrap: anywhere;
+	hyphens: auto;
+}
+.front > svg {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+}
+
+.pressed {
+	background: radial-gradient(circle at 30% 18%, #fffaf0, #f3e8d3 75%, #e6d6b9);
+}
+.pressed .pressedArt {
+	inset: auto 3% -3%;
+	width: 94%;
+	height: 76%;
+	filter: drop-shadow(0 0.4cqw 0.5cqw rgba(70, 45, 20, 0.28));
+}
+.pressed h2 {
+	padding: 9cqw 9cqw 0;
+	font-family: var(--gift-didone);
+	font-style: italic;
+	font-weight: 500;
+	letter-spacing: -0.015em;
+}
+
+.sunrise {
+	background: #f7ecd2;
+	text-align: left;
+}
+.sunrise h2 {
+	padding: 8cqw 7cqw 0;
+	font-family: var(--gift-grotesk);
+	font-weight: 800;
+	letter-spacing: -0.045em;
+	line-height: 0.94;
+	color: #1f4f8f;
+}
+
+.bureau {
+	background: #dfe5d3;
+	padding: 5%;
+	font-family: var(--gift-type);
+}
+.bureauFrame {
+	height: 100%;
+	padding: 7cqw 6cqw 5cqw;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	border: 0.5cqw solid #3b5a45;
+	outline: 0.25cqw solid #3b5a45;
+	outline-offset: -2cqw;
+	background: repeating-radial-gradient(circle at 50% 120%, transparent 0 1.5cqw, rgba(59, 90, 69, 0.13) 1.5cqw 1.7cqw),
+		repeating-radial-gradient(circle at 50% -20%, #f8f8ec 0 1.5cqw, #eff1e0 1.5cqw 1.7cqw);
+}
+.bureauOffice {
+	font-size: 4.3cqw;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: #3b5a45;
+}
+.bureauNo {
+	margin-top: 1.5cqw;
+	font-size: 3.4cqw;
+}
+.bureau h2 {
+	margin: auto 0;
+	font-family: var(--gift-didone);
+	font-weight: 700;
+	letter-spacing: -0.02em;
+}
+.bureauFor {
+	font-size: 3.4cqw;
+}
+.bureauName {
+	margin: 1cqw 0 4cqw;
+	padding: 0 4cqw 1cqw;
+	border-bottom: 0.35cqw dotted #2a2420;
+	font-size: 5.6cqw;
+	font-weight: 700;
+}
+.bureauFoot {
+	width: 100%;
+	display: flex;
+	align-items: flex-end;
+	justify-content: space-between;
+}
+.bureauFoot div {
+	display: flex;
+	flex-direction: column;
+	text-align: left;
+}
+.bureauFoot small {
+	border-top: 0.3cqw solid #2a2420;
+	padding-top: 1cqw;
+	font-size: 2.9cqw;
+}
+.bureauSign {
+	font-family: var(--gift-hand);
+	font-size: 10cqw;
+	line-height: 1;
+	color: #23479a;
+	transform: rotate(-4deg);
+	transform-origin: left;
+}
+.seal {
+	width: 25cqw;
+	transform: rotate(12deg);
+	filter: drop-shadow(0 0.6cqw 0.8cqw rgba(80, 15, 10, 0.4));
+}
+
+.papercut h2 {
+	padding: 10cqw 9cqw 0;
+	font-family: var(--font-heading);
+	font-weight: 600;
+	color: #f7e3b4;
+	text-shadow: 0 0.5cqw 1.4cqw rgba(8, 21, 34, 0.55);
+}
+
+.record {
+	background: #c8401f;
+	color: #fbe9c9;
+	text-align: left;
+	padding: 6%;
+	font-family: var(--gift-grotesk);
+}
+.recordTop {
+	display: flex;
+	justify-content: space-between;
+	padding-bottom: 2cqw;
+	border-bottom: 0.5cqw solid;
+	font-size: 3.5cqw;
+	font-weight: 700;
+}
+.record h2 {
+	margin-top: 5cqw;
+	font-family: inherit;
+	font-weight: 800;
+	letter-spacing: -0.045em;
+	line-height: 0.92;
+	z-index: 1;
+}
+.recordBy {
+	position: relative;
+	z-index: 1;
+	margin-top: 3cqw;
+	font-size: 5cqw;
+	font-weight: 500;
+	color: #f7c667;
+}
+.front > .vinyl {
+	inset: auto -24cqw -27cqw auto;
+	width: 98cqw;
+	height: 98cqw;
+	filter: drop-shadow(-1cqw -1cqw 2cqw rgba(60, 10, 0, 0.45));
+}
+
+.folk {
+	background: #16120f;
+}
+.folk h2 {
+	padding: 9cqw 8cqw 0;
+	font-family: var(--font-heading);
+	font-weight: 600;
+	color: #fff6e3;
+}
+
+/* Inside */
+.inside {
+	position: absolute;
+	inset: 0;
+	container-type: inline-size;
+	display: flex;
+	flex-direction: column;
+	padding: 10%;
+	text-align: left;
+	background: #fffaf0;
+	color: #2b2622;
+	font-family: var(--font-heading);
+	--mark: #a5432f;
+}
+.insidePhoto {
+	flex: 0 1 36%;
+	min-height: 0;
+	align-self: center;
+	width: 62%;
+	margin-bottom: 6cqw;
+	padding: 2cqw 2cqw 7cqw;
+	background: #fff;
+	box-shadow: 0 0.6cqw 2.4cqw rgba(50, 35, 20, 0.28);
+	transform: rotate(-2.5deg);
+	overflow: hidden;
+}
+.insideText {
+	margin: auto 0;
+	display: flex;
+	flex-direction: column;
+	gap: 0.9em;
+	line-height: 1.5;
+	text-wrap: pretty;
+	white-space: pre-line;
+	overflow-wrap: anywhere;
+}
+.insideMemory {
+	padding-top: 0.9em;
+	border-top: 1px solid color-mix(in srgb, var(--mark) 40%, transparent);
+	font-style: italic;
+}
+.signature {
+	margin-top: 4cqw;
+	font-family: var(--gift-hand);
+	font-size: 13cqw;
+	line-height: 1;
+	color: var(--mark);
+	transform: rotate(-3deg);
+	transform-origin: left;
+}
+.insideStem {
+	position: absolute;
+	right: 5%;
+	bottom: 3%;
+	width: 19%;
+	transform: rotate(9deg);
+}
+.backStem {
+	position: absolute;
+	left: 28%;
+	top: 24%;
+	width: 44%;
+	opacity: 0.85;
+}
+.in_pressed { background: #fbf3e2; --mark: #9c3a2c; }
+.in_sunrise { background: #f7ecd2; --mark: #1f4f8f; }
+.in_bureau { background: #f4f5e6; --mark: #23479a; }
+.in_papercut { background: #f3e6cf; --mark: #24405c; }
+.in_record { background: #fbe9c9; --mark: #b23416; }
+.in_folk { background: #fffaf0; --mark: #c01c29; }
+
+/* Folding */
+.card {
+	position: relative;
+	display: block;
+	width: 100%;
+	aspect-ratio: 5 / 7;
+	perspective: 1800px;
+	transition: transform 0.9s var(--ease);
+}
+.sheet,
+.cover,
+.coverFace {
+	position: absolute;
+	inset: 0;
+	display: block;
+}
+.sheet {
+	overflow: hidden;
+	border-radius: 0.5% 1.4% 1.4% 0.5%;
+	box-shadow: 0 2px 4px rgba(20, 12, 5, 0.25), 0 22px 50px rgba(20, 12, 5, 0.35);
+}
+.cover {
+	transform-style: preserve-3d;
+	transform-origin: left center;
+	transition: transform 1s cubic-bezier(0.35, 0.1, 0.2, 1);
+}
+.card:not(.isOpen):hover .cover {
+	transform: rotateY(-14deg);
+}
+@media (min-width: 861px) {
+	.isOpen { transform: translateX(50%); }
+}
+.isOpen .cover {
+	transform: rotateY(-172deg);
+}
+.coverFace {
+	overflow: hidden;
+	backface-visibility: hidden;
+	border-radius: 0.5% 1.4% 1.4% 0.5%;
+}
+.coverFace::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(90deg, rgba(0, 0, 0, 0.22), rgba(255, 255, 255, 0.14) 2.5%, transparent 6%);
+	pointer-events: none;
+}
+.coverBack {
+	transform: rotateY(180deg);
+}
+.toggle {
+	position: absolute;
+	inset: 0;
+	z-index: 3;
+	border: 0;
+	background: none;
+	cursor: pointer;
+}
+@media (prefers-reduced-motion: reduce) {
+	.card,
+	.cover {
+		transition: none;
+	}
+}

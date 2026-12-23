@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "You’d put out a cup for me", "body": "That first time, before you’d even met me, there was one on the table with a spoon by it. I’d been nervous all the way there. Then I saw the cup. I’ve been grateful for it ever since. Happy birthday." },
+		{ "title": "You raised my favourite person", "body": "I see it in small things. The way a towel gets folded, the way nobody’s ever left standing. Somebody had to teach that, with a good deal of patience. Thank you, and a very happy birthday." },
+		{ "title": "You ask me, too", "body": "When the phone goes round, you always want a word with me as well, and not just to be polite. You remember what I told you last time. It means more to me than I’ve let on. Happy birthday." },
+		{ "title": "I came with someone else", "body": "I was the plus one. I thought I’d sit at the end and be pleasant. You moved a chair next to yours and patted it, and I’ve been one of the family from that minute. Happy birthday, with all my heart." }
+	],
+	"funny": [
+		{ "title": "Thank you for the photographs", "body": "I especially enjoyed the one in the paddling pool, with the bucket and the expression. A certain person has asked me to give them back. I’ve made copies. Happy birthday from your grateful ally." },
+		{ "title": "I asked for your recipe", "body": "You gave it to me gladly and I followed every word. Mine tasted like a photocopy of yours. “You did put the lemon in?” What lemon? Happy birthday to a woman with excellent security." },
+		{ "title": "I laughed in the wrong place", "body": "It was a family story, my first one, and it turned out that it wasn’t over and that the goose was important. You laughed with me, bless you. I’ve since learned when the goose comes. Happy birthday." },
+		{ "title": "I’d like to report a fault", "body": "The model you supplied is wonderful, but it leaves cupboard doors open and hums. I don’t want to return it. I only wondered if it had always done that. Happy birthday to the manufacturer." }
+	],
+	"proud": [
+		{ "title": "You let people be themselves", "body": "I’ve watched you with all of us round one table, the loud one and the late one and the one who doesn’t eat onions. You don’t try to straighten anybody out. That’s a great gift. Happy birthday." },
+		{ "title": "You say it kindly or not at all", "body": "I’ve seen you think of something, look at the person, and pour the coffee instead. I’m still learning how you do it. I generally hear myself saying the thing. Happy birthday, with real admiration." },
+		{ "title": "You still get excited", "body": "About a new path through the park, or a word in another language, or bulbs. You ring us up to tell us. I hope I never lose that, and if I do, I’ll come round and stand near you. Happy birthday." },
+		{ "title": "I’ve borrowed how you do it", "body": "How you greet people at the door, properly, with both hands, before asking about the traffic. I’ve started doing that at ours. Guests stand up straighter. I tell them where I got it. Happy birthday." }
+	],
+	"nostalgic": [
+		{ "title": "I wiped my feet four times", "body": "Before I rang your bell, that first afternoon. I’d brought flowers and I was holding them like a torch. You opened the door and said, “Quick, come in, you’ll freeze.” I forgot my whole speech, and I never needed it. Happy birthday." },
+		{ "title": "The tour of the old bedroom", "body": "You showed me the posters, the swimming badge, the dent and how the dent got there. I felt I’d been let in on a secret. I fell in love a bit more, standing on that carpet. Happy birthday, and thank you." },
+		{ "title": "You washed, I dried", "body": "Everyone else had gone through to the other room. We didn’t talk about anything much, only where the big plates go. I think that’s the evening I stopped being a visitor. Happy birthday." },
+		{ "title": "A box with foil on top", "body": "You put it in my hands as we were leaving, and tucked a cloth round it so it wouldn’t burn my knees. I held it the whole way home. It was warm nearly to our street. Happy birthday from someone well looked after." }
+	],
+	"short": [
+		{ "title": "I got lucky twice", "body": "You were the second time. Happy birthday." },
+		{ "title": "From the one who joined later", "body": "And is very glad to have done. Happy birthday." },
+		{ "title": "You did a wonderful job", "body": "I should know, I get the benefit. Happy birthday." },
+		{ "title": "To many more Sundays", "body": "And your chair at the middle of them. Happy birthday." }
+	]
+}

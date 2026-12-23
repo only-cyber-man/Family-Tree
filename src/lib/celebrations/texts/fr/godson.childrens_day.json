@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Montre-moi ta collection",
+			"body": "Les capsules, les plumes, les bouts de verre polis, n’importe quoi, du moment que tu m’expliques pourquoi celui-là et pas un autre. J’apprends beaucoup sur toi comme ça. Belle journée de l’enfance, mon filleul."
+		},
+		{
+			"title": "Tu as le droit de perdre",
+			"body": "Le match, le gant, le fil de ton histoire. On peut tout perdre à ton âge, sauf les gens qui t’aiment : eux, ils te suivent partout. Moi, par exemple, je suis juste derrière. Belle journée de l’enfance, mon filleul."
+		},
+		{
+			"title": "Quand tu cours vers moi",
+			"body": "Tu lâches tout, tu fonces, et tu freines trop tard. J’ai appris à plier les genoux pour le choc. C’est la plus belle collision que je connaisse. Belle journée de l’enfance, mon filleul. Je suis en position."
+		},
+		{
+			"title": "Le monde vu par toi",
+			"body": "Il y a des géants dans les pylônes, de la lave entre les carreaux et des messages dans les nuages. Prête-moi tes yeux de temps en temps. Les miens ne voient que des pylônes. Belle journée de l’enfance, mon filleul."
+		}
+	],
+	"funny": [
+		{
+			"title": "Le sol, c’est de la lave",
+			"body": "Tu l’as crié au milieu du salon et j’avais un plateau dans les mains. J’ai fini sur un pouf, une jambe en l’air, le jus partout. Aucune excuse, c’est la règle. Bonne journée de l’enfance, mon filleul, et attention au tapis."
+		},
+		{
+			"title": "Pourquoi on dit « pomme de terre » ?",
+			"body": "Tu m’as posé la question pendant que je conduisais, puis celle des chauves-souris, puis celle de l’infini. J’ai demandé grâce au troisième feu. Bonne journée de l’enfance à mon filleul, qui m’oblige à réviser."
+		},
+		{
+			"title": "Le record du monde",
+			"body": "De quoi, on ne sait pas, mais tu l’as battu. J’étais {chronométreur|chronométreuse}, juge et public. Onze secondes, c’est immense, paraît-il. Bonne journée de l’enfance au champion. La médaille était en chocolat et elle a fondu."
+		},
+		{
+			"title": "Un mot que tu ne devrais pas connaître",
+			"body": "Tu l’as dit à table, clairement, au moment où tout le monde se taisait. Tous les regards se sont tournés vers moi. Je suis {innocent|innocente}, ou presque. Bonne journée de l’enfance, mon filleul. Disons « flûte », maintenant."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu as attendu le dernier",
+			"body": "Il avait un lacet défait et les autres étaient déjà loin. Tu es resté à côté de lui en faisant semblant de regarder un avion. Il n’a pas eu à te remercier. J’ai tout vu, mon filleul. Belle journée de l’enfance."
+		},
+		{
+			"title": "Tu as osé dire non",
+			"body": "Tout le monde trouvait l’idée géniale et toi, tu sentais que c’était une bêtise pour de vrai. Tu as dit « moi, je ne le fais pas ». C’est une des choses les plus difficiles qui soient. Belle journée de l’enfance, mon filleul."
+		},
+		{
+			"title": "Tu as tout remonté",
+			"body": "Il y avait des roues, des ressorts et une pièce mystérieuse. Tu as tiré la langue, tu as recommencé trois fois, et ça a roulé. Tu m’as regardé{|e} pour voir si j’avais vu. J’avais vu. Belle journée de l’enfance."
+		},
+		{
+			"title": "Un spectateur attentif",
+			"body": "Tu as écouté une vieille dame jusqu’au bout, sans gigoter, et tu lui as demandé comment s’appelait son chat. Elle a rajeuni de vingt ans. Tu as fait ça tout seul, mon filleul. Belle journée de l’enfance à toi."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Tu me montrais la lune",
+			"body": "Il faisait encore jour, elle était toute pâle, et tu as été le premier à la voir. Tu m’as tiré la manche avec une urgence folle. Depuis, je la cherche en plein après-midi. Belle journée de l’enfance, mon filleul."
+		},
+		{
+			"title": "Le doigt dans le gâteau",
+			"body": "Juste un trou, bien rond, sur le côté qui donnait vers le mur. On a tourné le plat et personne n’a posé de question. J’étais complice dès la première seconde. Belle journée de l’enfance, mon filleul."
+		},
+		{
+			"title": "Le jour des feuilles mortes",
+			"body": "On avait fait un tas énorme, bien propre. Tu m’as regardé{|e}, j’ai regardé le tas, et on a sauté tous les deux. J’ai retrouvé des feuilles dans mes poches jusqu’à Noël. Belle journée de l’enfance, mon filleul."
+		},
+		{
+			"title": "Le téléphone en pot de yaourt",
+			"body": "Deux pots, un fil, et toi à l’autre bout du couloir. Tu as dit : « tu m’entends ? » On t’entendait dans tout l’immeuble. J’ai répondu que la ligne était excellente. Belle journée de l’enfance, mon filleul. Allô ?"
+		}
+	],
+	"short": [
+		{
+			"title": "Flûte, c’est ta journée",
+			"body": "Belle journée de l’enfance, mon filleul. On s’amuse, et on compte les boutons."
+		},
+		{
+			"title": "Pour mon filleul",
+			"body": "Un ballon, un nuage et du temps. Belle journée de l’enfance."
+		},
+		{
+			"title": "Allô, ici {ton parrain|ta marraine}",
+			"body": "Je confirme : tu es le meilleur. Terminé."
+		},
+		{
+			"title": "Prêt, feu, partez",
+			"body": "Le monde est à toi jusqu’à l’heure du bain. Belle journée de l’enfance."
+		}
+	]
+}

@@ -1,0 +1,102 @@
+{
+	"heading": {
+		"birthday": "Happy birthday",
+		"mothers_day": "Happy Mother’s Day",
+		"fathers_day": "Happy Father’s Day",
+		"grandmothers_day": "Happy Grandmother’s Day",
+		"grandfathers_day": "Happy Grandfather’s Day",
+		"womens_day": "Happy Women’s Day",
+		"mens_day": "Happy Men’s Day",
+		"childrens_day": "Happy Children’s Day"
+	},
+	"from": "from {from}",
+	"open": "Tap to open",
+	"pull": "Pull it out",
+	"openCard": "Open the card",
+	"closeCard": "Close the card",
+	"prev": "Previous page",
+	"next": "Next page",
+	"page": "{n} of {total}",
+	"openings": {
+		"letter": ["Turn it over", "Break the seal", "Take it out"],
+		"cake": ["Blow out the candles", "Take your gift"],
+		"bouquet": ["Tap to let it bloom", "Take your gift"],
+		"doorstep": ["Ring the bell", "Tear off the tape", "Take it out"]
+	},
+	"years": { "one": "{n} year", "other": "{n} years" },
+	"onWeekday": ["on a Sunday", "on a Monday", "on a Tuesday", "on a Wednesday", "on a Thursday", "on a Friday", "on a Saturday"],
+	"issue": "Issue {age}",
+	"issueNoAge": "Special issue",
+	"since": "Published once a year since {year}",
+	"sinceNoYear": "Print run: one copy",
+	"coverTree": "{n} people, one beginning",
+	"coverTreeSub": "The family [he|she] started, on one page",
+	"coverSaying": "The quote of the year",
+	"born": "{name} arrived {weekday}, {date}. Nothing has been quite the same since.",
+	"bornUnknown": "{name}. You may think you know this person. Read on.",
+	"traits": "In detail",
+	"gallery": ["The", "collection"],
+	"captions": ["(warm)", "(always lit)", "(in bloom)", "(the way home)"],
+	"sayingIntro": "As [he|she] always says",
+	"facts": ["things that", "are true about you"],
+	"factsHint": "Tap a number",
+	"tree": ["It started", "with you"],
+	"memory": "The one I keep",
+	"letter": "Letter from the editor",
+	"coupons": "Cut along the line",
+	"couponTitle": "Good for one",
+	"couponSmall": "No expiry date. Not transferable.",
+	"factList": {
+		"weekday": "You arrived {weekday}. It has been our favourite day of the week since.",
+		"days": "days of you in the world so far. We could find a thank-you for each of them.",
+		"cups": "cups of tea and coffee, give or take. At least half went cold because somebody needed something.",
+		"moons": "full moons have looked down on you. None of them ever had a better view.",
+		"seasons": [
+			"winters behind you, and something flowered after every one.",
+			"springs have come back for your birthday. We do exactly the same.",
+			"summers have turned up for your birthday. Not one was late.",
+			"autumns so far. Each one is warmer with you in it."
+		],
+		"family": "of us are here because of you. Counted in the family tree, checked twice.",
+		"letters": "letters in your name. We tried leaving one out. It wasn’t you.",
+		"dayOfYear": "is the number of this day in the year. We just call it yours.",
+		"one": "of you. We looked very carefully."
+	},
+	"covers": {
+		"news": {
+			"paper": "The Family Times",
+			"price": "Price: one phone call",
+			"birthday": "{name} turns {age}",
+			"birthdayNoAge": "{name} has a birthday",
+			"other": "{name} does it again",
+			"sub": "Family fully in favour. No objections recorded.",
+			"caption": "Our editors searched for faults. They found none.",
+			"column": "Late news",
+			"quote": "Quote of the day",
+			"weather": "Weather",
+			"weatherText": "Take a jacket."
+		},
+		"sport": { "kicker": "Champions issue", "head": "Champion", "season": "Season {age}", "seasonNoAge": "This season", "line": "Unbeaten at home" },
+		"science": {
+			"journal": "Annals of Research",
+			"field": "into one person",
+			"title": "{name}: a phenomenon science cannot explain",
+			"since": "Observations began in {year}.",
+			"figure": "Fig. 1. Everything revolves around [him|her].",
+			"reviewed": "Reviewed by the whole family, unanimously"
+		},
+		"comic": { "issue": "Issue", "hero": "Super {name}", "burst": "Pow!", "price": "Priceless", "foot": "Cape is in the wash" },
+		"film": { "intro": "{from} presents", "tag": "Based on true events", "credits": "With {names}", "season": "In homes since {year}" },
+		"travel": { "top": "Take me back to", "topNoYear": "Next stop", "bottom": "Where it all began", "bottomNoYear": "The best place to be", "small": "One-way tickets not available. You always come back." },
+		"storybook": { "top": "The one and only", "by": "as told by {from}" }
+	},
+	"card": {
+		"office": "Office of Family Affairs",
+		"certificate": "Certificate no.",
+		"issuedTo": "issued to",
+		"signed": "signed, the authority",
+		"pressed": "In press since {year}",
+		"pressedNoYear": "Limited pressing",
+		"sideA": "SIDE A"
+	}
+}

@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "He visto esto y me he acordado de ti",
+			"body": "Me mandas una noticia sobre algo que mencioné una vez, hace meses, de pasada. Sin comentario, solo el enlace. Yo leo «te estaba escuchando». Me los he leído todos, papá, hasta el de las abejas. Feliz Día del Padre."
+		},
+		{
+			"title": "Callados y a gusto",
+			"body": "Podemos pasarnos una hora sentados en un banco comentando dos cosas, una de ellas la temperatura. Con otra gente eso sería incómodo. Contigo es uno de mis sitios preferidos. Feliz Día del Padre. Guárdame hueco en el banco."
+		},
+		{
+			"title": "Te aprendiste los nombres",
+			"body": "De los dinosaurios, de los futbolistas, de mis amigos imaginarios. Cada temporada yo tenía una obsesión nueva y tú te la estudiabas para poder cenar conmigo. No sé si te interesaba algo de aquello. Sé que te interesaba yo. Gracias, papá."
+		},
+		{
+			"title": "Me diste los tuyos",
+			"body": "Había perdido los guantes otra vez. Te quitaste los tuyos, me los pusiste, enormes, y metiste las manos en los bolsillos como si fuera lo que te apetecía. El calor que quedaba dentro era tuyo. Feliz Día del Padre, papá."
+		}
+	],
+	"funny": [
+		{
+			"title": "«Ok.»",
+			"body": "Te escribí nueve líneas, con dudas, detalles y dos preguntas. Contestaste eso, con su punto y todo. Lo he estudiado a fondo, papá, y he llegado a la conclusión de que estabas emocionado. Feliz Día del Padre. Respuesta esperada: ok."
+		},
+		{
+			"title": "Dos horas antes, por si acaso",
+			"body": "Gracias a ti, papá, hemos visto abrir estaciones. Hemos desayunado, comido y hecho amistades en la sala de espera. Nunca hemos perdido un tren y nunca hemos conocido la emoción. Feliz Día del Padre. Esta felicitación también sale con tiempo."
+		},
+		{
+			"title": "¿Te sabes el de…?",
+			"body": "Sí, papá. Me lo sé. Lo contaste en Navidad y en dos bodas, y siempre te ríes tú antes de llegar al final. Cuéntalo igualmente. El chiste es regular, pero verte aguantar la risa no ha fallado nunca. Feliz Día del Padre."
+		},
+		{
+			"title": "Esto parece una feria",
+			"body": "Dicho en el pasillo, con tres bombillas encendidas y un gesto de dolor sincero. ¿Somos accionistas de la eléctrica? No, papá. Ya apago. Feliz Día del Padre al hombre que nos enseñó a ver en la oscuridad."
+		}
+	],
+	"proud": [
+		{
+			"title": "Volviste a la tienda",
+			"body": "Te habían dado cambio de más, no mucho, y ya íbamos por la esquina. Diste media vuelta sin pensarlo y yo detrás, con prisa y con calor. No dijiste nada al respecto. Llevo toda la vida acordándome de aquella vuelta. Feliz Día del Padre."
+		},
+		{
+			"title": "Cuanto peor, más bajito",
+			"body": "Otros gritan cuando se tuerce la cosa. A ti se te pone la voz tranquila, casi de biblioteca, y vas diciendo: primero esto, luego esto. Y todo el mundo respira. Ojalá me salga así algún día, papá. Feliz Día del Padre."
+		},
+		{
+			"title": "El primero en ponerse de pie",
+			"body": "En mi actuación, que duró minuto y medio y tuvo dos errores, hubo alguien aplaudiendo como en la ópera. Me moría de vergüenza. También decidí volver a subirme allí arriba. Esas dos cosas te las debo, papá. Feliz Día del Padre."
+		},
+		{
+			"title": "Quién te enseñó a ti",
+			"body": "Porque hacer de padre no venía explicado en ningún sitio, y tú tampoco dijiste nunca que te estuviera costando. Miro algunas de tus decisiones con ojos de ahora y me quito el sombrero. Qué buen trabajo, papá. Feliz día."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Espuma hasta las orejas",
+			"body": "Tú te afeitabas y yo a tu lado, en una banqueta, con la cara llena de espuma y el mango de un peine. Nos enjuagábamos a la vez, muy serios. Después me pasaba la mano por la mejilla como si hubiera cambiado algo. Feliz Día del Padre."
+		},
+		{
+			"title": "Tus llaves en la cerradura",
+			"body": "Las reconocía entre todas las del edificio. Dejaba lo que estuviera haciendo y salía corriendo por el pasillo para llegar antes de que cerraras la puerta. Era la mejor noticia del día, y venía todos los días. Feliz Día del Padre."
+		},
+		{
+			"title": "De noche en la carretera",
+			"body": "Yo atrás, con la cabeza en la ventanilla, viendo pasar las farolas de una en una. Delante, tu nuca y la radio bajita. Me dormía sin saber por dónde íbamos porque lo sabías tú. Casi no he vuelto a dormir así. Feliz Día del Padre."
+		},
+		{
+			"title": "El barco de papel",
+			"body": "Lo hiciste con una servilleta, en el bar, mientras tardaba la comida. Lo echamos a un charco y fuimos andando a su lado hasta que se deshizo. Me he comprado cosas mucho más caras que me han durado menos. Feliz Día del Padre, papá."
+		}
+	],
+	"short": [
+		{
+			"title": "Feliz día, jefe",
+			"body": "Te lo digo en broma desde siempre. Y muy en serio."
+		},
+		{
+			"title": "Bueno, pues nada, papá",
+			"body": "Que te quiero. Venga, hasta luego."
+		},
+		{
+			"title": "De tal palo",
+			"body": "Aquí tu astilla, muy contenta de serlo. Feliz Día del Padre."
+		},
+		{
+			"title": "Si vuelvo a nacer",
+			"body": "Te pido a ti otra vez. Feliz Día del Padre."
+		}
+	]
+}

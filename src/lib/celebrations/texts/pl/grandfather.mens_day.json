@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Ten błysk w oku",
+			"body": "Pojawia się, kiedy ktoś mówi, że czegoś nie wolno. Widzę wtedy przez sekundę chłopaka, którym byłeś, zanim ktokolwiek nazwał Cię dziadkiem. Bardzo go lubię. Wszystkiego dobrego dla Was obu w Dniu Chłopaka."
+		},
+		{
+			"title": "Goździk, tym razem dla Ciebie",
+			"body": "Kwiaty zawsze przynosiłeś innym i trzymałeś je trochę z tyłu, jakby niosły się same. Dziś odwracamy role. Weź, Dziadku, i nie szukaj wazonu, ja znajdę. Dobrego Dnia Chłopaka."
+		},
+		{
+			"title": "Opowiedz mi o nim",
+			"body": "O chłopaku, który miał Twoje nazwisko, obdarte łokcie i jeszcze nie wiedział, co będzie dalej. O czym myślał, idąc ze szkoły? {Chciałbym|Chciałabym} go poznać. Zrobię herbatę i nigdzie mi się nie spieszy, Dziadku."
+		},
+		{
+			"title": "Nucisz przy robocie",
+			"body": "Zawsze to samo i zawsze urywasz w tym samym miejscu. Nie wiesz nawet, że Cię słychać. Kiedy to słyszę, wiem, że wszystko jest na swoim miejscu. Dobrego święta, Dziadku, i nie przestawaj."
+		}
+	],
+	"funny": [
+		{
+			"title": "Chłopak z uprawnieniami",
+			"body": "Inni mają dobre chęci, a Ty masz dobre chęci, praktykę i własną wiertarkę. Z okazji Dnia Chłopaka młodsi koledzy proszą o konsultacje. Zapisy, Dziadku, przyjmuję ja, za drobną opłatą w krówkach."
+		},
+		{
+			"title": "Dziadku, nie wchodź na tę drabinę",
+			"body": "Już wszedłeś, prawda? I trzymasz młotek w zębach. Znam chłopaków, którzy też nie słuchali, tylko że oni chodzili do podstawówki. Wszystkiego najlepszego z okazji Dnia Chłopaka. I zejdź po tort."
+		},
+		{
+			"title": "Zakład o czekoladę",
+			"body": "Założyłeś się ze mną, że przeskoczysz kałużę. Wynik spotkania znają buty, skarpetki i jedna pani z pieskiem. Dziadku, honorowo stawiam tę czekoladę. Za odwagę i za rozbryzg. Udanego Dnia Chłopaka!"
+		},
+		{
+			"title": "Scyzoryk otwiera wszystko",
+			"body": "Konserwę, list, zacięte drzwi, obcą rozmowę w pociągu. Nosisz go w kieszeni od zawsze i od zawsze pytasz, czy ktoś nie potrzebuje. Dziadku, dziś coś do otwarcia masz Ty. Uwaga na wstążkę."
+		}
+	],
+	"proud": [
+		{
+			"title": "Dżentelmen bez ogłoszenia",
+			"body": "Przepuszczasz w drzwiach, wstajesz, kiedy ktoś wchodzi, i nigdy nie opowiadasz o tym, że tak robisz. {Zauważyłem|Zauważyłam} dopiero wtedy, gdy {zauważyłem|zauważyłam}, że inni nie robią. Klasa, Dziadku. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Przyjaciel na zawsze",
+			"body": "Masz kolegów, z którymi kłócisz się o to samo od wieków, i do każdego pojechałbyś w środku nocy. Od Ciebie wiem, że przyjaźń trzeba podlewać. Dobrego Dnia Chłopaka Tobie i całej ekipie."
+		},
+		{
+			"title": "Śmiejesz się z siebie pierwszy",
+			"body": "Opowiadasz, jak pomyliłeś cukier z solą albo pogrzeb z weselem, i masz łzy w oczach ze śmiechu. Trzeba dużej pewności siebie, żeby tak umieć. Uczę się tego od Ciebie, Dziadku. Wszystkiego dobrego."
+		},
+		{
+			"title": "Mówisz, że to nic wielkiego",
+			"body": "Potem ktoś przy stole dopowiada resztę i zapada cisza, bo to było coś wielkiego. A Ty pytasz, kto chce jeszcze kompotu. Dziadku, jestem z Ciebie {dumny|dumna} dokładnie o tyle, o ile Ty bagatelizujesz."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Łuk z leszczyny",
+			"body": "Sam wybrałeś gałąź, sam naciągnąłeś sznurek i pierwszy strzał też przypadkiem wypadł na Ciebie. Strzała poleciała w pokrzywy. Poszliśmy po nią bardzo odważnie, a wróciliśmy w bąblach. Wspaniały dzień, Dziadku."
+		},
+		{
+			"title": "Statek z kory",
+			"body": "Zapałka zamiast masztu, listek zamiast żagla. Biegliśmy wzdłuż strumienia, Ty krzyczałeś „cała naprzód” i wpadłeś po kostki. Mam nadzieję, że nadal gdzieś płynie. Dobrego Dnia Chłopaka, Dziadku."
+		},
+		{
+			"title": "Zawody w pluciu pestkami",
+			"body": "Czereśnie, schodki i linia narysowana patykiem. Miałeś technikę, której nikt poza Tobą nie rozumiał, i absolutny brak litości. Do dziś {jestem wicemistrzem|jestem wicemistrzynią}. Chylę czoła, Dziadku."
+		},
+		{
+			"title": "Razem przez płot",
+			"body": "Mogliśmy iść do furtki. Powiedziałeś, że furtka jest dla listonosza. Podsadziłeś mnie, a potem {słyszałem|słyszałam} tylko trzask materiału i słowo, którego {miałem|miałam} nie powtarzać. Nie {powtórzyłem|powtórzyłam}, Dziadku."
+		}
+	],
+	"short": [
+		{
+			"title": "Dziadek też chłopak",
+			"body": "I to z tych najlepszych. Wszystkiego dobrego 30 września."
+		},
+		{
+			"title": "Broić wolno do dwudziestej drugiej",
+			"body": "Potem też, tylko ciszej. Udanego Dnia Chłopaka, Dziadku."
+		},
+		{
+			"title": "Gdybyśmy byli w jednej klasie",
+			"body": "{Siedziałbym|Siedziałabym} z Tobą w ławce, Dziadku. W ostatniej."
+		},
+		{
+			"title": "Piątka, Dziadku",
+			"body": "Twoja dłoń, moja dłoń, Dzień Chłopaka odhaczony."
+		}
+	]
+}

@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Pasa un año y seguimos la frase",
+			"body": "Nos vemos poco, según el calendario. Luego te sientas al lado, dices «bueno, lo que te estaba contando» y resulta que era de la otra vez. Me encanta que contigo no haya que arrancar en frío, prima. Feliz cumpleaños."
+		},
+		{
+			"title": "Te busco al entrar",
+			"body": "En las reuniones grandes, antes de saludar a nadie, miro por encima de las cabezas a ver si has venido. Si estás, la tarde ya tiene buena pinta. No te lo había confesado, prima. Que tengas un cumpleaños a tu altura."
+		},
+		{
+			"title": "Ni hermana ni amiga: prima",
+			"body": "Es otra cosa. Compartimos unos abuelos, unas manías y una lista de cosas que no se cuentan fuera. Y encima me caes bien, que no era obligatorio. Feliz cumpleaños, prima. Has elevado mucho el nivel de la categoría."
+		},
+		{
+			"title": "Me escribiste justo ese día",
+			"body": "Nada importante: «¿cómo vas?» y un dibujito de un cactus. Tú no sabías qué día estaba siendo. Lo leí en la escalera y me senté un momento. Hoy te escribo yo, prima: ¿cómo vas? Y feliz cumpleaños, con cactus."
+		}
+	],
+	"funny": [
+		{
+			"title": "Comunicación secreta bajo la mesa",
+			"body": "Una patadita: mira a tu izquierda. Dos: cambia de tema. Tres: sácame de aquí. El día que le dimos a la pierna equivocada nos enteramos de muchas cosas, prima. Feliz cumpleaños. Dos pataditas y ya me entiendes."
+		},
+		{
+			"title": "«¿Y tú para cuándo?»",
+			"body": "Lo oigo venir desde el pasillo y te señalo a ti. Tú me señalas a mí. Llevamos años perfeccionando la maniobra y seguimos cayendo por turnos. Feliz cumpleaños, prima. Hoy hago yo de escudo, que es tu día. Mañana, sálvese quien pueda."
+		},
+		{
+			"title": "Nos obligaron a cantar",
+			"body": "Alguien dijo «que canten las criaturas» y no había salida. Tú empezaste muy alto y yo en otra canción. El aplauso fue largo, sobre todo de alivio. Prima, propongo gira de regreso. Feliz cumpleaños, solista."
+		},
+		{
+			"title": "Tenemos la misma nariz de pensar",
+			"body": "La arrugamos igual cuando no nos creemos algo. En las fotos de familia hay al menos cuatro con las dos narices en alto, dudando a la vez del mismo tío. Feliz cumpleaños, prima. Sospecho contigo desde siempre."
+		}
+	],
+	"proud": [
+		{
+			"title": "«Esa es mi prima»",
+			"body": "Lo dije en voz alta, sin nadie en casa, con tu foto en la pantalla y una tostada en la mano. Contabas algo que habías conseguido y yo saludé a la cocina entera. Me pone muy {contento|contenta} verte ir así, prima. Feliz cumpleaños."
+		},
+		{
+			"title": "No esperaste a que te invitaran",
+			"body": "Querías hacerlo, no sabías a quién preguntar y preguntaste a todo el mundo. A mí también, que no tenía ni idea. De ese modo se llega a los sitios, prima. Me he copiado el método y funciona. Que este cumpleaños te traiga otro plan de los tuyos."
+		},
+		{
+			"title": "Dices las cosas con gracia y sin herir",
+			"body": "Es un equilibrio dificilísimo. Yo, cuando quiero tener gracia, piso a alguien. Tú le pones la mano en el hombro mientras le tomas el pelo y encima te da las gracias. Escuela, prima, tendrías que abrir escuela. Feliz cumpleaños."
+		},
+		{
+			"title": "Fuiste la que organizó todo",
+			"body": "La comida que nadie organizaba nunca. Hiciste el grupo, aguantaste a los que no contestan y reservaste mesa. Aquel día la familia se vio la cara gracias a ti, prima. Hoy, que es tu cumpleaños, no organices nada: ya tenemos mesa."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Dormir en fila en el suelo",
+			"body": "Colchones, mantas prestadas y alguien siempre atravesado. «Ya, a dormir.» Se callaba todo el mundo cinco segundos y luego se te escapaba a ti la risa por la nariz. Era imposible, prima. Feliz cumpleaños de tu {vecino|vecina} de colchón."
+		},
+		{
+			"title": "Un club con dos socios",
+			"body": "Tenía contraseña, himno y una norma: no se admitían mayores. Nos reuníamos detrás de un sillón durante las sobremesas. Creo que nunca lo disolvimos oficialmente, prima. Feliz cumpleaños de quien aún paga la cuota en caramelos."
+		},
+		{
+			"title": "La ropa que fue tuya",
+			"body": "O mía, o de alguien más mayor. En nuestra familia las chaquetas pasaban de percha en percha y en las fotos parece que siempre hay la misma criatura. Me gustaba encontrar algo en los bolsillos, prima. Feliz cumpleaños."
+		},
+		{
+			"title": "«Cinco minutos más, porfa»",
+			"body": "Lo pedíamos a dos voces cuando los mayores ya buscaban los abrigos. Nos escondíamos para retrasarlo y nos encontraban por la risa. Prima, yo sigo pensando lo mismo cada vez que te vas. Feliz cumpleaños. Cinco minutos más."
+		}
+	],
+	"short": [
+		{
+			"title": "Prima, menos mal que estás",
+			"body": "En esta familia hacía falta alguien con quien mirarse. Feliz cumpleaños."
+		},
+		{
+			"title": "Tres pataditas bajo la mesa",
+			"body": "Esta vez significan feliz cumpleaños, prima."
+		},
+		{
+			"title": "A mi prima, sin comparaciones",
+			"body": "Que ya nos hicieron bastantes. Te quiero. Feliz cumpleaños."
+		},
+		{
+			"title": "Nos debemos una tarde larga",
+			"body": "Elige tú el día, prima. Feliz cumpleaños."
+		}
+	]
+}

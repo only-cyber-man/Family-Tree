@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "The day isn’t finished until I’ve told you", "body": "A dog in a raincoat, a rude sign, something a stranger said on the stairs. I carry it all home to you in my pockets. Things only really happen once you’ve laughed at them. Happy birthday, my love." },
+		{ "title": "I look for you in every room", "body": "At parties I can be mid-sentence with somebody perfectly nice, and part of me is checking where you are. Then I find you, by the window or the crisps, and I can listen again. Happy birthday to the person I look for." },
+		{ "title": "You talk in your sleep", "body": "Last time it was my name, and then something quite firm about a train. I lay there in the dark smiling like a fool. I hope we both caught it. Happy birthday, my love." },
+		{ "title": "You asked the second question", "body": "Everyone asks how things are. You were the one who heard my “fine” and tilted your head. I’ve been telling you the truth ever since, and I’ve never slept better. Happy birthday, my love." }
+	],
+	"funny": [
+		{ "title": "Your feet, a formal complaint", "body": "I don’t know where you keep them during the day. In a stream, I think. At night they arrive without warning on the backs of my legs. As your birthday present you may leave them there for one full minute. I’ll be brave." },
+		{ "title": "I hid your present somewhere clever", "body": "So clever that I’ve now spent two evenings looking for it with a torch. If you come across something wrapped, behind something you never use, act surprised. I certainly will. Happy birthday, my love." },
+		{ "title": "I watched one without you", "body": "We had an agreement. I was weak, it was raining and the last one ended on a cliff. When I gasped in all the right places yesterday, that was acting. It’s your birthday and you deserve the truth. I’m so sorry." },
+		{ "title": "What do you fancy for dinner?", "body": "“I don’t mind, what do you fancy?” We’ve been having this conversation since the day we met and I believe we’re getting close. Tonight, though, it’s your birthday, so you decide. I don’t mind. What do you fancy?" }
+	],
+	"proud": [
+		{ "title": "When you talk about what you love", "body": "Your hands start going, you forget your food, and you explain it to me from the beginning because I’ve lost the thread again. I haven’t. I just like the beginning. I’m so proud of you. Happy birthday." },
+		{ "title": "You make the difficult call first", "body": "I walk round mine for days. You take a breath, dial, and sort it out standing up. Then you sit down and your knee’s shaking, and I think: that’s the bravest person I know. Happy birthday, my love." },
+		{ "title": "Kind on no sleep", "body": "Anybody can be nice after a good breakfast. I’ve seen you at the end of an awful day, wrung out, still finding a soft word for somebody who needed one. That’s who I get to love. Happy birthday." },
+		{ "title": "I bring you up in queues", "body": "Give me ninety seconds with a stranger and you’ll come into it. What you said, what you made, how you got us all out of that mess. I’m not even subtle. Happy birthday to my favourite subject." }
+	],
+	"nostalgic": [
+		{ "title": "I rewrote it nine times", "body": "That first message to you. It had a joke in it, then it didn’t, then it did. In the end I sent eleven ordinary words and put my phone in a drawer. You answered. Everything I like about my life came after that." },
+		{ "title": "The ten-minute walk", "body": "You said you’d go that way anyway. It took us most of the night, and we passed the same bakery twice, the second time with the lights on. I’ve never wanted to arrive anywhere less. Happy birthday, my love." },
+		{ "title": "The snort", "body": "You’d been laughing politely up to then. Then something got past you, you actually snorted, and you clapped a hand over your mouth. I was finished. I’ve been working for that sound ever since. Happy birthday." },
+		{ "title": "Under the awning", "body": "It was bucketing down and we ran for the nearest shopfront and stood there reading the notices as if they were fascinating. The rain stopped. Neither of us mentioned it. Happy birthday to the one I stayed there with." }
+	],
+	"short": [
+		{ "title": "You again, please", "body": "Every morning, for as long as they’re serving. Happy birthday, my love." },
+		{ "title": "Plans for today", "body": "You. Cake. You. Happy birthday." },
+		{ "title": "Home has your voice", "body": "Usually asking where I’ve put something. Happy birthday, my love." },
+		{ "title": "Best thing I ever said hello to", "body": "Happy birthday. I’d say it again in a heartbeat." }
+	]
+}

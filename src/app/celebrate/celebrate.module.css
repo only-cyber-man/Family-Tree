@@ -1,0 +1,38 @@
+.main { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; display: flex; flex-direction: column; align-items: flex-start; gap: 28px; }
+.main h1 { font-size: 38px; line-height: 1.1; }
+.lead { max-width: 58ch; margin-top: 12px; color: var(--ink2); line-height: 1.55; }
+.head { width: 100%; display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; }
+.head > a { flex: none; }
+.tree { display: flex; align-items: center; gap: 12px; font-weight: 600; }
+.tree select { width: auto; max-width: 60vw; }
+.empty { width: 100%; padding: 32px; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; background: var(--surface2); border-radius: var(--radius-lg); line-height: 1.5; }
+
+.list { width: 100%; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--border); }
+.list li { display: grid; grid-template-columns: 76px 1fr auto; align-items: center; gap: 20px; padding: 18px 0; border-bottom: 1px solid var(--border); }
+.when { text-align: center; }
+.when b { display: block; font-family: var(--font-heading); font-size: 34px; font-weight: 600; line-height: 1; }
+.when span { font-size: 14px; color: var(--ink2); }
+.soon .when b { color: var(--accent); }
+.who { min-width: 0; }
+.who h2 { font-size: 20px; overflow-wrap: anywhere; }
+.who p { margin-top: 3px; font-size: 14px; color: var(--ink2); }
+.act { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 8px; }
+
+.settings { width: 100%; display: flex; flex-direction: column; gap: 20px; padding-top: 12px; }
+.settings > label:first-child { display: flex; align-items: center; gap: 12px; font-weight: 600; }
+.settings > label:first-child select { width: auto; max-width: 60vw; }
+.switch { display: flex; align-items: center; gap: 12px; font-weight: 600; cursor: pointer; }
+.switch input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--primary); }
+.me { width: 100%; max-width: 420px; display: flex; flex-direction: column; gap: 6px; }
+.me b { font-size: 18px; font-family: var(--font-heading); }
+.me span { font-size: 14px; color: var(--ink2); line-height: 1.5; }
+.me select { margin-top: 6px; }
+
+@media (max-width: 640px) {
+	.main { padding: 32px 16px 64px; }
+	.main h1 { font-size: 31px; }
+	.head { flex-direction: column; }
+	.list li { grid-template-columns: 56px 1fr; gap: 12px 14px; }
+	.when b { font-size: 28px; }
+	.act { grid-column: 2; justify-content: flex-start; }
+}

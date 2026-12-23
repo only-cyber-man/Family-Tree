@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Você não era obrigada",
+			"body": "Avó, tia, prima, isso vem com o sobrenome. Madrinha é diferente: alguém convida, alguém aceita, e depois é preciso continuar aceitando, ano após ano. Você continuou. É o que mais me emociona, madrinha. Feliz aniversário."
+		},
+		{
+			"title": "Sua mensagem sempre chega antes",
+			"body": "No dia importante, quando eu ainda estou escovando os dentes, o celular já acendeu: “é hoje, vai dar tudo certo”. Nem sei como você decora essas datas. Hoje acordei cedo de propósito, madrinha, só para chegar primeiro. É hoje. Parabéns."
+		},
+		{
+			"title": "O que eu te conto fica com você",
+			"body": "Já deixei na sua mão coisa que não disse a mais ninguém. Você não arregalou o olho, não deu palestra, só perguntou “e como você está com isso?”. Madrinha, todo mundo devia ter um lugar assim. Feliz aniversário, com muito carinho."
+		},
+		{
+			"title": "Você me olhava como se eu fosse novidade",
+			"body": "Mesmo quando eu contava a mesma coisa, mesmo quando só vinha mostrar um dente mole. Seu olhar dizia “olha só quem está aqui”. Eu ficava uns centímetros mais {alto|alta}, madrinha. Hoje é a sua vez: olha só quem faz aniversário."
+		}
+	],
+	"funny": [
+		{
+			"title": "{Obrigado|Obrigada} pelo tambor",
+			"body": "Você me deu de presente, sorriu para os meus pais e foi embora para a sua casa silenciosa. Eles nunca se recuperaram. Eu nunca fui tão feliz. Madrinha, no seu aniversário pensei em retribuir: você prefere corneta ou bateria?"
+		},
+		{
+			"title": "Madrinha sem varinha",
+			"body": "Nos livros elas têm asas e transformam abóbora em carruagem. Você tem uma bolsa enorme e transforma qualquer fila em piquenique. Fiquei com a melhor, madrinha. Feliz aniversário. A abóbora a gente faz com camarão."
+		},
+		{
+			"title": "Você ainda mostra aquela foto",
+			"body": "Eu com três meses, de touca, com uma expressão de quem acabou de receber uma multa. Você mostra no salão, no ônibus, para o encanador. “É {meu afilhado|minha afilhada}.” Madrinha, feliz aniversário. Posso te mandar uma mais recente?"
+		},
+		{
+			"title": "Você aprova ou reprova",
+			"body": "Apresentei a pessoa com todo o cuidado. Você sorriu, serviu bolo, fez três perguntas inocentes e me puxou para a cozinha: “não”. Madrinha, você tinha razão, eu é que levei oito meses para conferir. Feliz aniversário para a banca examinadora."
+		}
+	],
+	"proud": [
+		{
+			"title": "Você me mostrou outro jeito de ser adulta",
+			"body": "Eu achava que gente grande era uma coisa só. Aí você aparecia, com as suas ideias, as suas viagens na cabeça, a sua coragem de rir alto. Pensei: então pode. Madrinha, você abriu uma janela em mim e nunca mais fechei. Feliz aniversário."
+		},
+		{
+			"title": "Você prometeu quando eu nem falava",
+			"body": "Eu não ouvi, não assinei, não podia cobrar. Era a promessa mais fácil do mundo de esquecer. E você nunca esqueceu, madrinha, nem uma vez, nem no ano mais corrido. Tenho orgulho de ser {o afilhado|a afilhada} de quem leva palavra a sério. Parabéns."
+		},
+		{
+			"title": "Uma verdade com cobertura",
+			"body": "Você consegue me dizer que estou fazendo besteira de um jeito que me dá vontade de agradecer. Vem com calma, com um café, com um “eu te conheço”. Não é todo mundo que sabe, madrinha. Aprendi muito com esse seu capricho. Feliz aniversário."
+		},
+		{
+			"title": "Você chega e a tristeza se endireita",
+			"body": "Nos dias pesados, tem quem ligue e tem quem apareça. Você aparece, prende o cabelo e pergunta onde estão os panos. Não tenta explicar nada. Madrinha, eu vi isso mais de uma vez e quero ser assim para alguém. Feliz aniversário."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Um passeio só de nós",
+			"body": "Sem mais ninguém, com roupa de sair. Você me deixava escolher o sabor, o lugar no ônibus e até o assunto. Eu voltava falando sem parar e dormia no meio do relatório. Madrinha, foi ali que descobri que eu era uma boa companhia. Parabéns."
+		},
+		{
+			"title": "Um embrulho que dava pena abrir",
+			"body": "Laço feito à mão, papel sem um amassado, meu nome com letra redonda. Eu rasgava em dois segundos e depois guardava a fita. Dos brinquedos já não lembro bem, madrinha. Das fitas lembro de todas. Hoje o laço é meu. Feliz aniversário."
+		},
+		{
+			"title": "Parabéns pelo telefone",
+			"body": "Você cantava inteiro, com palmas, uma nota acima do possível, e não deixava pular o “é pique”. Eu segurava o fone longe da orelha, morrendo de rir. Agora sou eu, madrinha. Prepara o ouvido, que eu também não alcanço o agudo."
+		},
+		{
+			"title": "Você me deixou passar batom",
+			"body": "Em você, claro. Fiz a boca, uma parte do queixo e um pedacinho do dente. Você se olhou no espelho, disse “estou maravilhosa” e foi comprar pão assim. Madrinha, nunca mais ninguém confiou tanto no meu trabalho. Feliz aniversário."
+		}
+	],
+	"short": [
+		{
+			"title": "Madrinha, você foi um acerto",
+			"body": "Quem te escolheu para mim merecia um prêmio. Feliz aniversário."
+		},
+		{
+			"title": "Que bom que você topou",
+			"body": "Feliz aniversário, madrinha."
+		},
+		{
+			"title": "Para a dona do melhor colo reserva",
+			"body": "Que de reserva nunca teve nada. Parabéns, madrinha."
+		},
+		{
+			"title": "Abre a porta, madrinha",
+			"body": "É {o seu afilhado|a sua afilhada} com beijo e sem hora para ir embora. Parabéns."
+		}
+	]
+}

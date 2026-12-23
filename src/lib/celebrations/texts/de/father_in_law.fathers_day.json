@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Jemand hat auf dich gewartet",
+			"body": "Abends am Fenster, die Nase an der Scheibe, bis du um die Ecke kamst. Dieses Kind von damals erzählt mir heute noch davon, mit leuchtenden Augen. Ich dachte, das solltest du zum Vatertag wissen. Es hat sich jeder einzelne Heimweg gelohnt."
+		},
+		{
+			"title": "Was ich von dir geerbt habe, ohne verwandt zu sein",
+			"body": "Den Griff an die Schulter, wenn es schwer wird. Das Pfeifen beim Aufräumen. Du hast es weitergegeben, und auf diesem Umweg ist es bei mir gelandet, mitten in unserem Alltag. Danke dafür. Du bist bei uns gut vertreten. Alles Liebe zum Vatertag."
+		},
+		{
+			"title": "Du fragst mich auch",
+			"body": "Du rufst an und willst dein Kind sprechen. Aber wenn ich drangehe, sagst du nicht „Gib mal weiter“. Du sagst: „Und du, wie läuft’s bei dir?“, und dann reden wir eine Viertelstunde. Ich freue mich, wenn das Telefon klingelt und du es bist. Schönen Vatertag."
+		},
+		{
+			"title": "Ich weiß, dass du dir Gedanken gemacht hast",
+			"body": "Ob es deinem Kind gut geht, ob ich der richtige Mensch bin. Das hätte ich mich an deiner Stelle auch gefragt. Du hast es mir nie vorgehalten, du hast mir einfach Zeit gegeben. Ich möchte dir zum Vatertag sagen: Du kannst ruhig schlafen. Ich gebe mein Bestes."
+		}
+	],
+	"funny": [
+		{
+			"title": "Einmal ums Fahrrad herum",
+			"body": "So begrüßt du mein Rad noch vor mir, dann drückst du auf den Reifen und sagst: „Na ja.“ Danach verschwindest du, und wenn wir heimfahren, klappert nichts mehr. Ich lasse es inzwischen vorher absichtlich ein bisschen verkommen. Schönen Vatertag, Meister."
+		},
+		{
+			"title": "Die Sache mit dem Handtuchhalter",
+			"body": "Dein Kind hat gesagt: „Papa kann das.“ Ich habe gesagt: „Ich kann das auch.“ Es gab dann viel Staub und eine Stelle, über der jetzt ein Kalender hängt. Bitte schau beim nächsten Besuch nicht hinter den Kalender. Alles Gute zum Vatertag!"
+		},
+		{
+			"title": "Es wird bei uns zu Hause zitiert",
+			"body": "„Erst messen, dann meckern.“ „Der Hammer kommt dahin, wo er war.“ Ich habe diese Sätze schon gekannt, bevor ich dich kannte, und zwar mit deiner Betonung. Beim ersten Treffen war es dann wie ein Konzertbesuch, alle Hits live. Schönen Vatertag!"
+		},
+		{
+			"title": "Zum Vatertag eine Beschwerde",
+			"body": "Dein Kind gewinnt bei jedem Kartenspiel und sagt, das habe es von dir. Ich habe in unserer Beziehung noch nicht ein Mal gewonnen. Könntest du bitte wenigstens verraten, woran man merkt, dass geblufft wird? Es zuckt nämlich gar nichts. Mit Hochachtung, der letzte Platz."
+		}
+	],
+	"proud": [
+		{
+			"title": "Woran ich merke, was für ein Vater du bist",
+			"body": "Daran, wie gelassen dein Kind Fehler macht. Da ist keine Angst dahinter, kein Verstecken. Irgendwer muss früher gesagt haben: „Halb so wild, wir kriegen das hin“, und zwar sehr oft. Ich profitiere jeden Tag davon. Großen Respekt und einen schönen Vatertag."
+		},
+		{
+			"title": "Ein Vater, den man noch anruft",
+			"body": "Freiwillig, mitten in der Woche, nur um zu erzählen, dass die Suppe gelungen ist. Ich sitze daneben und höre, wie du dich über die Suppe freust. So etwas bekommt man nicht zum Vatertag geschenkt, das muss man sich über Jahre verdienen. Hast du."
+		},
+		{
+			"title": "Du hast Fahrradfahren beigebracht und Haltung",
+			"body": "Das eine sieht man sofort, das andere merkt man, wenn es schwierig wird. Dann steht der Mensch neben mir auf einmal sehr gerade da. Ich kenne inzwischen das Original und weiß, woher das kommt. Alles Gute zum Vatertag und danke für beides."
+		},
+		{
+			"title": "Du musstest nie der Chef sein",
+			"body": "In eurer Familie wird viel gelacht, viel geredet und dir gern widersprochen. Dir macht das nichts aus, du lehnst dich zurück und siehst zufrieden aus. Mich hat das am Anfang erstaunt. Heute denke ich, dass man genau so etwas Festes baut. Schönen Vatertag."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Die alten Dias",
+			"body": "Du hast das Zimmer verdunkelt, der Apparat hat gebrummt, und dann war da an der Wand ein kleiner Mensch auf deinem Arm, mit Sonnenhut. Du hast eine ganze Weile nicht weitergeschaltet. Ich auch nicht, innerlich. Danke, dass ich das sehen durfte. Schönen Vatertag."
+		},
+		{
+			"title": "Der Tag, an dem wir den Schrank getragen haben",
+			"body": "Treppenhaus, dritter Stock, und du hast hinter dem Schrank gesagt: „Schön, dass es dich gibt.“ Ich konnte dich nicht sehen, du mich auch nicht. Vielleicht ging es nur deshalb. Ich habe vor Schreck fast losgelassen. Ich finde auch schön, dass es dich gibt."
+		},
+		{
+			"title": "Du hast mir das Haus der Kindheit gezeigt",
+			"body": "Eigentlich nur im Gehen, mit dem Kinn: „Da hing die Schaukel. Dort war das Loch im Zaun.“ Ich habe es alles vor mir gesehen, mit einem Kind darin, das ich gern gekannt hätte. Dank dir kenne ich es jetzt ein wenig. Alles Liebe zum Vatertag."
+		},
+		{
+			"title": "Der erste gemeinsame Vatertag",
+			"body": "Ich wusste nicht, ob ich dir überhaupt gratulieren soll oder ob das zu viel ist. Also habe ich genuschelt. Du hast gegrinst und gesagt: „Lauter, das höre ich gern.“ Daran halte ich mich seitdem. Hiermit laut und deutlich: Alles Gute zum Vatertag!"
+		}
+	],
+	"short": [
+		{
+			"title": "Vatertag, Seiteneingang",
+			"body": "Ich kam später dazu und bin trotzdem gern dabei. Alles Liebe."
+		},
+		{
+			"title": "Danke für dein Kind",
+			"body": "Es ist wirklich außergewöhnlich gut geraten. Schönen Vatertag."
+		},
+		{
+			"title": "Auf den Vater meines Lieblingsmenschen",
+			"body": "Einen schönen Tag dir. Die Liebe steckt in der Familie, das merkt man."
+		},
+		{
+			"title": "Du hast es mir leicht gemacht",
+			"body": "Ich kam als Besuch und durfte bleiben. Alles Gute zum Vatertag."
+		}
+	]
+}

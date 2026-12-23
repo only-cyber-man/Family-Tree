@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Mit dir muss ich nicht bei null anfangen",
+			"body": "Neuen Leuten muss man immer erst alles erklären: wie bei uns gefeiert wird, warum keiner pünktlich ist und was das mit dem Nudelholz war. Du kennst das alles schon und magst mich trotzdem. Alles Liebe zum Geburtstag, liebe Cousine."
+		},
+		{
+			"title": "Ein Stück Verwandtschaft, das ich mir ausgesucht hätte",
+			"body": "Man bekommt ja die ganze Sippe auf einmal, da hat man keine Wahl. Aber wenn man mir den Katalog hingelegt hätte, wäre mein Finger ziemlich schnell bei dir stehen geblieben. Schön, dass du dabei bist, liebe Cousine. Herzlichen Glückwunsch zum Geburtstag."
+		},
+		{
+			"title": "Die Stunde auf der Treppe",
+			"body": "Bei jeder Feier landen wir irgendwann draußen auf den Stufen, mit einem Teller Kuchen für zwei. Drinnen wird gelacht, und wir reden über das, was wirklich los ist. Wegen dieser Stunde komme ich eigentlich. Alles Liebe zum Geburtstag, liebe Cousine."
+		},
+		{
+			"title": "Wir haben uns kaum gesehen und viel gedacht",
+			"body": "Jedenfalls ich an dich. Beim Aufräumen fiel mir etwas von dir in die Hände, im Radio lief unser Lied, und einmal hat jemand genau so gelacht. Es wird Zeit, dass wir uns wieder gegenübersitzen. Bis dahin: alles Liebe zum Geburtstag, liebe Cousine."
+		}
+	],
+	"funny": [
+		{
+			"title": "Cousine wievielten Grades?",
+			"body": "Es gibt in unserer Familie genau einen Menschen, der das erklären kann, und danach ist man müde und weiß es immer noch nicht. Ich habe beschlossen, dass wir ersten Grades sind, mindestens. Bei dreißig Grad im Schatten auch. Herzlichen Glückwunsch, liebe Cousine!"
+		},
+		{
+			"title": "Man hat uns gleich angezogen",
+			"body": "Es gibt Beweisfotos. Derselbe Pullover, derselbe Kragen und auf beiden Gesichtern derselbe stille Protest. Ich habe gehört, der Pullover liegt noch irgendwo. Zum Geburtstag schlage ich vor, dass wir ihn suchen, bevor ihn die anderen finden, liebe Cousine."
+		},
+		{
+			"title": "„Nimm dir mal ein Beispiel“",
+			"body": "Und dann kam dein Name. Liebe Cousine, ich habe wegen deines ordentlichen Zimmers viel gelitten. Später hast du mir verraten, dass man bei dir dasselbe über mich gesagt hat. Wir hätten uns früher absprechen sollen. Alles Gute zum Geburtstag, du Vorbild!"
+		},
+		{
+			"title": "Zwei Wahrheiten über das Familienfest",
+			"body": "Erstens fehlt immer ein Stuhl. Zweitens wissen wir beide nach zehn Minuten, wer diesmal beleidigt geht, und wetten um den Nachtisch. Du führst mit vier Puddings. Zum Geburtstag viel Glück, liebe Cousine, nur bitte nicht bei der nächsten Runde."
+		}
+	],
+	"proud": [
+		{
+			"title": "Ich erwähne dich beiläufig",
+			"body": "„Ach, meine Cousine macht so was ja“, sage ich dann und schaue in mein Glas. In Wahrheit warte ich nur darauf, dass jemand nachfragt. Es fragt immer jemand. Und dann erzähle ich sehr lange. Alles Liebe zum Geburtstag, du ziemlich beeindruckende Cousine."
+		},
+		{
+			"title": "Von unserer Sorte die Mutigste",
+			"body": "Wir sind eine vorsichtige Familie, bei uns schaut man lieber erst mal. Du hast geschaut und bist gesprungen. Seitdem trauen sich auch andere, ich zum Beispiel. Das wollte ich dir längst einmal sagen, liebe Cousine. Herzlichen Glückwunsch zum Geburtstag."
+		},
+		{
+			"title": "Du hältst uns zusammen",
+			"body": "Du fragst nach, du schickst das alte Foto herum, du weißt, wer gerade Aufmunterung braucht. Ohne dich würden wir uns wahrscheinlich nur noch auf großen Festen die Hand geben. Ich weiß das sehr zu schätzen, liebe Cousine. Alles Gute zum Geburtstag."
+		},
+		{
+			"title": "Aus Pech machst du eine Geschichte",
+			"body": "Der verpasste Zug, der Koffer am falschen Ende von Europa: Du erzählst es so, dass wir Tränen lachen. Dabei war dir in dem Moment bestimmt nach Heulen. Das Schlimme so umzudrehen, das kann bei uns nur eine, liebe Cousine. Alles Liebe zum Geburtstag."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Unter der langen Tischdecke",
+			"body": "Oben Kaffee und Verwandte, unten wir zwei zwischen lauter Beinen. Wir haben Schnürsenkel zusammengebunden und gekichert, bis eine Hand mit zwei Keksen nach unten kam. Die wussten also Bescheid. Alles Liebe zum Geburtstag, liebe Cousine. Ist unten noch frei?"
+		},
+		{
+			"title": "Unser Theaterstück in elf Akten",
+			"body": "Der Vorhang war ein Bettbezug, die Handlung war unklar, und du bist in jedem Akt gestorben, immer noch schöner. Die Erwachsenen haben tapfer geklatscht. Dann haben wir gesagt, es gibt eine Fortsetzung. Diese Gesichter! Herzlichen Glückwunsch, liebe Cousine."
+		},
+		{
+			"title": "Matratzenlager",
+			"body": "Alle nebeneinander, jeder mit den Füßen in einem fremden Gesicht. Einer hat angefangen, einer hat „Psst“ gemacht, und das Psst war dann das Lustigste. Am Morgen waren wir grün vor Müdigkeit und sehr glücklich. Alles Liebe zum Geburtstag, liebe Cousine."
+		},
+		{
+			"title": "Das Abschiedstheater an der Tür",
+			"body": "Die Großen sagten „So, wir müssen dann mal“, und wir beide sind sofort verschwunden. Hinterm Vorhang, im Schrank, einmal in der Badewanne. Das gab uns jedes Mal eine halbe Stunde. Ich verstecke mich heute noch gern, liebe Cousine. Alles Gute zum Geburtstag."
+		}
+	],
+	"short": [
+		{
+			"title": "Liebe Cousine",
+			"body": "Neben dir ist jedes Familienfest zu kurz. Alles Liebe zum Geburtstag."
+		},
+		{
+			"title": "Halt mir einen Platz frei",
+			"body": "Weit weg von den Reden, nah am Buffet. Herzlichen Glückwunsch, liebe Cousine."
+		},
+		{
+			"title": "Gleicher Stamm, eigener Ast",
+			"body": "Und deiner blüht besonders schön. Alles Gute zum Geburtstag, liebe Cousine."
+		},
+		{
+			"title": "Treffen wir uns auf der Treppe?",
+			"body": "Ich bringe den Kuchen mit. Alles Liebe zum Geburtstag."
+		}
+	]
+}

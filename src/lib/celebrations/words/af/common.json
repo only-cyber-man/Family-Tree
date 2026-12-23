@@ -1,0 +1,102 @@
+{
+	"heading": {
+		"birthday": "Veels geluk met die verjaarsdag",
+		"mothers_day": "Gelukkige Moedersdag",
+		"fathers_day": "Gelukkige Vadersdag",
+		"grandmothers_day": "Gelukkige Oumadag",
+		"grandfathers_day": "Gelukkige Oupadag",
+		"womens_day": "Gelukkige Vrouedag",
+		"mens_day": "Gelukkige Mansdag",
+		"childrens_day": "Gelukkige Kinderdag"
+	},
+	"from": "van {from}",
+	"open": "Tik om oop te maak",
+	"pull": "Trek dit uit",
+	"openCard": "Maak die kaartjie oop",
+	"closeCard": "Maak die kaartjie toe",
+	"prev": "Vorige bladsy",
+	"next": "Volgende bladsy",
+	"page": "{n} van {total}",
+	"openings": {
+		"letter": ["Draai dit om", "Breek die seël", "Haal dit uit"],
+		"cake": ["Blaas die kerse uit", "Vat die geskenk"],
+		"bouquet": ["Tik dat dit blom", "Vat die geskenk"],
+		"doorstep": ["Lui die klokkie", "Trek die kleeflint af", "Haal dit uit"]
+	},
+	"years": { "one": "{n} jaar", "other": "{n} jaar" },
+	"onWeekday": ["op ’n Sondag", "op ’n Maandag", "op ’n Dinsdag", "op ’n Woensdag", "op ’n Donderdag", "op ’n Vrydag", "op ’n Saterdag"],
+	"issue": "Uitgawe {age}",
+	"issueNoAge": "Spesiale uitgawe",
+	"since": "Verskyn een keer per jaar sedert {year}",
+	"sinceNoYear": "Oplaag: een eksemplaar",
+	"coverTree": "{n} mense, een begin",
+	"coverTreeSub": "Die familie wat by [hom|haar] begin het, op een bladsy",
+	"coverSaying": "Die aanhaling van die jaar",
+	"born": "{name} het {weekday} opgedaag, {date}. Niks was ooit weer heeltemal dieselfde nie.",
+	"bornUnknown": "{name}. Baie mense dink hulle ken hierdie mens. Lees gerus verder.",
+	"traits": "Van naderby",
+	"gallery": ["Die", "versameling"],
+	"captions": ["(warm)", "(altyd aan)", "(in volle blom)", "(die pad huis toe)"],
+	"sayingIntro": "Soos [hy|sy] altyd sê",
+	"facts": ["dinge wat", "sowaar waar is"],
+	"factsHint": "Tik op ’n nommer",
+	"tree": ["Hier het", "dit begin"],
+	"memory": "Die een wat ek hou",
+	"letter": "Brief van die redakteur",
+	"coupons": "Knip op die stippellyn",
+	"couponTitle": "Goed vir een",
+	"couponSmall": "Verval nooit. Nie oordraagbaar nie.",
+	"factList": {
+		"weekday": "Dit het alles {weekday} begin. Dit is van toe af ons gunstelingdag van die week.",
+		"days": "dae tot dusver met hierdie mens in die wêreld. Ons kan vir elkeen ’n dankie kry.",
+		"cups": "koppies tee en koffie, min of meer. Die helfte het koud geword omdat iemand iets nodig gehad het.",
+		"moons": "volmane het al van bo af gekyk. Nie een het ooit ’n beter uitsig gehad nie.",
+		"seasons": [
+			"somers het al vir hierdie verjaarsdag opgedaag. Nie een was laat nie.",
+			"herfste tot dusver. Elkeen is warmer in hierdie geselskap.",
+			"winters is verby, en ná elkeen het daar weer iets geblom.",
+			"lentes het al vir hierdie verjaarsdag teruggekom. Ons doen presies dieselfde."
+		],
+		"family": "van ons is hier danksy een mens. In die stamboom getel, en toe weer getel.",
+		"letters": "letters in hierdie naam. Ons het probeer om een uit te los. Dit was nie dieselfde mens nie.",
+		"dayOfYear": "is hierdie dag se nommer in die jaar. Ons ken dit op die naam.",
+		"one": "eksemplaar in die hele wêreld. Ons het baie goed gesoek."
+	},
+	"covers": {
+		"news": {
+			"paper": "Die Familieblad",
+			"price": "Prys: een oproep",
+			"birthday": "{name} word {age}",
+			"birthdayNoAge": "{name} verjaar",
+			"other": "{name} doen dit weer",
+			"sub": "Familie eenparig ten gunste. Geen besware ontvang nie.",
+			"caption": "Ons redaksie het foute gesoek. Daar was niks.",
+			"column": "Laaste berigte",
+			"quote": "Aanhaling van die dag",
+			"weather": "Die weer",
+			"weatherText": "Vat ’n trui saam."
+		},
+		"sport": { "kicker": "Kampioenuitgawe", "head": "Kampioen", "season": "Seisoen {age}", "seasonNoAge": "Hierdie seisoen", "line": "Tuis nog onoorwonne" },
+		"science": {
+			"journal": "Annale van Navorsing",
+			"field": "oor een mens",
+			"title": "{name}: ’n verskynsel wat die wetenskap nie kan verklaar nie",
+			"since": "Waarnemings het in {year} begin.",
+			"figure": "Fig. 1. Alles draai om [hom|haar].",
+			"reviewed": "Deur die hele familie nagegaan, eenparig aanvaar"
+		},
+		"comic": { "issue": "Nommer", "hero": "Super {name}", "burst": "Kaboem!", "price": "Onbetaalbaar", "foot": "Mantel is in die was" },
+		"film": { "intro": "{from} bied aan", "tag": "Gegrond op ware gebeure", "credits": "Met {names}", "season": "In huise te sien sedert {year}" },
+		"travel": { "top": "Vat my terug na", "topNoYear": "Volgende stop", "bottom": "Waar alles begin het", "bottomNoYear": "Die lekkerste plek om te wees", "small": "Geen enkelkaartjies nie. ’n Mens kom altyd terug." },
+		"storybook": { "top": "Die een en enigste", "by": "soos vertel deur {from}" }
+	},
+	"card": {
+		"office": "Kantoor vir Familiesake",
+		"certificate": "Sertifikaat nr.",
+		"issuedTo": "uitgereik aan",
+		"signed": "geteken, die owerheid",
+		"pressed": "In druk sedert {year}",
+		"pressedNoYear": "Beperkte uitgawe",
+		"sideA": "KANT A"
+	}
+}

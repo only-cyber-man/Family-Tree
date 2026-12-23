@@ -140,7 +140,7 @@ export const de: Dict = {
 		deleteAccount: "Konto löschen",
 		signIn: "Anmelden",
 		privacyTitle: "Datenschutzerklärung",
-		privacyEffective: "Gültig ab 25. September 2026",
+		privacyEffective: "Gültig ab 23. Dezember 2026",
 		deleteTitle: "Dein Konto löschen",
 		deleteAppliesTo:
 			"Gilt für die Website von Family Tree und die App Family Tree für Android und iOS (pl.cyberman.familytree).",
@@ -319,7 +319,7 @@ export const de: Dict = {
 		deleteBodyBefore:
 			"Löscht dein Konto und jeden Stammbaum, den du erstellt hast, mit allen Personen, Fotos und Beziehungen darin. Stammbäume, die andere mit dir geteilt haben, sind nicht betroffen. Siehe die ",
 		deleteBodyLink: "Datenschutzerklärung",
-		deleteBodyAfter: ".",
+		deleteBodyAfter: ". Die Links zu Geschenken, die du verschickt hast, funktionieren dann nicht mehr.",
 		failed: (error) => `Dein Konto konnte nicht gelöscht werden (${error}). Es wurde nichts entfernt; versuch es noch einmal.`,
 		deleteButton: "Konto löschen…",
 		confirmTitle: "Dein Konto löschen?",

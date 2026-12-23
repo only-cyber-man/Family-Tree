@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "“Where are you? Stay there.”", "body": "That’s all you said. You turned up with the wrong jumper and a bag of chips, and you didn’t ask me a single thing until I’d eaten half of them. I’ll never forget those chips. Happy birthday, brother." },
+		{ "title": "We don’t say it", "body": "We say “all right?” and “mind how you go” and “you’ve got sauce on you”. I’ve always known what it meant. But it’s your birthday, so just this once, in ordinary words: I love you, you daft thing." },
+		{ "title": "You walked on the outside", "body": "On that road without a pavement, you moved me over without stopping what you were saying. I don’t think you even knew you’d done it. I noticed, though. Happy birthday to my brother, between me and the lorries." },
+		{ "title": "It’s quieter without you", "body": "People say that as if it were a good thing. There’s nobody drumming on the table, nobody eating out of the pan. I keep turning round to tell you something. Happy birthday. Come and be a nuisance." }
+	],
+	"funny": [
+		{ "title": "What you’re called in my phone", "body": "I can’t write it here, because somebody might be reading over your shoulder. I’ll just say there’s a vegetable in it. It’s been there for years and it makes me happy whenever you ring. Happy birthday, brother." },
+		{ "title": "You cut, I choose", "body": "It was the only law we ever had. You’d be there with a ruler, one eye shut, and it still came to blows over a crumb. Today the whole cake’s yours, brother. I’ve measured it. You’re welcome." },
+		{ "title": "It’s not a rude word", "body": "I told you that “spatula” was, and that you must never say it at the table. You used to gasp when anybody made pancakes. It’s your birthday, brother, and I’d like to apologise. It’s a perfectly respectable spatula." },
+		{ "title": "I’ll forgive you for the spaceship", "body": "It had taken me nine days. You only wanted to see if it would fly. It did, as far as the wall. I’ve thought about it carefully and I’m ready to let it go. Happy birthday. You still owe me the little man." }
+	],
+	"proud": [
+		{ "title": "I copied you", "body": "How you leaned on things. What you listened to. That thing you said to teachers, which didn’t work at all when I said it. I’d never have admitted it then. Happy birthday to a brother who’s well worth copying." },
+		{ "title": "You didn’t make it look bad", "body": "It was the worst week you’d ever had, and you still remembered to ask how my thing had gone. I only found out later. I’ve got a very good brother, and I don’t think I’ve ever told him. Happy birthday." },
+		{ "title": "People ask for you", "body": "I arrive with a cake and a clean shirt, and they look past me and say, “Isn’t he coming?” I used to mind. Now I look round for you as well. It’s always better when you’re there. Happy birthday, brother." },
+		{ "title": "Drawn in ketchup", "body": "You get an idea and you have to show me at once, on the plate, with a chip. I say it’ll never work. I’ve been wrong about you so often now that I’ve begun to look forward to it. Happy birthday." }
+	],
+	"nostalgic": [
+		{ "title": "Feet off the pedals", "body": "That hill, the two of us, screaming all the way down with our legs stuck out. You said there was a trick to stopping. The trick was the hedge. I’ve still got a mark from it, and I’m very fond of it. Happy birthday." },
+		{ "title": "A torch under the blanket", "body": "One comic, two heads, and you always turned the page too soon. It got so hot in there we had to come up for air like whales. I still read a bit too fast because of you. Happy birthday, brother." },
+		{ "title": "Until something breaks", "body": "It began with a cushion. It moved on to the rug, somebody’s sock came off, and then there was a noise and we both lay completely still, best of friends. Happy birthday. Shall I move the lamp?" },
+		{ "title": "Last one in is a cabbage", "body": "I was usually the cabbage. You’d already be in, yelling that it was warm, with blue lips. It was never warm. I went in every time, because you were there. Happy birthday, brother." }
+	],
+	"short": [
+		{ "title": "I’d still hold your coat", "body": "In any fight, for any reason. Happy birthday." },
+		{ "title": "Consider your arm punched", "body": "With love. Happy birthday, brother." },
+		{ "title": "Not bad, as brothers go", "body": "That’s the highest mark there is. Happy birthday." },
+		{ "title": "Dibs on being next to you", "body": "I called it first. Happy birthday." }
+	]
+}

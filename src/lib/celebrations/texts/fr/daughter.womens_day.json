@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Prends de la place",
+			"body": "Sur le banc, dans la conversation, dans le monde. Tu n’as pas à te serrer pour que les autres soient à l’aise. Et si un jour tu es fatiguée d’être grande, je connais un creux d’épaule. Beau 8 mars, ma fille."
+		},
+		{
+			"title": "Tu n’es pas obligée d’être sage",
+			"body": "On le dit trop aux petites filles et on oublie de les prévenir quand c’est fini. Alors je te préviens : tu peux être drôle, fâchée, compliquée. Je t’aimerai exactement pareil. Belle journée des femmes, ma fille."
+		},
+		{
+			"title": "Je te regarde t’éloigner",
+			"body": "Il y a toujours un moment où tu oublies que je suis là. Ton pas change, tu lèves la tête, tu vas vers ta vie. J’ai le cœur un peu serré et très content. C’est exactement ce que je voulais pour toi. Belle journée du 8 mars."
+		},
+		{
+			"title": "Ta colère est la bienvenue",
+			"body": "Tu peux claquer la porte, je ne m’en irai pas. Je sais que derrière il y a presque toujours quelque chose d’injuste que tu as vu avant nous. Reviens me raconter quand tu veux. Je t’écoute, le 8 mars et les autres jours."
+		}
+	],
+	"funny": [
+		{
+			"title": "Conseil extraordinaire",
+			"body": "Tu as convoqué tout le monde au salon, exposé la situation en trois points et conclu qu’il fallait des crêpes. Votée à l’unanimité. Pour la journée des femmes, je me permets de saluer la seule réunion utile de ma vie."
+		},
+		{
+			"title": "Ton sourcil gauche",
+			"body": "Il se lève de deux millimètres et je revois toute mon argumentation. Des diplomates s’entraînent des années sans obtenir la moitié de cet effet. Belle journée du 8 mars à ma fille et à son sourcil, qui ont encore gagné."
+		},
+		{
+			"title": "Tu as raison",
+			"body": "Je l’ai écrit petit pour garder un peu d’autorité. Tu avais raison pour la couleur du mur, pour le chemin et pour cette histoire de recyclage. Ne l’encadre pas, s’il te plaît. Beau 8 mars, ma fille. Bon, encadre-le."
+		},
+		{
+			"title": "Ça vient sûrement de moi",
+			"body": "Tu parles fort, tu gesticules, tu sais tout mieux que tout le monde. Je cherche de qui tu tiens ça depuis des années, et la famille évite mon regard. Belle journée des femmes à ma version nettement améliorée."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu dis ton nom clairement",
+			"body": "Pas dans tes cheveux, pas en regardant le sol. Tu le poses, tu attends, et on te répond. J’étais derrière toi et je souriais bêtement à une plante verte. Je suis {fier|fière} de toi, ma fille. Belle journée du 8 mars."
+		},
+		{
+			"title": "Tu as parlé pour quelqu’un",
+			"body": "Elle n’osait pas, alors tu as levé la main. Tu m’as raconté ça le soir comme un détail, entre deux bouchées. J’ai dû aller chercher de l’eau à la cuisine, le temps de me reprendre. Belle journée des femmes à toi, ma fille."
+		},
+		{
+			"title": "Ton « stop » est très beau",
+			"body": "Il est net, il ne s’excuse pas, il ne crie pas. Je voudrais que toutes les filles du monde l’aient dans leur poche. Le tien, tu l’as trouvé toi-même, et je t’admire pour ça. Beau 8 mars, ma fille."
+		},
+		{
+			"title": "Tu fais la courte échelle",
+			"body": "Quand tu réussis un truc, tu te retournes aussitôt pour montrer aux autres comment tu as fait. Tu pourrais garder l’astuce. Tu tends les mains. Quoi que tu deviennes, ma fille, tu es déjà quelqu’un. Belle journée du 8 mars."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "La cape en serviette de bain",
+			"body": "Attachée avec une pince à linge, les poings sur les hanches, tu sauvais le salon plusieurs fois par semaine. Je jouais le méchant, je perdais toujours. Je reconnais encore cette façon de te planter devant un problème. Belle journée des femmes."
+		},
+		{
+			"title": "Dans mes chaussures",
+			"body": "Tu y mettais tes deux pieds et tu traversais la pièce dans un vacarme épouvantable, le menton haut. Tu allais « au travail ». Je t’ouvrais la porte et je te disais bonjour, madame. Belle journée du 8 mars, madame."
+		},
+		{
+			"title": "Les genoux verts",
+			"body": "L’herbe, la boue, l’écorce : on pouvait lire ta journée sur ton pantalon. Je frottais en rouspétant, et au fond j’étais {ravi|ravie}. Aucune de ces taches n’est vraiment partie, et tant mieux. Belle journée des femmes, ma fille."
+		},
+		{
+			"title": "Tu voulais tout faire comme métier",
+			"body": "Vétérinaire le matin, pilote après le goûter, et boulangère à cause de l’odeur. Tu n’as jamais demandé si tu avais le droit. J’ai gardé ça comme une petite victoire. Belle journée du 8 mars, ma fille aux mille métiers."
+		}
+	],
+	"short": [
+		{
+			"title": "Vas-y, ma fille",
+			"body": "J’ai ton manteau, j’ai ton sac, j’ai confiance. Beau 8 mars."
+		},
+		{
+			"title": "La relève est magnifique",
+			"body": "Belle journée des femmes, à la petite comme à la grande."
+		},
+		{
+			"title": "8 mars, et toi au premier rang",
+			"body": "C’est là que je te vois. Toujours."
+		},
+		{
+			"title": "Ne baisse pas le volume",
+			"body": "Ta voix me plaît comme elle est. Belle journée du 8 mars."
+		}
+	]
+}

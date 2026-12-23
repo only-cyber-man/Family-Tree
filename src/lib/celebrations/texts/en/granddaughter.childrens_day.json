@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "I’ve got nowhere to be", "body": "Tell me about your day, and don’t leave out the boring bits. Tell me about the pigeon. I’ve got all the time in the world and I can’t think of a nicer way to use it up. Happy Children’s Day, my darling." },
+		{ "title": "The first thing I look at", "body": "When I open my eyes there’s a picture of you on the shelf, pulling a face. I pull it back. It’s how all my days begin, and they’re better for it. Happy Children’s Day to my dear granddaughter." },
+		{ "title": "You can tell me anything", "body": "Even if it’s silly, even if you broke it, even if it’s only a feeling with no name. I’m very hard to shock and I’m excellent with secrets. Happy Children’s Day, my love. My ears are all yours." },
+		{ "title": "Lean on me, I’m comfortable", "body": "You fit just there, under my arm, with your feet tucked up. I don’t dare move. My tea goes cold and the programme ends, and I think: don’t anybody ring. Happy Children’s Day, my treasure." }
+	],
+	"funny": [
+		{ "title": "Can you come out to play?", "body": "I’ve got my good shoes on and I’ve been told to be back for supper. I’m quite fast over short distances and I’m small enough to hide behind a big tree. Happy Children’s Day, dear. I’ll be by the swings." },
+		{ "title": "I used to be a child", "body": "I know. You looked at me as if I’d said I used to be a giraffe. But it’s true, I had scabs on both knees and a den, and somebody was always telling me to slow down. Happy Children’s Day from an old hand." },
+		{ "title": "Today’s rules at my place", "body": "One: sofas are for jumping. Two: lunch may be a pancake. Three: nobody tells your parents about one and two. I’ll sign it if you’ll sign it. Happy Children’s Day, my dear partner." },
+		{ "title": "Your drawing of me", "body": "I’ve got eleven fingers, no neck and a wonderful smile. I showed it to the neighbours and they recognised me at once. Happy Children’s Day to the only artist I’ll ever sit still for." }
+	],
+	"proud": [
+		{ "title": "You climbed one bar higher", "body": "You didn’t shout for us to look. You just did it, quietly, and stood up there with the wind in your hair, thinking. I saw you, though. I nearly fell off the bench. Happy Children’s Day, my brave girl." },
+		{ "title": "You let the little one win", "body": "You slowed down just before the line and pretended you’d got a stitch. They were so happy. You winked at me. I don’t know who taught you that, but I’d like to shake their hand. Happy Children’s Day, darling." },
+		{ "title": "You know so much", "body": "How deep the sea goes, what bees do in the winter, how to get my telephone to stop shouting. I go home cleverer every time I’ve seen you. Happy Children’s Day to my favourite professor." },
+		{ "title": "You said “I’m not ready yet”", "body": "Everyone was cheering you on, and you took no notice. You waited until you were ready, and then you jumped. It takes most people fifty years to learn that. Happy Children’s Day, my clever girl." }
+	],
+	"nostalgic": [
+		{ "title": "Your whole hand round my finger", "body": "That’s how we first said hello. You had such a grip, and you had no intention of giving it back. I didn’t ask for it. You’ve still got it, as far as I’m concerned. Happy Children’s Day, my darling." },
+		{ "title": "Soup for forty dolls", "body": "It was made of grass and one button. I had to try it, and say it needed salt, and pay you with a leaf. I’ve never eaten anywhere with better service. Happy Children’s Day, my dear." },
+		{ "title": "You waved to the moon", "body": "We were walking home and it kept following us. You worried that it would get lost, so you told it our address. I’ve looked at it differently since then. Happy Children’s Day, sweetheart." },
+		{ "title": "Mittens on a string", "body": "One hung out of each sleeve, and you spun them at people like a very small windmill. I’d threaded that string through your coat myself. I’ve seldom been so useful to anybody. Happy Children’s Day, my darling." }
+	],
+	"short": [
+		{ "title": "Today you’re in charge", "body": "I’ll carry the bucket. Happy Children’s Day, my darling." },
+		{ "title": "Small feet, big welcome", "body": "Any time you like. Happy Children’s Day, dear." },
+		{ "title": "I saved you the icing", "body": "All of it. Happy Children’s Day, my treasure." },
+		{ "title": "I love you as far as you can count", "body": "Then you start again from one. Happy Children’s Day." }
+	]
+}

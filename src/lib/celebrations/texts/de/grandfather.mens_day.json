@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Erzähl mir von dem Jungen",
+			"body": "Von dem, der du mal warst. Was hatte er in den Hosentaschen, wovor hat er sich gedrückt, wen wollte er heiraten? Ich kenne dich nur als meinen Opa, und den liebe ich sehr. Den Jungen würde ich gern dazu kennenlernen. Alles Liebe zum Männertag."
+		},
+		{
+			"title": "Deine Stimme am Telefon",
+			"body": "Du meldest dich mit dem Nachnamen, ganz förmlich. Dann merkst du, dass ich es bin, und deine Stimme zieht sich die Hausschuhe an. Auf diese Sekunde freue ich mich bei jedem Anruf. Heute rufe ich an, nur um sie zu hören, Opa. Schönen Männertag."
+		},
+		{
+			"title": "Du musst nicht immer der Starke sein",
+			"body": "Du sagst, es geht schon. Und meistens geht es ja auch. Aber falls es mal nicht geht, Opa, dann möchte ich die erste Nummer sein, die du wählst. Ich komme sofort, ich bringe Kuchen mit, und wir reden über Fußball, wenn dir das lieber ist."
+		},
+		{
+			"title": "Dein Mantelkragen",
+			"body": "Bei jeder Umarmung liegt meine Nase genau dort: ein bisschen Herbstluft, ein bisschen Rasierwasser. Du klopfst mir auf den Rücken, als müsste da Staub raus, und lässt dann doch nicht gleich los. Ich auch nicht, Opa. Alles Liebe zum Männertag."
+		}
+	],
+	"funny": [
+		{
+			"title": "Fachsimpeln am Zaun",
+			"body": "Zwei Männer, die Hände auf dem Rücken, und irgendwo wird ein Loch gebuddelt. Du nickst, der andere nickt. „Tief“, sagst du. „Hm, tief“, sagt er. Danach geht ihr beide sehr zufrieden nach Hause. Schönen Männertag, Opa, möge heute irgendwo eine Baustelle sein."
+		},
+		{
+			"title": "Eine Schublade voller Gummiringe",
+			"body": "Dazu Korken, Bindfaden und Schlüssel, zu denen es kein Schloss mehr gibt. Opa, wenn die Zivilisation zusammenbricht, komme ich zu dir. Du baust uns daraus vermutlich ein Dach. Bis dahin: alles Gute zum Männertag, und bitte wirf nichts weg."
+		},
+		{
+			"title": "Opa schreibt eine Nachricht",
+			"body": "Ich sehe, dass du tippst. Du tippst seit elf Minuten. Ich setze Wasser auf, ich hänge Wäsche auf, ich werde langsam unruhig. Dann kommt sie: „Ja.“ Mit Punkt. Ich habe selten etwas so Durchdachtes gelesen. Alles Gute zum Männertag, Opa."
+		},
+		{
+			"title": "Der Senf dazu",
+			"body": "Du gibst ihn beim Fußball, beim Einparken fremder Leute und bei der Frage, wie man eine Leiter anlegt. Mittelscharf, nie böse, meistens berechtigt. Zum Männertag bekommst du heute einen ganzen Tag, an dem dir keiner widerspricht. Also, nicht lange jedenfalls."
+		}
+	],
+	"proud": [
+		{
+			"title": "Du hast dich verändert",
+			"body": "Manche sagen: „So bin ich eben“, und damit ist Schluss. Du hast deine Meinung geprüft, bei großen Dingen, und hast gesagt: „Das habe ich früher anders gesehen.“ Ich weiß nicht, ob dir klar ist, wie viel Eindruck das auf mich gemacht hat, Opa."
+		},
+		{
+			"title": "Hemd gebügelt, Schuhe geputzt",
+			"body": "Auch wenn nur der Paketbote kommt. Du sagst, das ist keine Eitelkeit, das ist Respekt vor dem Tag. Ich habe das lange für eine Marotte gehalten, Opa. Heute Morgen habe ich meine Schuhe geputzt und verstanden, was du meinst. Schönen Männertag."
+		},
+		{
+			"title": "Der Mann, der sich bedankt",
+			"body": "Bei der Kellnerin, beim Fahrer, bei mir für ein Glas Wasser. Du schaust die Leute dabei an und meinst es auch so. An deiner Seite habe ich gesehen, wie Gesichter aufgehen. Zum Männertag also mal andersrum: Ich schaue dich an, Opa, und danke dir."
+		},
+		{
+			"title": "Du hast nie damit angegeben",
+			"body": "Ich habe erst von anderen gehört, was du alles gemacht hast. Wem du geholfen hast, wo du eingesprungen bist. Als ich dich darauf ansprach, hast du nach dem Salz gefragt. Also gebe ich jetzt für dich an, Opa, und zwar bei jeder Gelegenheit."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Dein Schatten und meiner",
+			"body": "Abends auf dem Feldweg waren sie riesig, deiner lang, meiner ein bisschen kürzer. Ich habe die Hände auf den Rücken gelegt wie du und bin in deinen Schritten gelaufen. Du hast nichts gesagt, du bist nur etwas langsamer geworden. Alles Liebe zum Männertag, Opa."
+		},
+		{
+			"title": "Ein Bart aus Kakao",
+			"body": "Du hast behauptet, dir würde auch einer stehen, und die Tasse extra schräg gehalten. Dann saßen wir da, zwei feine Herrschaften mit braunem Schnurrbart, und haben über Geschäfte geredet. Wir durften uns erst nach dem Lachen abwischen. Schönen Männertag, Opa."
+		},
+		{
+			"title": "Die Führung im Museum",
+			"body": "Du hast mir jede Maschine erklärt, bis der Wärter kam und zuhörte. Danach kam eine Schulklasse. Ich stand neben dir und tat so, als wüsste ich das alles längst. Dabei habe ich die ganze Zeit nur gedacht: Der gehört zu mir. Alles Gute, Opa."
+		},
+		{
+			"title": "Mit dem Bus bis zur Endhaltestelle",
+			"body": "Einfach so, weil ich wissen wollte, was da ist. Da war ein Wendeplatz, ein Kiosk und ein Hund. Du hast zwei Eis gekauft und gesagt: „Schön hier.“ Dann sind wir zurückgefahren. Opa, für solche Ausflüge braucht man genau den richtigen Mann."
+		}
+	],
+	"short": [
+		{
+			"title": "Ein Mann, ein Wort, ein Opa",
+			"body": "Die beste Reihenfolge, die ich kenne. Schönen Männertag."
+		},
+		{
+			"title": "Danke, dass du leise bist",
+			"body": "Ich höre dich trotzdem am besten. Alles Liebe zum Männertag, Opa."
+		},
+		{
+			"title": "Hände auf den Rücken und los",
+			"body": "Den Gang habe ich von dir, Opa. Schönen Männertag."
+		},
+		{
+			"title": "Heute wirst du gelobt",
+			"body": "Hilft nichts, Opa, da musst du jetzt durch. Alles Gute zum Männertag."
+		}
+	]
+}

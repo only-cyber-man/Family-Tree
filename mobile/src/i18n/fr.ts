@@ -516,7 +516,7 @@ export const fr: Dict = {
 		offline: "Vous êtes hors ligne — votre compte ne peut pas être supprimé pour le moment.",
 		permanently: "Cette action supprime définitivement :",
 		yourAccount: (email) => `• votre compte${email ? ` (${email})` : ""}`,
-		everyTree: "• chaque arbre que vous avez créé, avec toutes ses personnes, photos et relations",
+		everyTree: "• chaque arbre que vous avez créé, avec toutes ses personnes, photos et relations\n• les cadeaux que vous avez envoyés ; leurs liens cessent de fonctionner",
 		consequences:
 			"Les personnes que vous avez invitées perdent l’accès à ces arbres. Les arbres que d’autres ont partagés avec vous ne sont pas concernés. Cette action est irréversible.",
 		failed: (reason) => `Votre compte n’a pas été supprimé. ${reason} Rien n’a été effacé ; réessayez.`,

@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Antes de ser mi madre",
+			"body": "Hubo una chica con tu nombre que bailaba, se enfadaba y tenía planes para el viernes. La he visto en una foto y me cayó bien enseguida. De vez en cuando se te asoma en la cara. Hoy me gustaría felicitarla a ella también. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Cuéntame algo que no sepa",
+			"body": "Sé cómo tomas el café y qué cara pones cuando algo no te convence. Pero no sé qué soñabas a los quince, ni a quién echas de menos. En el Día de la Mujer quiero regalarte eso, mamá: una tarde de preguntas sobre ti, sin prisa."
+		},
+		{
+			"title": "Cuando te quedas mirando por la ventana",
+			"body": "De {pequeño|pequeña} yo pensaba que mirabas si llovía. Ahora sé que estabas en algo tuyo, y que esos minutos eran valiosos. Ojalá hoy tengas muchos seguidos. Nadie va a preguntarte dónde está nada. Feliz Día de la Mujer, mamá."
+		},
+		{
+			"title": "Tu nombre",
+			"body": "Lo digo poco, porque para mí eres mamá. Pero cuando lo oigo en boca de una amiga tuya suena distinto, más ligero, con toda una vida detrás. Hoy celebro a esa mujer completa. Tengo mucha suerte de conocerla. Feliz Día de la Mujer."
+		}
+	],
+	"funny": [
+		{
+			"title": "Reunión urgente con tus amigas",
+			"body": "Un café rápido, dijiste. Han pasado tres horas y media, se han resuelto dos divorcios ajenos y nadie ha pedido la cuenta. Ojalá los congresos funcionaran así de bien. Feliz Día de la Mujer, mamá. Vuelve cuando quieras."
+		},
+		{
+			"title": "Tu cara habla por ti",
+			"body": "Tú dices «no, si está muy bien» y tu ceja izquierda presenta una reclamación por escrito. Llevo toda la vida leyéndote la ceja, mamá, y nunca me ha engañado. Feliz Día de la Mujer a las dos, a ti y a ella."
+		},
+		{
+			"title": "Yo solo quería opinar",
+			"body": "Te pregunté qué te parecía y me lo dijiste. Con ejemplos, con fechas y con una conclusión que no pedí. Que nadie diga que en nuestra familia las mujeres no tienen voz. Feliz Día de la Mujer, mamá. Tomo nota de todo."
+		},
+		{
+			"title": "Dos segundos en el espejo",
+			"body": "Tú los pides, y yo ya me siento, me quito el abrigo y empiezo una serie. Hoy no voy a decir nada, mamá. Hoy espero sonriendo todo lo que haga falta, que para eso es el Día de la Mujer. Mañana ya resoplo."
+		}
+	],
+	"proud": [
+		{
+			"title": "Lo que discutiste por mí",
+			"body": "En ventanillas, en despachos, con gente que hablaba muy deprisa para que te fueras. Y tú, el bolso en las rodillas: «pues yo de aquí no me muevo». Aprendí ese día cómo se sienta una mujer que tiene razón. Feliz Día de la Mujer, mamá."
+		},
+		{
+			"title": "Abriste algunas puertas",
+			"body": "Y las dejaste sujetas con el pie para los que veníamos detrás, sin decirnos que antes estaban cerradas. Yo pasé pensando que siempre habían estado así. Hoy miro atrás y te veo ahí, sujetando. Gracias, mamá."
+		},
+		{
+			"title": "Tienes criterio",
+			"body": "No te apuntas a una idea porque la repitan mucho, ni la sueltas porque esté mal vista. La piensas mientras haces otra cosa y al día siguiente sales con algo que nos deja callados. Me encanta tener una madre así. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Lo que admiro de ti no sale en las fotos",
+			"body": "Es cómo escuchas a quien los demás interrumpen. Es que no te ríes de lo que hace daño, aunque se ría toda la mesa. Yo te miraba a ti para saber si algo tenía gracia. Aún te miro. Feliz Día de la Mujer, mamá."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Verte arreglarte para salir",
+			"body": "Yo en el borde de la cama, tú eligiendo pendientes con la cabeza ladeada. «¿Estos o estos?» Mi opinión contaba. Creo que fue la primera vez que alguien me consultó algo importante. Seguían siendo los primeros, mamá. Feliz Día de la Mujer."
+		},
+		{
+			"title": "Las conversaciones de la cocina",
+			"body": "Yo fingía hacer la tarea y tú bajabas la voz con la visita justo en lo interesante. Lo que entendí de la vida lo entendí a medias desde aquella silla, con el lápiz quieto. Feliz Día de la Mujer, mamá. ¿Al final qué pasó con aquella señora?"
+		},
+		{
+			"title": "Tu bolso era un país",
+			"body": "Pañuelos, una lista antigua, un caramelo sin edad, llaves de no se sabe dónde. Meter la mano ahí con tu permiso era un viaje. Siempre salía lo que hacía falta. Feliz Día de la Mujer a la dueña de aquel territorio."
+		},
+		{
+			"title": "Tus tacones por el pasillo",
+			"body": "Me los ponía a escondidas y sonaban a persona que sabe adónde va. Me quedaban enormes, claro. Me has pillado en eso y en cosas peores, y en vez de reñirme te apoyaste en la puerta a reír. Feliz Día de la Mujer, mamá."
+		}
+	],
+	"short": [
+		{
+			"title": "Mujer, y qué mujer",
+			"body": "Si no fueras mi madre, haría lo posible por conocerte."
+		},
+		{
+			"title": "8 de marzo, primera llamada",
+			"body": "La tuya, mamá. Las demás pueden esperar."
+		},
+		{
+			"title": "Por ti, entera",
+			"body": "Por lo que cuentas y por lo que te callas. Feliz Día de la Mujer, mamá."
+		},
+		{
+			"title": "Yo de mayor",
+			"body": "Quiero tu temple y tu manera de reírte sola. Feliz Día de la Mujer."
+		}
+	]
+}

@@ -1,0 +1,102 @@
+{
+	"heading": {
+		"birthday": "Wszystkiego najlepszego",
+		"mothers_day": "W Dniu Matki",
+		"fathers_day": "W Dniu Ojca",
+		"grandmothers_day": "W Dniu Babci",
+		"grandfathers_day": "W Dniu Dziadka",
+		"womens_day": "W Dniu Kobiet",
+		"mens_day": "W Dniu Chłopaka",
+		"childrens_day": "W Dniu Dziecka"
+	},
+	"from": "{from}",
+	"open": "Dotknij, żeby otworzyć",
+	"pull": "Wyciągnij prezent",
+	"openCard": "Otwórz kartkę",
+	"closeCard": "Zamknij kartkę",
+	"prev": "Poprzednia strona",
+	"next": "Następna strona",
+	"page": "{n} z {total}",
+	"openings": {
+		"letter": ["Odwróć kopertę", "Złam pieczęć", "Wyjmij"],
+		"cake": ["Zdmuchnij świeczki", "Weź prezent"],
+		"bouquet": ["Dotknij, żeby rozkwitł", "Weź prezent"],
+		"doorstep": ["Zadzwoń", "Zerwij taśmę", "Wyjmij"]
+	},
+	"years": { "one": "{n} rok", "few": "{n} lata", "many": "{n} lat", "other": "{n} roku" },
+	"onWeekday": ["w niedzielę", "w poniedziałek", "we wtorek", "w środę", "w czwartek", "w piątek", "w sobotę"],
+	"issue": "Numer {age}",
+	"issueNoAge": "Numer specjalny",
+	"since": "Raz w roku od {year}",
+	"sinceNoYear": "Nakład: jeden egzemplarz",
+	"coverTree": "Osób: {n}. Początek: jeden",
+	"coverTreeSub": "Rodzina, która zaczęła się od [niego|niej]",
+	"coverSaying": "Cytat roku",
+	"born": "{name} [pojawił|pojawiła] się na świecie {weekday}, {date}. Od tamtej pory nic nie jest takie samo.",
+	"bornUnknown": "{name}. Wydaje Ci się, że znasz tę osobę? Czytaj dalej.",
+	"traits": "Z bliska",
+	"gallery": ["Kolekcja", "stała"],
+	"captions": ["(ciepło)", "(zawsze się świeci)", "(rozkwit)", "(droga do domu)"],
+	"sayingIntro": "Jak to [on|ona] mówi",
+	"facts": ["rzeczy o Tobie,", "które są prawdą"],
+	"factsHint": "Dotknij liczby",
+	"tree": ["Zaczęło się", "od Ciebie"],
+	"memory": "To jedno zostaje",
+	"letter": "List od redakcji",
+	"coupons": "Wyciąć wzdłuż linii",
+	"couponTitle": "Kupon na",
+	"couponSmall": "Bezterminowo. Nie przechodzi na inne osoby.",
+	"factList": {
+		"weekday": "Świat dostał Cię {weekday}. Od tamtej pory to nasz ulubiony dzień tygodnia.",
+		"days": "Tyle dni jesteś na świecie. Na każdy z nich ktoś z nas ma jakieś „dziękuję”.",
+		"cups": "Mniej więcej tyle herbat i kaw. Co najmniej połowa wystygła, bo ktoś akurat czegoś potrzebował.",
+		"moons": "Tyle pełni Księżyca świeciło nad Tobą. Żadna nie miała ładniejszego widoku.",
+		"seasons": [
+			"Tyle zim masz za sobą. Po każdej coś zakwitło.",
+			"Tyle razy wiosna wracała na Twoje urodziny. My robimy dokładnie to samo.",
+			"Tyle razy lato przychodziło na Twoje urodziny. Ani razu się nie spóźniło.",
+			"Tyle jesieni masz za sobą. Każdej jest z Tobą cieplej."
+		],
+		"family": "Tylu nas jest na świecie dzięki Tobie. Policzone w drzewie, sprawdzone dwa razy.",
+		"letters": "Tyle liter ma Twoje imię. Próbowaliśmy opuścić jedną. To już nie Ty.",
+		"dayOfYear": "Taki numer ma ten dzień w roku. My mówimy na niego po prostu: Twój.",
+		"one": "Tyle jest takich osób jak Ty. Sprawdziliśmy bardzo dokładnie."
+	},
+	"covers": {
+		"news": {
+			"paper": "Głos Rodziny",
+			"price": "Cena: jeden telefon",
+			"birthday": "{name} kończy {years}",
+			"birthdayNoAge": "{name} ma urodziny",
+			"other": "{name} znowu to [zrobił|zrobiła]",
+			"sub": "Rodzina w pełni popiera. Sprzeciwów nie odnotowano.",
+			"caption": "Redakcja długo szukała wad. Bez powodzenia.",
+			"column": "Z ostatniej chwili",
+			"quote": "Cytat dnia",
+			"weather": "Pogoda",
+			"weatherText": "Weź kurtkę."
+		},
+		"sport": { "kicker": "Wydanie mistrzowskie", "head": "[Mistrz|Mistrzyni]", "season": "Sezon {age}", "seasonNoAge": "Ten sezon", "line": "[Niepokonany|Niepokonana] u siebie" },
+		"science": {
+			"journal": "Przegląd Badań",
+			"field": "nad jedną osobą",
+			"title": "{name}: zjawisko, którego nauka nie wyjaśnia",
+			"since": "Obserwacje prowadzono od {year} roku.",
+			"figure": "Ryc. 1. Wszystko krąży wokół [niego|niej].",
+			"reviewed": "Recenzja: cała rodzina, jednogłośnie"
+		},
+		"comic": { "issue": "Zeszyt", "hero": "Super {name}", "burst": "Łup!", "price": "Bezcenne", "foot": "Peleryna w praniu" },
+		"film": { "intro": "{from} przedstawia", "tag": "Oparte na prawdziwych wydarzeniach", "credits": "Występują: {names}", "season": "W domach od {year} roku" },
+		"travel": { "top": "Wracamy do roku", "topNoYear": "Następny przystanek", "bottom": "Tam wszystko się zaczęło", "bottomNoYear": "Najlepsze miejsce na świecie", "small": "Bilety w jedną stronę niedostępne. Zawsze się wraca." },
+		"storybook": { "top": "[Jedyny taki|Jedyna taka]", "by": "opowiada {from}" }
+	},
+	"card": {
+		"office": "Urząd do Spraw Rodzinnych",
+		"certificate": "Zaświadczenie nr",
+		"issuedTo": "otrzymuje",
+		"signed": "podpis organu",
+		"pressed": "Tłoczone od {year}",
+		"pressedNoYear": "Tłoczenie limitowane",
+		"sideA": "STRONA A"
+	}
+}

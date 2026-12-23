@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Ningún cumpleaños te da de baja",
+			"body": "He buscado la fecha en la que uno deja de ser el niño de alguien y no aparece en ningún papel. Así que felicidades, hijo. El Día del Niño es tu fiesta hoy y lo será cuando tengas que ponerte gafas para leer esto."
+		},
+		{
+			"title": "Una cama hecha por si acaso",
+			"body": "Me gusta pensar que siempre vas a poder llegar sin avisar, dejar los zapatos en medio y preguntar qué hay de comer. A eso, en el Día del Niño y en cualquier otro, la respuesta es la misma, hijo: lo que tú quieras."
+		},
+		{
+			"title": "Voy contigo en el bolsillo",
+			"body": "Con las cosas que uno lleva sin acordarse: una miga, un papelito, un botón. No hago ruido y no doy instrucciones. Solo quiero que, si metes la mano un día difícil, me encuentres. Feliz Día del Niño, hijo."
+		},
+		{
+			"title": "Mi reloj va a tu hora",
+			"body": "A las ocho pienso si habrás desayunado. A mediodía, si llevas chaqueta. Por la noche, si estás contento. No se lo cuento a nadie porque suena exagerado. Es el Día del Niño, hijo, y hoy exagero con orgullo. ¿Estás contento?"
+		}
+	],
+	"funny": [
+		{
+			"title": "Aviso para el niño de la casa",
+			"body": "Se ha visto a un sujeto comer cereales directamente de la caja. Responde al nombre de «mi hijo». Es inofensivo, pero se despierta con hambre. Si lo encuentran, denle leche y felicítenlo: es su día. Feliz Día del Niño."
+		},
+		{
+			"title": "Tu primera palabra",
+			"body": "Yo digo que fue mi nombre. Otras fuentes sostienen que fue «agua» y hay quien defiende que fue un eructo con intención. En el Día del Niño quiero dejar claro, hijo, que me mirabas a mí mientras eructabas."
+		},
+		{
+			"title": "Treinta fotos de tu coronilla",
+			"body": "Así es mi álbum: tu coronilla corriendo, tu coronilla de lado, un borrón con zapatillas. No has parado quieto ni para nacer. Feliz Día del Niño, hijo. Hoy lo vuelvo a intentar. Mira aquí. Aquí. No, aquí."
+		},
+		{
+			"title": "Servicio de avioncito",
+			"body": "Última llamada para el vuelo con destino a tu boca, cargamento de verdura, sin escalas. Me da igual la edad que tengas, hijo. En el Día del Niño se reabre el aeropuerto. Abre la puerta de embarque, que se enfría el brócoli."
+		}
+	],
+	"proud": [
+		{
+			"title": "Levantaste la mano",
+			"body": "Para decir que no lo habías entendido. Los demás tampoco y se quedaron callados, mirándote con alivio. Me gusta que prefieras aprender a quedar bien. No te lo cures nunca, hijo, tengas la edad que tengas. Feliz Día del Niño."
+		},
+		{
+			"title": "Partiste la galleta",
+			"body": "Era la última y miraste a un lado y a otro antes de decidir. Le diste el trozo grande. Vi la batalla entera en tu cara, hijo, y vi quién ganó. Me acuerdo cada Día del Niño. No sé si algo me ha hecho sentir más {orgulloso|orgullosa}."
+		},
+		{
+			"title": "Tienes una risa contagiosa",
+			"body": "Empiezas tú y a los diez segundos se ríe el autobús, y nadie sabe de qué. Hay gente que cambia el mundo con inventos. Tú lo vas cambiando por filas de asientos. Feliz Día del Niño, hijo. No te bajes en la próxima."
+		},
+		{
+			"title": "Arquitecto de lo imposible",
+			"body": "Torres de vasos, puentes de almohadas, planes para llegar a la luna antes de cenar. Se caen, los miras, dices «vale» y empiezas por otro lado. En ese «vale» cabe todo lo que admiro de ti, hijo. Feliz Día del Niño."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Tu primer día sin mí",
+			"body": "Entraste con la mochila tapándote la espalda entera y no te giraste. Yo me quedé en la verja, saludando a una puerta cerrada. Luego me contaste que sí mirabas, por la ventana. Llevo desde entonces saludando, hijo. Feliz Día del Niño."
+		},
+		{
+			"title": "El mismo cuento, cada noche",
+			"body": "Si me saltaba una línea para acabar antes, me hacías volver. Podía recitarlo con los ojos cerrados y a veces lo hice. Si tuviera que rescatar un libro de casa, sería ese, con sus páginas mordidas. Feliz Día del Niño, hijo."
+		},
+		{
+			"title": "Aquel diente en la palma",
+			"body": "Venías con la boca abierta y un orgullo tremendo, como quien ha encontrado una perla. Lo envolvimos en un papel y tardaste mucho en dormirte. Yo también, hijo, esperando a que lo hicieras. Feliz Día del Niño."
+		},
+		{
+			"title": "Arena en todas partes",
+			"body": "En los zapatos, en la bañera, dentro de una oreja. La seguimos encontrando semanas después de cada tarde de parque, y yo protestaba. No sé de qué me quejaba, si era la prueba de que lo habíamos pasado bien. Feliz Día del Niño, hijo. Trae arena."
+		}
+	],
+	"short": [
+		{
+			"title": "Tú, mi niño",
+			"body": "Que nadie te diga que ya no toca. Feliz Día del Niño."
+		},
+		{
+			"title": "Permiso para hacer el ganso",
+			"body": "Concedido sin límite de edad. Feliz Día del Niño, hijo."
+		},
+		{
+			"title": "Hoy ganas tú",
+			"body": "A lo que sea que juguemos. Feliz Día del Niño."
+		},
+		{
+			"title": "Sana, sana",
+			"body": "Todavía funciona, hijo. Compruébalo cuando quieras. Feliz Día del Niño."
+		}
+	]
+}

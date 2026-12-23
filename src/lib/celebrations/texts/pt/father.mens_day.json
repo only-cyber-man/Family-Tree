@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "O menino da foto 3x4",
+			"body": "Orelhas enormes, camisa abotoada até em cima, cara de quem segurou o riso para o fotógrafo. Penso nele de vez em quando, pai. Queria contar que ele ia virar um homem bom. Hoje conto para você, que dá no mesmo."
+		},
+		{
+			"title": "Hoje eu não solto primeiro",
+			"body": "Nosso abraço costuma ser rápido, meio de lado, com pressa de acabar. No Dia do Homem resolvi mudar a regra: vou ficar até você reclamar. E, se você não reclamar, pai, melhor ainda. A gente estava precisando."
+		},
+		{
+			"title": "Você cantarola quando está bem",
+			"body": "É baixinho, quase sem melodia, e você acha que ninguém escuta. Eu escuto. Quando ouço aquilo vindo do outro cômodo, sei que o mundo está no lugar. Que hoje tenha muita música sem letra para você, pai. Feliz Dia do Homem."
+		},
+		{
+			"title": "Pode deixar cair",
+			"body": "Pai, você não precisa segurar tudo o tempo todo. Pode ficar cansado, pode não saber, pode dizer “hoje não estou legal” e deixar a frase assim, sem consertar. Eu fico por perto. Aprendi a ficar por perto com você."
+		}
+	],
+	"funny": [
+		{
+			"title": "Pois é, existe um Dia do Homem",
+			"body": "Não tem comercial, não tem desconto e ninguém avisou. Descobri por acaso e achei a sua cara, pai: um dia importante que chega sem fazer alarde e pergunta se já almoçaram. Parabéns, então. Quer que a gente finja surpresa?"
+		},
+		{
+			"title": "“Vou ali na padaria e já volto”",
+			"body": "Duas horas depois você aparece com quatro pães frios, notícias do bairro inteiro e um parafuso que achou no chão. Pai, a gente nunca sabe se chama a polícia ou põe a água do café. Feliz Dia do Homem para o nosso repórter de rua."
+		},
+		{
+			"title": "Você tem quinze camisetas",
+			"body": "E usa uma. A do furo na manga, com o nome de um evento de que ninguém se lembra. As novas estão na gaveta, “para uma ocasião”. Pai, hoje é Dia do Homem. É a ocasião. Vai lá, a gente espera. Tá bom, pode ir com a furada."
+		},
+		{
+			"title": "O chinelo do pai é de todos",
+			"body": "Vai até o portão no pé de um, volta no pé de outro, some, reaparece no quintal. Você procura descalço, sem se queixar muito, como um monarca despojado. Feliz Dia do Homem, pai. Deixei o par na porta do seu quarto. Aproveita rápido."
+		}
+	],
+	"proud": [
+		{
+			"title": "Você voltou para devolver o troco",
+			"body": "Eram moedas. Estava calor, a gente já tinha andado três quadras e você deu meia-volta sem fazer discurso. Eu, {emburrado|emburrada}, fui atrás. Pai, demorei a perceber que naquele dia ganhei uma coisa que não cabia no bolso. Tenho muito orgulho de você."
+		},
+		{
+			"title": "Você pediu ajuda",
+			"body": "Vi a frase saindo com dificuldade, meio torta, e vi que ela foi mais pesada do que qualquer móvel que você já carregou. Você pediu mesmo assim. Naquela hora achei você enorme, pai. Feliz Dia do Homem para quem sabe que força também é isso."
+		},
+		{
+			"title": "Amigo seu é amigo para sempre",
+			"body": "Vocês passam meses sem se falar e retomam a conversa da vírgula. Você lembra do aniversário, atende de madrugada, empresta a furadeira. Muita gente tem contatos, pai. Você tem amigos. Aprendi a cuidar dos meus olhando você cuidar dos seus."
+		},
+		{
+			"title": "Ninguém estava olhando",
+			"body": "E você endireitou a placa caída, segurou o portão, juntou o caco de vidro para ninguém se cortar. Eu estava olhando, pai. Sempre estive. O homem que você é quando acha que não tem ninguém por perto é o que mais me dá orgulho."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Um vidro de maionese cheio de parafusos",
+			"body": "Todos tortos, nenhum do mesmo tamanho, guardados como joia. Quando precisava, você despejava tudo na mesa e a gente procurava junto, espalhando com o dedo. E achava! Até hoje esse barulhinho me lembra você, pai. Feliz Dia do Homem."
+		},
+		{
+			"title": "Uma história sem livro",
+			"body": "Você inventava na hora. O herói mudava de nome no meio, o jacaré aprendia a dirigir e às vezes você dormia antes do final. Eu te cutucava: “e aí, pai?”. O final que eu inventava depois nunca foi tão bom quanto o seu. Conta outra?"
+		},
+		{
+			"title": "Agora! Pula!",
+			"body": "Você segurava minhas duas mãos na beira do mar e avisava de cada onda como se fosse uma emergência. As grandes você pulava comigo no ar. Entrou areia até na alma, pai, e eu não queria ir embora nunca. Feliz Dia do Homem."
+		},
+		{
+			"title": "Você cheirava a sabonete e jornal",
+			"body": "Domingo cedo, a casa quieta, eu passava por baixo do seu braço e me enfiava entre você e o caderno de esportes. Você não dizia nada, só virava a página com mais cuidado. Foi ali que aprendi a ler, pai. Ou pelo menos a querer."
+		}
+	],
+	"short": [
+		{
+			"title": "O homem que eu conheço melhor",
+			"body": "E o que eu mais respeito. Feliz Dia do Homem, pai."
+		},
+		{
+			"title": "E você, pai, como está?",
+			"body": "Pergunto de verdade. Pode falar mais do que “tudo certo”."
+		},
+		{
+			"title": "Régua",
+			"body": "É com você que eu meço as pessoas. Quase ninguém alcança. Feliz Dia do Homem, pai."
+		},
+		{
+			"title": "Nem precisava ser meu pai",
+			"body": "Eu ia gostar de você do mesmo jeito. Feliz Dia do Homem."
+		}
+	]
+}

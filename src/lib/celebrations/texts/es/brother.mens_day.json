@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Llámame antes de estar mal del todo",
+			"body": "No hace falta que esperes a que la cosa sea grave. Me vale un «qué día más tonto». Me vale un punto. Yo entiendo tus puntos, hermano, y tengo el teléfono encendido. Feliz Día del Hombre. Mándame uno ahora, para probar."
+		},
+		{
+			"title": "Lo que te callas en las despedidas",
+			"body": "Te subes el cuello de la chaqueta, dices «bueno» y miras hacia la calle. Yo espero un poco porque sé que ahí viene. Y viene: «cuídate, ¿vale?». Me dura hasta la próxima vez. Cuídate tú también, hermano. Feliz Día del Hombre."
+		},
+		{
+			"title": "Sentados en el escalón",
+			"body": "Tú con los codos en las rodillas, yo tirando piedrecitas. Hablamos más en ese rato que en tres comidas familiares, y casi todo eran pausas. No necesito mesa ni motivo para estar contigo, hermano. Feliz Día del Hombre."
+		},
+		{
+			"title": "Tienes derecho a cansarte",
+			"body": "Vas de que no te pesa nada, y a los demás los convences. Yo te he visto apoyar la frente en la puerta antes de entrar. No voy a hacer preguntas, hermano. Voy a pedir pizza y sentarme a tu lado. Feliz Día del Hombre."
+		}
+	],
+	"funny": [
+		{
+			"title": "Tu grupo de amigos y su organización",
+			"body": "Doscientos mensajes para quedar el sábado. Noventa son pulgares, cuarenta son un chiste viejo y nadie ha dicho la hora. Acaban cenando cada uno en su casa, muy satisfechos. Feliz Día del Hombre, hermano. ¿A qué hora era?"
+		},
+		{
+			"title": "Eso se arregla con cinta",
+			"body": "La lámpara, el zapato, la maleta y, si te dejan, el problema de la vecina. Hay hombres que confían en la ciencia y luego estás tú con tu rollo plateado. Feliz Día del Hombre, hermano. Esta tarjeta también lleva un poco."
+		},
+		{
+			"title": "Sabías perfectamente dónde íbamos",
+			"body": "Lo dijiste en la primera rotonda. Y en la segunda, que era la primera. A la cuarta vuelta saludamos al mismo señor y él ya nos llamó por el nombre. Feliz Día del Hombre, hermano. Yo no pienso preguntar tampoco. Es de familia."
+		},
+		{
+			"title": "Me contestaste nueve días después",
+			"body": "Con un «jaja» a algo que ya no recordaba. Tuve que subir en la conversación, buscarlo y volver a reírme para estar a tu altura. Feliz Día del Hombre, hermano. Te espero en torno al veintiocho de noviembre."
+		}
+	],
+	"proud": [
+		{
+			"title": "El amigo que me gustaría tener",
+			"body": "He visto cómo tratas a los tuyos: ayudas en las mudanzas, te quedas en los hospitales, no cuentas lo que te cuentan. Luego caigo en que ya te tengo, y sin haber hecho nada para merecerlo. Feliz Día del Hombre, hermano."
+		},
+		{
+			"title": "Te plantaste",
+			"body": "Sin gritar, con las manos en los bolsillos. Dijiste que así no y que por ahí no pasabas. Perdiste algo por decirlo, y a la salida me preguntaste si tenía hambre. No lo he contado bien nunca porque me emociono. Feliz Día del Hombre."
+		},
+		{
+			"title": "Aprendiste a escuchar",
+			"body": "Antes, a mitad de mi historia, ya me contabas la tuya. Un día dejaste el teléfono boca abajo y me preguntaste «¿y qué hiciste?». Me quedé sin saber seguir. Qué cambio tan silencioso y tan grande, hermano. Feliz Día del Hombre."
+		},
+		{
+			"title": "Haces fácil lo incómodo",
+			"body": "El silencio en un ascensor, un pésame, el primer día de alguien. Tú encuentras la frase corta, das la mano y se respira de otro modo. Yo me quedo {callado|callada} a tu lado, tomando nota. Feliz Día del Hombre, hermano."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Estampas en una caja de zapatos",
+			"body": "Tenías repetida la que yo buscaba y pedías por ella una fortuna: tres mías, mi postre y ordenar tu mitad. Pagué. Años después supe que me la habrías dado gratis, pero que te gustaba negociar conmigo. Feliz Día del Hombre, hermano."
+		},
+		{
+			"title": "Aguantar la respiración",
+			"body": "En los túneles, debajo del agua, cuando pasaba alguien que nos buscaba. Nos poníamos morados mirándonos y perdía el primero que se reía. Perdía yo. Contigo sigo perdiendo por lo mismo, hermano. Feliz Día del Hombre."
+		},
+		{
+			"title": "Tu cicatriz y mi versión",
+			"body": "Tú cuentas que fue por salvar a alguien. Yo estaba allí: fue una bicicleta, un seto y mucha confianza. Fuimos a casa a la pata coja, tú apoyado en mí, ensayando la historia. La tuya es mejor, hermano. Feliz Día del Hombre."
+		},
+		{
+			"title": "La última tarde del verano",
+			"body": "Nos quedábamos fuera aunque ya no se viera el balón, porque entrar era aceptar que se había acabado. Tú decías «el último gol gana» unas doce veces. No me importaría que aún estuviéramos en ese gol, hermano. Feliz Día del Hombre."
+		}
+	],
+	"short": [
+		{
+			"title": "Mi hermano es buena gente",
+			"body": "Así, con todas las letras. Feliz Día del Hombre."
+		},
+		{
+			"title": "Hermano, aquí hay sofá",
+			"body": "Para lo que sea y sin explicaciones. Feliz Día del Hombre."
+		},
+		{
+			"title": "Se te quiere, bruto",
+			"body": "Feliz Día del Hombre. No contestes, o contesta «jaja»."
+		},
+		{
+			"title": "Tú tiras, yo empujo",
+			"body": "Y así llevamos toda la vida. Feliz Día del Hombre, hermano."
+		}
+	]
+}

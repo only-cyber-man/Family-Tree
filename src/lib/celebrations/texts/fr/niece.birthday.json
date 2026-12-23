@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Tu m’as donné un nouveau titre",
+			"body": "Un matin, je me suis réveillé{|e} {oncle|tante}, sans examen et sans expérience. Je l’ai annoncé à la boulangère avant même d’avoir commandé. Je le ferais encore aujourd’hui. Joyeux anniversaire, ma nièce."
+		},
+		{
+			"title": "Je te reconnais dans la foule",
+			"body": "À ta façon de marcher, un peu de travers quand tu réfléchis. Je pourrais t’appeler, mais je te laisse arriver, parce que j’aime ce moment où tu me vois et où ton visage s’ouvre. Bon anniversaire, ma nièce."
+		},
+		{
+			"title": "Il y a toujours une tasse pour toi",
+			"body": "Celle avec l’anse ébréchée, tu la prends chaque fois alors qu’il y en a de bien plus belles. J’ai arrêté de vouloir la jeter. C’est ta tasse, maintenant, ma nièce. Joyeux anniversaire, et passe quand tu veux."
+		},
+		{
+			"title": "Je suis de ta bande",
+			"body": "Ni juge, ni professeur, ni chef. Juste quelqu’un de la bande, qui connaît deux ou trois raccourcis et qui a gardé des bonbons. Compte sur moi, ma nièce. Je te souhaite un anniversaire qui te ressemble."
+		}
+	],
+	"funny": [
+		{
+			"title": "Je te rends dans l’état où je t’ai trouvée",
+			"body": "Avec un peu plus de sucre, un tatouage à l’eau et une chanson que tout le monde va détester dès lundi. C’est la beauté de ma fonction : je m’amuse et je m’en vais. Joyeux anniversaire, ma nièce."
+		},
+		{
+			"title": "J’ai appris ta danse",
+			"body": "Celle de la vidéo. Le bras gauche va bien, les jambes sont en discussion. Tu as filmé, tu as juré que c’était effacé, et quelqu’un m’en a parlé à la mairie. Bon anniversaire, ma nièce. Rends-moi au moins un pourcentage."
+		},
+		{
+			"title": "Traduction demandée",
+			"body": "Tu m’as dit que j’étais « grave stylé{|e} ». J’ai souri sans savoir si je devais m’excuser. J’ai vérifié depuis, et je porte la même veste tous les jours. Joyeux anniversaire, ma nièce, tu es grave tout ce qu’il faut."
+		},
+		{
+			"title": "On ne se moque pas de mes créneaux",
+			"body": "Tu comptais les manœuvres à voix haute, avec le public du trottoir. J’en étais à neuf. Tu as proposé de descendre pousser. C’est noté, ma nièce, et je m’en souviendrai le jour où tu te gareras. Bon anniversaire quand même."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu penses par toi-même",
+			"body": "Je t’ai donné mon avis, tu l’as tourné dans tous les sens, et tu m’as rendu le tien, bien meilleur. J’ai fait semblant de continuer à discuter pour le plaisir de t’entendre. Joyeux anniversaire, ma nièce. Bravo."
+		},
+		{
+			"title": "Le gobelet n’était pas à toi",
+			"body": "Tu l’as ramassé quand même, sans t’arrêter de parler, et tu l’as gardé à la main jusqu’à la poubelle suivante. Tu fais mille choses comme ça que personne n’applaudit. Alors j’applaudis, ma nièce. Bon anniversaire."
+		},
+		{
+			"title": "Tu t’es fâchée avec élégance",
+			"body": "Tu avais de bonnes raisons. Tu as dit ce qui n’allait pas, sans une insulte, sans une larme de trop, et tu as remis ton foulard. J’ai pris une leçon, debout près du radiateur. Joyeux anniversaire, ma nièce."
+		},
+		{
+			"title": "Quelque chose de neuf dans la famille",
+			"body": "On a tous un peu les mêmes manies et les mêmes blagues. Et toi, tu es arrivée avec une fenêtre. Des goûts, des mots, des envies que personne n’avait eus ici. Ouvre en grand, ma nièce. Bon anniversaire."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Ta robe à l’envers",
+			"body": "L’étiquette sous le menton, tu avais décidé que c’était le devant. Personne n’a osé te contredire, et tu as salué chaque invité une main sur le cœur. J’ai une tendresse particulière pour cette étiquette. Joyeux anniversaire, ma nièce."
+		},
+		{
+			"title": "On a compté les étoiles filantes",
+			"body": "{Allongés|Allongées} sur une couverture qui piquait. Tu en as vu dix-neuf, moi trois, et je te soupçonne d’avoir compté un avion. Tu as gardé tes vœux pour toi. J’espère qu’ils avancent, ma nièce. Bon anniversaire."
+		},
+		{
+			"title": "Le concert dans le salon",
+			"body": "Une brosse à cheveux, le canapé pour la scène, et un seul spectateur debout, moi, avec une lampe torche. Tu as fait trois rappels sans qu’on te les demande. Joyeux anniversaire, ma nièce. Je garde la lampe, au cas où."
+		},
+		{
+			"title": "Ton premier fou rire avec moi",
+			"body": "J’avais juste laissé tomber une cuillère. J’ai recommencé, tu as ri encore plus fort, et j’ai laissé tomber tout le tiroir. On ne connaît pas beaucoup de succès comme celui-là dans une vie. Bon anniversaire, ma nièce."
+		}
+	],
+	"short": [
+		{
+			"title": "Joyeux anniversaire, ma nièce",
+			"body": "Je t’embrasse sur les deux joues et je laisse des bonbons."
+		},
+		{
+			"title": "De la part de {ton oncle|ta tante}",
+			"body": "Celui de tous mes titres que je préfère. Bon anniversaire."
+		},
+		{
+			"title": "Ta tasse t’attend",
+			"body": "Moi aussi. Joyeux anniversaire, ma nièce."
+		},
+		{
+			"title": "Bon anniversaire, ma star",
+			"body": "La lampe torche est chargée. À toi la scène, ma nièce."
+		}
+	]
+}

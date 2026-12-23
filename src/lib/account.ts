@@ -5,7 +5,8 @@ import { pb } from "./data";
  * their own `ft_users` record (delete rule `id = @request.auth.id`) and does
  * the rest in the same transaction: `ft_trees.creator` cascades to every tree
  * the account created, and those cascade to their people and relationships.
- * Trees shared with the account lose it from their invited lists, and people
+ * Gifts, their photos and their statistics cascade the same way
+ * (pocketbase/README.md). Trees shared with the account lose it from their invited lists, and people
  * linked to it in other trees are unlinked. Nothing is deleted if it fails.
  */
 export const deleteOwnAccount = async () => {

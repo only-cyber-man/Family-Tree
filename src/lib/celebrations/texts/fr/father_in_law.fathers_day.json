@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Un père en plus",
+			"body": "Je ne l’avais pas prévu et je ne savais pas trop où le mettre. Il s’est installé tout seul, dans les petites choses : un conseil au téléphone, un sac de pommes de terre, un « prends soin de toi ». Bonne fête des Pères, de ma part aussi."
+		},
+		{
+			"title": "Quand tu prends des nouvelles",
+			"body": "Tu commences par la voiture, tu passes par la météo, et au bout d’un moment tu demandes si je dors bien. J’aime ce chemin tranquille que tu prends pour arriver jusqu’à moi. Bonne fête des Pères. Je dors bien, merci."
+		},
+		{
+			"title": "La façon dont tu regardes ton enfant",
+			"body": "Quand il y a du bruit et que personne ne fait attention à toi, tu as ce regard-là, une seconde. J’ai le même, je crois. Ça nous fait un secret en commun. Bonne fête des Pères, avec beaucoup d’affection."
+		},
+		{
+			"title": "Ta maison sait que j’arrive",
+			"body": "Il y a une place libre au portemanteau, et mes chaussons, enfin ceux que tu as décrété être les miens. Ils sont trop grands et je n’en voudrais pas d’autres. Merci pour tout ça, et très bonne fête des Pères."
+		}
+	],
+	"funny": [
+		{
+			"title": "Conseil d’administration du feu de camp",
+			"body": "Tu avais une méthode, j’en avais une autre, quelqu’un en avait lu une troisième. On a mangé des saucisses froides, mais chacun est resté fidèle à ses principes. Bonne fête des Pères à mon adversaire préféré en matière d’allumettes."
+		},
+		{
+			"title": "Tu m’as confié l’échelle",
+			"body": "Pas dessus, dessous. Mon rôle est de la tenir et de dire « attention ». Je m’en acquitte avec un professionnalisme que personne ne salue. Bonne fête des Pères à l’homme là-haut, de la part de l’équipe au sol."
+		},
+		{
+			"title": "Comment on se gare, selon toi",
+			"body": "« Braque. Braque. Contre-braque. Non, l’autre contre. » J’avais mon permis depuis longtemps. J’ai fini à vingt centimètres du trottoir et tu as mesuré avec la chaussure. Bonne fête des Pères à mon examinateur."
+		},
+		{
+			"title": "Le cadeau idéal n’existe pas",
+			"body": "Tu as déjà tout, et quand tu n’as pas, tu l’achètes la veille de ta fête. J’ai donc choisi quelque chose que tu ne trouveras pas en magasin : mes félicitations pour ton enfant. Aucun ticket de caisse. Bonne fête !"
+		}
+	],
+	"proud": [
+		{
+			"title": "Je vois ce que tu as transmis",
+			"body": "Pas les cheveux, ni la façon d’éternuer, encore que. Je parle de cette manière d’aller au bout des choses, sans faire de bruit. J’en profite tous les jours. Il fallait bien te le dire un jour. Bonne fête des Pères."
+		},
+		{
+			"title": "Tu as laissé la porte ouverte",
+			"body": "Un père pourrait poser mille questions à la personne qui arrive. Tu en as posé une seule : est-ce que j’avais faim. J’ai trouvé ça d’une grande sagesse, et je le trouve encore. Bonne fête des Pères, avec mon respect."
+		},
+		{
+			"title": "Toujours là pour les coups durs",
+			"body": "Tu arrives avec une lampe, du café et aucune théorie. On fait ce qu’il y a à faire et tu repars avant les remerciements. J’ai donc une longue liste en retard : merci, merci, et encore merci. Bonne fête des Pères."
+		},
+		{
+			"title": "Tu te laisses battre",
+			"body": "Pas exprès, non. Tu perds pour de vrai, tu ris, et tu demandes qu’on te montre le coup. J’ai connu des joueurs qui renversaient la table pour moins que ça. Bonne fête des Pères à un adversaire de grande classe."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "La promenade d’après le café",
+			"body": "Les mains dans le dos, à ta hauteur, on commentait les toits et les chiens. Au bout de la rue, tu m’as raconté une histoire que tu ne racontes pas à tout le monde. Je l’ai gardée pour moi. Bonne fête des Pères."
+		},
+		{
+			"title": "Ma première photo dans ton salon",
+			"body": "Un jour elle était là, sur le buffet, entre deux cadres plus anciens. Tu n’as rien dit et j’ai fait semblant de regarder le vase. J’ai rarement été aussi {touché|touchée}. Je voulais que tu le saches. Bonne fête des Pères."
+		},
+		{
+			"title": "Tu m’as appris à découper le poulet",
+			"body": "Ta main montrait, la mienne suivait, et tout le monde attendait avec son assiette. J’ai fait un massacre. Tu as déclaré que c’était « rustique ». Depuis, tu me passes le couteau de temps en temps. Bonne fête, et merci."
+		},
+		{
+			"title": "Le chant du stade",
+			"body": "Il y avait un match, je n’y connaissais pas grand-chose. Au but, tu m’as {attrapé|attrapée} par les épaules et on a sauté comme deux gamins devant la télé. J’ai aimé ce sport très exactement à cet instant. Bonne fête des Pères."
+		}
+	],
+	"short": [
+		{
+			"title": "Bonne fête à toi aussi",
+			"body": "Parce qu’une famille, ça s’agrandit dans les deux sens."
+		},
+		{
+			"title": "Merci pour les chaussons",
+			"body": "Et pour tout ce qu’il y avait autour. Bonne fête des Pères."
+		},
+		{
+			"title": "Beau-père, le mot est bien trouvé",
+			"body": "Surtout la première moitié. Bonne fête !"
+		},
+		{
+			"title": "Je tiens l’échelle",
+			"body": "Pour cette année et les prochaines. Bonne fête des Pères."
+		}
+	]
+}

@@ -102,9 +102,10 @@ const PrivacyEn = () => (
 			<p>
 				The mobile app additionally keeps on your phone: your sign-in token
 				in the system&apos;s secure storage, a copy of recently opened trees
-				so you can look at them offline, and your app settings. If you turn
-				on reminders, birthday and remembrance notifications are scheduled
-				locally on your phone; nothing about them is sent to us. The camera
+				so you can look at them offline, and your app settings. Reminders
+				of birthdays, family days and remembrance days are scheduled locally
+				on your phone; nothing about them is sent to us, and you can switch
+				them off in the app&apos;s settings. The camera
 				and photo library are used only when you choose to add a photo to a
 				person.
 			</p>
@@ -262,9 +263,9 @@ const PrivacyPl = () => (
 				Aplikacja mobilna dodatkowo przechowuje na Twoim telefonie: token
 				logowania w bezpiecznym magazynie systemu, kopię ostatnio otwieranych
 				drzew, aby można je było przeglądać offline, oraz ustawienia aplikacji.
-				Jeśli włączysz przypomnienia, powiadomienia o urodzinach i rocznicach
-				śmierci są planowane lokalnie na telefonie i nic na ich temat nie
-				trafia do nas. Z aparatu i galerii zdjęć aplikacja korzysta tylko
+				Przypomnienia o urodzinach, świętach rodzinnych i rocznicach śmierci są
+				planowane lokalnie na telefonie i nic na ich temat nie trafia do nas.
+				Możesz je wyłączyć w ustawieniach aplikacji. Z aparatu i galerii zdjęć aplikacja korzysta tylko
 				wtedy, gdy zdecydujesz się dodać zdjęcie osoby.
 			</p>
 		</section>

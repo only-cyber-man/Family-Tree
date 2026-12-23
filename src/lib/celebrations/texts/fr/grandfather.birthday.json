@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "On t’entend arriver",
+			"body": "Tu sifflotes avant même d’avoir ouvert la porte. Trois notes, toujours les mêmes, et toute la maison se détend. Un jour je les ai sifflées dans un escalier vide, juste pour voir. Ça marche aussi. Joyeux anniversaire, Papi."
+		},
+		{
+			"title": "Une place sur ton banc",
+			"body": "Tu te pousses un peu, tu tapotes le bois, et voilà. On regarde passer les gens, on commente un chien. Je ne connais pas de meilleure réunion. Garde-moi la place, Papi, et passe un très bel anniversaire."
+		},
+		{
+			"title": "Tes mains racontent",
+			"body": "Il y a une cicatrice pour chaque histoire, et je les connais presque toutes. Enfant, je les suivais du doigt comme sur une carte. Elles m’ont toujours paru capables de tout tenir, moi {compris|comprise}. Bon anniversaire, Papi."
+		},
+		{
+			"title": "Tu ne dis pas grand-chose",
+			"body": "Mais quand je repars, il y a un sac de noix sur le siège, la fermeture de mon sac ne coince plus, et tu regardes ailleurs. J’ai tout vu, Papi. Merci. Je te souhaite un anniversaire aussi délicat que toi."
+		}
+	],
+	"funny": [
+		{
+			"title": "« Je ne dors pas, je repose mes yeux »",
+			"body": "Bien sûr, Papi. Et ce petit bruit régulier, c’était le fauteuil. On a baissé le son, tu as dit « je regardais ! » sans ouvrir un œil. Pour ton anniversaire, je te souhaite de reposer tout ce que tu veux."
+		},
+		{
+			"title": "Le mètre, s’il vous plaît",
+			"body": "Deux boules, un cochonnet, quatre adultes accroupis dans la poussière et un débat de vingt minutes pour quatre millimètres. Tu gagnes souvent, Papi, surtout quand c’est toi qui mesures. Bon anniversaire !"
+		},
+		{
+			"title": "Le poisson grandit",
+			"body": "La première fois, il faisait la longueur de ta main. Maintenant, tu as besoin des deux bras et on doit pousser les verres. Continue, Papi. J’attends avec impatience qu’il devienne une baleine. Joyeux anniversaire."
+		},
+		{
+			"title": "Le coin à champignons",
+			"body": "Tu me donnerais ton pull, ton vélo, ta part de dessert. Mais l’endroit exact, non. « Vers la forêt. » Papi, on est de la même famille, quand même. Pour ton anniversaire, réfléchis-y. Je sais garder un secret, moi aussi."
+		}
+	],
+	"proud": [
+		{
+			"title": "Presque rien",
+			"body": "Un banc, du pain frais, quelqu’un avec qui parler. Le monde essaie de te vendre le reste et tu hausses gentiment les épaules. J’ai mis du temps à voir que c’était une grande liberté. Joyeux anniversaire, Papi. J’apporte le pain."
+		},
+		{
+			"title": "Par le manche",
+			"body": "Tu m’as tendu ton couteau sans me faire de recommandations, en me regardant bien. J’ai fait plus attention que si tu m’avais tout expliqué. Tu fais confiance aux gens un peu avant qu’ils le méritent, et du coup ils le méritent. Bon anniversaire, Papi."
+		},
+		{
+			"title": "Le nez en avant",
+			"body": "Tu demandes comment ça marche, tu veux voir, tu démontes. Tu poses plus de questions que moi, et de bien meilleures. J’aimerais traverser la vie avec cette curiosité-là. Je suis {fier|fière} d’être de ta lignée, Papi. Bon anniversaire."
+		},
+		{
+			"title": "On dit que je te ressemble",
+			"body": "Quelqu’un me l’a dit un jour, à propos d’une façon de croiser les bras. J’ai fait semblant de rien et j’ai souri jusqu’au soir. Pour ton anniversaire, je voulais que tu saches à quel point c’était un compliment."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Le canard",
+			"body": "Un morceau de sucre trempé dans ton café, juste le coin, et tu me le tendais sur la petite cuillère. Je le laissais fondre sans parler. J’étais {admis|admise} chez les grands pour trente secondes. Joyeux anniversaire, Papi."
+		},
+		{
+			"title": "Toute la peau d’un seul coup",
+			"body": "Tu ouvrais ton couteau, tu tournais la pomme, et le ruban descendait sans jamais casser. Je retenais mon souffle. Puis tu me donnais le premier quartier au bout de la lame. Bon anniversaire à mon magicien des goûters."
+		},
+		{
+			"title": "Le tableau aux outils",
+			"body": "Chaque pince avait sa place au mur. J’avais le droit d’en raccrocher une, et je le faisais avec un soin de chirurgien. Ça sentait l’huile et la sciure, et tu disais « parfait ». Bon anniversaire, Papi, je m’y vois encore."
+		},
+		{
+			"title": "Belote et rebelote",
+			"body": "Je ne comprenais pas les règles, alors tu me laissais tenir tes cartes. Tu me montrais du menton laquelle jouer, et je la claquais sur le tapis comme toi. On a gagné, ce soir-là. Joyeux anniversaire, partenaire."
+		}
+	],
+	"short": [
+		{
+			"title": "Joyeux anniversaire, Papi",
+			"body": "Tu es mon histoire préférée, et je connais toutes tes histoires."
+		},
+		{
+			"title": "Atout cœur",
+			"body": "C’est toi qui l’as en main, depuis toujours. Bon anniversaire, Papi."
+		},
+		{
+			"title": "Ta casquette me va bien",
+			"body": "Tes conseils aussi. Joyeux anniversaire, Papi."
+		},
+		{
+			"title": "Au plus chic des papis",
+			"body": "Celui qui fait semblant de ne pas être ému. Bon anniversaire."
+		}
+	]
+}

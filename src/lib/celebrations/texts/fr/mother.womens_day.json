@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Celle que tu es quand je ne suis pas là",
+			"body": "Tu dois avoir des pensées, des projets et des colères dont je ne sais rien. J’aime l’idée que tu ne m’appartiens pas en entier. En ce 8 mars, je pense à toute la femme, pas seulement à celle que j’appelle Maman."
+		},
+		{
+			"title": "Ton rire au téléphone",
+			"body": "Celui que tu as avec tes amies, plus grave, plus libre, avec un « non, arrête ! » au milieu. Je l’entendais de ma chambre et je me disais que tu étais heureuse. Je te souhaite ce rire-là aujourd’hui, Maman."
+		},
+		{
+			"title": "Un café que personne n’interrompt",
+			"body": "Tu en as bu tellement de tièdes, entre deux questions et trois lacets. Pour la journée des femmes, je t’en souhaite un brûlant, au soleil, avec le temps d’aller jusqu’au fond de la tasse. Je monte la garde s’il le faut."
+		},
+		{
+			"title": "Si on s’était {croisés|croisées} par hasard",
+			"body": "Dans un train, dans une file d’attente, sans savoir qui tu étais pour moi, je crois que j’aurais eu envie de te parler. Tu as cette façon de regarder les gens comme s’ils étaient intéressants. Belle journée du 8 mars, Maman."
+		}
+	],
+	"funny": [
+		{
+			"title": "Tu ne cries pas, tu portes la voix",
+			"body": "Nuance importante, que j’ai apprise à trois pièces de distance. Et tu ne te mêles de rien, tu poses juste la question. En ce 8 mars, hommage à une femme qui n’insiste jamais, mais qui le redira tout à l’heure."
+		},
+		{
+			"title": "Le film selon toi",
+			"body": "« Ne monte pas dans la voiture, enfin ! » L’héroïne ne t’écoute jamais et elle a tort. Tu avais deviné le coupable avant le générique. Pour la journée des femmes, je te laisse la télécommande et le droit de parler pendant."
+		},
+		{
+			"title": "Reine de la brocante",
+			"body": "Tu reposes l’objet, tu soupires, tu fais trois pas, et le prix baisse tout seul. J’ai vu des vendeurs te dire merci d’avoir accepté. En ce 8 mars, je m’incline devant la plus grande négociatrice de ma connaissance."
+		},
+		{
+			"title": "Service des réclamations",
+			"body": "Quand je dois appeler une administration, je répète d’abord dans ma tête avec ta voix. Polie, glaciale, « je patiente ». On me rappelle dans l’heure. Merci pour ce superpouvoir, Maman, et belle journée des femmes à toi."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu as pris la parole",
+			"body": "Pas pour briller, juste parce que quelque chose n’allait pas et que tout le monde regardait ses chaussures. J’ai compris ce jour-là qu’une voix calme peut arrêter une pièce entière. Le 8 mars te va très bien, Maman."
+		},
+		{
+			"title": "Personne ne t’a donné le mode d’emploi",
+			"body": "Tu as avancé à ta manière, avec des doutes que tu ne cachais pas toujours et des décisions que tu as assumées. Je n’ai pas eu une mère parfaite, j’ai eu une femme courageuse. C’est mieux. Je suis {fier|fière} de toi."
+		},
+		{
+			"title": "Tu as changé d’avis",
+			"body": "Sur des choses importantes, après avoir écouté, et tu l’as dit devant tout le monde. Je trouve ça plus fort que d’avoir raison. En cette journée des femmes, bravo à la moins têtue des têtues."
+		},
+		{
+			"title": "La chaise que tu ajoutes",
+			"body": "Quelqu’un arrive à l’improviste et tu te lèves déjà pour chercher une assiette. Tu n’as jamais fait de discours sur l’accueil, tu as juste poussé un peu la salade. Je suis {fier|fière} de raconter ça de toi, Maman."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Devant la glace de l’entrée",
+			"body": "Une boucle d’oreille, puis l’autre, un coup d’œil, et tu devenais quelqu’un qui sortait. Je te regardais depuis le tapis comme on regarde un film. Je pensais : c’est ma mère, et elle a une vie. Belle journée du 8 mars."
+		},
+		{
+			"title": "On a dansé dans la cuisine",
+			"body": "Une chanson à la radio, une cuillère en bois, et toi qui montais le son au lieu de surveiller la casserole. Ça a un peu attaché ce soir-là. Je n’ai jamais aussi bien dîné. Belle journée des femmes, Maman."
+		},
+		{
+			"title": "Tes pas dans le couloir",
+			"body": "Je les aurais reconnus entre mille : rapides le matin, plus lents le soir, et ce petit arrêt devant ma porte. J’ai appris ton humeur rien qu’à l’oreille. Aujourd’hui, 8 mars, j’espère qu’ils sont légers."
+		},
+		{
+			"title": "Le tiroir interdit",
+			"body": "Des lettres, un vieux foulard, une photo où tu riais avec des gens que je ne connaissais pas. J’ai refermé très vite, avec l’impression d’avoir trouvé un trésor. Ce trésor, c’était toi. Un jour, tu me raconteras ?"
+		}
+	],
+	"short": [
+		{
+			"title": "8 mars, et je pense à toi",
+			"body": "La première femme que j’ai admirée. Tu tiens toujours la place."
+		},
+		{
+			"title": "Pas seulement ma mère",
+			"body": "Quelqu’un de bien, que j’ai eu la chance de rencontrer très tôt."
+		},
+		{
+			"title": "Fais ce que tu veux aujourd’hui",
+			"body": "Et demain, continue. Belle journée des femmes, Maman."
+		},
+		{
+			"title": "Quelle femme, quand même",
+			"body": "Je me le dis souvent. Le 8 mars, je te le dis à toi."
+		}
+	]
+}

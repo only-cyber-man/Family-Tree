@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Niemand vra jou om van yster te wees nie",
+			"body": "Ek die minste van almal. Jy mag bang wees en dit sê. Jy mag huil by ’n fliek en by ’n afskeid. Ek het jou lief met jou hele hart aan die buitekant. Gelukkige Mansdag, my seun, en kom hier dat ek jou druk."
+		},
+		{
+			"title": "Jou stilte ken ek ook",
+			"body": "Die een met die kop vooroor beteken moeg. Die een met die gefluit is glad nie stilte nie. En dan is daar een waar ek net langs jou kom staan en saam na buite kyk. Ek hoop dit help. Rustige Mansdag, my kind."
+		},
+		{
+			"title": "Ek sien hoe jy omgee",
+			"body": "Jy sê dit nie. Jy skuif net die skêr weg van die kleintjies af, jy maak die hek toe agter ander, jy vra of almal kos het. Ek lees jou soos ’n boek in my eie taal. Gelukkige Mansdag aan my goeie kind."
+		},
+		{
+			"title": "Wat ek jou wou leer",
+			"body": "Het ek meestal vergeet om te sê. So hier is dit: vra as jy nie weet nie, rus as jy moeg is, en die mense wat vir jou sag wil wees, laat hulle. Dis al wat ek het. Gelukkige Mansdag, my seun, ek is lief vir jou."
+		}
+	],
+	"funny": [
+		{
+			"title": "Drie uur in die badkamer",
+			"body": "Die water loop. Daar is musiek. Iewers val iets. Dan kom jy uit, presies soos jy ingegaan het, maar tevrede. Ek vra nie meer vrae nie, ek hou net my handdoek reg en hoop vir warm water. Gelukkige Mansdag, my seun."
+		},
+		{
+			"title": "Vyf woorde per dag",
+			"body": "“Goed.” “Ja.” “Wat eet ons?” Dit is al vyf. Ek bewaar hulle, ek rangskik hulle, ek bel familie om hulle te bespreek. As jy vandag, op Mansdag, ses sê, gaan ek ’n vlag hys. Geen druk nie."
+		},
+		{
+			"title": "Jy ruik soos ’n hele winkel",
+			"body": "Jy het die reukgoed ontdek en ons almal ook, tot by die hoek van die straat. Die plante het effens weggeleun. Ek was so trots dat my oë getraan het, of dit was iets anders. Gelukkige Mansdag. Een pffft is genoeg."
+		},
+		{
+			"title": "Die laaste stuk was weg",
+			"body": "Niemand het dit gesien nie. Daar was net ’n leë bord, ’n skoon lepel in die wasbak, en jy wat skielik baie behulpsaam die asblik uitdra. Ek noem geen name nie. Gelukkige Mansdag aan die hulpvaardigste verdagte wat ek ken."
+		}
+	],
+	"proud": [
+		{
+			"title": "Jy het nie saamgelag nie",
+			"body": "Almal het, en dit sou maklik gewees het. Jy het net stil geword en later langs hom gaan loop. Jy het dit nie vir my vertel nie. Iemand anders het. Daar is baie maniere om ’n man te wees, en ek is trots op joune. Gelukkige Mansdag."
+		},
+		{
+			"title": "Jy maak klaar wat jy begin",
+			"body": "Selfs die vervelige deel. Selfs die laaste skroef wat niemand ooit sal sien nie. Ek weet nie waar jy die geduld gekry het nie, want ek soek nog na myne. Gelukkige Mansdag, my seun. Ek kyk en ek leer."
+		},
+		{
+			"title": "Jy mag anders dink as ek",
+			"body": "Jy het my dit vertel terwyl jy reguit na my kyk, en toe gewag vir wat ek sou sê. Dit was nie parmantig nie. Dit was eerlik. Ek het die aand gelê en dink: ons het iets reggekry, ek en jy. Gelukkige Mansdag."
+		},
+		{
+			"title": "Jou vriende lag anders by jou",
+			"body": "Losser. Asof hulle by jou hulle skoene kan uittrek. Ek het dit deur ’n oop venster gehoor en ek dink dit is die beste rapport wat ek nog oor jou gekry het. Gelukkige Mansdag, my kind. Goed gedoen."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Ons twee se skaduwees",
+			"body": "Laatmiddag het hulle voor ons uit gestap, myne lank en joune kort. Jy het probeer om op myne se kop te trap, en ek het elke keer “eina” geroep. So het ons by die huis gekom sonder dat een van ons moeg was. Gelukkige Mansdag."
+		},
+		{
+			"title": "Ons twee en die kruiwa",
+			"body": "Jy moes help blare hark. Jy het in die kruiwa gesit en bevele gegee. Ek het jou drie keer om die huis gestoot en geen blaar is daardie dag gehark nie. Ek sou nou graag weer so min wou regkry. Gelukkige Mansdag, my seun."
+		},
+		{
+			"title": "Die klein skroewedraaier",
+			"body": "Jy het langs my gelê, onder die ding wat stukkend was, en elke keer die verkeerde een aangegee met die regte gesig. Dit het twee keer so lank gevat en ek wou nie hê dit moes klaarkom nie. Dankie, kollega. Lekker Mansdag."
+		},
+		{
+			"title": "Vatvyf, my seun",
+			"body": "Ek moes buk om jou hand raak te slaan. Jy het dan jou vingers bekyk asof daar iets aan hulle verander het. Ons het dit gedoen vir alles: skoene aan, bord leeg, dag om. Hier is nog een, my kind. Gelukkige Mansdag."
+		}
+	],
+	"short": [
+		{
+			"title": "’n Goeie man, en myne",
+			"body": "Myne om trots op te wees, bedoel ek. Gelukkige Mansdag."
+		},
+		{
+			"title": "Een woord van jou is genoeg",
+			"body": "As dit “drukkie” is, selfs meer as genoeg. Gelukkige Mansdag, my seun."
+		},
+		{
+			"title": "Sterk skouers, sagte hart",
+			"body": "Jy hoef nooit te kies nie. Gelukkige Mansdag."
+		},
+		{
+			"title": "Ek hou van wie jy is",
+			"body": "Net dit. Gelukkige Mansdag, my kind."
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "I’m good for a long story", "body": "You can start it in the car, go on with it through lunch and finish it with your coat on. I won’t say “get to the point”. I like the bits that aren’t the point. Happy Children’s Day, my dear godson." },
+		{ "title": "If you’re ever stuck", "body": "On a wall, on a sum, on how to say sorry to someone. I’ve been stuck on all three and I know a few ways down. Shout and I’ll come and stand underneath. Happy Children’s Day." },
+		{ "title": "There’s a hook by my door", "body": "I put it in low, so you could reach it. It’s got nothing on it most of the time, and I wouldn’t dream of using it for anything else. It’s yours. Happy Children’s Day, my dear godson." },
+		{ "title": "Quiet boys are welcome too", "body": "You don’t have to tell me how it’s going, or do a trick, or say thank you for the socks. We can just sit here and dip things in other things. I like that best. Happy Children’s Day." }
+	],
+	"funny": [
+		{ "title": "I am the monster now", "body": "Give me a head start, no, give yourself one. I’ve got a cushion on my back and I can roar for about two minutes before I need a sit-down. Happy Children’s Day, godson. You’d better run." },
+		{ "title": "Who taught you that noise?", "body": "The one with the armpit. Everybody at the table looked at me. I said I’d no idea, and at that moment you said, “Do yours, do yours!” Happy Children’s Day. We’ll meet outside." },
+		{ "title": "Lava, everywhere", "body": "You could have told me before I took my shoes off. I’ve been on this footstool for half an hour. Somebody’s passed me a biscuit on a ruler. Happy Children’s Day, godson. Please send a rug." },
+		{ "title": "It was only one more go", "body": "I said that at four o’clock. It’s dark now, you’ve been in your pyjamas for an hour and I’m still on the floor with the track, because there’s a problem at the bridge. Happy Children’s Day." }
+	],
+	"proud": [
+		{ "title": "One shoe, all the way", "body": "It came off right at the start of the race. You looked back at it, you looked at the finish, and you ran the whole thing in one shoe and one sock. I had the honour of carrying the other shoe. Happy Children’s Day, my dear godson." },
+		{ "title": "You taught me to yo-yo", "body": "You never sighed, not once. You said, “That was nearly it,” when it was nowhere near, and you untangled me four times. You’d make anyone want to learn. Happy Children’s Day." },
+		{ "title": "You went down the dark corridor", "body": "You didn’t want to. You asked how far the switch was, you hummed something, and you went. I heard the click and then I heard you laugh. That’s how it’s done, godson. Happy Children’s Day." },
+		{ "title": "“It’s her turn”", "body": "You’d waited ages, you were nearly at the front, and they were ready to let you through. You shook your head and pointed to the small one behind the railing. I had to look very hard at a tree. Happy Children’s Day, godson." }
+	],
+	"nostalgic": [
+		{ "title": "Our spaceship was a bathtub", "body": "It was dry, we both had colanders on and you were in charge of the taps. We lost contact with the kitchen for an hour. I’ve been to some places since, but none so far away. Happy Children’s Day." },
+		{ "title": "Your hand in the bag of crisps", "body": "We sat on a step in the sun and took turns, and you gave me the biggest one because, you said, I had the biggest mouth. It was a compliment. I took it as one. Happy Children’s Day, dear godson." },
+		{ "title": "You introduced me to an ant", "body": "You knew where he worked and what he was carrying, and you lay down in your good trousers to show me. So I lay down in mine. We were late for the photographs. Happy Children’s Day." },
+		{ "title": "The world’s longest train", "body": "It went under the bed, along the hall and out on to the mat, and one of the wagons was my shoe. You asked me to lie down and be a tunnel. I was a very good tunnel. Happy Children’s Day, godson." }
+	],
+	"short": [
+		{ "title": "Ready when you are", "body": "I’ve brought a ball and no sense of time. Happy Children’s Day." },
+		{ "title": "Long live mud", "body": "And the boy inside it. Happy Children’s Day." },
+		{ "title": "You, me, the biggest slide", "body": "You first, so I can be brave. Happy Children’s Day, godson." },
+		{ "title": "Permission to be silly", "body": "Granted to you, and thanks to you, to me. Happy Children’s Day." }
+	]
+}

@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Toi aussi, je te fête",
+			"body": "Tu ne m’as pas appris à marcher ni à lire. Tu es arrivée plus tard, quand je croyais avoir fini de grandir. Et pourtant, à côté de toi, j’ai encore pris quelques centimètres. Bonne fête des Mères, de tout cœur."
+		},
+		{
+			"title": "Tu as partagé",
+			"body": "Quelqu’un que tu aimes depuis toujours, et que j’aime depuis moins longtemps. Tu aurais pu garder tes distances. Tu m’as raconté les fièvres, les peurs du noir, les premiers mots. Merci pour cette confiance. Bonne fête des Mères."
+		},
+		{
+			"title": "Une tisane et rien à dire",
+			"body": "Un soir où j’étais au bout du rouleau, tu as posé une tasse devant moi et tu as baissé un peu la lampe. Tu n’as pas demandé. J’ai trouvé ça très maternel, et très délicat. Bonne fête, avec toute ma tendresse."
+		},
+		{
+			"title": "Il y a de toi chez nous",
+			"body": "Une façon de plier les serviettes, une chanson sous la douche, la manie d’ajouter une pincée de muscade. Je croyais que ça venait de nulle part. Ça vient de toi, et j’aime vivre avec. Bonne fête des Mères."
+		}
+	],
+	"funny": [
+		{
+			"title": "Service après-vente",
+			"body": "Bonjour, je t’écris au sujet de ton enfant. Tout fonctionne à merveille, à part un léger refus de fermer les tiroirs. Est-ce d’origine ? Pas de retour prévu, je garde. Bonne fête des Mères à la fabrication."
+		},
+		{
+			"title": "Réponse exacte en deux secondes",
+			"body": "« Où est-ce qu’on a rangé la carte de groupe sanguin ? » Personne ne sait. Toi, tu sais : la boîte bleue, sous les diplômes, à côté de la dent de lait. Bonne fête à la mémoire vive de toute une famille."
+		},
+		{
+			"title": "J’ai cassé ton plat",
+			"body": "Celui que tu aimais. J’ai cherché une phrase pendant une heure. Tu as dit « enfin, il était affreux », et tu m’as passé la balayette. Je ne sais toujours pas si c’était vrai. Bonne fête des Mères, et merci pour la grâce."
+		},
+		{
+			"title": "Le surnom",
+			"body": "Tu l’as laissé échapper devant moi, une seule fois, au dessert. Ton enfant est devenu tout rouge. Moi, j’ai reçu là le plus beau cadeau de toute ma vie amoureuse. Bonne fête à toi, à qui je dois cette arme absolue."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu as su lâcher la main",
+			"body": "C’est facile à dire, et je crois que c’est la chose la plus difficile du métier. Tu l’as fait sans fermer la porte derrière. J’en profite chaque jour, et je voulais te dire à quel point je le sais. Bonne fête des Mères."
+		},
+		{
+			"title": "Tu aimes sans compter les visites",
+			"body": "Quand on vient, tu es ravie. Quand on ne vient pas, tu dis « reposez-vous », et tu as l’air de le penser. Il faut une grande générosité pour aimer comme ça. Je le remarque à chaque fois. Bonne fête des Mères."
+		},
+		{
+			"title": "Un si bel ouvrage",
+			"body": "Des années de devoirs, de fièvres, de « dis merci », de chaussures trop petites. Je suis {arrivé|arrivée} quand tout était prêt, comme on arrive au dessert. Aujourd’hui je pense à la cuisinière. Bravo, et bonne fête des Mères."
+		},
+		{
+			"title": "Tu m’as {défendu|défendue}",
+			"body": "Dans une discussion où je n’en menais pas large, tu as dit tranquillement que j’avais raison. Contre ton propre enfant. J’ai failli me lever pour t’embrasser. Bonne fête des Mères à une femme profondément juste."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "La main sur mon épaule",
+			"body": "C’était dans une entrée, au moment des manteaux, au milieu de tout le monde. Tu as juste dit « reviens vite ». Je l’ai répété dans la voiture comme une bonne nouvelle. Je suis {revenu|revenue}. Bonne fête des Mères."
+		},
+		{
+			"title": "Le cahier taché de beurre",
+			"body": "Tu l’as sorti pour me montrer une recette et on n’a rien cuisiné. Il y avait des dessins dans la marge, un mot d’école, une feuille d’arbre. On a tourné les pages jusqu’au soir. Merci pour cet après-midi, et bonne fête."
+		},
+		{
+			"title": "Notre premier fou rire",
+			"body": "Je ne sais même plus pourquoi. Un mot de travers, quelque chose de tombé, et on ne pouvait plus se regarder. Tout le monde attendait une explication. C’est là que je t’ai vraiment rencontrée, je crois. Bonne fête des Mères."
+		},
+		{
+			"title": "La boîte aux dents de lait",
+			"body": "Tu l’as ouverte comme on montre des diamants. Il y avait aussi un bracelet de naissance et une boucle de cheveux. Tu n’as rien dit et moi non plus. Je n’avais jamais vu d’aussi près ce que c’est, une mère. Bonne fête."
+		}
+	],
+	"short": [
+		{
+			"title": "Bonne fête des Mères",
+			"body": "Une mère de plus dans ma vie, et je trouve que c’est très bien."
+		},
+		{
+			"title": "Je t’envoie des fleurs en pensée",
+			"body": "Tu leur trouverais un meilleur vase que moi. Bonne fête."
+		},
+		{
+			"title": "Tu as l’air d’une reine",
+			"body": "Aujourd’hui, personne ne débarrasse sauf moi. Bonne fête des Mères."
+		},
+		{
+			"title": "Merci, du fond du cœur",
+			"body": "Pour l’accueil, pour l’amour, et pour la muscade. Bonne fête."
+		}
+	]
+}

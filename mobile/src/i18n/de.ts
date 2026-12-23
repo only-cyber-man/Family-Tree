@@ -542,7 +542,7 @@ export const de: Dict = {
 		offline: "Du bist offline — dein Konto kann gerade nicht gelöscht werden.",
 		permanently: "Das löscht dauerhaft:",
 		yourAccount: (email) => `• dein Konto${email ? ` (${email})` : ""}`,
-		everyTree: "• jeden Stammbaum, den du erstellt hast, mit allen Personen, Fotos und Beziehungen",
+		everyTree: "• jeden Stammbaum, den du erstellt hast, mit allen Personen, Fotos und Beziehungen\n• Geschenke, die du verschickt hast; ihre Links funktionieren dann nicht mehr",
 		consequences: "Eingeladene verlieren den Zugriff auf diese Stammbäume. Stammbäume, die andere mit dir geteilt haben, sind nicht betroffen. Das lässt sich nicht rückgängig machen.",
 		failed: (reason) => `Dein Konto wurde nicht gelöscht. ${reason} Es wurde nichts entfernt; versuch es noch einmal.`,
 		deleteMine: "Mein Konto löschen",

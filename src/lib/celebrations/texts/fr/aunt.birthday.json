@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "L’autre porte",
+			"body": "Dans une famille, il y a les gens à qui on doit tout raconter et ceux à qui on a envie de tout raconter. Toi, tu es de la deuxième sorte. Je voulais te le dire pour ton anniversaire, avec un gros baiser de {neveu|nièce}."
+		},
+		{
+			"title": "Tu te mets de mon côté",
+			"body": "Discrètement, à la fin du repas, en rapprochant ta chaise. Tu demandes « et toi, alors ? » pendant que les autres parlent en même temps. C’est souvent mon moment préféré de ces grandes tablées. Joyeux anniversaire, ma chère tante."
+		},
+		{
+			"title": "Ton manteau dans l’entrée",
+			"body": "Quand je le vois accroché, je sais que la journée sera plus légère. Il a de la couleur, il sent bon, et toi tu n’es jamais loin. Joyeux anniversaire à ma tante, que je suis toujours {content|contente} de trouver là."
+		},
+		{
+			"title": "Une carte postale de toi",
+			"body": "Trois lignes, un timbre de travers, « je pense à toi ici ». Ici, c’était loin, et tu avais pris le temps de chercher un stylo. Je voudrais te rendre la pareille, pour ton anniversaire : je pense à toi, ici aussi."
+		}
+	],
+	"funny": [
+		{
+			"title": "Tu en sais trop",
+			"body": "Tu connais la vérité sur mes parents, avec des dates et des témoins. L’affaire de la mobylette, par exemple. Tu m’as donné de quoi gagner toutes mes disputes. Joyeux anniversaire, ma tante, et continue à parler."
+		},
+		{
+			"title": "« Mais comme tu as grandi ! »",
+			"body": "Tu le dis chaque fois, et j’ai arrêté de prendre des centimètres depuis un moment. J’en suis venu{|e} à me mesurer après tes visites. Bon anniversaire, ma tante. Je te trouve très grande, toi aussi."
+		},
+		{
+			"title": "Le débat du dessert",
+			"body": "Tu avais dit que tu ne prenais rien. Puis tu as goûté le mien, puis celui d’en face, puis tu as fait une étude comparative. Le café est arrivé, tu as demandé une fourchette. Joyeux anniversaire à ma tante, critique gastronomique."
+		},
+		{
+			"title": "Ma tante au volant",
+			"body": "Tu chantes, tu montres un château, tu cherches tes lunettes, elles sont sur ta tête. J’ai vu ma vie défiler, elle était très jolie avec cette musique. Bon anniversaire, ma tante. La prochaine fois, je tiens la carte."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu as fait à ton idée",
+			"body": "On t’a sûrement donné beaucoup d’avis en famille, c’est notre spécialité. Tu as remercié, et tu as fait autrement. Enfant, je te regardais comme une exploratrice. Je n’ai pas changé d’avis. Joyeux anniversaire, ma tante."
+		},
+		{
+			"title": "Tu recolles les morceaux",
+			"body": "Quand deux personnes ne se parlent plus, tu appelles l’une, puis l’autre, et comme par hasard elles se retrouvent dans ta cuisine. Tu dis que tu n’y es pour rien. Bon anniversaire à la meilleure diplomate de la famille."
+		},
+		{
+			"title": "Tu as l’œil",
+			"body": "Pour les couleurs, pour les gens, pour le tableau de travers. Tu vois ce qui pourrait être beau avant que ça le soit. Tu l’as fait avec moi aussi, je crois. Joyeux anniversaire, ma tante, avec toute mon admiration."
+		},
+		{
+			"title": "Jamais en visite",
+			"body": "Tu arrives, tu retrousses tes manches et tu demandes où est l’éplucheur. Avec toi, personne n’est l’invité de personne. J’essaie d’entrer chez les gens comme ça, avec autant de naturel. Bon anniversaire, ma tante."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Le cinéma avec toi",
+			"body": "Un seau de pop-corn plus gros que moi, tes lunettes qui brillaient dans le noir, et on restait jusqu’au bout du générique « pour les remercier ». Je le fais encore. Joyeux anniversaire, ma tante. On retient deux places ?"
+		},
+		{
+			"title": "Tes bracelets",
+			"body": "On t’entendait avant de te voir. Tu en enlevais un et tu me le prêtais pour la journée, il me montait jusqu’au coude. Je levais le bras à tout bout de champ. Bon anniversaire à ma tante, et à sa petite musique."
+		},
+		{
+			"title": "La photo au bout de la table",
+			"body": "Tout le monde fait un beau sourire, et nous deux, on rit d’autre chose. On ne voit pas de quoi. Je crois que ça concernait la salade. C’est de loin la meilleure de l’album. Joyeux anniversaire, ma tante."
+		},
+		{
+			"title": "Le sac à surprises",
+			"body": "Tu disais « tiens, regarde s’il n’y a pas quelque chose là-dedans », et tu te tournais vers la fenêtre. Un crayon, une balle, un petit savon d’hôtel. Je fouillais comme dans un coffre de pirate. Bon anniversaire, ma tante."
+		}
+	],
+	"short": [
+		{
+			"title": "Bon anniversaire à ma tante",
+			"body": "Celle à côté de qui je cherche toujours à m’asseoir."
+		},
+		{
+			"title": "Tes lunettes sont sur ta tête",
+			"body": "Et tu es dans mon cœur. Joyeux anniversaire, ma tante."
+		},
+		{
+			"title": "Une tante, une vraie",
+			"body": "Avec des histoires, des bracelets et un fou rire. Bon anniversaire."
+		},
+		{
+			"title": "Je pense à toi, ici",
+			"body": "Joyeux anniversaire, ma tante. Le timbre est droit, cette fois."
+		}
+	]
+}

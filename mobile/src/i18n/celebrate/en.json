@@ -1,0 +1,68 @@
+{
+	"channel": "Family celebrations",
+	"eve": {
+		"birthday": "{name} has a birthday tomorrow",
+		"mothers_day": "Mother’s Day is tomorrow: {name}",
+		"fathers_day": "Father’s Day is tomorrow: {name}",
+		"grandmothers_day": "Grandmother’s Day is tomorrow: {name}",
+		"grandfathers_day": "Grandfather’s Day is tomorrow: {name}",
+		"womens_day": "Women’s Day is tomorrow: {name}",
+		"mens_day": "Men’s Day is tomorrow: {name}",
+		"childrens_day": "Children’s Day is tomorrow: {name}"
+	},
+	"day": {
+		"birthday": "{name} has a birthday today",
+		"mothers_day": "It’s Mother’s Day: {name}",
+		"fathers_day": "It’s Father’s Day: {name}",
+		"grandmothers_day": "It’s Grandmother’s Day: {name}",
+		"grandfathers_day": "It’s Grandfather’s Day: {name}",
+		"womens_day": "It’s Women’s Day: {name}",
+		"mens_day": "It’s Men’s Day: {name}",
+		"childrens_day": "It’s Children’s Day: {name}"
+	},
+	"eveMany": "Tomorrow: {names}",
+	"dayMany": "Today: {names}",
+	"andMore": "{names} and {n} more",
+	"eveBody": "Shall we make something? Pick a tone, and the words are waiting.",
+	"dayBody": "Still time. Pick a tone, and a card is ready in a minute.",
+	"manyBody": "Pick a person, and the words are waiting.",
+	"occasions": {
+		"birthday": "Birthday", "mothers_day": "Mother’s Day", "fathers_day": "Father’s Day", "grandmothers_day": "Grandmother’s Day", "grandfathers_day": "Grandfather’s Day",
+		"womens_day": "Women’s Day", "mens_day": "Men’s Day", "childrens_day": "Children’s Day"
+	},
+	"tones": { "tender": "Tender", "funny": "Funny", "proud": "Proud", "nostalgic": "Nostalgic", "short": "Short" },
+	"toneHints": {
+		"tender": "Warm and quiet, for reading twice",
+		"funny": "Makes them laugh before the cake",
+		"proud": "What you admire, said out loud",
+		"nostalgic": "A small scene you both remember",
+		"short": "One sentence that does the job"
+	},
+	"today": "Today",
+	"tomorrow": "Tomorrow",
+	"inDays": "In {n} days",
+	"turns": "Turns {age}",
+	"title": "Celebrate",
+	"upcoming": "Coming up",
+	"upcomingEmpty": "Nobody to celebrate yet. Choose “This is me” in Settings, and add birth dates.",
+	"chooseTone": "How do you want to say it?",
+	"chooseHint": "Each one opens a finished card on our website. You can change everything before you send it.",
+	"make": "Make a gift",
+	"sent": "Gift sent",
+	"myGifts": "My gifts",
+	"beta": "Beta",
+	"opening": "Opening…",
+	"openError": "The website didn’t open. Check your connection and try again.",
+	"settings": {
+		"title": "Celebrations",
+		"on": "Remind me to celebrate",
+		"onSub": "10:00 the day before, and 9:00 on the day if you haven’t sent anything",
+		"extended": "Wider family",
+		"extendedSub": "Aunts, uncles, cousins, nieces and nephews",
+		"country": "Holiday dates",
+		"people": "People",
+		"peopleSub": "Switch off anyone you don’t want reminders about",
+		"note": "Reminders are planned on this phone. When you make a gift, it’s saved on our server so the link works.",
+		"permission": "Notifications are off for Family Tree. Turn them on in your phone’s settings."
+	}
+}

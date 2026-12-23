@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Zadzwoniłeś, zamiast pisać",
+			"body": "Wszyscy przysłali serduszka, a w telefonie odezwał się Twój głos: „No co tam, żyjesz?”. Od razu zrobiło się normalniej. Dziś dzwonię ja, Wujku, a ta kartka jest na zapowiedź. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Tylko Ty tak na mnie mówisz",
+			"body": "Skąd się wzięło to przezwisko, nikt już nie pamięta. Od innych bym nie {zniósł|zniosła}, a kiedy słyszę je od Ciebie, wiem, że jestem u siebie. Wołaj tak na mnie jeszcze długo, Wujku. Sto lat."
+		},
+		{
+			"title": "Usiadłeś koło mnie",
+			"body": "Było głośno, wszyscy opowiadali, a ja {siedziałem|siedziałam} w kącie. Przysiadłeś się i pokazałeś mi, jak zrobić żabę z serwetki. Do końca wieczoru mieliśmy ich dwanaście. Dziękuję Ci za to, Wujku. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Bez pytania o szczegóły",
+			"body": "Przyjechałeś, wziąłeś mój plecak i powiedziałeś: „Wsiadaj, po drodze są pączki”. Nikomu o tym nie wspomniałeś ani wtedy, ani później. Dobrze mieć takiego wujka. Wszystkiego najlepszego."
+		}
+	],
+	"funny": [
+		{
+			"title": "„Mam znajomego”",
+			"body": "Od okien, od ryb, od pozwoleń i od wielbłądów. Cokolwiek się wydarzy, Ty masz znajomego. Wujku, zaczynam podejrzewać, że to wszystko jedna osoba i że to Ty w czapce. Sto lat dla Was obu!"
+		},
+		{
+			"title": "Ta sama zagadka",
+			"body": "Zadajesz mi ją na każdym spotkaniu, a ja za każdym razem udaję, że myślę. Odpowiedź brzmi „fortepian”. Wujku, w Twoje urodziny powiem ją od razu. Zobaczymy, co wtedy zrobisz. Wszystkiego najlepszego!"
+		},
+		{
+			"title": "Szwedzki stół, szkoła mistrzów",
+			"body": "Najpierw obchód bez talerza. Potem sałatki u podstawy, mięsa jako konstrukcja nośna. Uczyłeś mnie tego, Wujku, z powagą inżyniera. Na każdym weselu jestem Twoją najlepszą reklamą. Wszystkiego najlepszego!"
+		},
+		{
+			"title": "Kciuk, który się odrywa",
+			"body": "Za pierwszym razem {krzyczałem|krzyczałam}. Za drugim {poprosiłem|poprosiłam} o powtórkę. Dziś umiem to {sam|sama} i straszę następnych. Wujku, Twoje dziedzictwo jest bezpieczne. Sto lat i komplet palców!"
+		}
+	],
+	"proud": [
+		{
+			"title": "Podałeś mu sałatkę",
+			"body": "Po kłótni, w której poleciały grube słowa, Ty pierwszy wyciągnąłeś rękę z miską i zapytałeś, czy nałożyć. I było po wszystkim. Mało kto umie tak zakończyć wojnę. Szanuję to, Wujku. Sto lat."
+		},
+		{
+			"title": "Słuchasz dzieci na poważnie",
+			"body": "Ktoś mały opowiada Ci o wyścigu ślimaków, a Ty pytasz o nawierzchnię. Nie dla żartu, naprawdę chcesz wiedzieć. {Byłem|Byłam} kiedyś tym kimś małym i pamiętam. Wszystkiego najlepszego, Wujku."
+		},
+		{
+			"title": "Robisz, a nie zapowiadasz",
+			"body": "Inni mówili, że trzeba by kiedyś, a Ty w sobotę rano stałeś już z wiadrem farby. O dwunastej było po robocie i po pierogach. Lubię Twoje tempo, Wujku. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Masz kolegów na całe życie",
+			"body": "Dzwonią do Ciebie po latach i mówią „pamiętasz?”, a Ty pamiętasz. Tak się dzieje, kiedy ktoś był wobec ludzi w porządku od samego początku. Dobry wzór, Wujku. Sto lat."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Namiot, który usiadł",
+			"body": "Rozbijaliśmy go po ciemku i byłeś pewien każdego śledzia. O trzeciej w nocy leżał na nas cały, z deszczem w pakiecie. Śmialiśmy się tak, że obudziło się pole namiotowe. Wszystkiego najlepszego, Wujku."
+		},
+		{
+			"title": "Brum, brum, bez silnika",
+			"body": "Sadzałeś mnie na swoim motorze, zgaszonym, na nóżce, i pytałeś, dokąd jedziemy. Zawsze nad morze. Dojeżdżaliśmy w jakieś dwie minuty. Wiatru we włosach nic mi nie zastąpi, Wujku. Sto lat."
+		},
+		{
+			"title": "Piosenka na trzy głosy",
+			"body": "Śpiewałeś dół, ja górę, a środka nikt nie umiał. Zwrotkę o kapitanie zawsze zaczynałeś za wcześnie. Kiedy słyszę ją dziś, robię Ci miejsce na początku. Wszystkiego najlepszego, Wujku."
+		},
+		{
+			"title": "Banknot zwinięty w rulonik",
+			"body": "Wsuwałeś mi go przy uścisku dłoni, jak szpieg szpiegowi, i patrzyłeś w inną stronę. Na lody, mówiłeś kącikiem ust. Zawsze szło na lody, Wujku, raport składam dopiero teraz. Sto lat."
+		}
+	],
+	"short": [
+		{
+			"title": "Fajnego mam wujka",
+			"body": "Mówię to od przedszkola i nie zmieniam zeznań. Sto lat."
+		},
+		{
+			"title": "Za wujka!",
+			"body": "Kompotem, na stojąco i do dna. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Wujku, dawaj na środek",
+			"body": "Dziś orkiestra gra dla Ciebie. Sto lat."
+		},
+		{
+			"title": "Dobry duch rodziny",
+			"body": "Tylko głośniejszy niż typowy duch. Wszystkiego najlepszego, Wujku."
+		}
+	]
+}

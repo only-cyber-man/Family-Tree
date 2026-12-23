@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Nie było do mnie instrukcji",
+			"body": "A i tak wszystko odgadłaś: który płacz jest z głodu, która cisza oznacza kłopoty, kiedy pytać, a kiedy po prostu wstawić wodę na herbatę. Do dziś nikt nie czyta mnie lepiej. Dziękuję, Mamo."
+		},
+		{
+			"title": "Za noce, których nie pamiętam",
+			"body": "Ty pamiętasz. Gorączkę, zły sen, chodzenie po ciemku od okna do drzwi. Większość tego, co dla mnie zrobiłaś, po prostu {przespałem|przespałam}. Teraz już nie śpię, Mamo. I widzę."
+		},
+		{
+			"title": "Zrobiłaś mi miejsce",
+			"body": "W swoim łóżku, w swoich planach, w torebce na moje rękawiczki. Przesunęłaś całe życie, żeby zmieściło się moje. W moim jest miejsce, które na zawsze będzie tylko Twoje."
+		},
+		{
+			"title": "Cichy rodzaj miłości",
+			"body": "Nigdy nie była głośna. Była obranym jabłkiem, wyprasowaną koszulą, dziesiątką wsuniętą do kieszeni „na wszelki wypadek”. Lata mi zajęło, zanim {nauczyłem|nauczyłam} się tego języka. Teraz słyszę go wszędzie. Dziękuję, Mamo."
+		}
+	],
+	"funny": [
+		{
+			"title": "Dziękuję, że mnie nie oddałaś",
+			"body": "Wiem, że były chwile. Wiem, że w niektóre dni dorzuciłabyś rower gratis. Twoja cierpliwość została odnotowana i doceniona przez kierownictwo. Wszystkiego najlepszego w Dniu Matki."
+		},
+		{
+			"title": "A jak ja przyjdę i znajdę?",
+			"body": "I przychodziłaś. I znajdowałaś. Dokładnie tam, gdzie {patrzyłem|patrzyłam} trzy razy. To jedyna nadprzyrodzona moc, jaką {widziałem|widziałam} na własne oczy. Wszystkiego najlepszego, Mamo."
+		},
+		{
+			"title": "Bo tak",
+			"body": "Najlepszy argument w historii. Bez źródeł, bez odwołania, niepokonany od mojego dzieciństwa. Próbuję go używać i u mnie nie działa. Wszystkiego najlepszego dla autorki oryginału."
+		},
+		{
+			"title": "Zamieniam się w Ciebie",
+			"body": "Noszę zapasowe chusteczki. Mówię „wieczorem będzie chłodniej”. W zeszłym tygodniu {zgasiłem|zgasiłam} światło w pustym pokoju i {westchnąłem|westchnęłam}. Wolę, żebyś dowiedziała się ode mnie. Wszystkiego najlepszego, Mamo."
+		}
+	],
+	"proud": [
+		{
+			"title": "Za to nie dają medali",
+			"body": "Nie ma podium za kanapki do szkoły ani hymnu za czekanie do późna. Gdyby były, zabrakłoby nam półek. Weź więc to, Mamo: widzę to wszystko. I jestem {dumny|dumna}, że jestem Twoim dzieckiem."
+		},
+		{
+			"title": "Najsilniejsza osoba, jaką znam",
+			"body": "Powiesz, że to nic takiego. Że każdy by tak zrobił. Otóż nie, Mamo. Znam tych każdych. Wszystkiego najlepszego dla kogoś, kto nigdy nie wiedział, jak rzadko się taki trafia."
+		},
+		{
+			"title": "Uczyłaś, nie mówiąc",
+			"body": "Jak dotrzymać słowa. Jak przeprosić naprawdę. Jak być dobrym dla kogoś, dla kogo nikt akurat nie jest. Nie robiłaś z tego wykładów. A ja przez cały czas {robiłem|robiłam} notatki."
+		},
+		{
+			"title": "Mój najlepszy punkt odniesienia",
+			"body": "Kiedy nie wiem, jak się zachować, nie szukam daleko. Pytam, co Ty byś zrobiła. Jeszcze się na tym nie {zawiodłem|zawiodłam}. Dziękuję, Mamo."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Jeszcze dwie minutki",
+			"body": "Tak {mówiłem|mówiłam}, kiedy przychodziłaś mnie budzić. Zasłona, zimna podłoga, Twoja dłoń na moich włosach. Teraz to ja proszę o te dwie minutki. Dokładnie takie same. Kocham Cię, Mamo."
+		},
+		{
+			"title": "Laurka",
+			"body": "Za dużo kleju, jeden płatek do góry nogami i „MAMIE” przez całą kartkę. Postawiłaś ją na widoku, jakby przyszła z muzeum. Do dziś próbuję dać Ci coś, co ucieszy Cię tak jak tamto."
+		},
+		{
+			"title": "Za rękaw",
+			"body": "W tłumie nie {trzymałem|trzymałam} Cię za rękę, tylko za rękaw, i cały ten głośny świat dawało się stamtąd wytrzymać. Chyba nigdy Ci o tym nie {mówiłem|mówiłam}. To teraz mówię."
+		},
+		{
+			"title": "Twoje pismo",
+			"body": "Na śniadaniówce, na słoikach, na karteczce przy telefonie. Poznam je wszędzie. Kiedy trafiam na nie w starej książce, zostaję na tej stronie dłużej. Wszystkiego najlepszego, Mamo."
+		}
+	],
+	"short": [
+		{
+			"title": "Dziękuję za mnie",
+			"body": "I za wszystko, co było potem. Kocham Cię, Mamo."
+		},
+		{
+			"title": "To byłaś Ty",
+			"body": "Za każdym dobrym dniem, który pamiętam. Wszystkiego najlepszego, Mamo."
+		},
+		{
+			"title": "Jeden dzień to za mało",
+			"body": "Ale to dobry pretekst, żeby powiedzieć: kocham Cię, Mamo."
+		},
+		{
+			"title": "Siedź, ja zrobię",
+			"body": "Naprawdę. Dziś ja. Wszystkiego najlepszego, Mamo."
+		}
+	]
+}

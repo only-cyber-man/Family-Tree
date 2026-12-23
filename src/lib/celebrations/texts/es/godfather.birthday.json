@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Me sostuviste con mucho cuidado",
+			"body": "Me han contado que tenías los codos rígidos y que no te atrevías ni a toser por si me rompía. No me rompiste, padrino. Desde entonces me has tratado siempre con esa misma delicadeza, aunque ya no haga falta. Feliz cumpleaños."
+		},
+		{
+			"title": "«Tú y yo tenemos un trato»",
+			"body": "Me lo decías guiñando un ojo, sin explicar nunca en qué consistía. Con el tiempo lo he entendido: consistía en que podía contar contigo. Sigo cumpliendo mi parte, padrino, que es quererte mucho. Feliz cumpleaños."
+		},
+		{
+			"title": "Te acuerdas de lo que me gusta",
+			"body": "Hablamos menos de lo que me gustaría. Y aun así, cuando nos vemos, preguntas justo por aquello que me importa, con nombre y todo. ¿Dónde lo apuntas? Me haces sentir muy {querido|querida}, padrino. Feliz cumpleaños."
+		},
+		{
+			"title": "Un adulto que era mío",
+			"body": "Los demás los compartía con todo el mundo. Tú, en cambio, venías con un «este es mi padrino» que yo decía estirando el cuello. Todavía lo digo así, con el cuello y todo. Que pases un gran día, padrino mío."
+		}
+	],
+	"funny": [
+		{
+			"title": "Una oferta que no pudiste rechazar",
+			"body": "Te propusieron ser mi padrino y dijiste que sí sin leer las condiciones. Incluían conciertos escolares, dibujos de caballos que parecían mesas y mi etapa de magia. Aguantaste todos los trucos. Feliz cumpleaños, padrino. Elige una carta."
+		},
+		{
+			"title": "Manual del padrino, página uno",
+			"body": "Hacer desaparecer un pulgar. Página dos: volver a ponerlo. Páginas tres a noventa: lo mismo otra vez, a petición del público. Yo miraba {aterrado|aterrada} y pedía que siguieras. Feliz cumpleaños, padrino. ¿Conservas los dos?"
+		},
+		{
+			"title": "Me enseñaste una palabra",
+			"body": "Solo una, y me dijiste «no la repitas delante de nadie». La estrené esa misma tarde, en la mesa, con visitas. Te atragantaste con una aceituna y miraste al cielo. Feliz cumpleaños, padrino. Nunca te delaté. Bueno, casi."
+		},
+		{
+			"title": "Asesor en asuntos turbios",
+			"body": "Cómo saltar desde el tercer peldaño. Cómo silbar con dos dedos. Cómo explicar en casa lo del tercer peldaño. Tu formación cubría todas las fases del problema, padrino. Feliz cumpleaños de quien aún no ha probado el cuarto."
+		}
+	],
+	"proud": [
+		{
+			"title": "Se puede contar contigo sin contarlo",
+			"body": "Me hiciste un favor importante y a la semana me pediste tú uno pequeñito, para que no me sintiera en deuda. Me di cuenta, padrino. Es de lo más elegante que han hecho por mí. Feliz cumpleaños y gracias."
+		},
+		{
+			"title": "Te gusta tu manera de vivir",
+			"body": "No corres detrás de lo que tienen otros. Haces bien lo tuyo, cierras la puerta y te vas a pasear. Cuando me pregunto qué es que a uno le vaya bien, padrino, no pienso en ningún rico. Pienso en ti silbando. Que este cumpleaños suene así."
+		},
+		{
+			"title": "Me dijiste «tú vales para eso»",
+			"body": "No fue un cumplido de fiesta. Dejaste de hacer lo que hacías, me miraste y lo dijiste una vez. Yo no estaba nada {seguro|segura} y me llevé la frase puesta. Me ha abierto varias puertas, padrino. Feliz cumpleaños."
+		},
+		{
+			"title": "No llegas con las manos vacías",
+			"body": "Y no hablo de regalos. Traes una historia, un rato, unas ganas enormes de saber qué ha pasado. Hay gente que entra en una casa y la enciende. Me siento muy {orgulloso|orgullosa} de que seas mi padrino. Felicidades."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Subías conmigo a la noria",
+			"body": "Luego supe que te daban miedo las alturas. Ibas muy derecho, con los nudillos blancos, diciendo «qué bonito, qué bonito» sin abrir los ojos. Yo pedía otra vuelta. Y dabas otra vuelta, padrino. Feliz cumpleaños."
+		},
+		{
+			"title": "Aquella navajita con brújula",
+			"body": "Me la diste envuelta en papel de periódico: «esto es de exploradores». La brújula marcaba siempre hacia la cocina. No la usé para nada y la llevé encima años enteros. Feliz cumpleaños, padrino. Sigue señalando la cocina."
+		},
+		{
+			"title": "Tu llegada a las fiestas",
+			"body": "Primero se oía tu voz en la entrada, luego un silencio sospechoso y después aparecías por detrás y me alzabas hasta el techo. Me lo esperaba siempre y siempre gritaba. Feliz cumpleaños, padrino. Hoy vengo yo por detrás."
+		},
+		{
+			"title": "Piedras que rebotaban en el agua",
+			"body": "Tú conseguías seis botes. Las mías entraban de cabeza. Me buscabas una plana, me colocabas la muñeca y decías «ahora». Un día hubo tres y te pusiste a dar saltos en la orilla. Feliz cumpleaños, padrino. Voy por cuatro."
+		}
+	],
+	"short": [
+		{
+			"title": "Padrino, a tus órdenes",
+			"body": "Y a tu mesa, si hay sitio. Feliz cumpleaños."
+		},
+		{
+			"title": "Bien elegido, padrino",
+			"body": "El tiempo no ha hecho más que confirmarlo. Feliz cumpleaños."
+		},
+		{
+			"title": "Un abrazo desde el suelo hasta el techo",
+			"body": "Como los que me dabas tú. Feliz cumpleaños, padrino."
+		},
+		{
+			"title": "El trato sigue en vigor",
+			"body": "Por mi parte, para siempre. Feliz cumpleaños, padrino."
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "A phone call I remember", "body": "“She’s here.” That was the entire message. I was standing in a corridor holding a sandwich and I told a complete stranger. He shook my hand. Happy birthday to the niece who’s been good news from the very start." },
+		{ "title": "The sofa’s yours", "body": "There’s a blanket on the arm of it and I’ve never asked how long. If you ever need to be somewhere that isn’t home and isn’t far, you only have to say you’re passing. Happy birthday, dear niece." },
+		{ "title": "I listen out for your bits", "body": "When the family news comes round, I let them go through the roof and the car and the weather, and I wait. “And what about her?” That’s the part I came for. Happy birthday." },
+		{ "title": "You save me a chair", "body": "At those big gatherings you pull one out and put your bag on it and glare at people. I’m old enough to find my own seat. I’ve never been happier than in that one. Happy birthday, dear niece." }
+	],
+	"funny": [
+		{ "title": "I’m the relaxed relative", "body": "I’d like to be, anyway. I had a good line ready about how you can always tell me anything, and then you told me something, and I walked into a door. Happy birthday. I’m fine now. Go on." },
+		{ "title": "You asked if I was famous", "body": "I’d been in the local paper, behind a marrow. I said “a little”. You told your whole class. I’ve had to live up to it ever since, and I’d do it again. Happy birthday to my biggest fan." },
+		{ "title": "Your message had no words in it", "body": "There was a skull, two chickens and a slice of melon. I’ve shown it to several people. One of them thinks it’s good news. Happy birthday, dear niece. In reply, please picture a tractor and a heart." },
+		{ "title": "What’s your real opinion?", "body": "I put on the hat and asked you. You were silent for a bit. Then you said that it was very brave. I’ve taken it back to the shop. Happy birthday to my niece, who’d never lie and nearly choked not to." }
+	],
+	"proud": [
+		{ "title": "“I don’t think it is, actually”", "body": "Somebody says something with great confidence, and you put them right, ever so politely. They look it up. I stand behind you trying to look like a relative of the winner. Happy birthday, my clever niece." },
+		{ "title": "You’ve got your own weather", "body": "You come in, and people who’ve been sitting there like wet washing start to talk. You don’t do anything in particular. I’ve watched closely. Happy birthday to my niece, who brings the sun and hasn’t noticed." },
+		{ "title": "You finished the puzzle", "body": "Everybody had helped with the edges and the castle, and then they’d drifted off. You stayed for the sky. Four hundred pieces, all blue. I’ve thought a lot of you ever since that sky. Happy birthday." },
+		{ "title": "“I’d rather not, thanks”", "body": "They all wanted you to, and they were being charming about it. You smiled, you said that, and you went on eating your cherries. It took me half my life to be able to do it. Happy birthday, dear niece." }
+	],
+	"nostalgic": [
+		{ "title": "You wanted to press the button", "body": "In the lift, at the crossing, on the bus. I once pressed one without thinking, and we had to go all the way back down so you could do it again. I still leave them a second for you. Happy birthday." },
+		{ "title": "The tour of your room", "body": "I was shown the good drawer, the bad drawer and the place where the monster used to live. I had to take my shoes off and speak quietly because of the bears. Best guided tour I’ve been on. Happy birthday, dear niece." },
+		{ "title": "Hot chocolate, two straws", "body": "You blew instead of sucking. It went over the table, my shirt and the people behind us, who were very decent about it. You said it was the best day of your life. It’s high on my list. Happy birthday." },
+		{ "title": "You lent me your bear", "body": "I was only staying one night. You said I could have him because I’d forgotten to pack one, and you told him to be good. I didn’t sleep much. I was too honoured. Happy birthday to my generous niece." }
+	],
+	"short": [
+		{ "title": "My favourite branch", "body": "Of the whole family tree. Happy birthday, dear niece." },
+		{ "title": "I’ve got a present and no receipt", "body": "You’ll love it or you’ll be very polite. Happy birthday." },
+		{ "title": "Say the word", "body": "And I’ll come with snacks. Happy birthday, dear niece." },
+		{ "title": "Lucky us", "body": "On the day you joined. Happy birthday to a wonderful niece." }
+	]
+}

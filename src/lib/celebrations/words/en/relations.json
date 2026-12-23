@@ -1,0 +1,482 @@
+{
+	"mother": {
+		"masthead": "MUM",
+		"coverLead": "The woman who knew it would rain",
+		"coverSub": "And packed a spare umbrella. An exclusive by {from}",
+		"who": ["Who is", "that", "woman?"],
+		"profile": "She can find a lost glove by thinking about it. She hears a lie through a closed door, and then asks if you’d like some soup.",
+		"profile2": "Our reporter has followed her for a whole lifetime, first by the sleeve and later by phone. What follows is not a balanced article. We looked for someone who could be objective about her and found nobody.",
+		"news": "Our correspondent {from} reports scenes of great emotion at the house. Witnesses speak of cake. “It’s really nothing special,” says {name}. Nobody believes her.",
+		"science": "Despite many attempts, neither the laugh nor the soup could be reproduced. We conclude that there is only one.",
+		"comic": "Meanwhile, in the kitchen…",
+		"saying": "Take a jacket.",
+		"tree": "Every name here has something of yours. Usually the stubbornness.",
+		"memory": "Some memories don’t have a date. A kitchen, a voice in the next room, the feeling that somebody was in charge and that it was you. I’ve kept all of them.",
+		"coupons": [
+			["Phone call", "with no “got to go”"],
+			["Sunday lunch", "that you do not cook"],
+			["“You were right”", "said out loud, with witnesses"]
+		],
+		"back": "Next issue: same time next year. We wouldn’t miss it."
+	},
+	"grandmother": {
+		"masthead": "GRANDMA",
+		"coverLead": "“Just a small slice” and other famous untruths",
+		"coverSub": "A full investigation, with seconds. By {from}",
+		"who": ["The legend", "called", "Grandma"],
+		"profile": "Historians disagree about many things, but not about this: nobody has ever left her house hungry, and nobody has managed to leave it on the first try.",
+		"profile2": "Our correspondent has been studying her from the best seat in the house, the one next to her. The findings are clear. Time runs slower there, the tea tastes better, and you are always, for some reason, looking thin.",
+		"news": "{from}, reporting from the good armchair, confirms that a small snack was served and had four courses. “I had it in the house anyway,” explains {name}.",
+		"science": "The recipe says “until it’s ready” and “as much as it takes”. No laboratory has managed to repeat it. There is only one.",
+		"comic": "Meanwhile, by the oven…",
+		"saying": "Eat, there’s plenty.",
+		"tree": "Look how far one person can reach.",
+		"memory": "Some memories don’t have a date. The path to your door, something sweet in the air, and you, already coming out to meet us. I’ve kept all of them.",
+		"coupons": [
+			["Long visit", "coat off, phone away"],
+			["Helping of everything", "without a word of protest"],
+			["Story, told again", "with full attention"]
+		],
+		"back": "Next issue: same time next year. Save us a slice."
+	},
+	"father": {
+		"masthead": "DAD",
+		"coverLead": "“I know where we are”",
+		"coverSub": "A life without asking for directions. Full route inside, by {from}",
+		"who": ["The man", "with the right", "screwdriver"],
+		"profile": "He can tell what’s wrong with an engine by listening to it and what’s wrong with you by not asking. He owns eleven kinds of tape and has a favourite.",
+		"profile2": "We asked him for an interview. He said there was nothing to tell, then told it for two hours while tightening something. Those close to him report that every goodbye takes place three times: at the table, in the hall and through the car window.",
+		"news": "A strange noise was heard at the house this morning. {name} went to have a look. “It’s nothing,” he told our reporter {from}, already taking the back off it.",
+		"science": "The joke was told forty times under controlled conditions. The teller laughed forty times. Results could not be explained.",
+		"comic": "Meanwhile, under the sink…",
+		"saying": "Who left this light on?",
+		"tree": "All of these people have, at some point, held the torch for you.",
+		"memory": "I don’t have a date for this one. I’m walking beside you, taking two steps to each of yours, and I’m not in the least worried about where we’re going.",
+		"coupons": [
+			["Afternoon in the garage", "or anywhere else with tools"],
+			["Loud laugh at your joke", "including the one we know"],
+			["Whole film, undisturbed", "eyes open or shut"]
+		],
+		"back": "Next issue: when it’s ready. You can’t rush a proper job."
+	},
+	"grandfather": {
+		"masthead": "GRANDAD",
+		"coverLead": "The story you’ve heard, now with a bigger fish",
+		"coverSub": "Every version compared, side by side. By {from}",
+		"who": ["Hands", "in his pockets,", "world in order"],
+		"profile": "He carries string. No one has ever seen him buy string. When it is needed, and it always is, he looks at the sky for a moment and produces exactly enough.",
+		"profile2": "Our special correspondent was given a stool, half an apple and strict instructions to watch. It was the best training a journalist could have. Among the things learned: measure twice, wave to the postman, and never interrupt a man who is about to get to the good bit.",
+		"news": "A short walk to the corner and back took most of the day, writes {from}. There was a wall to look at and a man to talk to about it. {name} describes the wall as “well built”.",
+		"science": "We timed “back in my day” with a stopwatch. The stopwatch gave up first. The audience asked for more.",
+		"comic": "Meanwhile, by the garden gate…",
+		"saying": "Let me tell you something.",
+		"tree": "You started this, and then you sat down in the shade of it.",
+		"memory": "I couldn’t tell you what year it was. You had something small in your closed hand and you said “guess”. I’ve forgotten what it was. I remember not wanting to guess right too soon.",
+		"coupons": [
+			["Slow walk", "with stops for anything interesting"],
+			["Game of your choice", "house rules, meaning yours"],
+			["Afternoon of questions", "all the ones I never asked"]
+		],
+		"back": "Next issue: same bench, same time. We’ll bring the apples."
+	},
+	"partner_f": {
+		"masthead": "DARLING",
+		"coverLead": "Still the best thing that ever walked in",
+		"coverSub": "Our correspondent has not recovered. By {from}",
+		"who": ["She smiled.", "I dropped", "my keys"],
+		"profile": "She says she isn’t cold and is wearing your scarf. She says she isn’t tired and is asleep by the opening titles. In all other matters she is entirely reliable.",
+		"profile2": "This portrait was supposed to be objective. The first draft was four pages about the way she pushes her hair back when she’s thinking. The editor asked for facts, so here is one: every place becomes a better place about a minute after she arrives.",
+		"news": "{from} was seen grinning at a telephone in public. Asked for a reason, our source would only turn the screen round. It said: “Bring milk.” It was from {name}.",
+		"science": "Heartbeat was measured before and after she came in. The equipment asked if we were all right. We are very well.",
+		"comic": "Meanwhile, on my side of the bed…",
+		"saying": "Come here, I’ll show you.",
+		"tree": "It started with two people who couldn’t say goodnight.",
+		"memory": "I can’t find it on a calendar. We weren’t doing anything. You looked up, said something small and looked down again, and I thought: this, please, for as long as possible.",
+		"coupons": [
+			["Breakfast, brought to you", "crumbs are my problem"],
+			["Evening with no phones", "only you and too many candles"],
+			["Dance in the kitchen", "song of your choice, shoes optional"]
+		],
+		"back": "Next issue: tomorrow morning, and every morning after that."
+	},
+	"partner_m": {
+		"masthead": "MY LOVE",
+		"coverLead": "He says he’s not romantic. We have proof",
+		"coverSub": "Exhibits A to Z, collected and kept by {from}",
+		"who": ["That one,", "over there.", "He’s mine"],
+		"profile": "He cannot find the butter when it is in front of him, yet he can find your hand in a dark cinema at the first attempt. Scientists have been informed.",
+		"profile2": "The evidence is overwhelming. A ticket kept in a wallet. A favourite mug always left clean for somebody else. A detour of three streets for the good pastries. Confronted with all this, the suspect went pink and asked if anyone wanted tea.",
+		"news": "Traffic slowed yesterday as {name} went past looking particularly good in an old jumper. {from}, first on the scene, has asked for the jumper to be protected by law.",
+		"science": "One hug lowered the noise of the entire world by half. The trial was repeated all evening, purely for accuracy.",
+		"comic": "Meanwhile, in the same armchair…",
+		"saying": "Leave it, I’ll do it.",
+		"tree": "And to think that it began with “is this seat taken?”",
+		"memory": "There’s no photograph of it. We were walking home, you were telling me something about nothing, and our steps had fallen into time. I noticed, and I didn’t say so. I’m saying so now.",
+		"coupons": [
+			["Lie-in", "guarded by me, with a pillow"],
+			["Massage", "until my thumbs give out"],
+			["Evening your way", "I’ll even wear the outfit"]
+		],
+		"back": "Next issue: I’ve taken out a lifetime subscription."
+	},
+	"daughter": {
+		"masthead": "MY GIRL",
+		"coverLead": "She had plans. We had no idea",
+		"coverSub": "The inside story of a remarkable person, by {from}, who was there",
+		"who": ["Small shoes,", "enormous", "opinions"],
+		"profile": "From the first day she looked at everything as if she’d be asking questions about it later. She did. Some of them are still being looked into.",
+		"profile2": "This magazine has had unlimited access to its subject, including the ear infections. We can reveal that she was never once “just going to have a quick look”, and that a house she’s in sounds different from a house she isn’t. We prefer the first kind.",
+		"news": "A cardboard crown has been found at the back of a cupboard. {from}, who kept it, says it was never a toy. {name} is expected to return to the throne today.",
+		"science": "The heart was found to stretch. It has not gone back to its original size, and the owner has asked us to stop measuring.",
+		"comic": "Meanwhile, in front of the mirror…",
+		"saying": "I know, I know!",
+		"tree": "Somebody once held your hand on the stairs. Look how many hands now.",
+		"memory": "I’ve looked for the date and there isn’t one. You ran in with cold cheeks, shouted something about a dog and ran out again. The door stayed open. I stood there smiling at the draught.",
+		"coupons": [
+			["Day out, just us", "you choose where, I carry the bags"],
+			["Rescue at any hour", "no lecture included"],
+			["Your favourite dinner", "the one from back then"]
+		],
+		"back": "Next issue: whatever she decides. We’ve learned to wait and see."
+	},
+	"son": {
+		"masthead": "MY BOY",
+		"coverLead": "“It was like that when I found it”",
+		"coverSub": "Selected statements, with commentary by {from}",
+		"who": ["Who ate", "all of this?", "A portrait"],
+		"profile": "He was born hungry and has been reaching for the top shelf ever since. He can sleep through a thunderstorm but not through somebody quietly opening a packet.",
+		"profile2": "Witnesses recall a great deal of running, one saucepan worn as a helmet, and a promise to be careful made while already in mid-air. They also recall how he’d stop, come all the way back and check that everyone was coming. That part is still true.",
+		"news": "One sock was recovered from behind the radiator, ending a long search. “I told you I hadn’t lost it,” said {name}. His parent {from} has framed the sock.",
+		"science": "Asked to describe the best day of the year, our whole sample gave the same date. The sample was one parent. It was today.",
+		"comic": "Meanwhile, at the open fridge…",
+		"saying": "In a minute.",
+		"tree": "The boy who couldn’t sit still has put down roots.",
+		"memory": "You were asleep in the most uncomfortable position I’ve ever seen, one arm hanging down, still holding a toy car. I came in to turn off the lamp and forgot why I was there.",
+		"coupons": [
+			["Ride to anywhere", "you pick the music"],
+			["Second helping", "and the third, let’s be honest"],
+			["Help with moving things", "I’ll say “lift with your knees”"]
+		],
+		"back": "Next issue: in a minute. You know what that means."
+	},
+	"sister": {
+		"masthead": "SIS",
+		"coverLead": "What she knows could fill a magazine",
+		"coverSub": "It has. Published with great nervousness by {from}",
+		"who": ["Judge,", "accomplice,", "sister"],
+		"profile": "She can end an argument with one eyebrow. She can start one with the other. In between she will lend you her last hair tie and never see it again.",
+		"profile2": "Our journalist has spent a long time in the field and still bears the marks of it. The subject was asked to comment on the events of that famous afternoon with the paint. She smiled, said “which version would you like?” and the lawyers advised us to move on.",
+		"news": "Talks over a borrowed jacket broke down again today. {from} insists it was a gift. {name} has photographs. Both sides then went out for cake together.",
+		"science": "Two people were put in separate rooms and asked to finish the same sentence. Both said something rude, then giggled.",
+		"comic": "Meanwhile, on the other line…",
+		"saying": "Don’t tell anyone, but…",
+		"tree": "A whole crowd of people who’ll never win an argument with you.",
+		"memory": "Neither of us will know the date. We’d been told to be quiet, so of course it got funnier. You had your whole fist in your mouth. I’ve never laughed like that with anyone else.",
+		"coupons": [
+			["Evening of moaning", "I’ll agree with everything"],
+			["Loan of any garment", "return date not enforced"],
+			["Alibi", "one use, no questions"]
+		],
+		"back": "Next issue: once her lawyers have read this one."
+	},
+	"brother": {
+		"masthead": "BROTHER",
+		"coverLead": "He’s fine. He’s always fine",
+		"coverSub": "What’s behind the most famous word he uses? {from} went to find out",
+		"who": ["Loud.", "Loyal.", "Usually late"],
+		"profile": "He has two speeds, asleep and “let’s go”. He’ll deny being ticklish. We have sources, and the sources are us.",
+		"profile2": "For this profile we followed him through one ordinary Saturday. He helped three people, told none of us about it and complained at length about a parking space. When we said that we were writing something nice, he asked what we’d broken.",
+		"news": "A wrestling match described as “just messing about” ended in a draw. {from} claims the title. {name} says he let it happen. A vase could not be reached for comment.",
+		"science": "We counted the words needed for him to say he cares. There were none. He brought jump leads at midnight instead.",
+		"comic": "Meanwhile, at the last slice…",
+		"saying": "Trust me, it’ll work.",
+		"tree": "Somewhere up there is the next one who’ll say “watch this”.",
+		"memory": "We’d run out of things to do, so we were throwing a ball at a wall, turn and turn about, for what must have been hours. Nobody won. I’d like to be that bored with you again.",
+		"coupons": [
+			["Front seat", "for a whole journey"],
+			["Apology, long overdue", "you know what for"],
+			["Pizza, and the last slice", "witnessed and signed"]
+		],
+		"back": "Next issue: he says he’ll be there in five. See you in an hour."
+	},
+	"granddaughter": {
+		"masthead": "SWEETHEART",
+		"coverLead": "The most photographed person on our shelf",
+		"coverSub": "And we still need a bigger shelf. Words and pictures by {from}",
+		"who": ["Have you met", "my", "granddaughter?"],
+		"profile": "On arrival she was inspected by experts, who agreed that nothing like her had been seen before. The experts were her grandparents. They stand by the finding.",
+		"profile2": "Our reporter is a grandparent and has promised to be brief. That was three notebooks ago. She waves with her whole arm. She hums when she’s drawing or thinking. She makes a very ordinary doorbell the best sound of the week. We’ll stop there. No, one more thing.",
+		"news": "A neighbour who asked “and how’s your granddaughter?” was released after two hours. {from} regrets nothing and has further photographs. {name} has been told.",
+		"science": "One visit from her was found to last a week. Tests show traces of glitter for considerably longer.",
+		"comic": "Meanwhile, in the biscuit tin…",
+		"saying": "Can I help?",
+		"tree": "I used to be the top of this tree. I like the view from here.",
+		"memory": "You were showing me something you’d made and explaining which way up it went. The sun was on the table. I nodded, and I looked at you and not at it. I think you noticed.",
+		"coupons": [
+			["Baking session", "you lick, I wash up"],
+			["Letter in a real envelope", "with a proper stamp"],
+			["Secret, safely kept", "even from you know who"]
+		],
+		"back": "Next issue: we’ll save you a page, and a place at the table."
+	},
+	"grandson": {
+		"masthead": "DEAR BOY",
+		"coverLead": "Mud on his knees, sun in his pockets",
+		"coverSub": "One proud grandparent reports from the doorstep: {from}",
+		"who": ["The boy", "who came in", "by the window"],
+		"profile": "He says hello with his whole weight. Shoes come off in two different rooms. Within a minute of his arrival something has been switched on that hasn’t worked for years.",
+		"profile2": "It is our duty to report both sides, so we asked around for criticism. One person mentioned a gate. Everyone else talked about his grin, and how he always says thank you with his mouth full, because he can’t wait until it’s empty. The gate has been forgiven.",
+		"news": "A plate of pancakes disappeared shortly before noon. {from}, who had made them for exactly this purpose, is said to be delighted. {name} is helping with inquiries.",
+		"science": "We tested whether a grandparent can tell his footsteps from all others. A hundred out of a hundred, and up at the door already.",
+		"comic": "Meanwhile, up on the shed roof…",
+		"saying": "Look what I found!",
+		"tree": "I kept a space for you, and look what you’ve done with it.",
+		"memory": "I can’t say when it was. We were sitting on the back step with our shoes off, not saying much, and you leaned against me as if I were a wall. I’ve seldom been so pleased to be a wall.",
+		"coupons": [
+			["Fishing trip, fish or not", "sandwiches guaranteed"],
+			["Old tool of mine", "with the story that belongs to it"],
+			["Pancakes, no upper limit", "you say stop, not me"]
+		],
+		"back": "Next issue: the back door’s open, as usual."
+	},
+	"mother_in_law": {
+		"masthead": "WONDERFUL",
+		"coverLead": "I came for one person and stayed for lunch",
+		"coverSub": "Confessions of a very lucky addition to the family, by {from}",
+		"who": ["The woman", "behind", "my good luck"],
+		"profile": "She brought up someone who puts your mug out in the morning and says thank you to bus drivers. Many have asked for her method. She says there wasn’t one.",
+		"profile2": "Our reporter first entered the house with damp hands and a pot plant. The plant is still alive, and so is the welcome. Colleagues who asked for a juicy story have gone home disappointed. All we found was kindness, a second pudding and a cutting to take home.",
+		"news": "A guest who said they “couldn’t possibly” was given a container to take home. {from} has now accumulated nineteen of them. {name} would quite like the blue one back.",
+		"science": "Samples of someone’s good manners were traced back to their source. We’d like to thank the source.",
+		"comic": "Meanwhile, over second helpings…",
+		"saying": "Sit down, I’ve made some fresh.",
+		"tree": "I’m the one who climbed in from the next garden.",
+		"memory": "We were clearing up after some big family day and you started to laugh about something that had happened earlier. You couldn’t explain it. So I just laughed with you. I felt I’d arrived.",
+		"coupons": [
+			["Afternoon at your disposal", "I dig, carry and taste"],
+			["Stories about you know who", "swapped one for one"],
+			["Return of the containers", "all of them, with lids"]
+		],
+		"back": "Next issue: we’ll bring dessert. Please pretend we made it."
+	},
+	"father_in_law": {
+		"masthead": "CHAMPION",
+		"coverLead": "The handshake, the garden tour, the verdict",
+		"coverSub": "How {from} passed the friendliest exam in the world",
+		"who": ["Firm grip,", "good jokes,", "best chair"],
+		"profile": "On first meeting he says little. On second meeting he shows you the compost. Those who know him understand what an honour this is.",
+		"profile2": "We came prepared for difficult questions. There was only one: “Do you want to see how I did the guttering?” We did. It’s very good guttering. By the time we came down, somebody had laid an extra place, and nobody has ever taken it away again.",
+		"news": "{from} was recently allowed to choose the wood for the fire. {name} looked at the choice for some time and moved only one log. Observers call it a breakthrough.",
+		"science": "Two people who’d just met were left alone with a broken lawnmower. An hour later they were related.",
+		"comic": "Meanwhile, behind the shed…",
+		"saying": "Mind how you go.",
+		"tree": "One of these branches I’m especially grateful for.",
+		"memory": "You handed me a mug, leaned on the fence next to me and we both looked at the same field for a while. Nobody had to say anything clever. I thought: I could get used to this family.",
+		"coupons": [
+			["Extra pair of hands", "slightly clumsy, very willing"],
+			["Match or a museum", "your call, my petrol"],
+			["Full tour of the garden", "I’ll ask good questions"]
+		],
+		"back": "Next issue: we’ll take the bypass, as you advised."
+	},
+	"godmother": {
+		"masthead": "GODMOTHER",
+		"coverLead": "No wand, no wings, excellent results",
+		"coverSub": "The truth about a very good choice. Reported by {from}",
+		"who": ["She said yes", "and", "meant it"],
+		"profile": "When a volunteer was needed to love a small, loud stranger for life, she put her bag down and held out her arms. She has never asked for the small print.",
+		"profile2": "The job description is famously vague. Our research shows that it involves remembering dates, asking the right question at the right moment, and being pleased about a drawing that could be a horse. She has exceeded all targets. No replacement is being sought.",
+		"news": "A long-running search for the ideal godmother has been called off, as {from} already has her. {name} heard the news with surprise and offered everybody a chocolate.",
+		"science": "We examined her for magic. She passed on a good piece of advice, and it began working three years later.",
+		"comic": "Meanwhile, at the wrapping paper…",
+		"saying": "Tell me everything.",
+		"tree": "You’ve got all these, and you still found room for a godchild.",
+		"memory": "I was wearing something scratchy and there were a lot of legs. Then there was your hand, coming down from above, and it had a sweet in it. I think that’s my first memory of being understood.",
+		"coupons": [
+			["Coffee and a long catch-up", "I’ll do the news, you do the hm"],
+			["Handmade drawing", "horse, or possibly horse"],
+			["Good deed on request", "I owe you a few"]
+		],
+		"back": "Next issue: same godchild, new adventures. You’ll be told first."
+	},
+	"godfather": {
+		"masthead": "GODFATHER",
+		"coverLead": "He was asked to stand there. He stayed",
+		"coverSub": "A long look at a man of his word, by {from}",
+		"who": ["Best suit,", "steady arms,", "big heart"],
+		"profile": "He was given one task: hold the baby and look calm. He managed the first perfectly. The photographs show how the second went.",
+		"profile2": "Godfathers are said to turn up twice a year with a parcel. This one also turned up on the other days, with a pump, a map or a daft hat, depending on what was called for. Our inquiries into why he bothers came to nothing. He just shrugged and said, “Well, I said I would.”",
+		"news": "{from} has finally asked what a godfather is actually for. {name} thought about it, bought two ice creams and said he believed it was mostly this.",
+		"science": "A promise was left out in all weathers for years. On inspection it showed no rust whatsoever.",
+		"comic": "Meanwhile, in his best suit…",
+		"saying": "What’s the plan, then?",
+		"tree": "I’m not on this tree. I’m the one swinging from it.",
+		"memory": "You were talking to the grown-ups and I was walking round and round you, holding on to your jacket. You didn’t stop me. You just turned a bit each time, so I wouldn’t get stuck.",
+		"coupons": [
+			["Ice cream for two", "you’re still the one who picks"],
+			["Report on my life", "abridged, with the good bits"],
+			["Hug, both arms", "no need to look calm"]
+		],
+		"back": "Next issue: he said he’d be there. That settles it."
+	},
+	"goddaughter": {
+		"masthead": "GODDAUGHTER",
+		"coverLead": "Chosen, of all people, to look after her",
+		"coverSub": "One godparent still can’t believe the luck. An essay by {from}",
+		"who": ["A star,", "seen from", "the front row"],
+		"profile": "She met her godparent early in her career and gave them a long, thoughtful stare. They have been trying to deserve it ever since.",
+		"profile2": "Godparents hear only the headlines, so this magazine has had to piece her together from postcards, phone calls and what she let slip over cake. The picture is clear all the same. She notices things. She’s braver than she says. And she has a laugh you can hear from the street.",
+		"news": "{from} bought a present labelled “for clever people” and was unable to open the box. {name} was called, managed it with a thumbnail and has offered lessons.",
+		"science": "Pride was found in a person who’d done nothing to earn it except hold her once. Further study is planned, with cake.",
+		"comic": "Meanwhile, among the ribbons…",
+		"saying": "Guess what!",
+		"tree": "I knew this tree when it was just you and a rattle.",
+		"memory": "You’d been given a balloon and you were holding the string with both hands, very seriously, as if the balloon were relying on you. I remember thinking that it could.",
+		"coupons": [
+			["Outing with your godparent", "sensible shoes not required"],
+			["Vote in your favour", "in any family debate"],
+			["Surprise parcel", "at a time nobody expects"]
+		],
+		"back": "Next issue: her godparent is already sharpening a pencil."
+	},
+	"godson": {
+		"masthead": "GODSON",
+		"coverLead": "My part in his success: I held the coat",
+		"coverSub": "A modest account by his godparent, {from}",
+		"who": ["Watch", "this one,", "he’s going far"],
+		"profile": "At their first meeting he slept, yawned and got hold of his godparent’s finger. Negotiations for its return were soon abandoned.",
+		"profile2": "It is a godparent’s privilege to see him in instalments. Each time he’s a bit more himself, with a new passion and at least one new scar to explain. We’ve compared all the instalments. The kindness is in every one of them, usually where he thinks no one will look.",
+		"news": "{from} promised “five minutes” with the new building set and was still on the carpet at dusk. {name} had by then gone to do something more grown-up.",
+		"science": "A godparent was asked to name one fault in him. The interview is still going on. The tea has been changed twice.",
+		"comic": "Meanwhile, on two wheels…",
+		"saying": "Want to see something?",
+		"tree": "I promised to keep an eye on you. I’ll need more eyes.",
+		"memory": "You were telling me how something worked, with your hands, because the words were too slow. I didn’t follow it at all. I followed your face, and it was one of the best explanations I’ve had.",
+		"coupons": [
+			["Adventure, medium-sized", "back by supper, more or less"],
+			["Honest answer", "to any question you like"],
+			["Godparent on the touchline", "cheering at the wrong moments"]
+		],
+		"back": "Next issue: I’ll be holding the coat again. Gladly."
+	},
+	"aunt": {
+		"masthead": "AUNTIE",
+		"coverLead": "She’s only staying ten minutes",
+		"coverSub": "It’s been four hours. Live coverage from {from}",
+		"who": ["Big bag,", "big laugh,", "big news"],
+		"profile": "She is heard before she is seen, usually apologising to a hedge for the way she’s parked. Everybody in the house sits up. Somebody finds the good napkins.",
+		"profile2": "No family event is official until she’s taken off her coat and said, “Now then, what have I missed?” She remembers what you wanted to be when you were small and still asks how it’s going. Our researchers told her one secret as a test. It has not been seen since.",
+		"news": "The quiet end of the table burst out laughing at 3.15 this afternoon. {from} traced the source to {name}, who was looking innocently at the salt.",
+		"science": "Her hug was compared with a warm bath, a holiday and a good night’s sleep. It won, and left a little lipstick on the jury.",
+		"comic": "Meanwhile, in the hall mirror…",
+		"saying": "Look at you!",
+		"tree": "You can tell your people anywhere. Follow the noise.",
+		"memory": "Everyone else was busy, and you pulled a stool up beside you and said, “You can do this bit.” I can’t remember what the bit was. I remember that you didn’t check it afterwards.",
+		"coupons": [
+			["Gossip, freshly gathered", "names changed, badly"],
+			["Trip to the flea market", "I’ll carry what you find"],
+			["Goodbye, full length", "door, path and road included"]
+		],
+		"back": "Next issue: she’s just popping in. We’ve cleared the weekend."
+	},
+	"uncle": {
+		"masthead": "UNCLE",
+		"coverLead": "“Hold my plate, I’ll show you how it’s done”",
+		"coverSub": "An illustrated history, with plasters. By {from}",
+		"who": ["Trouble", "arrives,", "with presents"],
+		"profile": "He taught an entire generation to burp the first line of a song. He denies it, but he denies it in tune.",
+		"profile2": "Parents counted the children when he came and again when he left. Everyone was always there, only muddier and speaking faster. In serious moments he goes and stands next to whoever needs it most, holding two plates. That isn’t in the stories people tell. We think it should be.",
+		"news": "An attempt to show that “anyone can walk on their hands” was made after lunch. {from} kept the score. {name} says the hedge was in the wrong place.",
+		"science": "We gave him a serious face and a full table. The face lasted nine seconds, which is a personal best.",
+		"comic": "Meanwhile, behind the hedge…",
+		"saying": "Want to see a trick?",
+		"tree": "Half of them have your sense of humour. We’re so sorry.",
+		"memory": "You’d arrived without telling anyone. We heard the horn, two long and one short, and everybody ran out just as they were, one of us with a toothbrush. I can’t think what day it was. It felt like a holiday.",
+		"coupons": [
+			["Audience for one trick", "gasps at no extra charge"],
+			["Kickabout", "cushions available at half-time"],
+			["Bacon sandwich, or similar", "made exactly how you like it"]
+		],
+		"back": "Next issue: as soon as the hedge has grown back."
+	},
+	"niece": {
+		"masthead": "NIECE",
+		"coverLead": "Remember this name. We told you first",
+		"coverSub": "Early praise from a relative with no doubts at all: {from}",
+		"who": ["Clever,", "curious,", "related to me"],
+		"profile": "She arrived in the family and at once improved the average. Relatives who used to be called “the funny one” and “the bright one” have quietly had to find something else.",
+		"profile2": "This profile was written from the best distance there is, close enough to be fond and far enough not to be asked about the washing. From here we’ve seen her fall out with a jigsaw, charm a whole wedding and tell the truth to a hat. We’re looking forward to the rest.",
+		"news": "{from} tried to look well informed about new music and was gently helped to a chair. {name} has prepared a short list, and there’ll be a test.",
+		"science": "Her ideas were weighed. The scales have asked for a day off, and one of the ideas is now running the laboratory.",
+		"comic": "Meanwhile, three ideas later…",
+		"saying": "Wait, I’ve got an idea.",
+		"tree": "New shoots, same sparkle. I’m waving from the next branch.",
+		"memory": "You took my hand to show me something at the end of the garden, and you walked in front, so I had to go along bent over double. I’d have followed you to the coast like that.",
+		"coupons": [
+			["Lunch, just the two of us", "with pudding first, if you like"],
+			["Second opinion", "biased, in your favour"],
+			["Spare bed", "and somebody to talk to till late"]
+		],
+		"back": "Next issue: she’s on the cover again. We asked nobody."
+	},
+	"nephew": {
+		"masthead": "NEPHEW",
+		"coverLead": "“Watch this!” An eyewitness report",
+		"coverSub": "Written from behind a sofa, for safety, by {from}",
+		"who": ["Half rocket,", "half", "gentleman"],
+		"profile": "He learned to run and then, somewhat later, to stop. Several of the family’s best stories begin with him saying that there was plenty of room.",
+		"profile2": "A relative was sent to keep an eye on him and came home with grass stains and a new hobby. That’s how it generally goes. He explains, he shares, he lets you have the good controller, and in the end you’ve had a better time than you’d planned. We recommend him warmly.",
+		"news": "{from} challenged {name} to a race “just for fun” and has since asked for it to be taken out of the records. A steward confirmed that the shoelace excuse was heard twice.",
+		"science": "It was shown that he can’t pass a ball without kicking it. The same went for the researchers, the caretaker and a traffic warden.",
+		"comic": "Meanwhile, somewhere up a tree…",
+		"saying": "Bet you can’t do this.",
+		"tree": "From one small whirlwind, all this weather.",
+		"memory": "You’d built something out of boxes and you asked me to sit in it, because I was “the right size for a passenger”. I’ve been offered better seats since. I haven’t been so pleased to be asked.",
+		"coupons": [
+			["Rematch", "I’ve been training, sort of"],
+			["Burger summit", "all topics allowed"],
+			["Word with your parents", "I’ll put in a good one"]
+		],
+		"back": "Next issue: with slow-motion replay, if he’ll let us."
+	},
+	"cousin_f": {
+		"masthead": "COUSIN",
+		"coverLead": "Finally, someone normal at the family party",
+		"coverSub": "Relieved words from the seat next to hers, by {from}",
+		"who": ["Same tree,", "same giggle,", "better jokes"],
+		"profile": "She can translate any family argument into plain language, live, without moving her lips. Newcomers are advised to sit near her and bring nuts.",
+		"profile2": "The two of us were once told to go and play nicely. We did our best with the time available. Since then she’s been our source for who said what at which wedding, birthday or barbecue, and why nobody mentions the canoe. She’s asked us not to print it. It’s on page 40.",
+		"news": "Two cousins went to “get some air” during the speeches and were found an hour later beside the cake. {from} blames {name}. {name} blames the icing.",
+		"science": "We mapped the family’s jokes. All roads lead to one corner of the room, where two people are crying with laughter.",
+		"comic": "Meanwhile, during the speeches…",
+		"saying": "You’ll never guess who I saw.",
+		"tree": "The next generation of trouble. We must introduce them to mine.",
+		"memory": "The adults were on their third coffee and we’d gone out to sit on the wall. You taught me a clapping game, and we got so fast that we couldn’t stop. My palms were red all the way home.",
+		"coupons": [
+			["Rescue from any relative", "signal: a dropped spoon"],
+			["Weekend visit", "we’ll sleep when it’s over"],
+			["Old photos of us", "burned or framed, you decide"]
+		],
+		"back": "Next issue: after the next wedding. Bring notes."
+	},
+	"cousin_m": {
+		"masthead": "COUSIN",
+		"coverLead": "The other suspect speaks",
+		"coverSub": "Old cases reopened and, sadly, solved. By {from}",
+		"who": ["Family,", "but", "the fun kind"],
+		"profile": "He’s the one in the back row of every group photo with two fingers up behind somebody’s head. The head is usually ours.",
+		"profile2": "His file goes back a long way and has jam on it. It mentions a raft, a borrowed ladder and a cow that was “already loose”. It also notes that whenever things got difficult, he was the one who said “I’ll go and tell them.” The case is closed. He’s one of the good ones.",
+		"news": "Asked to say a few words at a family lunch, {name} said “cheers” and sat down to applause. {from} calls it the best speech in years.",
+		"science": "We put two cousins who hadn’t met for ages in one room. It took four seconds for the first headlock.",
+		"comic": "Meanwhile, in the back row…",
+		"saying": "Remember that time…?",
+		"tree": "Any of these could turn up with a raft. You’ve been warned.",
+		"memory": "We’d been sent out from under everyone’s feet, and it was nearly dark, and we were lying on a bank of grass seeing who could spot the first star. You kept saying yours was a plane. It was a plane.",
+		"coupons": [
+			["Round of anything", "darts, chess, stones at a tin"],
+			["Barbecue at mine", "you’re not allowed to help"],
+			["Silence about the cow", "renewable every year"]
+		],
+		"back": "Next issue: as soon as you stop pulling faces in the pictures."
+	}
+}

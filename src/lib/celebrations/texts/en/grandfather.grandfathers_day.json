@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "You let me help", "body": "With me holding the hammer, everything took three times as long. You’d step back, look at my bent nail and say you’d never have managed alone. I stood up straighter for a week. Happy Grandfather’s Day, Grandad." },
+		{ "title": "The photo with soft corners", "body": "You carry us around with you, and you bring us out for people who only asked you the time. I’ve seen how worn that picture is. I know what it means. Happy Grandfather’s Day, Grandad." },
+		{ "title": "A boiled sweet and no questions", "body": "When I’d been crying, everybody wanted to know why. You just moved over, found me something in a crackly wrapper and carried on looking at the garden. It was exactly right. Thank you, Grandad." },
+		{ "title": "You waited for me to say it", "body": "I was never the loudest at the table. You’d put your fork down and hold up a hand to the others, and there would suddenly be room for my sentence. I’m still using that room, Grandad." }
+	],
+	"funny": [
+		{ "title": "“Back in five minutes”", "body": "You only wanted to show me something. We came home after dark with a wheel, no gloves and a great deal of mud. Happy Grandfather’s Day to a man who has never owned an accurate five minutes." },
+		{ "title": "You cheat at cards", "body": "I’ve said it. We’ve all seen the ace. You don’t even hide it well, you just look at the ceiling and start humming. Happy Grandfather’s Day, Grandad. Roll your sleeves up and deal." },
+		{ "title": "Puts hairs on your chest", "body": "Cold water, burnt crusts, the skin on the custard: according to you they all did. I ate every bit of it, Grandad, and I kept checking. I’d like to report that nothing ever happened." },
+		{ "title": "Mind the paper", "body": "You’ll open this slowly, along the fold, so the envelope can be used again. I’ve seen you iron a gift bag. Happy Grandfather’s Day, Grandad. Go on, just once, tear something." }
+	],
+	"proud": [
+		{ "title": "You said sorry to a child", "body": "It was me. You’d been short with me about nothing, and you came and found me and said so, properly, one person to another. I grew an inch that day. I’m proud of you for it, Grandad." },
+		{ "title": "The one nobody was talking to", "body": "At every gathering I look for you, and you’re always beside whoever came alone. You bring them a plate and ask where they’re from. I’ve started doing it too, Grandad. Happy Grandfather’s Day." },
+		{ "title": "I’ve caught it from you", "body": "I stop on bridges and look underneath to see how they’re held up. People have to come back for me. I tell them it runs in the family, and I’m extremely pleased about it. Happy Grandfather’s Day." },
+		{ "title": "A handshake is enough", "body": "Other people want it in writing. You look them in the eye, you shake on it, and that’s that. I’ve never heard of anybody who was sorry they’d trusted you. Happy Grandfather’s Day, Grandad." }
+	],
+	"nostalgic": [
+		{ "title": "Left foot, now the branch", "body": "I was up the tree and couldn’t get down. You didn’t climb and you didn’t shout. You stood below and talked me down one foot at a time. I still hear that voice when I’m stuck, Grandad." },
+		{ "title": "The fish we put back", "body": "Three hours, one float, a flask, whispering. It was about as long as my finger. You said we’d let it grow, and you shook its fin. I’ve told people it was enormous, Grandad. I had a good teacher." },
+		{ "title": "The day the kite went up", "body": "You ran. I’d never seen you run before. Your cap came off, and the string burned my fingers, and then there it was, tiny, tugging. I’ve been happy since, Grandad, but never quite so high." },
+		{ "title": "A torch under your chin", "body": "We begged for the ghost story and then we begged you to stop. You did the footsteps on the table with two fingers. I slept with the light on and asked for it again the next day. Happy Grandfather’s Day." }
+	],
+	"short": [
+		{ "title": "My favourite storyteller", "body": "Some of it may even be true. Happy Grandfather’s Day." },
+		{ "title": "A book and both your arms", "body": "Best seat I ever had. Happy Grandfather’s Day, Grandad." },
+		{ "title": "No rush today", "body": "I had it from you. Happy Grandfather’s Day." },
+		{ "title": "“Come here, I’ll show you something”", "body": "I’m still running, Grandad." }
+	]
+}

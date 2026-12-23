@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "You checked under the bed", "body": "And behind the curtain, and in the wardrobe, with a face as serious as a policeman’s. You never told me there was nothing to be scared of. You just made sure. Happy Father’s Day, Dad." },
+		{ "title": "“I’m warm anyway”", "body": "That’s what you said at the bus stop when you put your jacket round me. I had my arms in those enormous sleeves and I believed you completely. You were freezing, weren’t you? Happy Father’s Day." },
+		{ "title": "You learned all their names", "body": "Every friend, every cartoon character, every member of that dreadful band. You got most of them slightly wrong, and you kept asking after them. That was love, Dad, and I knew it even then." },
+		{ "title": "The bigger half", "body": "You’d break it in two, look at both pieces and hand me the wrong one. Every single time, as if you were just bad at measuring. I’ve worked it out now, Dad. Happy Father’s Day." }
+	],
+	"funny": [
+		{ "title": "Three screws left over", "body": "You said they were spares. You said it calmly, with one hand resting on the wardrobe so that it wouldn’t move. It’s Father’s Day, Dad, so I’ll finally ask: were they spares?" },
+		{ "title": "I know a shortcut", "body": "And we did see some lovely farms. We saw one of them twice. Happy Father’s Day to a man who has never been lost in his life, only occasionally somewhere more interesting." },
+		{ "title": "“Hello, Hungry, I’m Dad”", "body": "I rolled my eyes at that for years. Then last week somebody told me they were tired, and I heard my own mouth say it. I had to go and sit down. Happy Father’s Day. You’ve won." },
+		{ "title": "Step away from the boot", "body": "Nobody else may pack it. Nobody may suggest things. We stand on the pavement in silence, holding a cool box, while the master turns one suitcase four ways. Happy Father’s Day, Dad. It all went in." }
+	],
+	"proud": [
+		{ "title": "You clapped for the last one too", "body": "At every sports day, when the winners were already drinking squash, you were still there clapping for the kid at the very back. Sometimes that was me. Often it wasn’t. I’m so proud you’re my dad." },
+		{ "title": "The trolley", "body": "It was pouring, the car park was empty and you walked all the way back to return it. I said nobody would know. You looked at me as if I’d missed the point. I haven’t missed it since. Happy Father’s Day." },
+		{ "title": "You were making it up", "body": "I used to think you had a plan for everything. Now I suspect you were working it out as you went, with a steady voice and crossed fingers. I’m even prouder of you for that, Dad." },
+		{ "title": "Returning something you gave me", "body": "“I’m proud of you.” You said it in the car park, looking straight ahead, and I lived on it for months. Today I’m saying it back, Dad. I’m proud of you. You can keep looking straight ahead." }
+	],
+	"nostalgic": [
+		{ "title": "I was awake", "body": "On all those late drives home, when you lifted me off the back seat and carried me in, shoes and all. I kept my eyes shut so you wouldn’t put me down. Best trick I ever played. Happy Father’s Day." },
+		{ "title": "Your whistle", "body": "Two notes, across a whole beach. Every child looked up and only one of us ran. I’ve tried to do it myself and all I get is air. I’d still know it anywhere, Dad, and I’d still come." },
+		{ "title": "The great wall of sand", "body": "I went off for an ice cream and when I came back you’d added a moat, a bridge and proper drainage. The tide took it anyway. You saluted. I think it was my favourite day, Dad." },
+		{ "title": "“Look over there a second”", "body": "And when I looked back, the splinter was out. The lamp pulled close, the tweezers, your tongue between your teeth. No one has ever been so careful with my thumb. Happy Father’s Day." }
+	],
+	"short": [
+		{ "title": "Come down off that ladder", "body": "It’s Father’s Day. The gutter can wait." },
+		{ "title": "“Let’s have a look at it”", "body": "The most comforting words I know. Happy Father’s Day, Dad." },
+		{ "title": "Borrowed for good", "body": "Your best screwdriver and your sense of fairness. Happy Father’s Day." },
+		{ "title": "I turned out all right", "body": "A good part of that is your fault. Thank you, Dad." }
+	]
+}

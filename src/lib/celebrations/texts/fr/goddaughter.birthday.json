@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "On m’a demandé et j’ai dit oui",
+			"body": "Très vite, d’une voix un peu bizarre, avant même la fin de la question. Je ne te connaissais presque pas encore. C’est l’un des « oui » les plus réussis de toute ma vie. Joyeux anniversaire, ma filleule."
+		},
+		{
+			"title": "Je suis un peu ton port",
+			"body": "Pas la maison, il y a déjà ce qu’il faut. Plutôt l’endroit où l’on passe quand on a envie de changer d’air, sans prévenir et sans raison. L’amarre est solide, ma filleule. Je te souhaite un bel anniversaire et du bon vent."
+		},
+		{
+			"title": "Une bougie pour moi aussi",
+			"body": "Chaque année, à ton anniversaire, j’en compte une pour mon côté : une année de plus à être {ton parrain|ta marraine}. C’est un joli chiffre et je n’y suis presque pour rien. Bon anniversaire, ma filleule, et merci."
+		},
+		{
+			"title": "Même de loin",
+			"body": "Je ne sais pas toujours ce que tu lis, qui te fait rire, ce qui t’empêche de dormir. Mais je pense à toi au milieu de mes courses, entre le riz et les pâtes, et je souris au rayon. Joyeux anniversaire, ma filleule."
+		}
+	],
+	"funny": [
+		{
+			"title": "Mes cadeaux font du bruit",
+			"body": "C’est volontaire. J’étudie les emballages, je cherche la mention « volume non réglable ». Je ne vis pas avec toi, je peux me le permettre. Bon anniversaire, ma filleule. Celui-ci ne fait aucun bruit, je deviens raisonnable, c’est inquiétant."
+		},
+		{
+			"title": "J’avais préparé des conseils",
+			"body": "De très beaux conseils, sur l’épargne et la persévérance. Et puis tu m’as demandé si je savais marcher sur les mains. J’ai essayé. J’ai donc un seul conseil, ma filleule : pousse la table avant. Joyeux anniversaire."
+		},
+		{
+			"title": "Mon contrat de {parrain|marraine}",
+			"body": "Article 1 : la gâter. Article 2 : nier. Article 3 : en cas de bêtise, demander d’abord si c’était drôle. Je l’ai relu ce matin et je suis parfaitement en règle. Bon anniversaire, ma filleule."
+		},
+		{
+			"title": "Tu m’as demandé un avis honnête",
+			"body": "Sur ta tenue. J’ai dit « c’est original ». Tu as plissé les yeux, tu m’as remercié{|e} et tu es sortie comme ça, en reine. C’est moi qui avais tort, évidemment. Joyeux anniversaire à ma filleule, toujours en avance d’une saison."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu ne suis pas le modèle",
+			"body": "Il y avait un dessin sur la boîte et tu as construit autre chose, avec les mêmes pièces. Au début on a cherché l’erreur, puis on a compris que c’était mieux. Tu vis un peu comme ça, ma filleule. Bravo, et joyeux anniversaire."
+		},
+		{
+			"title": "Tu dis merci avec les yeux",
+			"body": "Les mots aussi, tu les dis. Mais il y a ce petit temps avant, où tu regardes vraiment la personne. J’ai vu des gens repartir tout légers après ça. Je suis {fier|fière} d’être {ton parrain|ta marraine}. Bon anniversaire."
+		},
+		{
+			"title": "Je n’y suis pour rien",
+			"body": "On me dit que tu es quelqu’un de formidable et je réponds « oui, c’est ma filleule », avec un air modeste. J’en profite honteusement. Tout le mérite est pour toi. Continue, je t’en prie, j’adore ces compliments. Joyeux anniversaire."
+		},
+		{
+			"title": "Tu as fait le premier pas",
+			"body": "Vers quelqu’un avec qui c’était compliqué. Tu y es allée avec les joues brûlantes et une phrase toute simple. Je connais des gens qui attendent ce pas depuis des années. Bon anniversaire, ma filleule au grand courage."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Je te tenais comme un vase",
+			"body": "Un vase très ancien, prêté par un musée. Je n’osais plus respirer, et toi, tu as bâillé avec une décontraction totale. Je crois que tu avais déjà compris {lequel|laquelle} de nous deux avait besoin de l’autre. Joyeux anniversaire, ma filleule."
+		},
+		{
+			"title": "Notre premier tête-à-tête",
+			"body": "J’avais prévu un programme, avec des horaires. On a passé tout l’après-midi à regarder une fontaine. Tu y jetais des feuilles, je leur donnais des noms de bateaux. Je n’ai plus jamais fait de programme. Bon anniversaire, ma filleule."
+		},
+		{
+			"title": "Ta carte de remerciement",
+			"body": "Il y avait ton prénom avec une lettre à l’envers, une étoile et un pâté. On sentait qu’on t’avait un peu aidée à trouver l’inspiration. Je l’ai toujours, ma filleule, et je ne m’en séparerai pas. Joyeux anniversaire."
+		},
+		{
+			"title": "Tu voulais que je reste",
+			"body": "J’avais mon manteau, et tu as caché une de mes chaussures. On l’a cherchée longtemps, toi avec beaucoup de sérieux. Je l’avais vue sous le meuble. J’ai cherché encore un bon quart d’heure. Bon anniversaire, ma filleule."
+		}
+	],
+	"short": [
+		{
+			"title": "Joyeux anniversaire, ma filleule",
+			"body": "Le titre de {parrain|marraine} est le seul que je mets en avant."
+		},
+		{
+			"title": "Je lève mon verre de sirop",
+			"body": "À toi, ma filleule, et à toutes nos bêtises à venir."
+		},
+		{
+			"title": "Oui, encore oui",
+			"body": "Si on me reposait la question. Bon anniversaire, ma filleule."
+		},
+		{
+			"title": "Tu as une place chez moi",
+			"body": "Dans mon cœur, et sur le canapé-lit. Joyeux anniversaire, ma filleule."
+		}
+	]
+}

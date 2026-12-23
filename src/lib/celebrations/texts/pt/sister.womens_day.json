@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Gosto de te ver virar você",
+			"body": "Não teve um dia certo. Foi uma opinião aqui, um corte de cabelo ali, uma porta fechada na hora de fechar. Quando reparei, minha irmã era essa mulher. Fico olhando meio de lado, mana, com uma alegria que não sei explicar. Feliz Dia da Mulher."
+		},
+		{
+			"title": "Hoje não precisa ser forte",
+			"body": "Pode ficar de pijama, pode responder “hoje não”, pode comer pipoca no jantar. O mundo se vira umas horas sem você segurar a ponta dele. Se quiser companhia, mana, eu levo outra pipoca. Feliz Dia da Mulher."
+		},
+		{
+			"title": "O casaco em cima de mim",
+			"body": "Cochilei no sofá e acordei com o seu casaco. Você já estava longe, falando de outra coisa, como se ele tivesse caído ali sozinho. É assim que você ama, mana, sem assinatura. Neste Dia da Mulher, deixa eu assinar embaixo."
+		},
+		{
+			"title": "Uma cadeira do seu lado",
+			"body": "Na sala de espera, na plateia, no meio-fio, onde for. Não prometo saber o que dizer, mana. Prometo levar água, bala e o carregador, e não ir embora antes de você. Feliz Dia da Mulher para quem já fez isso por mim."
+		}
+	],
+	"funny": [
+		{
+			"title": "Eu só pedi uma opinião",
+			"body": "“Quer a verdade ou quer carinho?” Mana, eu queria carinho. Saí daquela conversa sem o casaco amarelo, sem duas certezas e com um plano de vida em tópicos. Feliz Dia da Mulher para a consultora mais cara que eu tenho de graça."
+		},
+		{
+			"title": "Você nasceu para ser gerente",
+			"body": "Do piquenique, da foto, da fila do banheiro. Em dois minutos cada um tem uma função e ninguém lembra de ter concordado. A minha foi segurar a melancia, mana. Seguro até hoje. Feliz Dia da Mulher, chefe. Posso soltar?"
+		},
+		{
+			"title": "Você cumprimenta o cachorro primeiro",
+			"body": "Entra na festa, passa direto por mim, pelo aniversariante e pelos salgadinhos, e se ajoelha: “quem é a coisa mais linda?”. Não era eu, mana. Eu até tinha me arrumado. Feliz Dia da Mulher. Da próxima vez, eu abano o rabo."
+		},
+		{
+			"title": "Você tem uma amiga para isso",
+			"body": "Um vazamento, um visto, um vestido, um bolo sem ovo para sábado. “Pera, eu conheço alguém.” Mana, desconfio que você administre o país pelo celular, deitada, com o pé na parede. Feliz Dia da Mulher para quem cuida de tudo isso."
+		}
+	],
+	"proud": [
+		{
+			"title": "Você foi embora do que te apertava",
+			"body": "Não bateu porta, não fez discurso. Juntou as suas coisas, respirou e saiu mais alta do que entrou. Eu estava do lado de fora esperando, mana, e nunca vou esquecer da sua cara. Era medo, e por cima do medo, você. Feliz Dia da Mulher."
+		},
+		{
+			"title": "Você elogia mulher de graça",
+			"body": "Na fila, no banheiro, no elevador: “que cabelo lindo, menina”. E a pessoa sai dali de ombro erguido. Você já melhorou o dia de meia cidade, mana, sem gastar um centavo. Acho isso uma grandeza. Feliz Dia da Mulher."
+		},
+		{
+			"title": "Te vi defender quem não estava na sala",
+			"body": "Falavam mal dela, era só deixar passar. Você pousou o garfo e disse “fala isso quando ela chegar”. Ficou um silêncio de geladeira. Mana, eu quero sempre estar do lado em que você está. Feliz Dia da Mulher."
+		},
+		{
+			"title": "Você faz do zero",
+			"body": "A gente te dá um caixote, uma ideia ruim e uma tarde. Volto e tem uma estante, com planta em cima, e você suja de tinta dizendo que ficou mais ou menos. Mana, seu mais ou menos é o meu sonho. Feliz Dia da Mulher."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Você me ensinou uma coisa proibida",
+			"body": "Acho que era fazer bola de chiclete, ou um palavrão, ou as duas coisas ao mesmo tempo. Virei uma celebridade por uma semana. Mana, quase tudo o que sei de útil na vida começou com você olhando se vinha alguém. Feliz Dia da Mulher."
+		},
+		{
+			"title": "Música gravada do rádio",
+			"body": "O dedo no botão, silêncio absoluto, e aí o locutor falava em cima do refrão. A raiva! A gente cantava depois com a voz dele no meio, porque era assim que a música era. Mana, para mim ainda é. Feliz Dia da Mulher, locutor incluído."
+		},
+		{
+			"title": "Perfume demais",
+			"body": "Festinha, primeira vez que você saía toda arrumada. Você passou o vidro quase inteiro e o ar ficou com gosto de flor. Ninguém teve coragem de avisar. Você estava radiante, mana, e chegou antes de você mesma. Feliz Dia da Mulher."
+		},
+		{
+			"title": "O teste da revista",
+			"body": "“Que tipo de pessoa você é? Some os pontos.” Você lia as perguntas em voz alta e trapaceava para dar o resultado bonito. A gente saía dali com o diploma de pessoa misteriosa e aventureira. Mana, no seu acertou em cheio. Feliz Dia da Mulher."
+		}
+	],
+	"short": [
+		{
+			"title": "Que mulherão, mana",
+			"body": "Conheço os bastidores e confirmo. Feliz Dia da Mulher."
+		},
+		{
+			"title": "Pode ligar a qualquer hora",
+			"body": "Vou atender reclamando e ficar até o fim. Feliz Dia da Mulher, mana."
+		},
+		{
+			"title": "Com você por perto, mana",
+			"body": "O mundo fica de um tamanho bom. Feliz Dia da Mulher."
+		},
+		{
+			"title": "Vai lá e arrasa, mana",
+			"body": "Eu seguro a bolsa. Feliz Dia da Mulher."
+		}
+	]
+}

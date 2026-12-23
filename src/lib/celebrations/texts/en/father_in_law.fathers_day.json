@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "Someone learned it from you", "body": "To hold a coat out for people. To get up in the night and check the window. I’m looked after in a hundred small ways, and I’ve worked out where they come from. Happy Father’s Day, and thank you." },
+		{ "title": "You trusted me with a lot", "body": "You didn’t make a speech about it. You just put the last bag in the car, shut the lid and rested your hand on it for a moment. I saw that. I’ve tried to deserve it. Happy Father’s Day." },
+		{ "title": "I listen when you two talk", "body": "It’s all about the car and the weather and that man with the fence, and there’s so much love in it you could stand a spoon up. I like being in the next room for it. Happy Father’s Day." },
+		{ "title": "You ring me about it too", "body": "“Just checking you both got back.” Both. It’s one small word and you put it in every time. I don’t know if anybody’s ever thanked you for it, so I’m doing it now. Happy Father’s Day." }
+	],
+	"funny": [
+		{ "title": "Now I know who told that joke first", "body": "I’d been hearing it at home for years. Then I heard it from you, with the same pause and the same wink, and I realised it’s hereditary. Happy Father’s Day. I’m laughing. I’m also worried." },
+		{ "title": "Your torch is bigger than mine", "body": "We both went out to look at a noise. Mine lit up a flowerpot. Yours lit up the next village. I’ve been to the shop and looked at some, just looked. Happy Father’s Day from a beginner." },
+		{ "title": "“I’ll do it properly later”", "body": "It’s a temporary repair, there’s string involved, and it was here before I was. I now have three of my own at our place. It turns out you can marry into string, more or less. Happy Father’s Day." },
+		{ "title": "Asking for a friend", "body": "If somebody had been lent a very good spade, and had left it out, and it had rained for about a month: how cross would a person be? Happy Father’s Day. What a lovely card this is. Look at the front again." }
+	],
+	"proud": [
+		{ "title": "You turn up for the dull things", "body": "Anyone will come to a party. You came to help us scrape off wallpaper, and you’d brought your own scraper. That’s the sort of father I’d heard about and now I’ve seen one. Happy Father’s Day." },
+		{ "title": "They still ask you first", "body": "Before anything big gets signed or bought or painted, someone here says, “I’ll just see what Dad thinks.” Nobody has to. That tells me all I need to know about you. Happy Father’s Day." },
+		{ "title": "You raised someone fair", "body": "In any argument, I’m heard right through to the end. I’m told when I’ve got a point, even when it hurts. That doesn’t grow by the roadside. I know who planted it. Happy Father’s Day." },
+		{ "title": "You were pleased for us", "body": "It wasn’t what you’d have done. I could see you doing the sums. Then you nodded slowly and said, “Well, you’ll need a decent toolbox.” I’ve never had a finer blessing. Happy Father’s Day." }
+	],
+	"nostalgic": [
+		{ "title": "You told me about the first bike", "body": "What colour it was, who ran behind it and who cried, which was you. I’d only asked for the salt. I went home that night knowing two people better. Happy Father’s Day." },
+		{ "title": "Leaves, one Saturday", "body": "You had the big rake and I had the one with the missing teeth. We hardly spoke. Then the wind took the lot and you laughed until you had to lean on the wall. I think that was the day. Happy Father’s Day." },
+		{ "title": "The box in the loft", "body": "You brought it down to show me: a small pair of football boots, a clay thing, a card with your name spelled wrong. You said you’d been meaning to clear it out. You put it back so carefully. Happy Father’s Day." },
+		{ "title": "Two of us awake", "body": "Everyone else had gone to bed. You found some cheese, I found some bread, and we stood at the counter with one light on and put the world right. I slept very well after that. Happy Father’s Day." }
+	],
+	"short": [
+		{ "title": "Well done, sir", "body": "I’m very happy with how it all turned out. Happy Father’s Day." },
+		{ "title": "I asked for one person", "body": "And I got a whole you. Happy Father’s Day." },
+		{ "title": "The advice worked", "body": "All of it. Even the bit about gravel. Happy Father’s Day." },
+		{ "title": "I’m keeping the tools dry", "body": "And the rest of it safe. Happy Father’s Day." }
+	]
+}

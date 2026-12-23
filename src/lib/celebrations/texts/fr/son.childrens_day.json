@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Tu tiens encore dans mes bras",
+			"body": "Il faut parfois un peu d’organisation, un coude ici, un menton là. Mais ça rentre, mon fils, ça rentrera toujours. En cette journée de l’enfance, je viens réclamer ma mesure habituelle : jusqu’à ce que tu dises « bon, ça va »."
+		},
+		{
+			"title": "La veilleuse est restée branchée",
+			"body": "Pas dans la prise, dans ma tête. Une petite lumière orange qui me dit que tu dors quelque part et que tout va bien. Tu peux avoir l’âge que tu veux, elle ne s’éteint pas. Belle journée de l’enfance, mon fils."
+		},
+		{
+			"title": "Il n’y a pas d’ancien enfant",
+			"body": "Il existe des anciens élèves, des anciens voisins, des anciens combattants. Mais personne n’a jamais été l’ancien enfant de quelqu’un. Tu es donc nommé à vie, mon fils. Belle journée de l’enfance, et félicitations pour le poste."
+		},
+		{
+			"title": "Je te fais encore signe",
+			"body": "Même quand tu ne te retournes pas. C’est devenu une habitude, comme de laisser une lampe allumée. Et parfois, tu te retournes. Ces jours-là, je rentre à la maison en souriant. Bonne journée de l’enfance, mon fils."
+		}
+	],
+	"funny": [
+		{
+			"title": "Trois bouchées pour qui, déjà ?",
+			"body": "Une pour l’avion, une pour le train, et la dernière que tu as gardée dans la joue jusqu’au soir. J’ai déployé des trésors de mise en scène pour une carotte. Bonne journée de l’enfance à mon public le plus difficile."
+		},
+		{
+			"title": "Tu t’étais coupé les cheveux",
+			"body": "Un seul côté, avec les ciseaux de la cuisine, et tu m’as assuré que c’était le vent. Je n’ai pas pu gronder, j’étais {occupé|occupée} à me mordre la joue. Bonne journée de l’enfance à mon fils et au vent."
+		},
+		{
+			"title": "On est bientôt arrivés ?",
+			"body": "Question posée au bout de la rue, le moteur encore froid. Puis au feu, puis au panneau, puis à chaque vache. Je te réponds aujourd’hui, mon fils : non, et j’espère que la route sera très longue. Bonne journée de l’enfance."
+		},
+		{
+			"title": "Le trésor est enterré",
+			"body": "C’était une cuillère, une bonne, et tu as fait un plan. Le plan aussi a été enterré. On mange notre soupe à tour de rôle depuis, mais quelle aventure. Bonne journée de l’enfance à mon pirate le plus négligent."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu avais donné ton goûter",
+			"body": "Tu es rentré affamé et tu as fini par dire pourquoi. Un copain n’en avait pas. Tu voulais savoir si tu avais bien fait. Je t’ai fait deux tartines et j’ai dû me retourner une minute. Belle journée de l’enfance, mon fils."
+		},
+		{
+			"title": "Tu poses des questions immenses",
+			"body": "Où vont les chansons quand elles sont finies. Si les arbres nous reconnaissent. J’ai lu des livres épais qui n’allaient pas aussi loin. Ne laisse personne te dire que ce sont des enfantillages. Belle journée de l’enfance."
+		},
+		{
+			"title": "Tombé, relevé, reparti",
+			"body": "Tu as regardé tes mains, tu m’as regardé, tu as décidé que ça allait. J’ai vu passer sur ton visage tout ce qu’il faut pour traverser une vie. Je suis {fier|fière} de mon petit, et il le sera toujours. Bonne journée de l’enfance."
+		},
+		{
+			"title": "Tu as pris la défense d’une araignée",
+			"body": "Tu avais peur, on le voyait à tes coudes, mais tu tenais le verre et la feuille de papier. Tu l’as déposée dehors en lui souhaitant bonne chance. Voilà mon fils. Belle journée de l’enfance à ce cœur courageux."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Tes pas de nuit",
+			"body": "Le parquet, un silence, puis ta petite voix : « tu dors ? ». Je me poussais et tu prenais tout le lit, en étoile. Je dormais sur dix centimètres. Je n’ai jamais retrouvé un aussi bon sommeil. Belle journée de l’enfance."
+		},
+		{
+			"title": "La petite voiture rouge",
+			"body": "Elle roulait sur la table, sur mon bras, sur mon front quand je faisais la sieste. Il lui manquait une roue et tu disais qu’elle boitait. J’en croise parfois une pareille, et je l’entends encore. Belle journée de l’enfance, mon fils."
+		},
+		{
+			"title": "Plus haut !",
+			"body": "Je poussais la balançoire d’une main, puis de deux, et tu visais les nuages avec tes chaussures. À chaque fois tu revenais vers moi. J’ai beaucoup pensé à ça, depuis, à ce va-et-vient. Bonne journée de l’enfance, mon fils."
+		},
+		{
+			"title": "Ton bonhomme de neige",
+			"body": "Il était surtout en boue, il penchait, et tu lui avais mis ton propre bonnet pour qu’il n’attrape pas froid. Le lendemain, il restait le bonnet. Tu as dit qu’il était rentré chez lui. Belle journée de l’enfance, mon poète."
+		}
+	],
+	"short": [
+		{
+			"title": "Mon petit gars",
+			"body": "Tu peux lever les yeux au ciel, je le dirai quand même. Belle journée."
+		},
+		{
+			"title": "Jamais trop grand",
+			"body": "Pour qu’on te garde une crêpe. Bonne journée de l’enfance, mon fils."
+		},
+		{
+			"title": "L’enfance, c’est maintenant",
+			"body": "La tienne dure tant que je suis là pour te border."
+		},
+		{
+			"title": "Encore une histoire ?",
+			"body": "La nôtre est ma préférée. Bonne journée de l’enfance, mon fils."
+		}
+	]
+}

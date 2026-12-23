@@ -1,0 +1,411 @@
+[
+	{
+		"id": "pbc_ft_gifts0001",
+		"name": "ft_gifts",
+		"type": "base",
+		"listRule": "creator = @request.auth.id || (@request.query.token != \"\" && token = @request.query.token && expires > @now)",
+		"viewRule": "creator = @request.auth.id || (@request.query.token != \"\" && token = @request.query.token && expires > @now)",
+		"createRule": "@request.auth.collectionName = \"ft_users\" && @request.auth.id != \"\" && creator = @request.auth.id && expires > @now",
+		"updateRule": "creator = @request.auth.id && @request.body.creator:isset = false && @request.body.token:isset = false && @request.body.expires:isset = false",
+		"deleteRule": "creator = @request.auth.id || expires < @now",
+		"fields": [
+			{
+				"id": "text3208210256",
+				"name": "id",
+				"type": "text",
+				"primaryKey": true,
+				"required": true,
+				"system": true,
+				"min": 15,
+				"max": 15,
+				"pattern": "^[a-z0-9]+$",
+				"autogeneratePattern": "[a-z0-9]{15}"
+			},
+			{
+				"id": "relation1870537814",
+				"name": "creator",
+				"type": "relation",
+				"collectionId": "_USERS_",
+				"cascadeDelete": true,
+				"maxSelect": 1,
+				"minSelect": 1,
+				"required": true
+			},
+			{
+				"id": "text3029568723",
+				"name": "token",
+				"type": "text",
+				"max": 40,
+				"required": true,
+				"pattern": "^[a-z2-7]{26}$"
+			},
+			{
+				"id": "text488999193",
+				"name": "tree",
+				"type": "text",
+				"max": 15,
+				"required": false,
+				"pattern": ""
+			},
+			{
+				"id": "text2598772497",
+				"name": "person",
+				"type": "text",
+				"max": 15,
+				"required": false,
+				"pattern": ""
+			},
+			{
+				"id": "text3691405320",
+				"name": "occasion",
+				"type": "text",
+				"max": 30,
+				"required": true,
+				"pattern": ""
+			},
+			{
+				"id": "text8773823",
+				"name": "date",
+				"type": "text",
+				"max": 10,
+				"required": true,
+				"pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+			},
+			{
+				"id": "json767426204",
+				"name": "content",
+				"type": "json",
+				"maxSize": 60000,
+				"required": true
+			},
+			{
+				"id": "file2790010558",
+				"name": "photos",
+				"type": "file",
+				"maxSelect": 7,
+				"maxSize": 3000000,
+				"mimeTypes": [
+					"image/jpeg",
+					"image/png",
+					"image/webp"
+				],
+				"thumbs": [],
+				"protected": false,
+				"required": false
+			},
+			{
+				"id": "bool283114860",
+				"name": "sent",
+				"type": "bool"
+			},
+			{
+				"id": "date1239721657",
+				"name": "expires",
+				"type": "date",
+				"required": true
+			},
+			{
+				"id": "autodate1631943053",
+				"name": "created",
+				"type": "autodate",
+				"onCreate": true,
+				"onUpdate": false
+			},
+			{
+				"id": "autodate367220930",
+				"name": "updated",
+				"type": "autodate",
+				"onCreate": true,
+				"onUpdate": true
+			}
+		],
+		"indexes": [
+			"CREATE UNIQUE INDEX `idx_ft_gifts_token` ON `ft_gifts` (`token`)",
+			"CREATE INDEX `idx_ft_gifts_creator` ON `ft_gifts` (`creator`)",
+			"CREATE INDEX `idx_ft_gifts_expires` ON `ft_gifts` (`expires`)"
+		]
+	},
+	{
+		"id": "pbc_ft_giftstat1",
+		"name": "ft_gift_stats",
+		"type": "base",
+		"listRule": "user = @request.auth.id || (@request.auth.collectionName = \"ft_users\" && @request.auth.email = \"ja@cyber-man.pl\" && @request.auth.verified = true)",
+		"viewRule": "user = @request.auth.id || (@request.auth.collectionName = \"ft_users\" && @request.auth.email = \"ja@cyber-man.pl\" && @request.auth.verified = true)",
+		"createRule": "@request.auth.collectionName = \"ft_users\" && @request.auth.id != \"\" && user = @request.auth.id",
+		"updateRule": "user = @request.auth.id && @request.body.user:isset = false",
+		"deleteRule": null,
+		"fields": [
+			{
+				"id": "text3208210256",
+				"name": "id",
+				"type": "text",
+				"primaryKey": true,
+				"required": true,
+				"system": true,
+				"min": 15,
+				"max": 15,
+				"pattern": "^[a-z0-9]+$",
+				"autogeneratePattern": "[a-z0-9]{15}"
+			},
+			{
+				"id": "relation593949247",
+				"name": "user",
+				"type": "relation",
+				"collectionId": "_USERS_",
+				"cascadeDelete": true,
+				"maxSelect": 1,
+				"minSelect": 1,
+				"required": true
+			},
+			{
+				"id": "text2748536462",
+				"name": "occasion",
+				"type": "text",
+				"max": 30,
+				"required": true,
+				"pattern": ""
+			},
+			{
+				"id": "text1262275874",
+				"name": "relation",
+				"type": "text",
+				"max": 30,
+				"required": true,
+				"pattern": ""
+			},
+			{
+				"id": "text4005663554",
+				"name": "tone",
+				"type": "text",
+				"max": 20,
+				"required": false,
+				"pattern": ""
+			},
+			{
+				"id": "text2614945419",
+				"name": "format",
+				"type": "text",
+				"max": 20,
+				"required": false,
+				"pattern": ""
+			},
+			{
+				"id": "text2284441188",
+				"name": "design",
+				"type": "text",
+				"max": 20,
+				"required": false,
+				"pattern": ""
+			},
+			{
+				"id": "text1651910586",
+				"name": "opening",
+				"type": "text",
+				"max": 20,
+				"required": false,
+				"pattern": ""
+			},
+			{
+				"id": "text47183019",
+				"name": "wrap",
+				"type": "text",
+				"max": 20,
+				"required": false,
+				"pattern": ""
+			},
+			{
+				"id": "text4251909086",
+				"name": "language",
+				"type": "text",
+				"max": 5,
+				"required": false,
+				"pattern": ""
+			},
+			{
+				"id": "text2508096433",
+				"name": "text",
+				"type": "text",
+				"max": 80,
+				"required": false,
+				"pattern": ""
+			},
+			{
+				"id": "bool2276210741",
+				"name": "edited",
+				"type": "bool"
+			},
+			{
+				"id": "number1292924045",
+				"name": "photos",
+				"type": "number",
+				"min": 0,
+				"max": 7,
+				"onlyInt": true
+			},
+			{
+				"id": "bool338759391",
+				"name": "sent",
+				"type": "bool"
+			},
+			{
+				"id": "text1929380852",
+				"name": "price",
+				"type": "text",
+				"max": 10,
+				"required": false,
+				"pattern": "^(0|5|10|20|skipped)$"
+			},
+			{
+				"id": "autodate3732817089",
+				"name": "created",
+				"type": "autodate",
+				"onCreate": true,
+				"onUpdate": false
+			},
+			{
+				"id": "autodate2866308494",
+				"name": "updated",
+				"type": "autodate",
+				"onCreate": true,
+				"onUpdate": true
+			}
+		],
+		"indexes": [
+			"CREATE INDEX `idx_ft_gift_stats_user` ON `ft_gift_stats` (`user`)"
+		]
+	},
+	{
+		"id": "pbc_ft_giftopen1",
+		"name": "ft_gift_opens",
+		"type": "base",
+		"listRule": "stat.user = @request.auth.id || (@request.auth.collectionName = \"ft_users\" && @request.auth.email = \"ja@cyber-man.pl\" && @request.auth.verified = true)",
+		"viewRule": "stat.user = @request.auth.id || (@request.auth.collectionName = \"ft_users\" && @request.auth.email = \"ja@cyber-man.pl\" && @request.auth.verified = true)",
+		"createRule": "@request.query.token != \"\" && @collection.ft_gifts.id ?= @request.body.stat && @collection.ft_gifts.token ?= @request.query.token",
+		"updateRule": null,
+		"deleteRule": null,
+		"fields": [
+			{
+				"id": "text3208210256",
+				"name": "id",
+				"type": "text",
+				"primaryKey": true,
+				"required": true,
+				"system": true,
+				"min": 15,
+				"max": 15,
+				"pattern": "^[a-z0-9]+$",
+				"autogeneratePattern": "[a-z0-9]{15}"
+			},
+			{
+				"id": "relation384917798",
+				"name": "stat",
+				"type": "relation",
+				"collectionId": "pbc_ft_giftstat1",
+				"cascadeDelete": true,
+				"maxSelect": 1,
+				"minSelect": 1,
+				"required": true
+			},
+			{
+				"id": "autodate1471217579",
+				"name": "created",
+				"type": "autodate",
+				"onCreate": true,
+				"onUpdate": false
+			},
+			{
+				"id": "autodate588701412",
+				"name": "updated",
+				"type": "autodate",
+				"onCreate": true,
+				"onUpdate": true
+			}
+		],
+		"indexes": [
+			"CREATE UNIQUE INDEX `idx_ft_gift_opens_stat` ON `ft_gift_opens` (`stat`)"
+		]
+	},
+	{
+		"id": "pbc_ft_giftsett1",
+		"name": "ft_gift_settings",
+		"type": "base",
+		"listRule": "",
+		"viewRule": "",
+		"createRule": "@request.auth.collectionName = \"ft_users\" && @request.auth.email = \"ja@cyber-man.pl\" && @request.auth.verified = true",
+		"updateRule": "@request.auth.collectionName = \"ft_users\" && @request.auth.email = \"ja@cyber-man.pl\" && @request.auth.verified = true",
+		"deleteRule": "@request.auth.collectionName = \"ft_users\" && @request.auth.email = \"ja@cyber-man.pl\" && @request.auth.verified = true",
+		"fields": [
+			{
+				"id": "text3208210256",
+				"name": "id",
+				"type": "text",
+				"primaryKey": true,
+				"required": true,
+				"system": true,
+				"min": 15,
+				"max": 15,
+				"pattern": "^[a-z0-9]+$",
+				"autogeneratePattern": "[a-z0-9]{15}"
+			},
+			{
+				"id": "text210150177",
+				"name": "key",
+				"type": "text",
+				"max": 120,
+				"required": true,
+				"pattern": ""
+			},
+			{
+				"id": "text3774235731",
+				"name": "value",
+				"type": "text",
+				"max": 2000,
+				"required": false,
+				"pattern": ""
+			},
+			{
+				"id": "autodate2357259030",
+				"name": "created",
+				"type": "autodate",
+				"onCreate": true,
+				"onUpdate": false
+			},
+			{
+				"id": "autodate4163291737",
+				"name": "updated",
+				"type": "autodate",
+				"onCreate": true,
+				"onUpdate": true
+			}
+		],
+		"indexes": [
+			"CREATE UNIQUE INDEX `idx_ft_gift_settings_key` ON `ft_gift_settings` (`key`)"
+		]
+	},
+	{
+		"id": "pbc_ft_giftexpi1",
+		"name": "ft_gift_expired",
+		"type": "view",
+		"listRule": "",
+		"viewRule": "",
+		"createRule": null,
+		"updateRule": null,
+		"deleteRule": null,
+		"viewQuery": "SELECT id FROM ft_gifts WHERE expires < strftime('%Y-%m-%d %H:%M:%fZ', 'now')",
+		"fields": [],
+		"indexes": []
+	},
+	{
+		"id": "pbc_ft_giftadmi1",
+		"name": "ft_admin_gifts",
+		"type": "view",
+		"listRule": "@request.auth.collectionName = \"ft_users\" && @request.auth.email = \"ja@cyber-man.pl\" && @request.auth.verified = true",
+		"viewRule": "@request.auth.collectionName = \"ft_users\" && @request.auth.email = \"ja@cyber-man.pl\" && @request.auth.verified = true",
+		"createRule": null,
+		"updateRule": null,
+		"deleteRule": null,
+		"viewQuery": "SELECT s.id, s.created, COALESCE(u.email, '') AS email, s.occasion, s.relation, s.tone, s.format, s.design, s.opening, s.wrap, s.language, s.text, s.edited, s.photos, s.sent, s.price, COALESCE(o.created, '') AS opened FROM ft_gift_stats s LEFT JOIN ft_users u ON u.id = s.user LEFT JOIN ft_gift_opens o ON o.stat = s.id",
+		"fields": [],
+		"indexes": []
+	}
+]

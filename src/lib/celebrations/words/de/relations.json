@@ -1,0 +1,482 @@
+{
+	"mother": {
+		"masthead": "MAMA",
+		"coverLead": "Sie hat es gleich gesagt",
+		"coverSub": "Und sie sagt es gern noch mal. Exklusiv von {from}",
+		"who": ["Die Frau,", "die alles", "wiederfindet"],
+		"profile": "Sie erkennt am Schlüsselgeräusch, wie der Tag war. Sie sagt „Ich will ja nichts sagen“, und dann sagt sie etwas, und dann stimmt es auch noch.",
+		"profile2": "Unsere Redaktion begleitet sie schon ein Leben lang, anfangs meist auf ihrem Arm. Eine ausgewogene Berichterstattung war geplant. Leider ließ sich niemand finden, der etwas gegen sie vorbringen wollte. Einer hat kurz überlegt und dann um Nachtisch gebeten.",
+		"news": "Rührende Szenen meldet {from} direkt vom Kaffeetisch. {name} soll mehrfach gesagt haben, das wäre doch nicht nötig gewesen. Beobachter sahen sie dabei lächeln.",
+		"science": "Der Kartoffelsalat wurde nach ihren Angaben elfmal nachgebaut. Er war elfmal gut und nicht ein Mal ihrer.",
+		"comic": "Zur selben Zeit in der Küche …",
+		"saying": "Hast du auch was gegessen?",
+		"tree": "In jedem dieser Namen steckt etwas von dir. Meistens der Dickkopf.",
+		"memory": "Ein Datum habe ich dafür nicht. Du hast im Nebenzimmer mit jemandem gesprochen, ganz leise, und ich lag da und habe nur auf den Klang gehört. Die Worte waren egal. Es war deine Stimme, also war alles gut.",
+		"coupons": [
+			["einen langen Anruf", "von mir, ganz ohne „Du, ich muss dann“"],
+			["ein Sonntagsessen", "bei dem du nur sitzt und lobst"],
+			["ein „Du hattest recht“", "laut und vor Zeugen"]
+		],
+		"back": "Nächste Ausgabe in einem Jahr. Das Abo läuft auf Lebenszeit."
+	},
+	"grandmother": {
+		"masthead": "OMA",
+		"coverLead": "„Da passt noch was rein“",
+		"coverSub": "Die größten Irrtümer über den menschlichen Magen. Von {from}",
+		"who": ["Ein Name,", "drei", "Buchstaben: Oma"],
+		"profile": "Hungrig ist bei ihr noch niemand weggekommen. Pünktlich auch nicht, denn zwischen „Ich muss los“ und der Haustür liegen erfahrungsgemäß zwei Stücke Kuchen.",
+		"profile2": "Für diesen Bericht hat unsere Redaktion lange auf ihrem Sofa recherchiert, unter der guten Wolldecke. Das Ergebnis ist eindeutig: Die Zeit geht dort langsamer, Sorgen werden kleiner, und wer sich nur kurz hinlegt, wacht zugedeckt wieder auf.",
+		"news": "Am Nachmittag wurde bei {name} ein kleiner Imbiss gereicht. {from} berichtet von fünf Schüsseln und einer sechsten, die „eigentlich für morgen“ gedacht war.",
+		"science": "Wir haben ihre Prise Salz gewogen, zwanzigmal. Sie war jedes Mal anders und jedes Mal richtig.",
+		"comic": "Derweil am warmen Ofen …",
+		"saying": "Nimm dir ruhig noch was.",
+		"tree": "So viele Menschen, und alle kennen den Weg zu deiner Keksdose.",
+		"memory": "Wann das war, weiß ich nicht mehr. Du hast mir die Mütze aufgesetzt, sie zurechtgezupft und mich angeschaut, als wäre ich fertig zum Vorzeigen. Dann hast du sie noch mal zurechtgezupft.",
+		"coupons": [
+			["einen langen Besuch", "Jacke aus, Telefon auch"],
+			["einmal Aufessen", "alles, ohne ein Wort des Protests"],
+			["eine alte Geschichte", "von dir, mit mir als Publikum"]
+		],
+		"back": "Nächste Ausgabe: gleiche Zeit, gleiches Sofa. Wir bringen Hunger mit."
+	},
+	"father": {
+		"masthead": "PAPA",
+		"coverLead": "„Dafür brauchen wir keinen Handwerker“",
+		"coverSub": "Ein Leben zwischen Dübel und Pflaster. Aufgezeichnet von {from}",
+		"who": ["Der Mann", "mit dem", "Bleistift am Ohr"],
+		"profile": "Er besitzt eine Bohrmaschine, vier Wasserwaagen und das Talent, genau dann zufällig vorbeizuschauen, wenn man ihn braucht. Zufällig, sagt er.",
+		"profile2": "Beim Interviewtermin wollte er erst nichts erzählen, dann hat er uns den Sicherungskasten erklärt. Wer genau hinhört, erfährt dabei alles Wichtige: dass man Dinge ordentlich macht, dass man keinen im Regen stehen lässt und welche Sicherung für das Bad ist.",
+		"news": "Seit heute früh tropft es nicht mehr, meldet {from}. {name} hatte den Hahn „nur mal angeschaut“. Übrig sind eine Dichtung und ein sehr zufriedenes Gesicht.",
+		"science": "Auf „Wie geht’s?“ antwortete er in allen Versuchen mit „Gut“. Es gibt nachweislich neun Sorten davon.",
+		"comic": "Unterdessen unter der Spüle …",
+		"saying": "Das kriegen wir schon hin.",
+		"tree": "Allen hier hast du irgendwann den Sattel höher gestellt.",
+		"memory": "Es gibt kein Foto davon. Du bist vor mir durch den hohen Schnee gegangen und hast kleine Schritte gemacht, kleiner als sonst, damit ich in deine Spuren passe. Du hast dich nicht umgedreht. Ich habe es trotzdem gemerkt.",
+		"coupons": [
+			["einen Tag im Baumarkt", "ich dränge nicht, versprochen"],
+			["eine Runde Lachen", "über den Witz, den wir alle kennen"],
+			["zwei Stunden Sofa", "niemand fragt, ob du schläfst"]
+		],
+		"back": "Nächste Ausgabe: wird gerade noch festgeschraubt."
+	},
+	"grandfather": {
+		"masthead": "OPA",
+		"coverLead": "„Also, das war so …“",
+		"coverSub": "Jetzt mit noch mehr Einzelheiten als letztes Mal. Von {from}",
+		"who": ["Er hat Zeit", "und ein", "Taschentuch"],
+		"profile": "Er sieht am Himmel, wann es regnet, und am Gesicht, wann man besser nichts sagt. Er pfeift ein Lied, das keiner kennt, und alle können es mitpfeifen.",
+		"profile2": "Unsere Außenstelle wurde auf eine umgedrehte Obstkiste gesetzt und durfte zusehen. Dabei war zu lernen, dass ein guter Spaten geölt wird, dass man einer Amsel nicht ins Wort fällt und dass die besten Gespräche mit „Komm mal mit“ anfangen.",
+		"news": "Für den Weg zum Briefkasten brauchte {name} heute zwei Stunden. Laut {from} lag das an drei Nachbarn, einem Vogelnest und einer Meinung zum neuen Zaun.",
+		"science": "Seine Geschichte wurde mit der Fassung vom Vorjahr verglichen. Der Hund ist jetzt größer. Wir glauben ihm.",
+		"comic": "Zeitgleich am Gartenzaun …",
+		"saying": "Immer mit der Ruhe.",
+		"tree": "Du hast den ersten Spatenstich gemacht. Schau, was da alles wächst.",
+		"memory": "Das Jahr kann ich nicht sagen. Wir haben auf den Regen gewartet, unter dem Vordach, und du hast gesagt: „Jetzt.“ Und genau dann fing es an. Ich habe lange geglaubt, dass du das warst. Ein bisschen glaube ich es noch.",
+		"coupons": [
+			["einen langsamen Spaziergang", "stehen bleiben ausdrücklich erlaubt"],
+			["ein Spiel nach deinen Regeln", "auch nach denen, die neu sind"],
+			["hundert Fragen an dich", "von mir, und ich schreibe mit"]
+		],
+		"back": "Nächste Ausgabe: immer mit der Ruhe. Aber pünktlich."
+	},
+	"partner_f": {
+		"masthead": "LIEBSTE",
+		"coverLead": "Sie kam herein, und ich vergaß meinen Satz",
+		"coverSub": "Er ist bis heute nicht wieder aufgetaucht. Von {from}",
+		"who": ["Sie.", "Seitdem", "nur noch sie"],
+		"profile": "„Ich habe keinen Hunger“, sagt sie und schaut dabei auf meinen Teller. In allen anderen Fragen ist sie die glaubwürdigste Person, die wir kennen.",
+		"profile2": "Dieses Porträt sollte sachlich werden. Der erste Entwurf bestand aus drei Seiten über die Stelle an ihrem Hals, wo die Haare anfangen. Die Chefredaktion hat um Fakten gebeten. Bitte sehr: Neben ihr ist jedes Wartezimmer ein schöner Ort.",
+		"news": "In der Straßenbahn wurde {from} mit einem auffallend seligen Grinsen gesehen. Auslöser war eine Nachricht von {name}. Sie lautete: „Klopapier ist alle.“",
+		"science": "Gemessen wurde der Puls beim Klang ihrer Stimme. Das Gerät schlug daraufhin selbst ein bisschen schneller.",
+		"comic": "Währenddessen auf dem Sofa …",
+		"saying": "Komm mal kurz her.",
+		"tree": "Und angefangen hat alles mit einem sehr langen Blick.",
+		"memory": "Es war kein besonderer Tag. Du standest barfuß am offenen Fenster und hast gesagt, es riecht nach Sommer. Ich habe gar nichts gerochen, ich habe dich angesehen. Seitdem riecht der Sommer für mich so.",
+		"coupons": [
+			["ein Frühstück im Bett", "die Krümel nehme ich auf mich"],
+			["einen Abend nur wir zwei", "Telefone schlafen im Flur"],
+			["einen Tanz auf Socken", "Musik deiner Wahl, Zeugen keine"]
+		],
+		"back": "Nächste Ausgabe: morgen früh, wenn du die Augen aufmachst."
+	},
+	"partner_m": {
+		"masthead": "LIEBSTER",
+		"coverLead": "Er behauptet, er sei nicht romantisch",
+		"coverSub": "Zwölf Seiten Gegenbeweise, gesammelt von {from}",
+		"who": ["Der da", "drüben?", "Meiner"],
+		"profile": "Er weiß nicht, wo seine Schlüssel sind, aber er weiß noch, was ich bei unserem ersten Treffen anhatte. Wir halten das für die richtige Reihenfolge.",
+		"profile2": "Die Beweislage ist erdrückend. Eine alte Eintrittskarte im Portemonnaie. Das größere Stück, das immer auf dem anderen Teller landet. Ein Umweg im Regen für genau die richtigen Brötchen. Darauf angesprochen wurde er rot und wollte den Müll rausbringen.",
+		"news": "{name} hat gestern im alten Pullover den Tisch abgewischt. {from} musste sich setzen. Der Pullover soll nun unter Denkmalschutz gestellt werden.",
+		"science": "Eine Umarmung von ihm senkt den Lärm der Welt um die Hälfte. Die Messung wird täglich wiederholt, der Genauigkeit wegen.",
+		"comic": "Inzwischen unter einer Decke …",
+		"saying": "Lass, ich mach das schon.",
+		"tree": "Und das alles, weil neben dir noch ein Platz frei war.",
+		"memory": "Davon weiß nur ich. Du hast geglaubt, ich schlafe, und hast mir die Decke über die Schulter gezogen, ganz langsam, wie bei etwas Zerbrechlichem. Ich habe weitergeschlafen, so gut man das eben spielen kann.",
+		"coupons": [
+			["einmal Ausschlafen", "ich bewache die Tür"],
+			["eine Rückenmassage", "bis meine Daumen aufgeben"],
+			["einen Abend nach Wunsch", "sogar den Film mit den Robotern"]
+		],
+		"back": "Nächste Ausgabe: egal wann. Hauptsache, mit dir auf dem Titel."
+	},
+	"daughter": {
+		"masthead": "TOCHTER",
+		"coverLead": "Sie kam, sah und stellte Fragen",
+		"coverSub": "Der Bericht eines Menschen, der seither nachdenkt: {from}",
+		"who": ["Große Augen,", "größere", "Pläne"],
+		"profile": "Schon am ersten Tag sah sie sich im Zimmer um, als wollte sie hier einiges ändern. Das hat sie dann auch getan. Wir würden nichts davon zurücktauschen.",
+		"profile2": "Für dieses Porträt lagen uns Eintrittskarten, Milchzähne und ein Brief an den Osterhasen vor, der im Ton recht fordernd war. Alles deutet auf eine Person hin, die weiß, was sie will, und sich hinterher bedankt. Der Osterhase hat damals übrigens geliefert.",
+		"news": "Beim Aufräumen fand {from} einen Zauberstab aus Pappe. Er soll noch funktionieren. {name} wird gebeten, ihn heute persönlich zu überprüfen.",
+		"science": "Wie viel Platz braucht eine Tochter im Herzen? Der Versuch läuft noch. Bisher war jedes Mal mehr da.",
+		"comic": "Gleichzeitig vor dem Spiegel …",
+		"saying": "Ja, ja, ich weiß!",
+		"tree": "Früher hast du auf meinen Schultern gesessen. Und jetzt schau mal.",
+		"memory": "Das Datum fehlt mir. Du kamst mit roten Backen ins Zimmer, hast mir etwas Kaltes in die Hand gelegt, „für dich“, und warst wieder draußen. Es war ein Schneeball. Ich habe ihn festgehalten, bis er weg war.",
+		"coupons": [
+			["einen Ausflug zu zweit", "du suchst aus, ich packe die Brote"],
+			["einmal Abholen", "egal, wo, und ich stelle keine Fragen"],
+			["dein Lieblingsessen", "das von früher, genau so"]
+		],
+		"back": "Nächste Ausgabe: Thema bestimmt sie. Wir haben es aufgegeben."
+	},
+	"son": {
+		"masthead": "SOHNEMANN",
+		"coverLead": "„Ich war das nicht, das war schon so“",
+		"coverSub": "Die besten Aussagen, kommentiert von {from}",
+		"who": ["Schuhe im", "Flur, Herz am", "rechten Fleck"],
+		"profile": "Man erkennt ihn am Rucksack, der quer im Flur liegt, und an der Frage, was es zu essen gibt. Danach fragt er, wie es einem geht. Die Reihenfolge ist egal, er fragt beides.",
+		"profile2": "Zeugen erinnern sich an viel Tempo, an ein Sieb auf dem Kopf und an ein „Keine Sorge!“ aus großer Höhe. Sie erinnern sich auch, dass er bei jedem Wettrennen kurz vor dem Ziel stehen blieb, um auf den Letzten zu warten. Daran hat sich nichts geändert.",
+		"news": "Die verschollene Brotdose ist aufgetaucht. {from} rät dringend davon ab, sie zu öffnen. {name} erklärte, er habe sie nie vermisst.",
+		"science": "Untersucht wurde, wie lange „gleich“ dauert. Der Mittelwert liegt bei vierzig Minuten, der Höchstwert bei einem Schuljahr.",
+		"comic": "Zur Stunde vor dem Kühlschrank …",
+		"saying": "Mach ich gleich.",
+		"tree": "Und dich musste man früher zweimal bitten, still zu sitzen.",
+		"memory": "Du bist auf dem Boden eingeschlafen, mitten im Spiel, mit einem Bagger unter der Wange. Ich wollte dich hochheben und habe mich dann einfach danebengelegt. Von da unten sieht so ein Zimmer sehr schön aus.",
+		"coupons": [
+			["eine Portion Pommes", "ohne Mitesser, mein Ehrenwort"],
+			["einen Nachschlag", "und den danach auch noch"],
+			["Hilfe beim Schleppen", "Kommentare zur Technik inklusive"]
+		],
+		"back": "Nächste Ausgabe: kommt gleich. Also irgendwann heute noch."
+	},
+	"sister": {
+		"masthead": "SCHWESTER",
+		"coverLead": "Sie weiß einfach zu viel",
+		"coverSub": "Veröffentlicht unter großer Nervosität von {from}",
+		"who": ["Zeugin,", "Richterin,", "Schwester"],
+		"profile": "Sie kann mit einem einzigen Seufzer drei Sätze sagen. Ihre Haarbürste gibt sie nur mit Rückgabedatum her, ihren letzten Euro dagegen ohne ein Wort.",
+		"profile2": "Zu den Vorgängen rund um das leere Marmeladenglas sagte sie auf Anfrage nur: „Soll ich wirklich?“ Wir haben daraufhin einen Teil dieses Artikels freiwillig gestrichen. Übrig blieb, was ohnehin alle wissen: Wer sie auf seiner Seite hat, braucht keine zweite Seite.",
+		"news": "Ein seit Jahren gesuchter Schal wurde im Schrank von {name} gesichtet. {from} hat Anzeige erstattet, dann Tee gekocht. Beide sitzen noch.",
+		"science": "Zwei Geschwister sollten fünf Minuten lang ernst bleiben. Der Versuch wurde nach neun Sekunden abgebrochen.",
+		"comic": "Zugleich vor der Badezimmertür …",
+		"saying": "Das bleibt aber unter uns.",
+		"tree": "So viele Leute, und alle fragen am Ende dich.",
+		"memory": "Wir hatten beide Hausarrest für dieselbe Sache, oder es hat sich wenigstens so angefühlt. Du hast mir einen Zettel unter der Tür durchgeschoben. Drauf war nur ein Gesicht, das die Zunge rausstreckt. Es war der beste Brief meines Lebens.",
+		"coupons": [
+			["einen Abend Jammern", "ich stimme in allem zu"],
+			["ein Teil aus meinem Schrank", "ja, auch das"],
+			["einmal Recht haben", "ohne Diskussion, einen ganzen Tag"]
+		],
+		"back": "Nächste Ausgabe: sobald sie diese hier freigegeben hat."
+	},
+	"brother": {
+		"masthead": "BRUDERHERZ",
+		"coverLead": "„Passt schon“",
+		"coverSub": "Was hinter diesem Satz steckt. Eine Spurensuche von {from}",
+		"who": ["Große Klappe,", "großes Herz,", "leerer Akku"],
+		"profile": "Auf Nachrichten antwortet er nach vier Tagen mit einem Daumen. Steht man aber mit einem Problem vor ihm, hat er die Jacke schon an, bevor man fertig erzählt hat.",
+		"profile2": "Sein Wortschatz für Gefühle umfasst „Joa“, „Läuft“ und einen Schlag auf den Oberarm. Eingeweihte hören darin ganze Romane. Als er erfuhr, dass wir etwas Nettes über ihn schreiben, fragte er sofort, was wir kaputt gemacht haben. Das klären wir nach der Feier.",
+		"news": "Eine Kissenschlacht endete unentschieden. {from} beansprucht dennoch den Titel, {name} will „extra verloren“ haben. Eine Lampe gab dazu keine Auskunft mehr.",
+		"science": "Ein Bruder wurde geschüttelt, geärgert und nachts um drei angerufen. Er hielt allen Belastungen stand.",
+		"comic": "Indessen am letzten Stück Pizza …",
+		"saying": "Vertrau mir, das klappt.",
+		"tree": "Irgendwo da oben sitzt der Nächste, der „Guck mal, freihändig“ ruft.",
+		"memory": "Wir lagen im Freibad auf den warmen Steinen und haben gewettet, wer zuerst wieder ins kalte Wasser geht. Keiner wollte. Irgendwann ging die Sonne weg, und wir lagen immer noch da. Unentschieden, würde ich sagen.",
+		"coupons": [
+			["die Fernbedienung", "einen ganzen Abend, kampflos"],
+			["eine Entschuldigung", "du weißt schon, wofür"],
+			["einen Döner mit allem", "nachts, wenn es sein muss"]
+		],
+		"back": "Nächste Ausgabe: Er sagt, er sei in fünf Minuten da. Also später."
+	},
+	"granddaughter": {
+		"masthead": "ENKELIN",
+		"coverLead": "Das meistgezeigte Foto der Nachbarschaft",
+		"coverSub": "Und es gibt noch vierzig weitere. In Wort und Bild von {from}",
+		"who": ["Habe ich", "schon von ihr", "erzählt?"],
+		"profile": "Wenn sie da war, liegen danach Haargummis an Orten, an denen vorher keine lagen. Sie werden nicht weggeräumt. Sie gelten in diesem Haushalt als Glücksbringer.",
+		"profile2": "Wir wollten uns kurzfassen. Das war vor zwei vollgeschriebenen Heften. Sie winkt mit dem ganzen Arm. Sie sagt „Weißt du was?“, und man weiß es nie. Und wenn sie einem etwas ins Ohr flüstert, versteht man nichts und freut sich trotzdem den ganzen Tag. Doch, eins noch.",
+		"news": "Beim Metzger kam es zu einem Stau, weil {from} an der Theke Bilder von {name} zeigte. Kunden sprachen von einem lohnenden Vormittag.",
+		"science": "Ein einziger Besuch von ihr wirkt sieben Tage. Danach empfehlen wir dringend eine Auffrischung.",
+		"comic": "Nebenan in der Plätzchendose …",
+		"saying": "Darf ich mithelfen?",
+		"tree": "Ich saß mal ganz oben in diesem Baum. Von hier ist die Aussicht schöner.",
+		"memory": "Du hast am Küchentisch gemalt und dabei erzählt, dem Papier, nicht mir. Ich habe so leise wie möglich Kartoffeln geschält, um kein Wort zu verpassen. Es ging um ein Pferd, das nicht einschlafen konnte.",
+		"coupons": [
+			["einen Backnachmittag", "du naschst, ich wasche ab"],
+			["einen echten Brief", "mit Marke und allem Drum und Dran"],
+			["einmal Aufbleiben", "wir sagen einfach, die Uhr geht falsch"]
+		],
+		"back": "Nächste Ausgabe: Platz auf der Kommode ist schon freigeräumt."
+	},
+	"grandson": {
+		"masthead": "ENKEL",
+		"coverLead": "Matsch am Knie, Sonne im Gepäck",
+		"coverSub": "Live von der Haustür berichtet {from}, sichtlich stolz",
+		"who": ["Er klingelt", "nicht,", "er stürmt"],
+		"profile": "Er grüßt im Laufen, trinkt im Stehen und erklärt einem mit vollem Mund die Welt. Fünf Minuten später sitzt er da, ganz ruhig, und will wissen, wie das früher war.",
+		"profile2": "Der Ausgewogenheit halber haben wir auch nach Kritik gefragt. Ein Blumenkasten wollte sich äußern, zog die Aussage aber zurück. Alle anderen sprachen von seinem Grinsen und davon, wie er sich beim Abschied immer noch einmal umdreht. Man bleibt deshalb extra stehen.",
+		"news": "{from} hatte für zwei Tage gekocht. Nach einem Besuch von {name} am Mittag waren es noch null. Aus der Küche wird große Zufriedenheit gemeldet.",
+		"science": "Können Großeltern seine Schritte erkennen? In hundert von hundert Fällen. Bei Fall eins stand die Tür schon offen.",
+		"comic": "Etwas später auf dem Kirschbaum …",
+		"saying": "Guck mal, was ich hab!",
+		"tree": "Ich hatte dir einen Ast freigehalten. Und du machst gleich eine Krone daraus.",
+		"memory": "Wann das war, kann ich nicht sagen. Wir haben auf der Stufe gesessen und Erbsen gegessen, direkt aus der Schote. Die leeren hast du mir in die Hemdtasche gesteckt, eine nach der anderen. Ich habe sie erst am Abend herausgenommen.",
+		"coupons": [
+			["einen Tag am Wasser", "mit Angel, Broten und viel Geduld"],
+			["etwas aus meiner Schublade", "du darfst selbst wühlen"],
+			["Klöße ohne Obergrenze", "Stopp sagst du, nicht ich"]
+		],
+		"back": "Nächste Ausgabe: Der Schlüssel liegt da, wo er immer liegt."
+	},
+	"mother_in_law": {
+		"masthead": "GLÜCKSFALL",
+		"coverLead": "Ich kam zum Kaffee und blieb in der Familie",
+		"coverSub": "Bekenntnisse eines glücklichen Neuzugangs. Von {from}",
+		"who": ["Hinter jedem", "Lieblingsmenschen", "steht sie"],
+		"profile": "Sie weiß, wie man meinen Lieblingsmenschen morgens wach bekommt, und hat es mir verraten. Allein dafür gebührt ihr eine eigene Zeitschrift. Hier ist sie.",
+		"profile2": "Neu in einer Familie zu sein ist wie in einen Film zu kommen, der schon läuft. Sie hat sich herübergebeugt und geflüstert, was bisher geschah, wer wichtig ist und wann man lacht. Seitdem kennen wir die Handlung. Und wir möchten gern bis zum Abspann bleiben.",
+		"news": "{from} erschien pünktlich zum Kaffee und wollte „wirklich nur ein kleines Stück“. {name} hatte vorsorglich zwei Kuchen gebacken. Beide sind weg.",
+		"science": "Woher kommen diese guten Manieren? Wir haben die Spur zurückverfolgt, bis an ihren Küchentisch.",
+		"comic": "Unterdessen beim zweiten Kaffee …",
+		"saying": "Setz dich, es ist genug da.",
+		"tree": "Ich wurde hier eingepflanzt und gut gegossen. Danke dafür.",
+		"memory": "Du hast mir gezeigt, wie man euren Teig ausrollt, und mir dafür deine Schürze gegeben. Hinten war sie dreimal verknotet. Ich weiß nicht mehr, wie der Kuchen war. Ich weiß, dass ich die Schürze gar nicht wieder ausziehen wollte.",
+		"coupons": [
+			["einen Nachmittag Hilfe", "ich grabe, trage und probiere"],
+			["Neuigkeiten von uns", "aus erster Hand, vor allen anderen"],
+			["einen Kuchen von mir", "Bewertung bitte erst nach dem Kaffee"]
+		],
+		"back": "Nächste Ausgabe: am selben Tisch. Ich kenne ja jetzt meinen Platz."
+	},
+	"father_in_law": {
+		"masthead": "MEISTER",
+		"coverLead": "Erst der Händedruck, dann der Keller",
+		"coverSub": "Wie {from} die freundlichste Prüfung der Welt bestand",
+		"who": ["Kurze Sätze,", "lange", "Führung"],
+		"profile": "Beim ersten Treffen fragte er, ob ich eine Wasserwaage besitze. Beim zweiten hatte er mir eine besorgt. In dieser Familie nennt man das einen Willkommensgruß.",
+		"profile2": "Seine Zuneigung ist an Taten zu erkennen. Da liegt auf einmal ein Zeitungsartikel, „falls dich das interessiert“. Da ist der Fahrradschlauch geflickt, von dem man nur nebenbei erzählt hat. Wer sich bedankt, bekommt ein „Nicht der Rede wert“. Wir reden trotzdem darüber.",
+		"news": "{from} durfte gestern erstmals die Kohle anzünden. {name} blieb zwei Schritte entfernt stehen und schwieg. Fachleute sprechen von einem Durchbruch.",
+		"science": "Sein Kopfnicken wurde in Zeitlupe untersucht. Es enthält Lob, Rührung und einen Hinweis zum Reifendruck.",
+		"comic": "Unterdessen hinterm Schuppen …",
+		"saying": "Kommt gut nach Hause.",
+		"tree": "Für einen dieser Äste bin ich dir ganz besonders dankbar.",
+		"memory": "Wir standen am Fenster, es hat gewittert, und du hast die Sekunden bis zum Donner gezählt. Bei vier hast du mich angesehen, und ich habe weitergezählt. So schnell habe ich mich noch nirgends zu Hause gefühlt.",
+		"coupons": [
+			["zwei zusätzliche Hände", "etwas ungeschickt, sehr willig"],
+			["einen Abend Fußball", "du kommentierst, ich hole Salzstangen"],
+			["einmal alles erklären", "ich frage auch nach"]
+		],
+		"back": "Nächste Ausgabe: Wir fahren hintenrum, so wie du gesagt hast."
+	},
+	"godmother": {
+		"masthead": "PATENTANTE",
+		"coverLead": "Kein Zauberstab, trotzdem Wunder",
+		"coverSub": "Die ganze Wahrheit über eine sehr gute Wahl. Von {from}",
+		"who": ["Gefragt,", "genickt,", "geblieben"],
+		"profile": "Eine gute Fee kommt einmal, wünscht etwas und verschwindet. Sie kam, wünschte etwas und blieb zum Abendbrot. Wir halten das für die bessere Lösung.",
+		"profile2": "Ihre Pakete sind in Fachkreisen berühmt. Oben liegt immer etwas Vernünftiges, zum Beispiel Socken, damit niemand schimpft. Das Eigentliche steckt darunter. Mit ihr selbst ist es ähnlich: erst die ruhige Stimme und darunter jede Menge Unsinn, Mut und Herz.",
+		"news": "{from} wurde gefragt, wen man anruft, wenn man die Eltern gerade nicht anrufen kann. Die Antwort kam ohne Zögern: {name}. Sie war schon am Telefon.",
+		"science": "Ein guter Rat von ihr wurde ungenutzt in eine Schublade gelegt. Nach drei Jahren war er noch frisch und passte genau.",
+		"comic": "Unterdessen beim Geschenkpapier …",
+		"saying": "Und jetzt erzähl mal.",
+		"tree": "So viele Leute, und für ein Patenkind war auch noch Platz.",
+		"memory": "Wir hatten den Bus verpasst, und der nächste kam erst in einer Stunde. Du hast nicht geschimpft. Du hast gesagt: „Prima, dann haben wir ja Zeit.“ Wir haben uns auf den Bordstein gesetzt und Autos nach Farben sortiert.",
+		"coupons": [
+			["einen Kaffee mit Überlänge", "ich rede, du sagst „Ach!“"],
+			["ein Paket nur für dich", "oben Socken, unten das Richtige"],
+			["ein Geheimnis zurück", "du hast ja auch meine"]
+		],
+		"back": "Nächste Ausgabe: mit neuen Abenteuern. Du erfährst sie zuerst."
+	},
+	"godfather": {
+		"masthead": "PATENONKEL",
+		"coverLead": "Er sollte nur kurz mal halten",
+		"coverSub": "Er hält bis heute. Ein Porträt von {from}",
+		"who": ["Guter Anzug,", "ruhige Hand,", "nasse Schulter"],
+		"profile": "Der Auftrag lautete: Baby nehmen, lächeln, nichts fallen lassen. Auf den Fotos sieht man, dass er dabei die Luft angehalten hat. Ungefähr eine Stunde lang.",
+		"profile2": "Für Patenonkel gibt es keine Ausbildung, und man merkt es. Er hat uns Sachen beigebracht, die in keinem Lehrplan stehen: wie man mit einem Grashalm pfeift, wann man eine Party verlässt und warum man dem Koch danke sagt. Bis jetzt kam alles davon mindestens einmal dran.",
+		"news": "Wegen einer Frage zu Dinosauriern rief {from} einst abends um neun bei {name} an. Er wusste es nicht und rief um zehn zurück. Dann wusste er es.",
+		"science": "Ein Versprechen von ihm stand jahrelang im Freien, bei jedem Wetter. Rost wurde keiner gefunden.",
+		"comic": "Zur gleichen Zeit im guten Anzug …",
+		"saying": "So, was machen wir heute?",
+		"tree": "Ich hänge nicht an diesem Baum. Ich schaukle bloß daran.",
+		"memory": "Auf einem Fest war mir alles zu laut, und du hast mich mit nach draußen genommen, „Autos gucken“. Es war nur eins da. Wir haben es uns sehr gründlich angeschaut, bis es mir wieder gut ging. Du hast nie gefragt, was los war.",
+		"coupons": [
+			["zwei Kugeln Eis", "du bestimmst die Sorten"],
+			["einen Lagebericht", "mein Leben, gekürzt, mit Pointen"],
+			["einmal Halten", "diesmal halte ich dich"]
+		],
+		"back": "Nächste Ausgabe: Er hat zugesagt. Damit ist alles geklärt."
+	},
+	"goddaughter": {
+		"masthead": "PATENKIND",
+		"coverLead": "Von allen Leuten hat man mich gefragt",
+		"coverSub": "Zum Glück, bevor es sich jemand überlegen konnte. Von {from}",
+		"who": ["Ein Stern,", "und ich habe", "Freikarten"],
+		"profile": "Sie lacht erst mit den Augen und dann mit dem Rest. Wer sie zum Lachen bringt, fühlt sich danach mindestens zwei Tage lang wie ein Komiker mit eigener Show.",
+		"profile2": "Beim Patenamt dachten wir zuerst an Ermahnungen und wichtige Gespräche. In der Praxis ging es dann um verlorene Handschuhe, um Quizfragen über Delfine und einmal um die Beerdigung einer Zimmerpflanze. Gelernt haben dabei vor allem wir. Zum Beispiel alles über Delfine.",
+		"news": "{from} wollte {name} ein Spiel erklären und hatte die Anleitung dreimal gelesen. Sie sah kurz auf das Brett und gewann. Die Anleitung wird nun verschenkt.",
+		"science": "Stolz ist ansteckend: Wir erzählten einem Fremden im Zug von ihr. Beim Aussteigen erzählte er es weiter.",
+		"comic": "Daneben zwischen den Schleifen …",
+		"saying": "Rate mal, was passiert ist!",
+		"tree": "Ich kannte diesen Baum schon, als er noch in eine Wiege passte.",
+		"memory": "Du hast mir deine Schätze gezeigt, einen nach dem anderen, und zum Schluss hast du gesagt, einen darf ich behalten. Ich habe lange überlegt. Du hast geguckt, ob ich den guten nehme. Ich habe den zweitbesten genommen. Du hast aufgeatmet.",
+		"coupons": [
+			["einen Ausflug mit mir", "vernünftige Schuhe nicht nötig"],
+			["eine Stimme für dich", "bei jeder Familiendebatte"],
+			["ein Überraschungspaket", "wenn keiner damit rechnet"]
+		],
+		"back": "Nächste Ausgabe: Der Bleistift ist schon wieder gespitzt."
+	},
+	"godson": {
+		"masthead": "PATENSOHN",
+		"coverLead": "Mein Anteil am Erfolg: Ich hielt die Jacke",
+		"coverSub": "Eine bescheidene Bilanz von {from}",
+		"who": ["Den Namen", "merken,", "der wird was"],
+		"profile": "Er kann sehr lange über eine Sache nachdenken und dann in einem Satz sagen, was daran nicht stimmt. Meistens geht es um etwas, das wir gerade gekauft haben.",
+		"profile2": "Wir sehen ihn nicht täglich, und vielleicht fällt es uns gerade deshalb auf. Jedes Mal ist eine neue Begeisterung dazugekommen, mit Fachbegriffen. Jedes Mal hält er einem noch die Tür auf. Die Begeisterungen wechseln, das mit der Tür bleibt. Das haben wir uns notiert.",
+		"news": "Ein gemeinsamer Bastelnachmittag geriet außer Kontrolle. {from} klebte kurzzeitig am Tisch fest. {name} behielt die Ruhe und holte warmes Wasser.",
+		"science": "Gemessen wurde, wie lange wir ohne eine Geschichte über ihn auskommen. Die Uhr hatte noch gar nicht angefangen.",
+		"comic": "Unterwegs auf zwei Rädern …",
+		"saying": "Soll ich dir was zeigen?",
+		"tree": "Ich habe versprochen, ein Auge auf dich zu haben. Jetzt brauche ich mehr Augen.",
+		"memory": "Wir haben ein Lagerfeuer gemacht, oder wenigstens etwas, das stark geraucht hat. Du hast mit dem Stock ein Muster in die Asche gemalt und gesagt: „So riecht gut.“ Ich habe die Jacke danach lange nicht gewaschen.",
+		"coupons": [
+			["ein mittelgroßes Abenteuer", "zum Abendbrot zurück, ungefähr"],
+			["eine ehrliche Antwort", "auf jede Frage, wirklich jede"],
+			["Jubel vom Spielfeldrand", "gern auch im falschen Moment"]
+		],
+		"back": "Nächste Ausgabe: Ich halte wieder die Jacke. Mit Vergnügen."
+	},
+	"aunt": {
+		"masthead": "TANTE",
+		"coverLead": "„Ich bleib nur ganz kurz“",
+		"coverSub": "Das war vor vier Stunden. {from} berichtet live",
+		"who": ["Erst die Stimme,", "dann der Duft,", "dann sie"],
+		"profile": "Sie bringt nie nur sich selbst mit. Dabei sind außerdem ein halber Zwiebelkuchen, drei Neuigkeiten und eine Pflanze, die angeblich niemand umbringen kann.",
+		"profile2": "Kein Familienfest gilt als eröffnet, solange sie nicht den Mantel ausgezogen und gefragt hat: „So, was habe ich verpasst?“ Danach sitzt sie genau zwischen den zwei Leuten, die sich gerade nicht grün sind, und reicht beiden den Senf. Es wirkt jedes Mal.",
+		"news": "Die Bahn hatte vierzig Minuten Verspätung. {name} kennt nun alle Mitreisenden aus Wagen sieben. {from} rechnet mit Besuch von mindestens zweien.",
+		"science": "Ihre Umarmung trat gegen Badewanne, Urlaub und Mittagsschlaf an. Sie gewann, und die Jury roch danach nach Parfüm.",
+		"comic": "Schnell noch vor dem Flurspiegel …",
+		"saying": "Lass dich mal anschauen!",
+		"tree": "Deine Leute findet man überall. Immer dem Gelächter nach.",
+		"memory": "Du hast mich gefragt, welche Kette besser passt, die blaue oder die mit den Holzperlen. Mich! Du hast wirklich auf die Antwort gewartet und dann die blaue umgemacht. Den ganzen Abend habe ich geschaut, ob alle die Kette sehen.",
+		"coupons": [
+			["Klatsch, frisch gepflückt", "Namen geändert, aber schlecht"],
+			["einen Flohmarktbummel", "ich trage, was du findest"],
+			["einen Abschied in voller Länge", "Flur, Treppe und Gehweg inklusive"]
+		],
+		"back": "Nächste Ausgabe: Sie kommt nur kurz rein. Wir haben uns freigenommen."
+	},
+	"uncle": {
+		"masthead": "ONKEL",
+		"coverLead": "„Halt mal kurz meinen Teller“",
+		"coverSub": "Eine bebilderte Geschichte mit Pflastern. Von {from}",
+		"who": ["Hier kommt", "Unsinn,", "mit Geschenken"],
+		"profile": "Er stellt jedem dieselbe Rätselfrage und tut jedes Mal so, als wäre sie neu. Die Lösung ist ein Schwamm. Bitte sagen Sie ihm nicht, dass wir es wissen.",
+		"profile2": "Wo er sitzt, wird es innerhalb von zehn Minuten eng, weil alle dazukommen. Er macht Schattenfiguren, er baut Türme aus Bierdeckeln, er verliert absichtlich beim Fingerhakeln. Und wenn jemand still wird am Tisch, merkt er es als Erster und bittet ihn, beim Turm zu helfen.",
+		"news": "Beim Sackhüpfen legte {name} einen Frühstart hin und überquerte als Erster die Ziellinie, allerdings waagerecht. {from} erkannte den Sieg an.",
+		"science": "Er sollte ein Klappbett aufbauen, ohne zu fluchen. Es entstanden vier neue Wörter. Zwei davon sind recht schön.",
+		"comic": "Kurz darauf hinter der Hecke …",
+		"saying": "Pass auf, ich zeig dir was.",
+		"tree": "Mindestens die Hälfte kennt die Lösung mit dem Schwamm.",
+		"memory": "Du hattest dich nicht angekündigt. Es hat geklingelt, zweimal lang, einmal kurz, und alle sind losgerannt, so wie sie waren, einer mit Zahnbürste. Welcher Tag das war, weiß ich nicht. Es hat sich angefühlt wie Ferien.",
+		"coupons": [
+			["Publikum für einen Trick", "Staunen im Preis enthalten"],
+			["eine Runde Minigolf", "wir zählen beide sehr großzügig"],
+			["ein Brötchen nach Maß", "belegt, wie nur du es magst"]
+		],
+		"back": "Nächste Ausgabe: mit der Auflösung. Es ist ein Schwamm."
+	},
+	"niece": {
+		"masthead": "NICHTE",
+		"coverLead": "Merkt euch diesen Namen",
+		"coverSub": "Wir haben es zuerst gesagt. Frühes Lob von {from}",
+		"who": ["Schlau,", "neugierig,", "mit mir verwandt"],
+		"profile": "Sie hat zu allem eine Theorie, auch dazu, warum Marmeladenbrote so fallen, wie sie fallen. Für die Überprüfung wurden schon mehrere Brote geopfert.",
+		"profile2": "Dieses Porträt entstand aus dem besten Abstand, den es gibt: nah genug, um sie sehr zu mögen, und weit genug weg, um nicht nach dem Turnbeutel gefragt zu werden. Von hier sieht man gut. Man sieht, wie sie andere mitreißt und dabei gar nicht merkt, dass alle hinter ihr herlaufen.",
+		"news": "{from} wollte {name} beim Quartett eine Lektion erteilen. Das Vorhaben scheiterte an einem Traktor mit neunhundert PS. Eine Revanche ist beantragt.",
+		"science": "Wir haben ihre Ideen gewogen. Die Waage bittet um etwas Zeit für sich.",
+		"comic": "Gleich darauf, drei Ideen weiter …",
+		"saying": "Warte, ich hab eine Idee!",
+		"tree": "Neue Triebe, gleiches Funkeln. Ich winke vom Nachbarast.",
+		"memory": "Du hast mir ein Lied vorgesungen, das du dir gerade erst ausgedacht hattest, mit sehr vielen Strophen. Bei jeder dachte ich, das sei die letzte. Irgendwann habe ich gehofft, es sei noch nicht die letzte.",
+		"coupons": [
+			["ein Mittagessen zu zweit", "auf Wunsch mit Nachtisch zuerst"],
+			["eine zweite Meinung", "parteiisch, und zwar für dich"],
+			["ein Gästebett", "und jemanden zum Reden bis spät"]
+		],
+		"back": "Nächste Ausgabe: wieder mit ihr vorne drauf. Wir haben keinen gefragt."
+	},
+	"nephew": {
+		"masthead": "NEFFE",
+		"coverLead": "„Guck mal!“ Ein Augenzeugenbericht",
+		"coverSub": "Aus Sicherheitsgründen hinter dem Sofa verfasst von {from}",
+		"who": ["Halb Rakete,", "halb", "Gentleman"],
+		"profile": "Er weiß, wie schnell ein Gepard läuft, wie tief der Bodensee ist und wo der gute Ketchup steht. Nur wo seine zweite Socke ist, entzieht sich jeder Kenntnis.",
+		"profile2": "Jemand aus der Verwandtschaft sollte ein Stündchen auf ihn aufpassen und kam mit Grasflecken und einem neuen Hobby zurück. So läuft es meistens. Er erklärt, er teilt, er überlässt einem die bessere Schaufel, und am Ende hatte man einen viel schöneren Tag als geplant.",
+		"news": "Beim Dosenwerfen räumte {name} sämtliche Reihen ab. {from} traf eine Laterne. Den Trostpreis, einen Plüschpinguin, teilen sich beide wochenweise.",
+		"science": "Er kann nachweislich an keinem Ball vorbeigehen. Die Forscher konnten es danach auch nicht mehr, ebenso der Hausmeister.",
+		"comic": "Einige Meter höher im Baum …",
+		"saying": "Wetten, das schaffst du nicht?",
+		"tree": "Erst ein kleiner Wirbelwind und jetzt so eine Großwetterlage.",
+		"memory": "Du hast mir das Pfeifen beigebracht, das laute mit zwei Fingern. Bei mir kam nur Luft und etwas Spucke. „Wird schon“, hast du gesagt, sehr geduldig, und mir auf die Schulter geklopft. Du musstest dich dafür strecken.",
+		"coupons": [
+			["eine Revanche", "ich habe trainiert, gewissermaßen"],
+			["einen Burgergipfel", "alle Themen zugelassen"],
+			["einen Nachmittag Bolzplatz", "ich gehe freiwillig ins Tor"]
+		],
+		"back": "Nächste Ausgabe: mit Zeitlupe, falls er sie freigibt."
+	},
+	"cousin_f": {
+		"masthead": "COUSINE",
+		"coverLead": "Endlich ein normaler Mensch auf der Feier",
+		"coverSub": "Erleichterte Worte vom Stuhl daneben. Von {from}",
+		"who": ["Gleicher Baum,", "gleiches Kichern,", "bessere Witze"],
+		"profile": "Sie verschiebt auf jeder Feier heimlich die Tischkarten, bis alles stimmt. Man wundert sich dann, was für ein Glück man wieder mit dem Platz hatte.",
+		"profile2": "Sie kennt die Geschichte mit dem Schlauchboot, sie kennt die Geschichte mit der Perücke, und sie weiß, warum beides an einem Tag passiert ist. Wir haben um ein Interview gebeten. Sie hat gelacht, bis sie nicht mehr konnte, und dann gesagt: „Nein.“ Mehr war nicht zu erfahren.",
+		"news": "Die Polonaise bei der letzten Feier endete in der Garderobe. {from} gibt an, nur gefolgt zu sein. Angeführt hatte sie, allen Zeugen zufolge, {name}.",
+		"science": "Alle Witze der Familie wurden kartiert. Die Wege führen in eine Ecke, in der zwei Leute vor Lachen weinen.",
+		"comic": "Mittlerweile während der Reden …",
+		"saying": "Du glaubst nicht, wen ich traf!",
+		"tree": "Setz die bloß nicht alle an einen Tisch. Oder doch, und ruf mich an.",
+		"memory": "Es war ein heißer Tag, und wir hatten die Füße in einer Wanne, alle vier. Das Wasser war längst warm. Du hast erzählt, wie wir später mal wohnen werden, du oben, ich unten, mit einer Rutsche dazwischen. Ich warte noch auf die Rutsche.",
+		"coupons": [
+			["Rettung vor Verwandten", "Zeichen: ein fallender Löffel"],
+			["ein ganzes Wochenende", "geschlafen wird danach"],
+			["einen Platz neben mir", "Tischkarten sind schon getauscht"]
+		],
+		"back": "Nächste Ausgabe: nach dem nächsten Familienfest. Bring Notizen mit."
+	},
+	"cousin_m": {
+		"masthead": "COUSIN",
+		"coverLead": "Der zweite Verdächtige packt aus",
+		"coverSub": "Alte Fälle, neu aufgerollt und leider gelöst. Von {from}",
+		"who": ["Familie,", "aber von der", "lustigen Sorte"],
+		"profile": "Er kommt zu jeder Feier zehn Minuten zu spät und behauptet, die Einladung sei falsch gewesen. Danach repariert er unaufgefordert den Lautsprecher.",
+		"profile2": "Seine Akte ist dick und klebt ein bisschen. Es geht darin um ein Floß aus Paletten, eine Nacht im Maisfeld und eine Blaskapelle, der plötzlich die Noten fehlten. Vermerkt ist aber auch: Wenn es brenzlig wurde, war er es, der sagte: „Ich geh rein und sag’s ihnen.“ Fall geschlossen.",
+		"news": "Das Gruppenfoto musste neunmal wiederholt werden. {name} beteuert seine Unschuld. {from} hatte zu diesem Zeitpunkt bereits seine Finger hinterm Kopf.",
+		"science": "Zwei Verwandte sollten einen Grill anzünden. Es dauerte zwei Stunden, davon elf Minuten für den Grill.",
+		"comic": "Heimlich in der letzten Reihe …",
+		"saying": "Weißt du noch, damals?",
+		"tree": "Jeder von denen könnte mit einem Floß auftauchen. Sag nicht, es kam überraschend.",
+		"memory": "Wir sollten nur schnell Milch holen. Dann war da diese Mauer, dann der Bach und dann der Heuboden. Als wir zurückkamen, gab es schon Abendbrot. „Und die Milch?“ Wir haben uns angesehen. Ich glaube, die steht da heute noch.",
+		"coupons": [
+			["eine Partie egal was", "Darts, Schach oder Dosenwerfen"],
+			["einen Grillabend bei mir", "du darfst nicht helfen"],
+			["Schweigen in allen Punkten", "jährlich verlängerbar"]
+		],
+		"back": "Nächste Ausgabe: sobald du auf einem Foto mal normal guckst."
+	}
+}

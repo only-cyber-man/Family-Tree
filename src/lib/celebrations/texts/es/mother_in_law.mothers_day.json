@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "También es tu día para mí",
+			"body": "Hoy felicitan a las madres y yo pienso en ti, que no me criaste y aun así te preocupas por si he llegado bien. Ese cariño no venía en ningún contrato. Me lo encontré y lo cuido. Feliz Día de la Madre."
+		},
+		{
+			"title": "Lo que haces y no cuentas",
+			"body": "El paquete que aparece en la puerta. La llamada corta el día del examen, de la entrevista, del médico. Nunca dices «acuérdate de que fui yo». Pues me acuerdo. En el Día de la Madre quería que lo supieras por escrito."
+		},
+		{
+			"title": "Me enseñaste el truco",
+			"body": "Cómo se le pasa el enfado, qué silencio conviene respetar y cuál no, qué sopa lo arregla todo. Me lo dijiste bajito, como quien entrega las llaves de una casa. Las guardo bien. Feliz Día de la Madre y gracias por confiar."
+		},
+		{
+			"title": "Un abrazo que ya no es de compromiso",
+			"body": "Al principio nos dábamos un beso rápido y mirábamos cada quien a su plato. No sé qué día cambió. Ahora me aprietas el brazo antes de soltarme y yo espero ese apretón. Feliz Día de la Madre, de corazón."
+		}
+	],
+	"funny": [
+		{
+			"title": "Reclamación al fabricante",
+			"body": "El producto llegó en excelente estado y estoy muy {contento|contenta}. Solo quería consultar si es normal que deje los cajones abiertos. ¿Venía así de origen? Feliz Día de la Madre. No pienso devolverlo, es por curiosidad."
+		},
+		{
+			"title": "Red de información familiar",
+			"body": "Me escribes para saber qué tal, porque en casa te contestan «bien». Yo te mando el informe completo, con anexos y fotos del salón. Formamos un gran equipo y nadie sospecha nada. Feliz Día de la Madre. Corto y cierro."
+		},
+		{
+			"title": "«De bebé comía de todo»",
+			"body": "Me lo cuentas mientras miramos cómo aparta los guisantes con precisión de relojero. Algo pasó entre aquella época y mi cocina, y me niego a cargar con la culpa. Feliz Día de la Madre. ¿Se los escondemos en el puré?"
+		},
+		{
+			"title": "He preguntado qué querías",
+			"body": "«Nada, no gasten.» He preguntado otra vez. «Nada, de verdad.» He consultado con expertos y me aseguran que eso significa flores. Feliz Día de la Madre. Si era nada de verdad, tienen un jarrón muy bonito para eso."
+		}
+	],
+	"proud": [
+		{
+			"title": "Vi de dónde le viene",
+			"body": "Fue una tarde cualquiera: llegó alguien con un problema y tú apartaste lo que tenías entre manos sin mirar la hora. Yo ya había visto ese mismo gesto en casa. Ahora sé quién lo enseñó. Feliz Día de la Madre, y qué gran legado."
+		},
+		{
+			"title": "Nunca comparaste",
+			"body": "Ni mi manera de cocinar, ni la de poner la mesa, ni la de querer. Me dejaste llegar con mis costumbres y hasta copiaste una. No todo el mundo sabe hacer eso con tanta naturalidad. Te admiro. Feliz Día de la Madre."
+		},
+		{
+			"title": "Se puede ser madre y seguir siendo tú",
+			"body": "Tienes tus planes, tus amigas, tus martes intocables. Se lo digo a la gente como ejemplo. Quieres a los tuyos con todo y no te borras para hacerlo. Me parece una lección estupenda. Feliz Día de la Madre."
+		},
+		{
+			"title": "Cuando la cosa se puso difícil",
+			"body": "Hiciste dos llamadas, preparaste algo caliente y nos sentaste a todos. No dijiste que se arreglaría. Dijiste «vamos a cenar primero». Desde entonces confío mucho en ese orden. Feliz Día de la Madre y todo mi respeto."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "La manualidad que aún conservas",
+			"body": "Me la enseñaste con cuidado: un marco de pasta pintada al que le faltan tres macarrones. Te brillaban los ojos y a mí se me escapó la risa y otra cosa. Me gustó que me la enseñaras. Feliz Día de la Madre."
+		},
+		{
+			"title": "Aquel paseo después de comer",
+			"body": "Los demás iban delante y tú y yo nos fuimos quedando atrás. Hablamos de verdad por primera vez, sin público, mirando los balcones. Al llegar ya no me acordaba de los nervios con que había venido. Feliz Día de la Madre."
+		},
+		{
+			"title": "La música que ponías al cocinar",
+			"body": "Me la aprendí en casa sin saber de dónde venía: alguien la tararea fregando los platos, siempre la misma. Un día la oí en tu cocina y me dio la risa. Ahora la tarareo yo también. Feliz Día de la Madre a la fuente original."
+		},
+		{
+			"title": "Tu manera de contar cuando nació",
+			"body": "Llovía, el taxi no venía y tú estabas pendiente de haber apagado el horno. Me lo has contado varias veces y siempre pido el detalle del horno. Fue un día importantísimo para mí, aunque yo no lo supiera. Feliz Día de la Madre."
+		}
+	],
+	"short": [
+		{
+			"title": "Gracias por la persona que me tocó",
+			"body": "Buen trabajo. Buenísimo. Feliz Día de la Madre."
+		},
+		{
+			"title": "Flores para ti también",
+			"body": "Las elegí yo, que conste. Feliz Día de la Madre."
+		},
+		{
+			"title": "Me siento en casa en la tuya",
+			"body": "Y eso lo has hecho tú. Feliz Día de la Madre."
+		},
+		{
+			"title": "Una madre más en mi lista",
+			"body": "Y de las que se marcan con estrella. Feliz Día de la Madre."
+		}
+	]
+}

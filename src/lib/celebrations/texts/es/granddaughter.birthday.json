@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Creía que ya sabía querer",
+			"body": "Tenía práctica, tenía método y pensaba que no me quedaba nada por estrenar. Te pusieron en mis brazos y empecé otra vez desde el principio. Gracias por aquella sorpresa, nieta mía. Hoy cumples años y me la vuelves a dar."
+		},
+		{
+			"title": "Pongo un plato más",
+			"body": "Aunque no hayas dicho que vengas. Luego lo recojo y no pasa nada, me gusta verlo ahí un rato. Hay sitios en mi mesa que son tuyos por escrito, y ese es el que está junto a la ventana. Hoy, que cumples años, le pongo también una flor, nieta."
+		},
+		{
+			"title": "Tu foto está donde da el sol",
+			"body": "La cambié de lugar tres veces hasta encontrarlo. Por la mañana te doy los buenos días y a veces te consulto alguna cosa. No contestas, pero sonríes, y con eso me arreglo. Feliz cumpleaños de quien te saluda todas las mañanas."
+		},
+		{
+			"title": "Lo que me gusta de cuando te vas",
+			"body": "Nada, la verdad. Pero encuentro un vaso tuyo, un cojín movido, un pelo largo en la manga, y la casa tarda en volver a quedarse seria. Déjame siempre algo descolocado, nieta mía. Feliz cumpleaños."
+		}
+	],
+	"funny": [
+		{
+			"title": "Me has enseñado a usar el teléfono",
+			"body": "Ahora sé hacer grupos. He hecho siete. En uno estoy yo a solas y no sé cómo salir. Feliz cumpleaños, nieta. Esta felicitación la he escrito sin ayuda, aunque por el camino he llamado dos veces a un fontanero."
+		},
+		{
+			"title": "No te consiento, te asesoro",
+			"body": "Asesoro que repitas postre. Asesoro que te acuestes cuando acabe la película. Si alguien pregunta, no hemos hablado. Feliz cumpleaños, nieta. Llevo un regalo oficial y otro que se abre cuando no mire nadie."
+		},
+		{
+			"title": "«Eso ya no se dice así»",
+			"body": "Tomo nota de tu vocabulario, lo practico delante del espejo y lo suelto en la comida del domingo. Se hace el silencio. Tú te tapas la cara. Creo que lo estoy usando bien. Feliz cumpleaños, nieta. Eres muy eso. Tú ya sabes."
+		},
+		{
+			"title": "Tengo tu nombre muy gastado",
+			"body": "Lo he dicho en la panadería, en la consulta y en una cola que ni siquiera era la mía. La gente ya se cambia de acera con cariño. Si un desconocido te felicita hoy, nieta, no te asustes. Es mi trabajo. Feliz cumpleaños."
+		}
+	],
+	"proud": [
+		{
+			"title": "Se lo explicaste a quien no lo entendía",
+			"body": "Tres veces, cada una de una manera, y sin soplar por la nariz. A mí me explicas las cosas igual. Quien tiene prisa y no la hace notar vale muchísimo, nieta. He conocido a mucha gente y sé lo que me digo. Feliz cumpleaños."
+		},
+		{
+			"title": "Tienes los ojos muy abiertos",
+			"body": "Ves lo que a los demás se nos pasa: que la vecina hoy no saludó, que falta un cuadro, que alguien anda triste. Y luego haces algo al respecto. No sé a quién has salido, nieta, y me encantaría que fuera a mí. Feliz cumpleaños."
+		},
+		{
+			"title": "Tus pasos suenan a ti",
+			"body": "No vas donde van todas porque vayan todas. Te paras, piensas y tiras por tu calle, a veces cantando. Me da igual adónde llegues, nieta, porque ya me gusta mucho cómo caminas. Feliz cumpleaños de tu público más constante."
+		},
+		{
+			"title": "La familia sigue y qué bien sigue",
+			"body": "Te miro reír con la cabeza hacia atrás y reconozco un gesto de aquí, otro de allá, y luego algo que es solo tuyo y no se había visto nunca. Me dan ganas de avisar a todos: «miren lo que ha salido». Feliz cumpleaños, nieta mía. Qué bien ha salido."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Tu mano y la mía contando escalones",
+			"body": "Siempre salía un número distinto. Discutíamos si el primero contaba y volvíamos a bajar para comprobarlo. No teníamos ningún sitio al que llegar. Yo todavía los cuento, nieta, y siempre me falta uno. Feliz cumpleaños."
+		},
+		{
+			"title": "Sopa de letras",
+			"body": "Buscabas tu nombre con la cuchara y la sopa se quedaba helada. Faltaba siempre alguna, y yo te cedía las de mi plato. Es la mejor carta que me has escrito, nieta, y nos la comimos. Feliz cumpleaños."
+		},
+		{
+			"title": "Mis gafas en tu nariz",
+			"body": "Te las ponías para leer el periódico al revés y comentabas las noticias con mucha preocupación: «uy, uy, uy». Estuve años viendo tus deditos en los cristales y tardaba en limpiarlos a propósito. Que en este cumpleaños solo leas buenas noticias, nieta."
+		},
+		{
+			"title": "El rincón de tus tesoros",
+			"body": "En un cajón mío hay una pinza, un caballito de plástico y medio lápiz morado. Me dijiste «guárdamelo, que vuelvo». Ahí está todo, nieta, en perfecto estado y sin que nadie lo toque. Feliz cumpleaños. Tú vuelve cuando quieras."
+		}
+	],
+	"short": [
+		{
+			"title": "Nieta mía, qué lujo",
+			"body": "De los pocos que me doy a diario. Feliz cumpleaños."
+		},
+		{
+			"title": "Mi abrazo ya va de camino",
+			"body": "Sale temprano, como yo. Feliz cumpleaños, nieta."
+		},
+		{
+			"title": "Lo mejor vino después",
+			"body": "Y vino con tu cara. Feliz cumpleaños, nieta querida."
+		},
+		{
+			"title": "Hoy no me discutas el segundo trozo",
+			"body": "Es tradición. La acabo de inventar. Feliz cumpleaños, nieta."
+		}
+	]
+}

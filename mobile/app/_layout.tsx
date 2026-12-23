@@ -7,7 +7,7 @@ import { Manrope_500Medium } from "@expo-google-fonts/manrope/500Medium";
 import { Manrope_600SemiBold } from "@expo-google-fonts/manrope/600SemiBold";
 import { Manrope_700Bold } from "@expo-google-fonts/manrope/700Bold";
 import * as Notifications from "expo-notifications";
-import { DarkTheme, DefaultTheme, Stack, ThemeProvider as NavThemeProvider, useRouter } from "expo-router";
+import { DarkTheme, DefaultTheme, Stack, ThemeProvider as NavThemeProvider, useRouter, useSegments } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import { StatusBar } from "expo-status-bar";
 import * as SystemUI from "expo-system-ui";
@@ -16,7 +16,10 @@ import { useEffect, useMemo, useRef } from "react";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { OfflineBanner } from "../src/components/Feedback";
 import { ToastHost } from "../src/components/ToastHost";
+import { useCelebrationSync } from "../src/hooks/useCelebrations";
 import { useReminderSync } from "../src/hooks/useReminders";
+import { giftPath, toneOfAction } from "../src/lib/celebrate";
+import { openCelebration } from "../src/services/gifts";
 import { ensureChannel } from "../src/services/notifications";
 import { startNetworkWatch } from "../src/store/network";
 import { useSession } from "../src/store/session";
@@ -79,28 +82,53 @@ function Root() {
 	const t = useTheme();
 	const T = useT();
 	const router = useRouter();
+	const segments = useSegments() as string[];
+	const choosing = useRef(false);
+	choosing.current = segments[0] === "celebrate" && segments[1] === "[personId]";
 	const signedIn = useSession((s) => !!s.user);
 	const expired = useSession((s) => s.expired);
 	const onboardingDone = useSettings((s) => s.onboardingDone);
 	useReminderSync();
+	useCelebrationSync();
 
 	useEffect(() => {
 		SystemUI.setBackgroundColorAsync(t.c.bg).catch(() => undefined);
 	}, [t]);
 
 	// Tapping a reminder opens familytree://tree/<id>/person/<id>.
+	// A celebration opens the tone chooser, or the website when a tone was tapped.
 	const response = Notifications.useLastNotificationResponse();
 	const handled = useRef<string | null>(null);
 	useEffect(() => {
-		const data = response?.notification.request.content.data as { treeId?: string; personId?: string; userId?: string } | undefined;
+		const data = response?.notification.request.content.data as
+			| { treeId?: string; personId?: string; userId?: string; celebrate?: "list" | { personId: string; occasion: string; date: string } }
+			| undefined;
 		const key = response ? `${response.notification.request.identifier}:${response.notification.date}` : null;
-		if (signedIn && key && handled.current !== key && data?.treeId && data.personId) {
+		if (signedIn && key && handled.current !== key && data?.treeId && (data.personId || data.celebrate)) {
 			handled.current = key;
 			// Only reminders scheduled by this account, for a tree it can still see.
 			const trees = useTrees.getState();
 			const treeIds = trees.status === "ready" && !trees.offline ? trees.items.map((i) => i.tree.id) : null;
-			if (!shouldOpenReminder(data, useSession.getState().user?.id, treeIds)) return;
-			router.push({ pathname: "/tree/[treeId]/person/[personId]", params: { treeId: data.treeId, personId: data.personId } });
+			const personId = data.personId ?? (typeof data.celebrate === "object" ? data.celebrate.personId : "list");
+			if (!shouldOpenReminder({ ...data, personId }, useSession.getState().user?.id, treeIds)) return;
+			if (data.celebrate) {
+				useSettings.getState().setActiveTree(data.treeId);
+				if (data.celebrate === "list") return router.push("/celebrate");
+				const { occasion, date } = data.celebrate;
+				const tone = toneOfAction(response?.actionIdentifier);
+				const treeId = data.treeId;
+				const choose = () => {
+					// A chooser that is already open makes way for this one.
+					const open = choosing.current ? router.replace : router.push;
+					open({ pathname: "/celebrate/[personId]", params: { personId, occasion, date, tree: treeId } });
+				};
+				if (!tone) return choose();
+				openCelebration(giftPath({ treeId, personId, occasion, date, tone }, useSettings.getState().meByTree[treeId] ?? null)).then((opened) => {
+					if (!opened) choose();
+				});
+				return;
+			}
+			router.push({ pathname: "/tree/[treeId]/person/[personId]", params: { treeId: data.treeId, personId } });
 		}
 	}, [response, signedIn, router]);
 
@@ -129,6 +157,10 @@ function Root() {
 					<Stack.Screen name="filters" options={sheet} />
 					<Stack.Screen name="trees" options={sheet} />
 					<Stack.Screen name="pick-me" options={sheet} />
+					<Stack.Screen name="celebrate/index" />
+					<Stack.Screen name="celebrate/[personId]" options={sheet} />
+					<Stack.Screen name="celebrate/people" />
+					<Stack.Screen name="celebrate/country" />
 					<Stack.Screen name="invited" />
 					<Stack.Screen name="delete-account" />
 					<Stack.Screen name="tree/[treeId]/index" options={{ animation: "none" }} />

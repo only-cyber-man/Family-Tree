@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "O barulho da sua chave na porta",
+			"body": "Eu largava tudo quando ouvia. Podia estar no melhor pedaço do desenho, não importava: você tinha chegado e a casa voltava a funcionar. Até hoje, quando escuto chave girando, alguma coisa em mim ainda espera que seja você. Feliz aniversário, mãe."
+		},
+		{
+			"title": "Você soprava primeiro",
+			"body": "A sopa, o machucado no joelho, o medo de injeção. Tudo passava antes pelo seu sopro e chegava a mim já mais manso. Hoje você só precisa soprar a vela, mãe. Do resto a gente cuida. Parabéns."
+		},
+		{
+			"title": "Você gosta, sim, do último pedaço",
+			"body": "Levei anos para desconfiar. “Pode comer, eu nem gosto tanto assim.” Gostava, né, mãe? Gostava muito. Hoje o último pedaço é seu, o do meio também, e eu vou ficar aqui olhando até você terminar. Feliz aniversário."
+		},
+		{
+			"title": "Um copo d’água ao lado da cama",
+			"body": "Eu nunca pedi e ele sempre estava lá. Foi assim que aprendi o que é amor: alguém pensar na sua sede antes de você. No seu aniversário, mãe, queria te servir pelo menos um dos muitos copos que te devo."
+		}
+	],
+	"funny": [
+		{
+			"title": "Na volta a gente compra",
+			"body": "Mãe, venho por meio deste informar que continuo aguardando a volta. Tenho uma lista: um pula-pula, dois algodões-doces e uma espada que acendia. Mas como hoje é seu aniversário, deixa para lá. Fica de presente meu perdão."
+		},
+		{
+			"title": "Era feijão",
+			"body": "O pote dizia sorvete de flocos. Eu abri com colher na mão e esperança no peito. Era feijão, mãe. Era sempre feijão, e eu abria de novo na semana seguinte. Parabéns para a autora da maior decepção que cabe em dois litros."
+		},
+		{
+			"title": "Eu não sou todo mundo",
+			"body": "Todo mundo ia. Todo mundo tinha. Todo mundo podia. Você avisou tantas vezes que eu não era todo mundo que acabei acreditando, e olha no que deu: uma autoestima ótima. Feliz aniversário, mãe. Você também não é todo mundo."
+		},
+		{
+			"title": "Então tá, já estamos indo",
+			"body": "Você disse isso às seis. Às seis e meia estava de bolsa no ombro. Às sete, no portão, começou o melhor assunto da noite. Mãe, sua despedida é uma segunda festa. Que a do seu aniversário não acabe nunca. Só me avisa se eu posso sentar."
+		}
+	],
+	"proud": [
+		{
+			"title": "Primeiro você contava a parte boa",
+			"body": "Voltava da reunião da escola com uma lista de queixas e começava pelo elogio. A bronca vinha depois, inteira, mas eu já estava de pé para ouvir. Tento tratar as pessoas assim até hoje. É um orgulho ter aprendido com você. Parabéns, mãe."
+		},
+		{
+			"title": "Você sabe o nome de todo mundo",
+			"body": "Do porteiro, da moça do caixa, do senhor que vende milho. E sabe da filha que ia prestar prova, e lembra de perguntar. Eu cresci vendo isso e achando normal. Não é, mãe. É raro, e é lindo. Feliz aniversário."
+		},
+		{
+			"title": "“Pode deixar que eu ligo”",
+			"body": "E você ligava. Sem gritar, sem ofender ninguém, com o número do protocolo anotado e toda a tarde pela frente. Resolvia. Aprendi com você que dá para ser firme e continuar educada. Tenho muito orgulho de ser do seu time, mãe. Parabéns."
+		},
+		{
+			"title": "Sempre cabe mais um",
+			"body": "Chegava alguém sem avisar e você nem piscava: puxava uma cadeira, punha água no feijão, perguntava se a pessoa gostava de farofa. Ninguém nunca se sentiu sobrando perto de você. Queria que o mundo inteiro fosse do tamanho da sua mesa, mãe."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "A panela do brigadeiro",
+			"body": "Você mexia sem parar e eu esperava ao lado com a colher, feito guarda de palácio. O brigadeiro era das visitas. A panela era minha. Nunca provei nada melhor do que aquela raspa ainda quente. Feliz aniversário, mãe. Hoje deixo a panela para você."
+		},
+		{
+			"title": "Som alto, sábado de manhã",
+			"body": "Quando a música começava, a gente já sabia: era dia de faxina. Cadeira de perna para o ar, cheiro de desinfetante e você cantando para o cabo da vassoura. Eu reclamava. Hoje ponho as mesmas músicas quando sinto sua falta. Parabéns, mãe."
+		},
+		{
+			"title": "Cadernos novos em cima da mesa",
+			"body": "Plástico, fita, tesoura e você alisando cada capa para não ficar nenhuma bolha. Depois escrevia meu nome na etiqueta, caprichando na letra. Eu podia não saber nada da matéria, mas começava o ano achando que ia dar certo. {Obrigado|Obrigada}, mãe."
+		},
+		{
+			"title": "Banho tomado, cabelo penteado",
+			"body": "Fim de tarde, eu ainda pingando, e você com o pente na mão pedindo para eu parar {quieto|quieta}. Um pouco de colônia atrás da orelha e pronto: eu me sentia gente importante. Ninguém nunca mais me arrumou para o mundo desse jeito. Feliz aniversário, mãe."
+		}
+	],
+	"short": [
+		{
+			"title": "Mãe, hoje é tudo seu",
+			"body": "O primeiro abraço, o melhor lugar e o controle da televisão. Parabéns."
+		},
+		{
+			"title": "Meu primeiro endereço",
+			"body": "Foi você. Feliz aniversário, mãe."
+		},
+		{
+			"title": "Liguei só para ouvir sua voz",
+			"body": "Mas como é seu aniversário, finjo que foi para dar parabéns."
+		},
+		{
+			"title": "Que sorte a minha",
+			"body": "Tanta gente no mundo e fui nascer logo de você. Parabéns, mãe."
+		}
+	]
+}

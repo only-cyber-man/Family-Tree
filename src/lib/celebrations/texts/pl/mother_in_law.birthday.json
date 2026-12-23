@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Zapamiętałaś moją herbatę",
+			"body": "Przy pierwszej wizycie zapytałaś, jaką piję. Przy drugiej już stała na stole, z dwiema łyżeczkami cukru i plasterkiem cytryny. Dla mnie właśnie wtedy zaczęła się rodzina. Dziękuję i życzę Ci stu lat."
+		},
+		{
+			"title": "Jeszcze jeden talerz",
+			"body": "Nie zapytałaś, czy zostaję na obiedzie. Po prostu wyjęłaś z szafki o jeden talerz więcej i przesunęłaś solniczkę. Od tamtej pory wiem, gdzie u Was siadam. Wszystkiego najlepszego z całego serca."
+		},
+		{
+			"title": "Znam ten uśmiech",
+			"body": "Widuję go codziennie u kogoś, kogo bardzo kocham. A potem przyjeżdżamy do Ciebie i widzę, skąd się wziął. Lubię patrzeć na oba naraz. Wszystkiego najlepszego i dużo powodów, żeby go używać."
+		},
+		{
+			"title": "W ramce na komodzie",
+			"body": "Pewnego dnia {zauważyłem|zauważyłam} tam siebie, między innymi, w całkiem ładnej ramce. Nikt nic nie mówił. {Udałem|Udałam}, że nie widzę, i przez całą drogę do domu się {uśmiechałem|uśmiechałam}. Dziękuję Ci za to miejsce. Sto lat."
+		}
+	],
+	"funny": [
+		{
+			"title": "Album z wanienką",
+			"body": "Pokazałaś mi trzy tomy: wanienkę, bal przebierańców i zdjęcie bez zębów. Ktoś obok prosił, żebyś przestała, a Ty przewracałaś kartkę. Dziękuję, mam teraz argumenty na długie lata. Wszystkiego najlepszego!"
+		},
+		{
+			"title": "Siedem Twoich pudełek",
+			"body": "Leżą u nas umyte, ułożone jedno w drugim i gotowe do powrotu. O pokrywki proszę nie pytać, trwają poszukiwania. Z okazji urodzin obiecuję oddać wszystkie. Oczywiście puste. Oczywiście w nadziei."
+		},
+		{
+			"title": "Piętka czy środek?",
+			"body": "{Przygotowałem|Przygotowałam} się na poważne pytania o plany i charakter. A Ty zapytałaś, który kawałek chleba wolę. {Powiedziałem|Powiedziałam}, że piętkę, i kiwnęłaś głową. Mam wrażenie, że to był cały egzamin. Sto lat!"
+		},
+		{
+			"title": "„Daj mi na chwilkę do telefonu”",
+			"body": "Mówisz to swojemu dziecku, a potem gadamy {we dwoje|we dwie} przez godzinę. Właściciel telefonu chodzi wokół i pokazuje na zegarek. Niech chodzi. Wszystkiego najlepszego dla mojej ulubionej rozmówczyni z cudzego numeru."
+		}
+	],
+	"proud": [
+		{
+			"title": "Stół, przy którym ludzie gadają",
+			"body": "Sadzasz obok siebie kogoś nieśmiałego i kogoś upartego, stawiasz między nimi sałatkę, a po godzinie wymieniają się numerami. Nie wiem, jak Ty to robisz. Podziwiam z bliska. Wszystkiego najlepszego."
+		},
+		{
+			"title": "„A co Ty o tym myślisz?”",
+			"body": "Proszę Cię o radę, a Ty najpierw zadajesz mi to pytanie i spokojnie czekasz. Zwykle w połowie zdania {sam|sama} znajduję odpowiedź. To bardzo mądry sposób pomagania ludziom. Dziękuję i życzę Ci wszystkiego najlepszego."
+		},
+		{
+			"title": "Poprosiłaś o przepis",
+			"body": "Potrawa była z daleka, nazwy nie dało się wymówić, a kolor budził pytania. Spróbowałaś pierwsza i zażądałaś kartki oraz długopisu. Imponuje mi ta Twoja ciekawość. Sto lat i smacznych niespodzianek."
+		},
+		{
+			"title": "Ktoś tego musiał nauczyć",
+			"body": "Oddawać pożyczone, dzwonić, kiedy się spóźniamy, nie zasypiać w złości. Korzystam z tych lekcji codziennie, choć to nie mnie ich udzielałaś. Najwyższa pora podziękować nauczycielce. Wszystkiego najlepszego."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Kapcie w kratę",
+			"body": "{Stałem|Stałam} w Twoich drzwiach pierwszy raz i nie {wiedziałem|wiedziałam}, czy zdejmować buty. Podałaś mi kapcie, o trzy numery za duże, i {człapałem|człapałam} w nich cały wieczór bardzo szczęśliwie. Do dziś mówię o nich „moje”. Sto lat."
+		},
+		{
+			"title": "„Drobniej”",
+			"body": "Dałaś mi nóż, górę marchewki i to jedno słowo. {Kroiłem|Kroiłam} na sałatkę, jakby od tego zależały losy kraju, a Ty opowiadałaś, kto w rodzinie nie znosi groszku. Tak się poznaje ludzi. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Ciepłe na kolanach",
+			"body": "W folii, w serwetce i jeszcze w reklamówce, żeby nie wystygło. Jechaliśmy do domu, a w całym autobusie pachniało Twoim ciastem i ludzie patrzyli z zazdrością. Lubię tamten powrót. Wszystkiego najlepszego w dniu urodzin."
+		},
+		{
+			"title": "Historia o ucieczce z przedszkola",
+			"body": "Opowiedziałaś ją długo po kolacji, kiedy nikomu nie chciało się wstawać. {Dowiedziałem|Dowiedziałam} się, że miłość mojego życia miała cztery lata, plecak i plan. Opowiedz ją dziś jeszcze raz, z tym dozorcą. Sto lat."
+		}
+	],
+	"short": [
+		{
+			"title": "Dobrze trafić na człowieka",
+			"body": "Ja {trafiłem|trafiłam} na dwoje: na Twoje dziecko i na Ciebie. Sto lat."
+		},
+		{
+			"title": "Dla kogoś, przy kim jest ciepło",
+			"body": "I to bez odkręcania kaloryferów. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Sto lat i ani dnia pośpiechu",
+			"body": "Życzę z serca i z drugiej dokładki."
+		},
+		{
+			"title": "Bez Ciebie nie byłoby nas",
+			"body": "Dosłownie i w przenośni. Dziękuję i wszystkiego najlepszego."
+		}
+	]
+}

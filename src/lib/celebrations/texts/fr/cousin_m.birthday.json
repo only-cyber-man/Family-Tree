@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Un copain fourni par la famille",
+			"body": "Je n’ai pas eu à te choisir ni à te convaincre. On nous a mis dans la même pièce avec trois jouets, et c’était réglé. Je n’en reviens toujours pas d’être aussi bien {tombé|tombée}. Joyeux anniversaire, mon cousin."
+		},
+		{
+			"title": "Quand tu m’appelles « cousin{|e} »",
+			"body": "Au téléphone, dans la rue, devant des gens. Ça m’attrape à chaque fois par l’épaule. On dirait que quelqu’un vérifie que je fais bien partie de l’équipage. Présent{|e}, mon cousin. Et bon anniversaire."
+		},
+		{
+			"title": "Le banc dehors",
+			"body": "À un moment de chaque fête, on se retrouve dehors tous les deux, à l’écart, à parler sérieusement pendant six minutes. J’y tiens énormément, à ces six minutes. Joyeux anniversaire, mon cousin."
+		},
+		{
+			"title": "Tu te souviens de moi avant",
+			"body": "Avant que j’apprenne à faire bonne figure. Tu m’as vu{|e} avec un seau sur la tête et tu m’aimes bien quand même. On est tranquille, avec des gens comme toi. Bon anniversaire, mon cousin."
+		}
+	],
+	"funny": [
+		{
+			"title": "Le grand bain",
+			"body": "Tu m’avais dit : « j’ai pied ». Tu es plus grand que moi. Tu avais oublié ce détail, et moi j’ai bu la moitié de la piscine. J’ai pardonné, je n’ai pas oublié. Joyeux anniversaire, mon cousin. Toi d’abord, maintenant."
+		},
+		{
+			"title": "Le t-shirt de la cousinade",
+			"body": "Il est orange, il y a une faute dans notre nom et il ne rétrécit pas, hélas. Tu es la seule personne à qui il va. Je te soupçonne de l’avoir dessiné. Bon anniversaire, mon cousin. Je porte le mien pour bricoler."
+		},
+		{
+			"title": "Comment on est cousins, déjà ?",
+			"body": "J’ai voulu l’expliquer à quelqu’un. J’ai fait un schéma sur une serviette, avec des flèches. À la fin, tu étais ton propre oncle. J’ai abandonné. Joyeux anniversaire, mon cousin, ou qui que tu sois."
+		},
+		{
+			"title": "On n’est plus invités au karaoké",
+			"body": "Tu avais la voix, j’avais la conviction, et ni l’un ni l’autre n’avait les paroles. La dame de l’accueil a éteint la machine en disant que c’était une panne. Bon anniversaire, mon cousin. Je répète sous la douche."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu n’as pas changé de camp",
+			"body": "Il y a eu un temps où j’étais le sujet de conversation. Toi, tu as repris du gratin et tu as dit qu’on parlerait de moi quand je serais là. J’ai su. Merci, mon cousin. Un très bon anniversaire à toi."
+		},
+		{
+			"title": "Tu fais ce dont on parlait",
+			"body": "On était plusieurs à avoir de grands projets, allongés dans l’herbe. Toi, tu en as sorti un de l’herbe et tu l’as mis debout. Il est peut-être de travers, mais il tient. Je suis {épaté|épatée}, mon cousin. Bon anniversaire."
+		},
+		{
+			"title": "Avec toi, personne ne s’ennuie",
+			"body": "Le petit de quatre ans, la voisine du fond, le monsieur qui n’entend pas bien : tu trouves toujours une prise. J’ai vu des soirées sauvées comme ça. Joyeux anniversaire, mon cousin, et respect."
+		},
+		{
+			"title": "Tu as pris la route",
+			"body": "Des kilomètres, sous la pluie, pour rester deux heures. Tu as dit « c’est normal » en ouvrant le coffre. Non, mon cousin, ce n’est pas si courant, et je l’ai rangé parmi les belles choses. Joyeux anniversaire."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "La cabane",
+			"body": "Deux chaises, un drap, un panneau « interdit aux grands » avec une faute. On n’y tenait pas debout, on n’y voyait rien, et on y a été rois tout un après-midi. Joyeux anniversaire, mon cousin. Le mot de passe n’a pas changé."
+		},
+		{
+			"title": "Expédition au grenier",
+			"body": "Une lampe faible, un bruit suspect et toi qui disais « vas-y, je te couvre » depuis l’échelle. On est redescendus avec un vieux casque et de la poussière jusque dans les dents. Bon anniversaire, mon cousin et courageux second."
+		},
+		{
+			"title": "Le concours de cerises",
+			"body": "Tu crachais les noyaux à une distance que la science n’explique pas. J’ai visé le portail, j’ai touché ma chaussure. On avait les doigts rouges jusqu’au dimanche suivant. Joyeux anniversaire, mon cousin et champion."
+		},
+		{
+			"title": "Derrière, dans la voiture",
+			"body": "On était serrés, on se poussait du coude, on faisait signe aux camions pour qu’ils klaxonnent. Quand l’un d’eux répondait, c’était la gloire. J’y pense à chaque camion, mon cousin. Bon anniversaire. Tut tut."
+		}
+	],
+	"short": [
+		{
+			"title": "Bon anniversaire, cousin",
+			"body": "Même arbre, même grain de folie."
+		},
+		{
+			"title": "Le mot de passe, c’est toi",
+			"body": "Entre, il y a du gâteau. Joyeux anniversaire, mon cousin."
+		},
+		{
+			"title": "Six minutes dehors ?",
+			"body": "J’apporte les chaises. Joyeux anniversaire, mon cousin."
+		},
+		{
+			"title": "Il est orange et je le porte",
+			"body": "En ton honneur, une fois par an. Bon anniversaire, mon cousin."
+		}
+	]
+}

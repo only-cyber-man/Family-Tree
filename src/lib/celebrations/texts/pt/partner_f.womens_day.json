@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Gosto quando você volta",
+			"body": "Você sai com as suas pessoas, para as suas coisas, e volta com o olho aceso e a voz um pouco rouca de tanto falar. Eu não faço parte daquilo e acho lindo. Feliz Dia da Mulher, amor, para a sua vida inteira, inclusive a metade em que eu não apareço."
+		},
+		{
+			"title": "Quer solução ou quer colo?",
+			"body": "Demorei para aprender a pergunta. Antes eu já chegava com três ideias e um plano. Hoje sei que, às vezes, você só quer dizer em voz alta que foi puxado. Então diz, amor. Hoje e sempre. Estou {sentado|sentada} e sem plano nenhum."
+		},
+		{
+			"title": "Você franze a testa quando lê",
+			"body": "O mundo pode cair em volta. Você está em outro lugar, brigando com um personagem ou concordando com ele, e de vez em quando solta um “ah, não”. Fico te olhando mais do que você imagina. Feliz Dia da Mulher, amor. Volta quando acabar o capítulo."
+		},
+		{
+			"title": "Não quero te completar",
+			"body": "Você já veio completa, com opinião, playlist e um jeito certo de cortar o tomate. O que eu quero é andar do lado, vendo você ir. É o melhor lugar que já me deram, amor. Feliz Dia da Mulher."
+		}
+	],
+	"funny": [
+		{
+			"title": "Eu já tinha afrouxado",
+			"body": "Lutei com aquele pote de palmito por cinco minutos, com pano, com faca, com orgulho. Você pegou, deu uma torcidinha e devolveu aberto, sem interromper a conversa. Amor, quero deixar registrado que afrouxei. Feliz Dia da Mulher, fortona."
+		},
+		{
+			"title": "“Para entender, preciso voltar um pouco”",
+			"body": "Perguntei como foi o seu dia. Estamos em 2014, numa festa junina, e acaba de aparecer uma tal de Priscila. Não sei como isso vai chegar até hoje de manhã, amor, mas confio em você. Feliz Dia da Mulher. Vou buscar mais pipoca."
+		},
+		{
+			"title": "São seis travesseiros",
+			"body": "Um para a cabeça, um para o joelho, um para abraçar, dois decorativos e um que, segundo você, é meu. Durmo na beirada, como um alpinista feliz. Amor, no Dia da Mulher eu não reclamo de nada. Só peço uma corda de segurança."
+		},
+		{
+			"title": "A discussão tinha acabado na terça",
+			"body": "Hoje é sexta. Você saiu do banho, de toalha na cabeça, e disse “e outra coisa”. Era um ótimo argumento, amor. Impecável, com exemplos. Eu já nem lembrava de que lado estava. Feliz Dia da Mulher para quem nunca perde, só adia."
+		}
+	],
+	"proud": [
+		{
+			"title": "Você aprendeu a gostar da sua companhia",
+			"body": "Foi sozinha ao cinema, pediu mesa para uma pessoa, e voltou contando do filme com um sorriso novo. Achei aquilo gigante. Eu adoro estar com você, amor, e adoro saber que você também adora. Feliz Dia da Mulher."
+		},
+		{
+			"title": "Com licença, não foi isso que eu pedi",
+			"body": "Você disse sorrindo, sem pressa e sem pedir desculpa. Eu teria engolido em silêncio e reclamado na calçada. Parece bobagem, um prato trocado, mas é assim que você faz com tudo na vida, amor: sabe o que é seu. Feliz Dia da Mulher."
+		},
+		{
+			"title": "É para você que elas ligam",
+			"body": "Quando o chão some, o seu telefone toca. Você vai para o outro cômodo, fala baixo, e volta meia hora depois já calçando o sapato. Nunca te vi fazer conta de quem deve a quem. Feliz Dia da Mulher para a amiga que todo mundo merecia ter."
+		},
+		{
+			"title": "“Mudei de ideia”",
+			"body": "Você tinha caminho traçado, aplauso garantido e gente contando com aquilo. E disse essa frase assim mesmo, com a voz tremendo um pouco. Amor, tem gente que leva a vida inteira para ter essa coragem. Eu estava lá e bati palma por dentro."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Antes de você me ver",
+			"body": "Você estava de costas, contando um caso para uma roda de gente, com as duas mãos no ar. Todo mundo ria. Eu ainda não sabia o seu nome e já queria saber o final da história. Continuo querendo, amor. Feliz Dia da Mulher."
+		},
+		{
+			"title": "Dois para lá, um no seu pé",
+			"body": "Falei que sabia dançar forró. Foi a primeira mentira que te contei e durou meia música. Você riu no meu ombro, tirou o sapato e disse “esquece os pés, escuta”. Escuto até hoje, amor. Feliz Dia da Mulher para quem conduz melhor que eu."
+		},
+		{
+			"title": "Recadinho no espelho",
+			"body": "Escrito com o dedo no vapor do banheiro: um coração torto e a palavra “vai”. Eu tinha um dia difícil pela frente. O vapor sumiu em cinco minutos, amor, e a palavra ficou. Hoje devolvo, com coração torto e tudo: vai."
+		},
+		{
+			"title": "Nossa primeira viagem",
+			"body": "Pousada diferente da foto, chuva os três dias, um baralho faltando o sete de copas. A gente inventou regras, comeu miojo na caneca e eu pensei: se com ela até isto é bom, imagina o resto. Feliz Dia da Mulher, amor. O resto está ótimo."
+		}
+	],
+	"short": [
+		{
+			"title": "Que mulher eu fui encontrar",
+			"body": "Pago minha sorte em cafuné. Feliz Dia da Mulher, amor."
+		},
+		{
+			"title": "Sou seu fã número um",
+			"body": "E moro na primeira fila. Feliz Dia da Mulher, meu amor."
+		},
+		{
+			"title": "Você não cabe num buquê",
+			"body": "Mas trouxe um, por garantia. Feliz Dia da Mulher."
+		},
+		{
+			"title": "Livre e, por sorte, comigo",
+			"body": "É do jeito que eu mais gosto de te ver. Feliz Dia da Mulher."
+		}
+	]
+}

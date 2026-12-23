@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Man hat dich gefragt",
+			"body": "Du hättest sagen können, dass du viel zu tun hast. Du hast Ja gesagt, zu einem kleinen Bündel, das nichts konnte und nichts versprach. Ich habe viele Verwandte, aber nur du hast dich extra für mich entschieden. Alles Liebe zum Geburtstag, liebe Patentante."
+		},
+		{
+			"title": "Ein Paket nur für mich",
+			"body": "Mein Name stand drauf, mit deiner Schrift, und darin war nie irgendetwas. Es war immer etwas, bei dem ich dachte: Woher weiß sie das? Du hast mich gekannt, auch wenn wir uns eine Weile nicht gesehen haben. Danke dafür und herzlichen Glückwunsch zum Geburtstag."
+		},
+		{
+			"title": "Dir konnte ich es erzählen",
+			"body": "Es gibt Dinge, die passen nicht an den Familientisch, und für sich behalten kann man sie auch nicht. Für die gab es dich. Du hast die Beine untergeschlagen und gesagt: „So, von vorn.“ Das hat mir oft den Tag gerettet, liebe Patentante. Alles Liebe zum Geburtstag."
+		},
+		{
+			"title": "Der Platz zwischen Familie und Freundin",
+			"body": "Da sitzt du, und ich habe nie jemanden gekannt, der ihn so gut ausfüllt. Du darfst mir die Meinung sagen und bringst trotzdem Lakritz mit. Ich wünsche dir zum Geburtstag lauter Menschen, die für dich so da sind wie du für mich. Mich zähle ich mit."
+		}
+	],
+	"funny": [
+		{
+			"title": "Laut Stellenbeschreibung",
+			"body": "Eine Patentante übernimmt Geschenke, Ausflüge und gelegentliche Lebensberatung. Von dem Schlagzeug, das du mir geschenkt hast, stand da nichts. Meine Eltern haben es sehr laut angesprochen. Alles Gute zum Geburtstag! Ich spiele leider nicht mehr, sie sind immer noch froh."
+		},
+		{
+			"title": "Meine Patentante kann zaubern",
+			"body": "So habe ich es in der ersten Klasse erzählt, weil du Münzen verschwinden lassen kannst und mit den Ohren wackelst. Es kamen Nachfragen. Bitte übe weiter, liebe Patentante, ich habe einen Ruf zu verlieren. Zum Geburtstag viel Glück, Abrakadabra und Kuchen."
+		},
+		{
+			"title": "Du hast mich verpetzt",
+			"body": "Ein einziges Mal, und auch nur, weil ich grün im Gesicht war. Neun Berliner sind eben zu viel, da hattest du recht. Sonst hast du immer dichtgehalten, bei dem Fenster, bei der Farbe und bei Udo. Alles Gute zum Geburtstag an die Hüterin meiner Akte!"
+		},
+		{
+			"title": "Beratung in Modefragen, rückwirkend",
+			"body": "Es gibt ein Foto von uns beiden, auf dem wir die gleichen neongelben Stirnbänder tragen. Du hattest gesagt, das kommt jetzt. Es kam nicht, liebe Patentante. Ich hänge trotzdem sehr an dem Bild und auch an dir. Herzlichen Glückwunsch zum Geburtstag!"
+		}
+	],
+	"proud": [
+		{
+			"title": "Ein Versprechen ohne Ablaufdatum",
+			"body": "Bei der Sache mit der Patenschaft hat keiner kontrolliert, ob du es ernst meinst. Es gab keine Strafe fürs Vergessen. Du hast es einfach gehalten, Jahr um Jahr. So habe ich gelernt, was Zuverlässigkeit ist. Alles Liebe zum Geburtstag, liebe Patentante."
+		},
+		{
+			"title": "Du hast dein Leben eingerichtet, wie du es magst",
+			"body": "Mit deinen Farben, deinen Leuten und dieser unmöglichen Lampe. Du hast mir nie gesagt, dass man es so machen muss. Aber ich habe gesehen, dass man es so machen kann, und das war als Kind eine Offenbarung. Danke. Alles Gute zum Geburtstag."
+		},
+		{
+			"title": "Du hast mich ernst genommen",
+			"body": "Ich wollte einen Zirkus gründen. Alle haben gelächelt, du hast gefragt, wie viele Plätze das Zelt haben soll. Wir haben dann bis zum Abend gerechnet. Der Zirkus wurde nichts, aber dieses Gefühl habe ich behalten. Herzlichen Glückwunsch, liebe Patentante."
+		},
+		{
+			"title": "Deine Ratschläge halten lange",
+			"body": "Du gibst nur wenige. „Schreib den Brief, aber schick ihn erst morgen ab“ zum Beispiel. Damit habe ich mir schon viel Ärger erspart. Ich bin stolz, dass ich sagen kann: Das hat mir meine Patentante beigebracht. Alles Liebe zum Geburtstag."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Unser Tag im Zoo",
+			"body": "Du und ich und ein Lama, das auf deine gute Bluse gespuckt hat. Du hast dagestanden, tropfend, und dann angefangen zu lachen, dass sich alle umgedreht haben. In dem Moment wollte ich genauso werden wie du. Alles Liebe zum Geburtstag, liebe Patentante."
+		},
+		{
+			"title": "Übernachten bei dir",
+			"body": "Es gab Toast Hawaii, Zähneputzen war Verhandlungssache, und das Bett war eine Matratze auf dem Boden, also ein Floß. Du hast so lange mit mir geflüstert, bis du selbst eingeschlafen bist. Ich habe dann Wache gehalten. Herzlichen Glückwunsch zum Geburtstag."
+		},
+		{
+			"title": "Das Foto mit dem Bündel",
+			"body": "Du hältst mich darauf, als wäre ich aus Glas, und guckst nicht in die Kamera, sondern mich an. Ich kann mich daran natürlich nicht erinnern. Aber wenn ich das Bild ansehe, glaube ich manchmal, doch. Alles Gute zum Geburtstag, liebe Patentante."
+		},
+		{
+			"title": "Eine heiße Waffel auf dem Markt",
+			"body": "Der Puderzucker ist mir in den Schal geschneit, du hattest kalte Finger und ich deine Handschuhe an. „Das machen wir jetzt immer“, hast du gesagt. Für mich duftet jeder Stand mit Waffeln seitdem nach dir. Alles Liebe zum Geburtstag."
+		}
+	],
+	"short": [
+		{
+			"title": "Danke fürs Ja",
+			"body": "Du hast es damals für mich gesagt und nie zurückgenommen. Alles Liebe zum Geburtstag."
+		},
+		{
+			"title": "Beste Wahl meiner Eltern",
+			"body": "Du warst gleich nach mir ihre beste Idee. Alles Gute zum Geburtstag, liebe Patentante."
+		},
+		{
+			"title": "Patentante",
+			"body": "Da steckt „patent“ drin. Und das bist du. Alles Liebe zum Geburtstag."
+		},
+		{
+			"title": "Einmal Geschenke in die andere Richtung",
+			"body": "Du warst lange genug dran. Herzlichen Glückwunsch zum Geburtstag!"
+		}
+	]
+}

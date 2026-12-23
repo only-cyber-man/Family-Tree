@@ -1,0 +1,68 @@
+{
+	"channel": "Celebraciones familiares",
+	"eve": {
+		"birthday": "Mañana es el cumpleaños de {name}",
+		"mothers_day": "Mañana es el Día de la Madre: {name}",
+		"fathers_day": "Mañana es el Día del Padre: {name}",
+		"grandmothers_day": "Mañana es el Día de los Abuelos: {name}",
+		"grandfathers_day": "Mañana es el Día de los Abuelos: {name}",
+		"womens_day": "Mañana es el Día de la Mujer: {name}",
+		"mens_day": "Mañana es el Día del Hombre: {name}",
+		"childrens_day": "Mañana es el Día del Niño: {name}"
+	},
+	"day": {
+		"birthday": "Hoy es el cumpleaños de {name}",
+		"mothers_day": "Hoy es el Día de la Madre: {name}",
+		"fathers_day": "Hoy es el Día del Padre: {name}",
+		"grandmothers_day": "Hoy es el Día de los Abuelos: {name}",
+		"grandfathers_day": "Hoy es el Día de los Abuelos: {name}",
+		"womens_day": "Hoy es el Día de la Mujer: {name}",
+		"mens_day": "Hoy es el Día del Hombre: {name}",
+		"childrens_day": "Hoy es el Día del Niño: {name}"
+	},
+	"eveMany": "Mañana: {names}",
+	"dayMany": "Hoy: {names}",
+	"andMore": "{names} y {n} más",
+	"eveBody": "¿Preparamos algo? Elige un tono, que las palabras ya están listas.",
+	"dayBody": "Aún llegas a tiempo. Elige un tono y en un minuto tienes la tarjeta.",
+	"manyBody": "Elige a una persona, que las palabras ya están listas.",
+	"occasions": {
+		"birthday": "Cumpleaños", "mothers_day": "Día de la Madre", "fathers_day": "Día del Padre", "grandmothers_day": "Día de los Abuelos", "grandfathers_day": "Día de los Abuelos",
+		"womens_day": "Día de la Mujer", "mens_day": "Día del Hombre", "childrens_day": "Día del Niño"
+	},
+	"tones": { "tender": "Tierno", "funny": "Divertido", "proud": "Con orgullo", "nostalgic": "Nostálgico", "short": "Breve" },
+	"toneHints": {
+		"tender": "Cálido y tranquilo, para leerlo dos veces",
+		"funny": "Risas antes de la tarta",
+		"proud": "Lo que admiras, dicho en voz alta",
+		"nostalgic": "Una escena pequeña que recuerdan ambos",
+		"short": "Una frase y no hace falta más"
+	},
+	"today": "Hoy",
+	"tomorrow": "Mañana",
+	"inDays": "Dentro de {n} días",
+	"turns": "Cumple {age}",
+	"title": "Celebrar",
+	"upcoming": "Próximas fechas",
+	"upcomingEmpty": "Aún no hay a quién celebrar. Elige “Soy yo” en Ajustes y añade fechas de nacimiento.",
+	"chooseTone": "¿Cómo se lo quieres decir?",
+	"chooseHint": "Cada opción abre una tarjeta ya terminada en nuestro sitio web. Puedes cambiarlo todo antes de enviarla.",
+	"make": "Hacer un regalo",
+	"sent": "Regalo enviado",
+	"myGifts": "Mis regalos",
+	"beta": "Beta",
+	"opening": "Abriendo…",
+	"openError": "No se pudo abrir el sitio web. Revisa tu conexión e inténtalo de nuevo.",
+	"settings": {
+		"title": "Celebraciones",
+		"on": "Recordarme las celebraciones",
+		"onSub": "A las 10:00 del día anterior y, si no has enviado nada, a las 9:00 del mismo día",
+		"extended": "Más familia",
+		"extendedSub": "Tías, tíos, primos y sobrinos",
+		"country": "Fechas de celebración",
+		"people": "Personas",
+		"peopleSub": "Desactiva a quienes no quieras que te recordemos",
+		"note": "Los recordatorios se programan en este teléfono. Cuando haces un regalo, se guarda en nuestro servidor para que funcione el enlace.",
+		"permission": "Las notificaciones de Family Tree están desactivadas. Actívalas en los ajustes de tu teléfono."
+	}
+}

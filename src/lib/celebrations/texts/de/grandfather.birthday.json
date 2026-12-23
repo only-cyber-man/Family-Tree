@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Ein Bonbon aus der Jackentasche",
+			"body": "Pfefferminz, das Papier ein bisschen zerknittert. Du greifst hinein und findest immer genau dann noch eins, wenn ich es brauche. Beim langen Warten, bei Bauchweh, bei Liebeskummer. Es hat jedes Mal geholfen, Opa. Alles Liebe zum Geburtstag."
+		},
+		{
+			"title": "Du lässt mich ausreden",
+			"body": "Auch wenn die Geschichte lang ist und keinen richtigen Schluss hat. Du nickst, wartest noch einen Moment und fragst dann nach der einen Sache, um die es eigentlich ging. Ich fühle mich nach einem Gespräch mit dir immer klüger. Herzlichen Glückwunsch, Opa."
+		},
+		{
+			"title": "Deine Mütze an der Garderobe",
+			"body": "Wenn sie dort hing, war alles gut, denn dann warst du da. Ich habe beim Reinkommen immer zuerst nach ihr geschaut und erst danach Hallo gerufen. Ich wünsche dir einen Geburtstag, an dem du sie gleich hängen lässt und lange sitzen bleibst, Opa."
+		},
+		{
+			"title": "Langsam mit dir gehen",
+			"body": "Mit dir komme ich nie schnell irgendwo an. Du bleibst stehen, zeigst mir ein Nest, eine komische Wolke, einen gut gestapelten Holzstoß. Zu Hause merke ich dann, dass mein Kopf leer und mein Herz voll ist. Alles Gute zum Geburtstag, Opa."
+		}
+	],
+	"funny": [
+		{
+			"title": "Da kenn ich einen",
+			"body": "Fliesen, Fagott, gebrauchte Anhänger: Egal, was man sucht, du kennst einen. Der kennt dann wieder einen, und am Ende steht jemand namens Manni vor der Tür. Opa, zum Geburtstag viel Glück, viel Gesundheit und liebe Grüße an Manni."
+		},
+		{
+			"title": "Guten Tag, Opas Stirn",
+			"body": "Wenn wir per Video telefonieren, sehe ich von dir die Stirn, die Lampe und manchmal ein Ohr. Ich kenne deine Zimmerdecke inzwischen besser als meine eigene. Es ist trotzdem mein liebster Kanal. Alles Gute zum Geburtstag, Opa. Etwas tiefer halten. Noch etwas."
+		},
+		{
+			"title": "Dein Taschenmesser und die Hygiene",
+			"body": "Es schneidet Pakete auf, kratzt Moos aus Ritzen, zieht Splitter und schält danach meinen Apfel. „Hab ich doch abgewischt.“ Ja, Opa, an der Hose. Ich bin nie krank geworden und glaube, das ist der Grund. Herzlichen Glückwunsch zum Geburtstag!"
+		},
+		{
+			"title": "Bitte in 300 Metern wenden",
+			"body": "Sagt das Navi. „Die hat doch keine Ahnung“, sagst du, und dann zeigst du mir eine Abkürzung, die vierzig Minuten dauert und an drei Männern vorbeiführt, die du grüßt. Wir kommen immer an, Opa, und immer satt. Alles Gute zum Geburtstag."
+		}
+	],
+	"proud": [
+		{
+			"title": "Du hast einen Baum gepflanzt",
+			"body": "Er war so dünn wie ein Besenstiel, und du hast gesagt: „Darunter könnt ihr mal sitzen.“ Du hast an einen Schatten gedacht, den noch keiner sehen konnte. Mit Menschen machst du das auch so. Ich bin stolz auf dich, Opa. Herzlichen Glückwunsch."
+		},
+		{
+			"title": "Ein Handschlag von dir",
+			"body": "Es gibt Verträge mit vierzig Seiten, die weniger wert sind. Wenn du jemandem die Hand gibst und „abgemacht“ sagst, dann ist die Sache fest, bei Regen, Schnee und schlechter Laune. Ich gebe mir Mühe, dass es bei mir mal genauso ist, Opa. Alles Gute zum Geburtstag."
+		},
+		{
+			"title": "Kein böses Wort",
+			"body": "Du hattest sicher Gründe genug. Aber wenn ich dich nach Leuten frage, die dir Unrecht getan haben, zuckst du mit den Schultern: „Der hatte es auch nicht leicht.“ Ich kenne mich gut genug, um zu wissen, wie schwer das ist. Hut ab, Opa."
+		},
+		{
+			"title": "„Zeig mir das noch mal“",
+			"body": "Du sagst das ohne jede Scheu, zu mir, zu Kindern, zum Mann im Elektroladen. Dann schreibst du dir jeden Schritt auf einen Zettel, und beim nächsten Mal kannst du es. Wer so fragt, der lernt nie aus. Darauf bin ich stolz, Opa. Alles Liebe zum Geburtstag."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Ein Stock ist nicht nur ein Stock",
+			"body": "Du hast die Rinde in Ringen abgeschält, weiß, braun, weiß, und die Spitze rund gemacht, damit nichts passiert. Dann war es meiner. Ich bin damit gelaufen wie ein General. Ich glaube, ich habe nie etwas Teureres besessen. Alles Gute zum Geburtstag, Opa."
+		},
+		{
+			"title": "Hörst du die Amsel?",
+			"body": "Früh am Morgen auf den Stufen, eine Decke um uns beide. Du hast mir gesagt, wer da singt, und ich habe so getan, als könnte ich sie unterscheiden. Die Amsel kann ich inzwischen wirklich, Opa. Jedes Mal, wenn ich sie höre, sitze ich wieder neben dir."
+		},
+		{
+			"title": "Der Schlitten und das Seil",
+			"body": "Du hast gezogen, ich habe gelenkt, jedenfalls war das meine Meinung. Der Schnee hat unter deinen Stiefeln geknirscht, und ab und zu hast du dich umgedreht, ob ich noch drauf bin. War ich, Opa. Bin ich noch. Herzlichen Glückwunsch zum Geburtstag."
+		},
+		{
+			"title": "Ich durfte die Nägel halten",
+			"body": "In deiner Werkstatt roch es nach Leim und kaltem Kaffee, und jeder Handgriff hatte seinen Platz. Ich hatte die wichtigste Aufgabe von allen: die Hand aufhalten. „Ohne dich hätte ich das nicht geschafft“, hast du gesagt. Und ich ohne dich, Opa. Alles Liebe."
+		}
+	],
+	"short": [
+		{
+			"title": "Rück mal ein Stück, Opa",
+			"body": "Ich will auf der Bank neben dir sitzen. Alles Gute zum Geburtstag."
+		},
+		{
+			"title": "Frag Opa",
+			"body": "Der beste Tipp, den ich je bekommen habe. Herzlichen Glückwunsch."
+		},
+		{
+			"title": "Alle Kerzen auf einmal",
+			"body": "Du pustest, wir helfen, und dann erzählst du was. Alles Liebe, Opa."
+		},
+		{
+			"title": "Bleib, wie du bist",
+			"body": "Mit Mütze, Meinung und Pfefferminz. Alles Gute zum Geburtstag, Opa."
+		}
+	]
+}

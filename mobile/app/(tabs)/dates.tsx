@@ -14,6 +14,7 @@ import { usePictures, useToday, useVisibility } from "../../src/hooks/useTreeDat
 import { errorMessage } from "../../src/lib/errors";
 import { groupByMonth, upcomingEvents, type DateKind } from "../../src/lib/upcoming";
 import { shareIcs } from "../../src/services/exportIcs";
+import { useCelebrations } from "../../src/store/celebrations";
 import { useSettings } from "../../src/store/settings";
 import { toast } from "../../src/store/toast";
 import { useTree } from "../../src/store/tree";
@@ -33,6 +34,8 @@ export default function Dates() {
 	const pictures = usePictures();
 	const today = useToday();
 	const reminders = useSettings((s) => s.reminders);
+	// Celebrations already remind about the closest people.
+	const celebrating = useCelebrations((s) => s.open && s.enabled);
 	const enableReminders = useEnableReminders();
 	const scheduled = useScheduledEventKeys();
 	const [kind, setKind] = useState<"all" | DateKind>("all");
@@ -81,7 +84,7 @@ export default function Dates() {
 					{ value: "remembrance", label: T.dates.remembrance },
 				]}
 			/>
-			{!reminders.enabled ? (
+			{!reminders.enabled && !celebrating ? (
 				<Notice
 					title={T.dates.quietReminder}
 					icon={<Bell size={18} color={t.c.accent} strokeWidth={1.75} />}

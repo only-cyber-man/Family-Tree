@@ -3,16 +3,21 @@ import { useRouter } from "expo-router";
 import * as WebBrowser from "expo-web-browser";
 import { Share } from "lucide-react-native";
 import { useState } from "react";
-import { Alert, View } from "react-native";
+import { Alert, Linking, View } from "react-native";
 import { Avatar } from "../../src/components/Avatar";
 import { Button } from "../../src/components/Button";
 import { Card, Row, SectionHeader, SwitchRow, ValueRow } from "../../src/components/List";
 import { Screen } from "../../src/components/Screen";
 import { Text } from "../../src/components/Text";
 import { useEnableReminders } from "../../src/hooks/useReminders";
+import { useCountry } from "../../src/hooks/useCelebrations";
+import { useCountryNames, useC } from "../../src/i18n/celebrate";
+import { requestPermission } from "../../src/services/notifications";
+import { useCelebrations } from "../../src/store/celebrations";
 import { useIsOwner, useMe, useVisibility } from "../../src/hooks/useTreeData";
 import { errorMessage } from "../../src/lib/errors";
 import { WEB_ORIGIN } from "../../src/lib/ics";
+import { openCelebration } from "../../src/services/gifts";
 import { shareIcs } from "../../src/services/exportIcs";
 import { useSession } from "../../src/store/session";
 import { useSettings, type ReminderSettings } from "../../src/store/settings";
@@ -38,6 +43,17 @@ export default function Settings() {
 	const owner = useIsOwner();
 	const me = useMe();
 	const [exporting, setExporting] = useState(false);
+	const C = useC();
+	const celebrations = useCelebrations();
+	const country = useCountry();
+	const countryNames = useCountryNames();
+
+	const toggleCelebrations = async (on: boolean) => {
+		celebrations.set({ enabled: on });
+		if (!on) return;
+		celebrations.set({ asked: true });
+		if (!(await requestPermission().catch(() => false))) toast(C.settings.permission, "error", { label: T.toastsReminders.settings, onPress: () => Linking.openSettings() });
+	};
 
 	const toggle = (key: keyof Omit<ReminderSettings, "enabled">) => async (on: boolean) => {
 		if (on && !reminders.enabled) {
@@ -104,6 +120,20 @@ export default function Settings() {
 				<SectionHeader title={T.prefs.appearance} />
 				<PreferencesCard />
 			</View>
+
+			{celebrations.open ? (
+				<View style={{ gap: 8 }}>
+					<SectionHeader title={C.settings.title} />
+					<Card>
+						<SwitchRow title={C.settings.on} subtitle={C.settings.onSub} value={celebrations.enabled} onChange={toggleCelebrations} />
+						<SwitchRow title={C.settings.extended} subtitle={C.settings.extendedSub} value={celebrations.extended} onChange={(extended) => celebrations.set({ extended })} />
+						<ValueRow title={C.settings.people} onPress={() => router.push("/celebrate/people")} />
+						<ValueRow title={C.settings.country} value={countryNames[country] ?? country} onPress={() => router.push("/celebrate/country")} />
+						<ValueRow title={C.myGifts} onPress={() => openCelebration("/celebrate/gifts")} />
+					</Card>
+					<Text variant="small">{C.settings.note}</Text>
+				</View>
+			) : null}
 
 			<View style={{ gap: 8 }}>
 				<SectionHeader title={T.settings.reminders} />

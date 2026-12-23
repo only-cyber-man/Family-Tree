@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Me lo notas en el «hola»",
+			"body": "Digo una sola palabra por teléfono y ya sabes qué día he tenido. Luego esperas, no preguntas, y a los dos minutos te lo cuento todo. Nadie más me escucha así, mamá. Hoy cumples años tú y te toca hablar: tengo toda la tarde."
+		},
+		{
+			"title": "La manta que aparecía sola",
+			"body": "Yo cerraba los ojos en el sofá un momento y, al abrirlos, tenía una manta hasta la barbilla. Nunca te vi ponerla. Durante años me pareció algo que pasaba en las casas, como la luz o el agua. Feliz cumpleaños, mamá. Ya sé quién era."
+		},
+		{
+			"title": "«A mí no me apetece»",
+			"body": "Eso decías del último trozo, siempre, empujando el plato hacia mi lado. Y yo, que te creía todo, también me creí eso. Hoy el último trozo es tuyo, mamá, y me voy a quedar aquí hasta ver cómo te lo comes."
+		},
+		{
+			"title": "El caldo que lo cura casi todo",
+			"body": "He seguido tu receta al pie de la letra y no sale igual. Falta tu mano en la frente, supongo, y ese «anda, tómate un poquito» desde la puerta. Hay cosas que solo funcionan si las haces tú. Hoy cocina otra persona, mamá, y tú soplas las velas."
+		}
+	],
+	"funny": [
+		{
+			"title": "Con nombre y dos apellidos",
+			"body": "Cuando me llamabas así desde el otro lado de la casa, se ponían a ordenar hasta los vecinos. Sigo enderezando la espalda cada vez que alguien lee mi nombre completo en una sala de espera. Feliz cumpleaños, mamá. No he sido yo."
+		},
+		{
+			"title": "«Bueno, nos vamos ya»",
+			"body": "Primer aviso, en la mesa. Segundo, de pie. Tercero, en la puerta, donde empieza la conversación buena. He crecido con el abrigo puesto en recibidores ajenos. En tu cumpleaños nos quedamos hasta que tú digas, mamá. Total, iba a ser así."
+		},
+		{
+			"title": "Tienes un mensaje de voz (4:37)",
+			"body": "Contenido: quién te has encontrado, qué tiempo hace, un silencio, alguien que saluda por detrás y, al final, «bueno, llámame y te cuento». No cambies nunca, mamá. Feliz cumpleaños. Los guardo todos, incluso los que grabas sin querer."
+		},
+		{
+			"title": "¿Y ese quién es?",
+			"body": "¿Hijo de quién? ¿Dónde vive? ¿Y a qué se dedica la madre? La policía necesita una orden; a ti te bastaba un vaso de leche con galletas. Feliz cumpleaños a la mejor investigadora que ha pasado por nuestra cocina."
+		}
+	],
+	"proud": [
+		{
+			"title": "«A ver cómo lo hacemos»",
+			"body": "Nunca te oí decir que algo no se podía. Te quedabas callada, mirabas al techo y soltabas esa frase, y a partir de ahí el problema tenía los días contados. La uso cada semana, mamá. Me tranquiliza porque suena a ti. Feliz cumpleaños."
+		},
+		{
+			"title": "Ir contigo a comprar el pan",
+			"body": "Son diez minutos y tardamos una hora, porque te para todo el mundo. Uno te da las gracias, otra te pregunta, otro solo quiere contarte algo. Antes me impacientaba. Ahora camino a tu lado y presumo de ti, mamá. Feliz cumpleaños."
+		},
+		{
+			"title": "Me pediste perdón",
+			"body": "Era una niñería, seguro que ni te acuerdas. Pero te agachaste, me miraste y dijiste «me he equivocado». Pocas personas mayores hacen eso, y menos con alguien que les llega por la cintura. Aquel día creciste un metro, mamá. Felicidades."
+		},
+		{
+			"title": "En los créditos",
+			"body": "Si lo que hago bien llevara letras al final, como las películas, tu nombre saldría en producción, guion, vestuario y catering. Y sola en la última pantalla, para que nadie se levantara todavía. Este cumpleaños va por ti, mamá. Aplausos."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Septiembre olía a libro nuevo",
+			"body": "Tú, el rollo de plástico y las tijeras buenas, forrando mis libros en la mesa del comedor. Alisabas cada burbuja con una regla como si fueran a examinarte a ti. Todo parecía posible con los libros así. Que cumplas muchos más, mamá, y sin una sola burbuja."
+		},
+		{
+			"title": "Sábado, música a todo volumen",
+			"body": "Ventanas abiertas, el suelo mojado y tú cantando mientras fregabas. Despertarse así era una injusticia. Ahora pongo esas mismas canciones para limpiar y me las sé enteras. Feliz cumpleaños, mamá. Y no piso, no piso."
+		},
+		{
+			"title": "Pelo mojado y pijama limpio",
+			"body": "Los grillos fuera, la piel todavía caliente del sol, y tú pasándome el peine con cuidado en los nudos. Yo protestaba por costumbre. Si alguien me pregunta qué es tener el día ganado, pienso en ese rato. Feliz cumpleaños, mamá."
+		},
+		{
+			"title": "Un asa cada quien",
+			"body": "Volvíamos de la compra llevando la bolsa a medias, tú de un asa y yo de la otra. Creía que te estaba ayudando muchísimo. Tú caminabas torcida para que el peso no me tocara. Lo he entendido hace poco, mamá. Felicidades."
+		}
+	],
+	"short": [
+		{
+			"title": "Buenos días, cumpleañera",
+			"body": "Hoy el café te lo llevo yo. Aunque sea con la imaginación, mamá."
+		},
+		{
+			"title": "Lo mejor de mi suerte",
+			"body": "Me tocaste tú sin haber comprado boleto. Feliz cumpleaños, mamá."
+		},
+		{
+			"title": "Pide un deseo para ti",
+			"body": "Para ti, mamá. Para nosotros ya has pedido bastantes."
+		},
+		{
+			"title": "Tu risa, por favor",
+			"body": "La larga, la que te hace sentarte. No pido más para hoy. Feliz cumpleaños, mamá."
+		}
+	]
+}

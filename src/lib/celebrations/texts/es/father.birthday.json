@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "«¿Te hace falta algo?»",
+			"body": "Lo preguntas al despedirte, mirando hacia otro lado, como quien pregunta la hora. Tardé en entender que era tu manera de decirme te quiero. Me hace falta lo de siempre, papá: que me lo preguntes. Feliz cumpleaños. Yo también."
+		},
+		{
+			"title": "Me hacía {el dormido|la dormida}",
+			"body": "Podía llegar andando a la cama, papá. Lo sabíamos los dos. Pero me levantabas en brazos del sofá, apagabas la luz con el codo y caminabas despacio para no despertarme. Es el mejor engaño de mi vida. Feliz cumpleaños."
+		},
+		{
+			"title": "Tú, del lado de la calle",
+			"body": "Caminas siempre por fuera, pegado al tráfico, y si cambio de lado das la vuelta sin decir nada. Nunca lo has explicado. Yo tampoco te había dicho que me doy cuenta. Me doy cuenta, papá. Feliz cumpleaños."
+		},
+		{
+			"title": "La mano un poco más arriba",
+			"body": "Tú no eres de discursos. Eres de quedarte en la puerta hasta perderme de vista, con la mano levantada más rato de lo necesario. Cuando me giro, sigues ahí. Que cumplas muchos más, papá, y que yo me gire a verlos."
+		}
+	],
+	"funny": [
+		{
+			"title": "«No dormía, estaba viendo la película»",
+			"body": "Con los ojos cerrados, la boca abierta y un ronquido que tapaba los tiroteos. Pero que a nadie se le ocurra cambiar de canal. Feliz cumpleaños, papá. Hoy eliges tú lo que no vamos a ver."
+		},
+		{
+			"title": "El cajón de los cables",
+			"body": "Contiene el cargador de un teléfono que ya no existe, tres antenas y algo que podría ser de un barco. «Eso no se tira.» El día que haga falta, papá, seremos la única familia preparada. Feliz cumpleaños y que nunca lo ordenes."
+		},
+		{
+			"title": "Sobran dos tornillos",
+			"body": "Montaste el mueble sin mirar las instrucciones, te apartaste para admirarlo y ahí estaban, en la alfombra. «Siempre ponen de más.» Lleva años en pie y nadie apoya nada en el lado derecho. Papá, el regalo de este cumpleaños viene ya montado."
+		},
+		{
+			"title": "Es por aquí, que se llega antes",
+			"body": "Gracias a tus atajos conozco tres descampados, caminos de tierra y un pueblo precioso donde nadie tenía previsto ir. El mapa decía veinte minutos. Feliz cumpleaños, papá. Llegaremos a la tarta, tú tranquilo, sin preguntarle a nadie."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu palabra pesa",
+			"body": "Si dices el jueves, es el jueves. Si dices que vienes, ya se puede poner tu plato. De pequeños creemos que todo el mundo es así, y luego uno sale ahí fuera y se lleva la sorpresa. Estoy muy {orgulloso|orgullosa} de ti, papá. Felicidades."
+		},
+		{
+			"title": "«No lo sé, vamos a mirarlo»",
+			"body": "Podías haberte inventado una respuesta y yo me la habría tragado. En cambio dijiste eso y nos pusimos a buscarla. Me enseñaste que no saber algo era el principio de un buen rato. Que cumplas muchos más, papá, y que nos queden muchas cosas por mirar."
+		},
+		{
+			"title": "Cómo tratas a la gente",
+			"body": "Le hablas igual al que manda que al que barre, y te sabes el nombre de los dos. No me diste nunca una charla sobre el respeto. Me llevaste contigo a hacer recados, que era lo mismo. Feliz cumpleaños al hombre más educado que conozco."
+		},
+		{
+			"title": "Colgado junto al abrigo",
+			"body": "Más de una vez viniste con el día torcido y lo dejaste en el perchero antes de entrar a cenar. Lo supe mucho después, y no por ti. Cuánta fuerza hay en ese gesto, papá. Hoy, en tu cumpleaños, quería que supieras que lo vi."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "«¡Mira, ya vas {solo|sola}!»",
+			"body": "Me lo gritaste desde lejos y entonces supe que habías soltado la bici hacía rato. Frené de puro susto. Desde aquel día, cuando algo me sale, busco de reojo a quien corría detrás con la mano en el sillín. Felicidades, papá. Aún me giro."
+		},
+		{
+			"title": "Domingo, radio y goles",
+			"body": "El partido sonando bajito desde algún rincón y tú con el dedo en alto pidiendo silencio justo cuando yo quería contarte algo. Sigo sin entender del todo el fuera de juego, pero esa voz del locutor me lleva a casa. Felicidades, papá."
+		},
+		{
+			"title": "Desde tus hombros",
+			"body": "Se veía la cabalgata entera, las cabezas de todo el mundo y hasta el final de la calle. Yo te agarraba de las orejas para dirigir. No he vuelto a ver el mundo desde tan arriba ni con tanta calma. Hoy, por tu cumpleaños, presto yo los hombros, papá. En sentido figurado."
+		},
+		{
+			"title": "El hoyo hasta el agua",
+			"body": "Tú, yo y una pala de plástico, cavando en la orilla con una seriedad de ingenieros. Cuando por fin salió agua lo celebramos como si fuera petróleo. No servía para nada. Es de lo mejor que hemos construido, papá. Feliz cumpleaños."
+		}
+	],
+	"short": [
+		{
+			"title": "Papá, siéntate",
+			"body": "Lo que sea que ibas a arreglar puede esperar a mañana. Feliz cumpleaños."
+		},
+		{
+			"title": "Sigo dándote la mano",
+			"body": "Aunque ahora sea para saludar. Feliz cumpleaños, papá."
+		},
+		{
+			"title": "Lo hago como tú",
+			"body": "Y casi siempre acierto. Feliz cumpleaños, papá."
+		},
+		{
+			"title": "Un abrazo de los tuyos",
+			"body": "Con las tres palmadas en la espalda. Feliz cumpleaños, papá."
+		}
+	]
+}

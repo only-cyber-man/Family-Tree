@@ -141,7 +141,7 @@ export const af: Dict = {
 		deleteAccount: "Vee rekening uit",
 		signIn: "Meld aan",
 		privacyTitle: "Privaatheidsbeleid",
-		privacyEffective: "Van krag vanaf 25 September 2026",
+		privacyEffective: "Van krag vanaf 23 Desember 2026",
 		deleteTitle: "Vee jou rekening uit",
 		deleteAppliesTo:
 			"Geld vir die Family Tree-webwerf en die Family Tree-app vir Android en iOS (pl.cyberman.familytree).",
@@ -319,7 +319,7 @@ export const af: Dict = {
 		deleteBodyBefore:
 			"Vee jou rekening uit en elke stamboom wat jy geskep het, met al die mense, foto's en verwantskappe daarin. Stambome wat ander mense met jou gedeel het, word nie geraak nie. Sien die ",
 		deleteBodyLink: "privaatheidsbeleid",
-		deleteBodyAfter: ".",
+		deleteBodyAfter: ". Die skakels na geskenke wat jy gestuur het, werk dan nie meer nie.",
 		failed: (error) => `Jou rekening kon nie uitgevee word nie (${error}). Niks is verwyder nie; probeer weer.`,
 		deleteButton: "Vee rekening uit…",
 		confirmTitle: "Vee jou rekening uit?",

@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Tu me serres trop fort",
+			"body": "Mes lunettes partent de travers, je dis « doucement », et j’espère de toutes mes forces que tu ne m’écoutes pas. Il n’existe pas de meilleure façon de dire bonjour. Joyeux anniversaire, mon petit-fils. Ne fais surtout pas doucement."
+		},
+		{
+			"title": "Le téléphone a sonné",
+			"body": "C’était toi, et tu n’avais besoin de rien. Tu voulais savoir ce que je faisais. J’épluchais des pommes de terre, c’est devenu un événement. Bon anniversaire, mon petit-fils. Tu ne sais pas ce que ça fait, un appel pour rien."
+		},
+		{
+			"title": "À côté de moi sur la photo",
+			"body": "Tu t’es glissé là sans qu’on te place, une main dans ma manche. Je l’ai fait agrandir. Les autres sont très bien aussi, mais moi je ne regarde que cette main. Joyeux anniversaire, mon petit-fils."
+		},
+		{
+			"title": "Je te garderais bien une journée de plus",
+			"body": "Chaque fois que tu t’en vas, je plie ta couverture très lentement. La maison n’est pas triste, elle attend. Elle sait faire, maintenant. Pour ton anniversaire, je t’embrasse, et je laisse la couverture à portée de main."
+		}
+	],
+	"funny": [
+		{
+			"title": "Le réveil n’a pas survécu",
+			"body": "Tu voulais voir où était le bruit. On l’a trouvé, d’ailleurs, au milieu de quarante-trois pièces. On en a remonté trente-huit et il avance depuis. Joyeux anniversaire à mon petit-fils, grâce à qui je suis toujours en avance."
+		},
+		{
+			"title": "Une cinquième crêpe ?",
+			"body": "Tu réfléchis. Tu poses la main sur ton ventre, tu consultes. La réponse est favorable, à condition qu’il y ait du sucre. J’ai rarement vu une décision prise avec autant de méthode. Bon anniversaire, mon petit-fils. La poêle est chaude."
+		},
+		{
+			"title": "Tu m’as mis en équipe avec toi",
+			"body": "Dans ton jeu vidéo, je suis un petit bonhomme bleu. J’ai couru contre un mur pendant dix minutes. Tu as dit que je me débrouillais bien. Joyeux anniversaire au plus menteur et au plus gentil des entraîneurs."
+		},
+		{
+			"title": "On ne dira rien pour la vitre",
+			"body": "Il y avait du vent. Un vent rond, en cuir, avec des coutures. J’ai fait la même chose un jour et j’ai eu moins de chance avec le jury. Bon anniversaire, mon petit-fils. Tire plutôt vers la haie."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu as tenu ta parole",
+			"body": "Il faisait froid, tu avais mieux à faire, et tu es venu quand même parce que tu l’avais dit. Je n’ai pas fait de commentaire. J’ai mis une deuxième bûche et j’ai pensé : c’est bien, ça. Joyeux anniversaire, mon petit-fils."
+		},
+		{
+			"title": "Tu sais t’ennuyer",
+			"body": "Ça paraît peu, mais c’est rare. Tu regardes dehors, tu ne dis rien, et vingt minutes après tu as inventé quelque chose. Les gens qui savent faire ça ne sont jamais perdus. Bon anniversaire, mon petit-fils, avec beaucoup de temps vide dedans."
+		},
+		{
+			"title": "Le même entêtement",
+			"body": "Quand tu as une idée, tu baisses un peu la tête et tu avances. Je connais ce front, il est dans la famille depuis longtemps. Utilise-le pour de belles choses, comme tu fais déjà. Joyeux anniversaire, mon petit-fils."
+		},
+		{
+			"title": "Tu m’as expliqué sans soupirer",
+			"body": "Trois fois de suite, avec un petit schéma. Tu aurais pu le faire à ma place en deux secondes, tu as préféré que je comprenne. Tu seras un bon guide pour bien des gens. Tu l’es pour moi. Bon anniversaire, mon petit-fils."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Le scarabée dans la boîte",
+			"body": "Tu lui avais mis de l’herbe, un bouchon d’eau et un nom de roi. On l’a relâché le soir avec une petite cérémonie. Tu as demandé s’il se souviendrait de nous. Moi, en tout cas, oui. Joyeux anniversaire, mon petit-fils."
+		},
+		{
+			"title": "La table était un bateau",
+			"body": "Deux couvertures, une lampe, des provisions pour l’année. On m’a fait venir à bord à quatre pattes et j’ai mis un temps fou à en ressortir. Ça valait la traversée. Bon anniversaire, capitaine."
+		},
+		{
+			"title": "Tu balayais avec moi",
+			"body": "Ton balai était trop grand et tu défaisais les tas que je venais de faire. On y a passé la matinée. Jamais une cour n’a été aussi sale et aussi heureuse. Joyeux anniversaire à mon meilleur ouvrier, mon petit-fils."
+		},
+		{
+			"title": "La joue collée à la vitre",
+			"body": "Tu guettais le camion-poubelle comme d’autres guettent le Père Noël. Il y avait le bruit, les lumières orange, et le monsieur qui te faisait signe. Je n’ai jamais aimé un mardi comme ces mardis-là. Bon anniversaire, mon petit-fils."
+		}
+	],
+	"short": [
+		{
+			"title": "Mon petit-fils",
+			"body": "Je l’écris en entier, pour le plaisir. Joyeux anniversaire."
+		},
+		{
+			"title": "Il reste des crêpes",
+			"body": "Il en restera toujours. Bon anniversaire, mon petit-fils."
+		},
+		{
+			"title": "Tu as fait de moi quelqu’un d’important",
+			"body": "{Un grand-père|Une grand-mère}. Le tien. Joyeux anniversaire."
+		},
+		{
+			"title": "Bon anniversaire, bonhomme",
+			"body": "Viens vite, que je te trouve encore changé."
+		}
+	]
+}

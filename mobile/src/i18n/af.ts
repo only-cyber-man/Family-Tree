@@ -499,7 +499,7 @@ export const af: Dict = {
 		offline: "Jy is vanlyn — jou rekening kan nie nou uitgevee word nie.",
 		permanently: "Dit vee permanent uit:",
 		yourAccount: (email) => `• jou rekening${email ? ` (${email})` : ""}`,
-		everyTree: "• elke stamboom wat jy geskep het, met al sy mense, foto's en verwantskappe",
+		everyTree: "• elke stamboom wat jy geskep het, met al sy mense, foto's en verwantskappe\n• die geskenke wat jy gestuur het; hul skakels werk dan nie meer nie",
 		consequences: "Mense wat jy genooi het, verloor toegang tot daardie stambome. Stambome wat ander met jou gedeel het, word nie geraak nie. Dit kan nie ontdoen word nie.",
 		failed: (reason) => `Jou rekening is nie uitgevee nie. ${reason} Niks is verwyder nie; probeer weer.`,
 		deleteMine: "Vee my rekening uit",

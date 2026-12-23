@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Tengo una nieta y se me nota",
+			"body": "En que ando más despacio por los escaparates de juguetes. En que llevo galletas en el abrigo por si apareces. En que sonrío a solas y en público. Feliz Día del Niño, preciosa. Este abrazo es para gastarlo entero hoy."
+		},
+		{
+			"title": "Cuando te sientas a mi lado",
+			"body": "Te vas arrimando poco a poco, como quien no quiere, hasta que tu cabeza cae en mi brazo. Entonces yo dejo de leer. Paso la página para disimular, pero no leo nada. Feliz Día del Niño, nieta mía."
+		},
+		{
+			"title": "Aquí se te escucha entera",
+			"body": "La historia del recreo, con todos los personajes y los tres finales. No me importa que sea larga ni que cambies cosas. Hay gente que habla mucho y dice menos. Feliz Día del Niño, nieta. Hoy tengo la oreja recién lavada para ti."
+		},
+		{
+			"title": "Ojalá te dure esa manera de correr",
+			"body": "Con los brazos abiertos y gritando mi nombre desde la esquina. Me da tiempo a abrir los míos, a plantar bien los pies y a pensar que no necesito nada más. Feliz Día del Niño, mi niña."
+		}
+	],
+	"funny": [
+		{
+			"title": "Jugamos a la peluquería",
+			"body": "Me pusiste cuatro lazos y una pinza de la ropa, y me cobraste tres hojas secas. Luego vino el cartero. No sé por qué le costó tanto darme el paquete. Feliz Día del Niño, nieta. Pido cita para el sábado."
+		},
+		{
+			"title": "Yo era el dragón dormido",
+			"body": "Me tocó ese papel porque, según tú, me sale muy natural. Roncaba con fuego y todo. Pero te cansaste de esperar y me pusiste a hacer de árbol. Feliz Día del Niño, nieta. Este año me gustaría tener una frase."
+		},
+		{
+			"title": "La cuenta de los besos",
+			"body": "Me dijiste que ya me habías dado uno ayer. He consultado las normas y caducan por la noche, así que debes uno por día y otro por ser Día del Niño. No admito pagos con dibujos. Bueno, sí. También admito dibujos."
+		},
+		{
+			"title": "Te he ganado al escondite",
+			"body": "Porque te reías detrás de la cortina y se veían dos zapatos rojos. Yo buscaba dentro del azucarero, por si acaso. Tardé diez minutos en encontrarte y casi se nos pasa la merienda. Feliz Día del Niño, nieta. Cuento hasta veinte."
+		}
+	],
+	"proud": [
+		{
+			"title": "Le hiciste sitio en el juego",
+			"body": "Llegó alguien nuevo, con vergüenza, y tú dijiste «puedes ser la capitana». Le diste el mejor papel, nieta, que era el tuyo. Yo miraba desde el banco y se me infló el pecho como un globo. Feliz Día del Niño."
+		},
+		{
+			"title": "Tus preguntas de sobremesa",
+			"body": "¿Los peces saben que están mojados? ¿Dónde estabas antes de nacer? A mí me dejas pensando hasta el martes. No dejes nunca que te digan que preguntas demasiado, nieta. Feliz Día del Niño a la cabeza más inquieta de la mesa."
+		},
+		{
+			"title": "Atarse los cordones",
+			"body": "Primero una oreja, luego la otra, y se te escapaba el conejo. Yo ya alargaba la mano. «No, espera.» Esperé. Tardaste una eternidad y quedó un lazo torcido que no se soltó en todo el día. Qué orgullo de lazo, nieta. Feliz Día del Niño."
+		},
+		{
+			"title": "Así de alta por dentro",
+			"body": "Dices «lo siento» y no hace falta que nadie te empuje. Compartes la parte con más chocolate. Cuidas a los bichos. Te lo digo hoy, que es el Día del Niño: ya quisiera más de una persona con corbata ser como tú, nieta."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Te enseñé la luna",
+			"body": "Eras muy pequeña y señalabas la farola. Te giré la carita con un dedo y dijiste «oh». Desde esa noche, cuando sale redonda, me asomo y sé que en algún sitio la puedes estar mirando tú. Feliz Día del Niño, nieta."
+		},
+		{
+			"title": "Tus primeras visitas",
+			"body": "Venías con una bolsa más grande que tú y, dentro de ella, un único muñeco. Te lo colocábamos en la silla de al lado y le poníamos servilleta. Comía poquísimo. Hoy lo invito también a él, nieta. Feliz Día del Niño."
+		},
+		{
+			"title": "Los libros los leías de memoria",
+			"body": "Pasabas las páginas y contabas lo que te parecía. Salían ballenas donde había un granjero. Yo ponía cara de asombro y era verdad. Ahora que sabes lo que pone, no dejes de meter ballenas, nieta. Feliz Día del Niño."
+		},
+		{
+			"title": "Tu primera palabra larga",
+			"body": "Fue «mariposa» y te quedó hermosísima, con una letra de menos. La estuvimos diciendo así toda la tarde para no estropearla. Todavía, cuando veo una, la llamo a tu manera. Feliz Día del Niño, nieta querida."
+		}
+	],
+	"short": [
+		{
+			"title": "Permiso para no peinarse",
+			"body": "Válido todo el Día del Niño. Lo firmo yo, nieta."
+		},
+		{
+			"title": "Hoy manda la pequeña",
+			"body": "Tú di a qué jugamos, nieta. Yo llevo las rodilleras."
+		},
+		{
+			"title": "Cosquillas a domicilio",
+			"body": "Prepárate, nieta. Feliz Día del Niño."
+		},
+		{
+			"title": "Te quiero hasta la merienda",
+			"body": "Y luego vuelta a empezar. Feliz Día del Niño, nieta."
+		}
+	]
+}

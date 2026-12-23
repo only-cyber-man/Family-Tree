@@ -89,7 +89,7 @@ export const en = {
 		deleteAccount: "Delete account",
 		signIn: "Sign in",
 		privacyTitle: "Privacy policy",
-		privacyEffective: "Effective 25 September 2026",
+		privacyEffective: "Effective 23 December 2026",
 		deleteTitle: "Delete your account",
 		deleteAppliesTo:
 			"Applies to the Family Tree web site and the Family Tree app for Android and iOS (pl.cyberman.familytree).",
@@ -268,7 +268,7 @@ export const en = {
 		deleteBodyBefore:
 			"Deletes your account and every tree you created, with all the people, photos and relationships in them. Trees other people shared with you are not affected. See the ",
 		deleteBodyLink: "privacy policy",
-		deleteBodyAfter: ".",
+		deleteBodyAfter: ". The links to gifts you sent stop working.",
 		failed: (error: string) => `Your account could not be deleted (${error}). Nothing was removed; please try again.`,
 		deleteButton: "Delete account…",
 		confirmTitle: "Delete your account?",

@@ -1,0 +1,102 @@
+{
+	"heading": {
+		"birthday": "Joyeux anniversaire",
+		"mothers_day": "Bonne fête des Mères",
+		"fathers_day": "Bonne fête des Pères",
+		"grandmothers_day": "Bonne fête des Grands-Mères",
+		"grandfathers_day": "Bonne fête des Grands-Pères",
+		"womens_day": "Belle journée des femmes",
+		"mens_day": "Belle journée de l’homme",
+		"childrens_day": "Belle journée de l’enfance"
+	},
+	"from": "de la part de : {from}",
+	"open": "Touche pour ouvrir",
+	"pull": "Tire pour le sortir",
+	"openCard": "Ouvrir la carte",
+	"closeCard": "Refermer la carte",
+	"prev": "Page précédente",
+	"next": "Page suivante",
+	"page": "{n} sur {total}",
+	"openings": {
+		"letter": ["Retourne-la", "Brise le sceau", "Sors la lettre"],
+		"cake": ["Souffle les bougies", "Prends ton cadeau"],
+		"bouquet": ["Touche pour la faire éclore", "Prends ton cadeau"],
+		"doorstep": ["Sonne à la porte", "Arrache le scotch", "Sors ton cadeau"]
+	},
+	"years": { "one": "{n} an", "many": "{n} ans", "other": "{n} ans" },
+	"onWeekday": ["un dimanche", "un lundi", "un mardi", "un mercredi", "un jeudi", "un vendredi", "un samedi"],
+	"issue": "Numéro {age}",
+	"issueNoAge": "Hors-série",
+	"since": "Paraît une fois par an depuis {year}",
+	"sinceNoYear": "Tirage : un seul exemplaire",
+	"coverTree": "{n} personnes, un seul point de départ",
+	"coverTreeSub": "La famille [qu’il|qu’elle] a fait pousser, sur une page",
+	"coverSaying": "La phrase de l’année",
+	"born": "{name} est [arrivé|arrivée] {weekday}, le {date}. Depuis, rien n’est tout à fait pareil.",
+	"bornUnknown": "{name}. On croit connaître cette personne. Lisez la suite.",
+	"traits": "Dans le détail",
+	"gallery": ["La", "collection"],
+	"captions": ["(il fait bon)", "(toujours allumée)", "(en fleur)", "(le chemin du retour)"],
+	"sayingIntro": "Comme [il|elle] dit toujours",
+	"facts": ["choses vraies", "à ton sujet"],
+	"factsHint": "Touche un numéro",
+	"tree": ["Tout est parti", "de toi"],
+	"memory": "Celui que je garde",
+	"letter": "Le mot de la rédaction",
+	"coupons": "À découper suivant les pointillés",
+	"couponTitle": "Bon pour",
+	"couponSmall": "Valable à vie. Strictement personnel.",
+	"factList": {
+		"weekday": "Tu es [arrivé|arrivée] {weekday}. C’est notre jour préféré de la semaine depuis.",
+		"days": "jours que tu es au monde. On trouverait un merci pour chacun d’entre eux.",
+		"cups": "tasses de thé et de café, à peu près. La moitié bue froide, parce que quelqu’un avait besoin de quelque chose.",
+		"moons": "pleines lunes t’ont vu[|e] d’en haut. Aucune n’a jamais eu plus belle vue.",
+		"seasons": [
+			"hivers derrière toi, et chaque fois quelque chose a refleuri.",
+			"printemps sont revenus pour ton anniversaire. On fait exactement comme eux.",
+			"étés sont venus à ton anniversaire. Pas un seul n’a raté le gâteau.",
+			"automnes au compteur. Ils sont tous plus chauds avec toi dedans."
+		],
+		"family": "personnes sont là grâce à toi. Comptées dans l’arbre, et recomptées pour le plaisir.",
+		"letters": "lettres dans ton prénom. On a essayé d’en enlever une. Ce n’était plus toi.",
+		"dayOfYear": "C’est le numéro de ce jour dans l’année. Pour nous, c’est simplement le tien.",
+		"one": "seul exemplaire de toi. On a pourtant bien cherché."
+	},
+	"covers": {
+		"news": {
+			"paper": "Le Petit Familial",
+			"price": "Prix : un coup de fil",
+			"birthday": "{name} a {years}",
+			"birthdayNoAge": "{name} fête son anniversaire",
+			"other": "{name} fait encore la une",
+			"sub": "La famille approuve à l’unanimité. Aucune grève n’est annoncée.",
+			"caption": "Nos journalistes ont cherché un défaut. Ils cherchent encore.",
+			"column": "Dernière minute",
+			"quote": "La phrase du jour",
+			"weather": "Météo",
+			"weatherText": "Prévoir une petite laine."
+		},
+		"sport": { "kicker": "Spécial champions", "head": "[Champion|Championne]", "season": "Saison {age}", "seasonNoAge": "Cette saison", "line": "[Invaincu|Invaincue] à domicile" },
+		"science": {
+			"journal": "Annales de la recherche",
+			"field": "sur une seule personne",
+			"title": "{name} : un phénomène que la science n’explique pas",
+			"since": "Début des observations : {year}.",
+			"figure": "Fig. 1. Tout tourne autour [de lui|d’elle].",
+			"reviewed": "Relu et approuvé par toute la famille"
+		},
+		"comic": { "issue": "N°", "hero": "Super {name}", "burst": "Vlan !", "price": "Hors de prix", "foot": "La cape est au sale" },
+		"film": { "intro": "{from} présente", "tag": "D’après une histoire vraie", "credits": "Avec {names}", "season": "À l’affiche depuis {year}" },
+		"travel": { "top": "Retour en", "topNoYear": "Prochain arrêt", "bottom": "Là où tout a commencé", "bottomNoYear": "Le plus bel endroit où aller", "small": "Aller simple non disponible. On revient toujours." },
+		"storybook": { "top": "[Le seul et unique|La seule et unique]", "by": "raconté par {from}" }
+	},
+	"card": {
+		"office": "Bureau des affaires familiales",
+		"certificate": "Certificat n°",
+		"issuedTo": "délivré à",
+		"signed": "signé, l’autorité compétente",
+		"pressed": "Pressage original de {year}",
+		"pressedNoYear": "Pressage limité",
+		"sideA": "FACE A"
+	}
+}

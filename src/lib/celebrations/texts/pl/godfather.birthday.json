@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Kucałeś, żeby się przywitać",
+			"body": "Inni dorośli mówili gdzieś z góry, a Ty schodziłeś do mojej wysokości i podawałeś rękę, jak komuś poważnemu. Od takich rzeczy człowiek rośnie. Dziękuję Ci za to, Chrzestny. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Mój człowiek spoza domu",
+			"body": "Zawsze miło było wiedzieć, że oprócz rodziców jest jeszcze jeden dorosły, który w razie czego po prostu przyjdzie. Nie trzeba było tego sprawdzać. Wystarczyło wiedzieć. Sto lat, Chrzestny."
+		},
+		{
+			"title": "Rzadko, ale na serio",
+			"body": "Nie gadamy co tydzień i żaden z tego dramat. Kiedy już siadamy, to tak, jakby ktoś zdjął pauzę. Pamiętasz, na czym stanęło, i pytasz, co było dalej. Wszystkiego najlepszego, Chrzestny."
+		},
+		{
+			"title": "Ukłon od dawnego zawiniątka",
+			"body": "Podobno {ważyłem|ważyłam} tyle co arbuz, a Ty nie wiedziałeś, gdzie podłożyć rękę. Potem już zawsze wiedziałeś. Podłożyłeś ją kilka razy w dobrym momencie. Dziękuję Ci, Chrzestny, i życzę stu lat."
+		}
+	],
+	"funny": [
+		{
+			"title": "Bębenek",
+			"body": "Z całego sklepu z zabawkami wybrałeś dla mnie właśnie bębenek, wręczyłeś go i pojechałeś do domu. Rodzice pamiętają tamten rok bardzo wyraźnie. Chrzestny, jesteś moim bohaterem. Bum, bum, bum. Sto lat!"
+		},
+		{
+			"title": "Ojciec chrzestny, wersja domowa",
+			"body": "Zamiast ciemnego gabinetu kuchnia, zamiast kota na kolanach miska chipsów. Ale kiedy mówisz, że mam wziąć jeszcze kawałek ciasta, to jest propozycja nie do odrzucenia. Wszystkiego najlepszego, Don Chrzestny."
+		},
+		{
+			"title": "Moneta za moim uchem",
+			"body": "Wyjmowałeś ją stamtąd przy każdej wizycie. Latami {myłem|myłam} uszy z nadzieją na większy nominał. Chrzestny, w Twoje urodziny zdradź mi wreszcie, jak to się robi. Bo {zbankrutowałem|zbankrutowałam} na próbach."
+		},
+		{
+			"title": "„Ale żeś {urósł|urosła}!”",
+			"body": "Mówisz to w każdych drzwiach, mierzysz mnie wzrokiem od butów po czubek głowy i kręcisz z podziwem głową. Chrzestny, widzieliśmy się tydzień temu. Ale mów dalej, to bardzo miłe. Wszystkiego najlepszego!"
+		}
+	],
+	"proud": [
+		{
+			"title": "Obietnica dana czterem kilogramom",
+			"body": "Tyle mniej więcej było mnie na świecie, kiedy coś mi przyrzekłeś. Nikt by Ci nie wypomniał, gdybyś zapomniał, a ja najmniej. Pamiętałeś. Tak rozumiem słowo „honor”, Chrzestny. Wszystkiego najlepszego."
+		},
+		{
+			"title": "Zamiast kazania",
+			"body": "Kiedy {narozrabiałem|narozrabiałam}, wszyscy mieli mi coś do powiedzenia. Ty zapytałeś, czy {jadłem|jadłam}, i zabrałeś mnie na zapiekankę. {Zrozumiałem|Zrozumiałam} wszystko mniej więcej w połowie bułki. Dziękuję za tę mądrość, Chrzestny."
+		},
+		{
+			"title": "Przyznałeś, że się bałeś",
+			"body": "Opowiedziałeś mi o swoim największym strachu tak spokojnie, jakbyś mówił o pogodzie. Wtedy mój zrobił się o połowę mniejszy. Tego nie umie wielu silnych ludzi. Ty umiesz, Chrzestny. Sto lat."
+		},
+		{
+			"title": "Tak się przedstawia ludzi",
+			"body": "Położyłeś mi rękę na ramieniu i powiedziałeś obcym: „To {mój chrześniak|moja chrześnica}”, takim głosem, jakby to był tytuł. {Stałem|Stałam} prosto jeszcze przez tydzień. Dziś mój ruch: oto mój chrzestny. Podziwiajcie."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Lądowanie na kanapie",
+			"body": "Silniki, start, dwa okrążenia nad żyrandolem i ostrzeżenie o turbulencjach. {Latałem|Latałam} z Tobą więcej niż niejeden pilot, a bagaż miało się pod pachą, bo był nim miś. Wszystkiego najlepszego, kapitanie."
+		},
+		{
+			"title": "Oranżada w szklanej butelce",
+			"body": "Szczypała w nos, a Ty stukałeś się ze mną jak z dorosłym i mówiłeś „no, za nas”. Potem kto dłużej wytrzyma bez beknięcia. Nikt nie wytrzymywał. No to za nas, Chrzestny. Sto lat."
+		},
+		{
+			"title": "Spławik ani drgnął",
+			"body": "Siedzieliśmy nad wodą od świtu i niczego nie złowiliśmy, a Ty powiedziałeś, że ryby mają dziś wolne i my też. Rzadko później trafiał mi się tak udany dzień. Wszystkiego najlepszego, Chrzestny."
+		},
+		{
+			"title": "Duża wskazówka, mała wskazówka",
+			"body": "Uczyłeś mnie godzin na swoim zegarku, zdjętym z ręki i jeszcze ciepłym. Wychodziło mi zawsze wpół do czegoś. Mówiłeś, że na wszystko mamy czas. Miałeś rację, Chrzestny. Wszystkiego najlepszego."
+		}
+	],
+	"short": [
+		{
+			"title": "Chrzestny na medal",
+			"body": "Medal w drodze, na razie jest tort. Sto lat."
+		},
+		{
+			"title": "Dobrze mieć Cię w odwodzie",
+			"body": "Jeszcze lepiej w pierwszym składzie. Wszystkiego najlepszego, Chrzestny."
+		},
+		{
+			"title": "Za rękę, której nie cofnąłeś",
+			"body": "Dziękuję, Chrzestny. Sto lat."
+		},
+		{
+			"title": "{Twój chrześniak|Twoja chrześnica} salutuje",
+			"body": "I bez rozkazu ściska. Wszystkiego najlepszego, Chrzestny."
+		}
+	]
+}

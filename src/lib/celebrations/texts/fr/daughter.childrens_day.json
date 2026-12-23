@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Les traits au crayon sur la porte",
+			"body": "Tu te tenais bien droite, les talons collés, et tu trichais avec les cheveux. Les murs peuvent être repeints, ces petits traits, je les ai en tête un par un. À n’importe quelle hauteur, tu restes ma petite. Belle journée de l’enfance."
+		},
+		{
+			"title": "Tu as tous les âges",
+			"body": "Quand je te regarde, je vois celle d’aujourd’hui, celle qui zozotait et celle qui avait peur des clowns. Elles me sourient toutes en même temps. Il n’y a pas de date limite pour être mon enfant. Bonne journée de l’enfance, ma fille."
+		},
+		{
+			"title": "Je remonte encore la couette",
+			"body": "C’est plus fort que moi. Si tu t’endors quelque part près de moi, je passe, je remonte, je vérifie que les pieds sont couverts. Fais semblant de ne rien sentir. C’est mon petit privilège, en ce jour de l’enfance et tous les soirs."
+		},
+		{
+			"title": "Le doudou est bien au chaud",
+			"body": "Il lui manque un œil et un peu de dignité, mais il a tout entendu : les chagrins, les secrets, les plans de fuite. Je lui dois beaucoup. En cette journée de l’enfance, nous pensons à toi tous les deux, lui et moi."
+		}
+	],
+	"funny": [
+		{
+			"title": "Mets ton écharpe",
+			"body": "Oui, tu es assez grande. Oui, tu sais regarder par la fenêtre. Mais il existe un règlement, et il dit que tant que tu es mon enfant, j’ai le droit de parler d’écharpe. Il n’expire jamais. Bonne journée de l’enfance."
+		},
+		{
+			"title": "La comptabilité de la petite souris",
+			"body": "Une dent, une pièce, jusque-là tout allait bien. Puis tu as demandé si elle prenait aussi celles des autres, et à quel tarif. La souris a dû s’asseoir un moment. Bonne journée de l’enfance à ma redoutable femme d’affaires."
+		},
+		{
+			"title": "Qui a mis les doigts dans la crème ?",
+			"body": "Personne. C’est ce que tu as déclaré, avec une moustache blanche. L’affaire a été classée faute de preuves, et parce que j’en avais mis aussi, des doigts. Bonne journée de l’enfance à ma complice préférée."
+		},
+		{
+			"title": "« J’ai pas sommeil »",
+			"body": "Tu l’as dit debout, puis assise, puis allongée sur le tapis, puis très lentement, avec un œil fermé. À « som », c’était fini. J’essaie parfois la même technique en réunion. Bonne journée de l’enfance, ma marmotte."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu joues pour de vrai",
+			"body": "Tu y mets un sérieux et une concentration que j’envie à bien des adultes. Les règles changent toutes les deux minutes et pourtant tout se tient. Ne range jamais ça au grenier, ma fille. Belle journée de l’enfance."
+		},
+		{
+			"title": "Tu sais encore t’étonner",
+			"body": "Un escargot, un arc-en-ciel dans une flaque d’essence, un mot bizarre : tu t’arrêtes et tu m’appelles. Tant de gens perdent ça en route. Je suis {fier|fière} de l’enfant que tu es, aujourd’hui et pour toujours."
+		},
+		{
+			"title": "Tu avais tout fabriqué toi-même",
+			"body": "Trois rouleaux de papier, un élastique, beaucoup de scotch. Tu disais que c’était une machine à consoler. Eh bien, ma fille, elle a marché. Elle marche encore quand j’y pense. Belle journée de l’enfance à mon inventrice."
+		},
+		{
+			"title": "Tu as partagé le dernier bonbon",
+			"body": "Avec les dents, et la moitié la plus grosse n’était pas pour toi. J’ai regardé ailleurs, parce que j’avais les yeux qui piquaient. Je n’ai jamais rien eu de plus important à t’apprendre. Belle journée de l’enfance."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Et le renard, alors ?",
+			"body": "Un soir de fatigue, j’ai sauté une page en espérant que ça passe. Tu as mis ta petite main sur le livre et tu as exigé le renard. J’ai repris au renard. Bonne journée de l’enfance, ma fille. Je n’ai plus jamais triché."
+		},
+		{
+			"title": "À chaque tour de manège",
+			"body": "Tu disparaissais derrière le cheval blanc et tu revenais en agitant la main, comme si on s’était {quittés|quittées} il y a des années. J’ai fait coucou vingt fois, jamais une de trop. Je suis toujours au bord, tu sais. Belle journée de l’enfance."
+		},
+		{
+			"title": "Une barbe de mousse",
+			"body": "Tu en avais jusqu’aux oreilles, l’eau était froide depuis longtemps et le sol, inondé. Tu parlais avec une grosse voix de capitaine. J’aurais dû te sortir du bain. J’ai demandé où allait le bateau. Belle journée de l’enfance."
+		},
+		{
+			"title": "Le ciel de la marelle",
+			"body": "La craie sur les doigts, un caillou plat, et toi sur un pied, la langue entre les dents. Tu arrivais au ciel et tu te retournais pour voir si je regardais. Je regardais. Je n’ai pas arrêté depuis. Belle journée de l’enfance, ma fille."
+		}
+	],
+	"short": [
+		{
+			"title": "Ma petite, quelle que soit ta pointure",
+			"body": "Belle journée de l’enfance, ma fille."
+		},
+		{
+			"title": "Bonne journée de l’enfance",
+			"body": "J’ai vérifié : être ma fille ne se périme pas."
+		},
+		{
+			"title": "Droit à un câlin gratuit",
+			"body": "Valable à tout âge, sans réservation. Belle journée de l’enfance."
+		},
+		{
+			"title": "Va jouer",
+			"body": "Le reste peut attendre jusqu’à demain, et moi je t’attends aussi."
+		}
+	]
+}

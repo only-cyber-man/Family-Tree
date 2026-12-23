@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "You winked at me", "body": "Everybody was talking about something serious and I was small and bored at the end of the table. You didn’t say a word, you just winked. I felt I’d been recruited. Happy birthday to my dear uncle." },
+		{ "title": "You laugh before the end", "body": "I’m only halfway through and your shoulders have started. I’ve told some very bad jokes to a great many people, and nobody’s ever been as kind to them as you. Happy birthday, dear uncle. I’ve got a new one." },
+		{ "title": "Your hand on my head", "body": "You do it in passing, on your way to the cheese. Just the weight of it for a second, like someone checking that a parcel’s arrived. I know I’m home then. Happy birthday." },
+		{ "title": "You don’t do small talk", "body": "You come and stand next to me by the window with your plate, and after a while you say, “You’re doing all right, you know.” It keeps me going until the next time. Happy birthday. You are, too." }
+	],
+	"funny": [
+		{ "title": "Pull my finger", "body": "I was warned. My whole family had warned me. I pulled it anyway, and I’ve never fully trusted a hand since. Happy birthday, Uncle. In a way it was the most honest lesson I ever got." },
+		{ "title": "You know a man", "body": "For tyres, for tiles, for a second-hand canoe. You don’t say his name. You make one phone call, walking up and down, and on Thursday there’s a canoe. Happy birthday. I’d like to be a man you know." },
+		{ "title": "The trousers with the zips", "body": "They’re long trousers. No, look, now they’re shorts. You’ve shown us this at weddings. I pretended not to be impressed, Uncle, and then I went and bought a pair. Happy birthday. We’ll do it together." },
+		{ "title": "I’ve heard the one about the goat", "body": "I know. You’re already laughing. You can’t get past the bit with the gate, you’ve got hold of my sleeve and there are tears running down your face. I’ve never once heard the end, Uncle. Happy birthday." }
+	],
+	"proud": [
+		{ "title": "You make children brave", "body": "“Go on, then,” you say, and stand near enough. You don’t say be careful. Half of us have jumped off something because of you, and all of us landed. I’m proud you’re my uncle. Happy birthday." },
+		{ "title": "You give it away", "body": "Somebody admires your scarf, and you take it off and put it round their neck. You’ve gone home without gloves, without a hat and once, I believe, without a chair. I’m very proud of my chilly uncle. Happy birthday." },
+		{ "title": "You stay to stack the chairs", "body": "The party’s over, people are hunting for their coats, and you’ve got your jacket off and four chairs under each arm. You’d never mention it, so I will. I started staying because of you. Happy birthday, dear uncle." },
+		{ "title": "Always the first to dance", "body": "The floor’s empty and everybody’s looking at their shoes. You put down your fork, button up your jacket and go. Thirty seconds later we’re all out there. That’s leadership, Uncle. Happy birthday." }
+	],
+	"nostalgic": [
+		{ "title": "You were the horse", "body": "Three of us on your back, and somebody’s heels in your ribs. You neighed, you bucked, you ate a carrot off the carpet. You had marks on your knees for days. Happy birthday to the noblest horse I’ve known." },
+		{ "title": "Your whole arm out of the window", "body": "We were supposed to be going for milk. You drove slowly past the sea so that we could smell it, tapping the roof with your fingers. We forgot the milk. Happy birthday." },
+		{ "title": "The blade of grass", "body": "You put it between your thumbs and blew, and it screamed like a goose. A dog barked three streets away. I went through half a lawn trying to do it. I can now, Uncle. Happy birthday, hear that?" },
+		{ "title": "You arrived with fireworks", "body": "Or it felt like that. The door banged, the volume went up, and somebody took away the good glasses. We’d been waiting at the window since breakfast. Happy birthday, Uncle. I’m still a bit like that when you come." }
+	],
+	"short": [
+		{ "title": "Uncle, first class", "body": "With a ribbon and a slice of cake. Happy birthday." },
+		{ "title": "“Don’t tell them I showed you”", "body": "I never did. Happy birthday." },
+		{ "title": "Life’s more fun near you", "body": "Slightly less safe. Happy birthday, dear uncle." },
+		{ "title": "I’ve warned the furniture", "body": "Come over. Happy birthday." }
+	]
+}

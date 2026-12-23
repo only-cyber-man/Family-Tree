@@ -1,0 +1,83 @@
+/* Doubled classes raise these above the shared page rules in magazine.module.css. */
+.news.news, .sport.sport, .science.science, .comic.comic, .film.film, .travel.travel, .book.book { position: absolute; inset: 0; overflow: hidden; }
+.news h1, .sport h1, .science h1, .comic h1, .film h1, .travel h1, .book h1 { overflow-wrap: anywhere; }
+.news p, .sport p { margin: 0; }
+
+.news.news { padding: 5%; display: flex; flex-direction: column; background-color: #f1ebdc; color: #191613; font-family: var(--font-heading); }
+.newsTop { display: flex; justify-content: space-between; font-size: 2.6cqw; }
+.newsPaper { margin: 1cqw 0 2cqw !important; padding: 1.5cqw 0 2.5cqw; border-block: 0.5cqw double; border-width: 1cqw 0.1cqw; font-family: var(--gift-didone); font-weight: 700; line-height: 1; text-align: center; white-space: nowrap; }
+.news.news h1 { font-family: var(--gift-didone); font-weight: 800; line-height: 0.95; text-align: center; text-transform: uppercase; text-wrap: balance; }
+.newsSub { padding: 2.4cqw 0; font-size: 3.8cqw; font-style: italic; text-align: center; }
+.newsGrid { flex: 1; min-height: 0; display: grid; grid-template-columns: 1.45fr 1fr; grid-template-rows: minmax(0, 1fr); gap: 4cqw; padding-top: 3cqw; border-top: 0.3cqw solid; }
+.newsGrid > div { min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
+.newsPhoto { flex: 1; min-height: 0; overflow: hidden; filter: grayscale(1) contrast(1.25) sepia(0.15); }
+.newsCaption { padding-top: 1.4cqw; font-size: 2.7cqw; font-style: italic; }
+.newsColumn { padding-left: 4cqw; border-left: 0.3cqw solid; font-size: 2.65cqw; line-height: 1.32; }
+.newsColumn[data-long] { font-size: 2.35cqw; line-height: 1.28; }
+.newsColumn[data-long] h3 { font-size: 3.5cqw; }
+.newsColumn h3 { margin: 0 0 0.6cqw !important; font-size: 4cqw; font-weight: 700 !important; }
+.newsColumn p + h3 { margin-top: 1.8cqw !important; }
+
+.sport.sport { background-color: #12305e; color: #fff7e8; font-family: var(--gift-grotesk); }
+.sportSlash { position: absolute; inset: 34% -20% 23%; background: #e3381f; transform: rotate(-14deg); }
+.sportSlash::before, .sportSlash::after { content: ""; position: absolute; inset: auto 0 -7%; height: 3.5%; background: #ffc62e; }
+.sportSlash::after { bottom: -13%; height: 2%; }
+.sportKicker { position: relative; padding: 5cqw 5cqw 0; font-size: 3.6cqw; font-weight: 700; color: #ffc62e; }
+.sport.sport h1 { position: relative; padding: 0 4cqw; font-family: var(--gift-grotesk); font-weight: 800; font-style: normal; line-height: 0.95; letter-spacing: -0.05em; text-transform: uppercase; transform: skewX(-7deg); white-space: nowrap; }
+.sport.sport h1:lang(hi) { padding-top: 3.5cqw; }
+.jersey { position: absolute; left: 21%; top: 26%; width: 58%; transform: rotate(-4deg); filter: drop-shadow(0 2cqw 3cqw rgba(0, 0, 0, 0.35)); font-family: var(--gift-grotesk); }
+.sportPhoto { position: absolute; left: 15%; top: 26%; width: 70%; height: 50%; overflow: hidden; border: 1.6cqw solid #fff7e8; transform: rotate(-3deg); }
+.sportFoot { position: absolute; inset: auto 5cqw 5cqw; display: flex; justify-content: space-between; align-items: flex-end; gap: 5cqw; }
+.sportFoot b { display: block; font-size: 9.5cqw; line-height: 1; letter-spacing: -0.04em; white-space: nowrap; }
+.sportFoot div span { font-size: 3.4cqw; font-weight: 600; }
+.sportFoot ul { flex: 0 1 44%; margin: 0; padding: 0; list-style: none; font-size: 2.9cqw; font-weight: 700; }
+.sportFoot li i { display: block; height: 1.3cqw; margin: 0.6cqw 0 1.4cqw; background: #ffc62e; }
+
+.science.science { padding: 6%; background-color: #e6efe9; color: #14333d; display: flex; flex-direction: column; }
+.science header { display: grid; grid-template-columns: 1fr auto; padding-bottom: 2.4cqw; border-bottom: 0.7cqw solid #1c4d5c; font-size: 3.2cqw; }
+.science header b { font-size: 6.6cqw; line-height: 1.05; letter-spacing: -0.03em; }
+.science header em { grid-row: 1; grid-column: 2; font-style: normal; }
+.science svg { width: 100%; font-family: var(--font-body); }
+.figure { font-size: 2.7cqw; }
+.science.science h1 { margin: 4cqw 0 3cqw; font-family: var(--font-heading); font-weight: 600; line-height: 1.08; letter-spacing: -0.02em; }
+.abstract { font-size: 3.2cqw; line-height: 1.5; }
+.science footer { margin-top: auto; font-size: 2.8cqw; font-weight: 700; color: #b34d1e; }
+
+.comic.comic { background-color: #ffd21f; color: #16120f; font-family: var(--gift-grotesk); }
+.comicArt { position: absolute; inset: 0; width: 100%; height: 100%; }
+.comicPhoto { position: absolute; left: 10%; top: 35%; width: 66%; height: 42%; overflow: hidden; border: 1.2cqw solid #16120f; filter: contrast(1.25) saturate(1.5); transform: rotate(-2deg); }
+.comic.comic h1 { position: absolute; left: 0; right: 0; top: 7.5%; padding: 0 3cqw; font-family: var(--gift-grotesk); font-weight: 800; line-height: 0.9; letter-spacing: -0.05em; text-align: center; text-transform: uppercase; white-space: nowrap; color: #e3262b; -webkit-text-stroke: 0.7cqw #16120f; paint-order: stroke fill; text-shadow: 0.9cqw 0.9cqw 0 #16120f; transform: rotate(-3deg); }
+.comicTag { position: absolute; left: 4cqw; top: 3cqw; right: 4cqw; display: flex; justify-content: space-between; font-size: 3.2cqw; }
+.comicTag span { font-weight: 700; }
+.comicBox, .comicFoot { position: absolute; padding: 1.6cqw 2.4cqw; background: #fff7e8; border: 0.7cqw solid #16120f; font-size: 3.4cqw; font-weight: 700; }
+.comicBox { left: 4cqw; top: 25.5%; }
+.comicFoot { left: 4cqw; bottom: 4cqw; }
+.bubble { position: absolute; right: 4cqw; top: 31%; max-width: 38%; padding: 3.4cqw 4cqw; background: #fff; border: 0.8cqw solid #16120f; border-radius: 50% / 46%; font-size: 4.2cqw; font-weight: 700; line-height: 1.1; text-align: center; }
+.bubble::after { content: ""; position: absolute; left: 12%; bottom: -3cqw; width: 5cqw; height: 5cqw; background: linear-gradient(135deg, transparent 49%, #16120f 50% 60%, #fff 61%); clip-path: polygon(0 100%, 30% 0, 100% 0); transform: scaleX(1); }
+
+.film.film { background-color: #0b1a2b; color: #fbeacb; text-align: center; }
+.film > svg, .filmPhoto { position: absolute; inset: 0; width: 100%; height: 100%; }
+.filmPhoto { filter: saturate(0.7) contrast(1.12); }
+.filmPhoto::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(8, 16, 28, 0.4), transparent 30%, rgba(8, 16, 28, 0.92) 78%); }
+.filmIntro { position: relative; padding-top: 6cqw; font-size: 3.4cqw; }
+.filmText { position: absolute; inset: auto 6cqw 5cqw; }
+.filmStar { font-size: 4cqw; font-weight: 600; }
+.film.film h1 { margin: 2cqw 0; font-family: var(--gift-didone); font-weight: 600; line-height: 1; text-wrap: balance; }
+.filmTag { font-family: var(--font-heading); font-size: 3.6cqw; font-style: italic; }
+.filmCredits { margin-top: 5cqw; font-size: 2.6cqw; line-height: 1.5; opacity: 0.85; }
+
+.travel.travel { padding: 5%; background-color: #fdf3dc; color: #17494a; text-align: center; font-family: var(--gift-grotesk); display: flex; flex-direction: column; }
+.travel > p { font-size: 5cqw; font-weight: 600; }
+.travel.travel h1 { font-family: var(--gift-grotesk); font-size: 34cqw; font-weight: 800; line-height: 0.82; letter-spacing: -0.07em; color: #d43d2a; }
+.travelArt { flex: 1; min-height: 0; margin: 4cqw 0; overflow: hidden; }
+.travelArt svg { width: 100%; height: 100%; display: block; }
+.travel.travel h2 { font-family: var(--gift-grotesk); font-size: 7cqw; font-weight: 800; letter-spacing: -0.04em; }
+.travel small { margin-top: 1.6cqw; font-size: 2.8cqw; }
+
+.book.book { background-color: #bfe0dc; color: #7a2413; text-align: center; font-family: var(--font-heading); }
+.book > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.bookTitle { position: relative; padding-top: 6cqw; }
+.bookTitle p { font-size: 6cqw; font-style: italic; }
+.book.book h1 { font-family: var(--font-heading); font-weight: 600; line-height: 1; letter-spacing: -0.03em; }
+.bookPhoto { position: absolute; left: 22%; top: 36%; width: 56%; aspect-ratio: 1; overflow: hidden; border: 2cqw solid #fdf3dc; border-radius: 50%; }
+.bookBy { position: absolute; inset: auto 0 4cqw; color: #fdf6e3; font-size: 4.4cqw; font-weight: 600; }

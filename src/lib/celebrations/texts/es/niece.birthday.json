@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Me hicieron {tío|tía} por teléfono",
+			"body": "Sonó, me lo dijeron y me puse a dar vueltas por la casa buscando las llaves que llevaba en la mano. No sabía para qué sirve {un tío|una tía}. Tú me lo has ido enseñando, sobrina, y es un trabajo precioso. Feliz cumpleaños."
+		},
+		{
+			"title": "Mi casa también tiene tu taza",
+			"body": "La del borde un poco roto, que no dejo que use nadie. No hace falta que vengas mucho para que sea tuya. Está ahí, boca abajo, esperando con buena cara. Feliz cumpleaños, sobrina. Tengo cacao y tengo tiempo."
+		},
+		{
+			"title": "Te reconocería en cualquier parte",
+			"body": "Por la manera de apoyar la barbilla, por ese «a ver» antes de empezar una historia. Entre mil personas, sobrina, me bastaría con oírte decir «a ver». Que cumplas muchos y que me los vayas contando."
+		},
+		{
+			"title": "De mí no tienes que esconderte",
+			"body": "Me puedes decir que te has equivocado, que no te apetece o que has cambiado de idea. No se me va a caer nada de las manos. Te conozco desde antes de que tuvieras opiniones, sobrina, y me gustan todas. Feliz cumpleaños."
+		}
+	],
+	"funny": [
+		{
+			"title": "Intenté ser {el tío moderno|la tía moderna}",
+			"body": "Usé una palabra tuya en una frase mía y se te atragantó el agua. Me diste unas palmaditas en la mano, con ternura. Lo he retirado de circulación, sobrina. Feliz cumpleaños. ¿«Genial» todavía está permitido o llamo a alguien?"
+		},
+		{
+			"title": "La culpa es de tus genes",
+			"body": "Hay una tendencia familiar a contar historias con las manos y tirar vasos. Te vi hacerlo la semana pasada y se me saltaron las lágrimas. Bienvenida, sobrina. Feliz cumpleaños. Hemos puesto vasos de plástico por ti y por mí."
+		},
+		{
+			"title": "Me llamas y sé que quieres algo",
+			"body": "Empieza por un «holaaa» con tres aes. Con cuatro, es delicado. Con cinco, me siento antes de contestar. Sobrina, en tu cumpleaños puedes usar todas las aes que te apetezcan. Aquí espero, con la respuesta en el sí."
+		},
+		{
+			"title": "Me vaciaste la despensa con educación",
+			"body": "«¿Puedo tomar una?» Y así, de una en una, muy correcta, se acabó el paquete. Te dije que sí veintidós veces, sobrina. No había defensa posible. Feliz cumpleaños. He comprado otro paquete y lo he dejado a tu altura."
+		}
+	],
+	"proud": [
+		{
+			"title": "Dices lo que ves",
+			"body": "Sin mala idea y sin rodeos: «ese señor habla mucho y no contesta». Nos miramos todos. Llevábamos una hora pensándolo. Me encanta tener en la familia a alguien con esa puntería, sobrina. No la pierdas. Feliz cumpleaños."
+		},
+		{
+			"title": "Lo tuyo con los libros, los bichos o el ritmo",
+			"body": "Da igual qué sea esta temporada. Te lanzas de cabeza y sales a la superficie con algo en la mano para enseñármelo. Yo de mayor pienso conservar esas ganas, sobrina, y te miro para aprender. Feliz cumpleaños."
+		},
+		{
+			"title": "Tu manera de decir que sí",
+			"body": "No es a todo. Lo piensas, tuerces un poco la boca y, cuando dices que sí, es que vienes con las dos piernas. De alguien así me fío para lo que sea, sobrina. Feliz cumpleaños y sí a todos tus planes."
+		},
+		{
+			"title": "Ibas la última y saludabas",
+			"body": "La carrera la ganó otra y tú entraste al final, levantando los brazos y dándole las gracias al público. Fue la entrada en meta más bonita que he visto, sobrina. Tengo la voz tomada desde entonces. Feliz cumpleaños."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Una corona de papel dorado",
+			"body": "Me la pusiste tú y me mandaste no quitármela. Se me olvidó que la llevaba y fui así a comprar, a la farmacia y a pagar un recibo. Me trataron de maravilla en todas partes. Aún la tengo, sobrina, un poco abollada. Feliz cumpleaños."
+		},
+		{
+			"title": "Desfile por el pasillo",
+			"body": "Con mi sombrero, mis botas y un collar de clips. Dabas la vuelta al fondo, ponías una mano en la cadera y volvías muy seria. Yo hacía de público, de música y de fotógrafo. Feliz cumpleaños, sobrina. Pido otro pase."
+		},
+		{
+			"title": "Te tocaba dormir en mi sofá",
+			"body": "Y el sofá se convertía en barco, con almohadas de proa y un calcetín de bandera. A media noche había tormenta. Por la mañana encontraba al capitán atravesado y a mí en la alfombra. Feliz cumpleaños, sobrina. Buen viento."
+		},
+		{
+			"title": "Tu nombre con vaho en la ventana",
+			"body": "Lo escribías con el dedo, con una letra al revés, y luego soplabas para que durara. Cuando te ibas y se enfriaba el cristal, a veces volvía a salir. Nunca lo limpié del todo, sobrina. Feliz cumpleaños."
+		}
+	],
+	"short": [
+		{
+			"title": "Sobrina, eres un regalo",
+			"body": "Y encima vino sin que yo hiciera nada. Feliz cumpleaños."
+		},
+		{
+			"title": "Tu {tío|tía} te espera",
+			"body": "Con merienda y sin preguntas difíciles. Feliz cumpleaños."
+		},
+		{
+			"title": "Presumo de sobrina",
+			"body": "Hasta en el ascensor. Feliz cumpleaños."
+		},
+		{
+			"title": "Holaaaaa, sobrina",
+			"body": "Hoy las aes las pongo yo. Feliz cumpleaños."
+		}
+	]
+}

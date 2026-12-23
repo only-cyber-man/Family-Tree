@@ -1,0 +1,482 @@
+{
+	"mother": {
+		"masthead": "MA",
+		"coverLead": "Sy het gesê jy gaan koud kry",
+		"coverSub": "En toe kry almal koud. ’n Volledige erkenning deur {from}",
+		"who": ["Wie is", "hierdie", "vrou?"],
+		"profile": "Sy kan in ’n vol huis hoor watter kas oopgaan. Sy sê sy rus net gou, en dan is die wasgoed skielik opgevou en staan daar iets op die stoof.",
+		"profile2": "Ons verslaggewer volg haar al ’n leeftyd lank, eers aan die hand en later per telefoon. Kritiese bronne is gesoek en nie gevind nie. Een het byna iets gesê, maar toe vra sy of hy al geëet het. Hierdie artikel is dus nie onpartydig nie, en die redaksie is nie jammer nie.",
+		"news": "Volgens {from} is daar vandag in die huis gesing, en nie almal was op dieselfde noot nie. “Julle moes nie so baie moeite gedoen het nie,” sê {name}, en kyk of daar genoeg borde is.",
+		"science": "Die “mm” waarmee sy luister, is by honderde ander mense getoets. Dit het nêrens anders gewerk nie.",
+		"comic": "Intussen, in die kombuis…",
+		"saying": "Bel as jy daar is.",
+		"tree": "Elke naam hier het iets van Ma. Kyk maar na die kenne.",
+		"memory": "Party herinneringe het nie ’n datum nie. ’n Gang met lig aan die einde, water wat iewers loop, en die wete dat Ma nog wakker is. Ek het hulle almal gehou.",
+		"coupons": [
+			["Lang oproep", "sonder “ek moet nou gaan”"],
+			["Ete aan tafel", "waarby Ma nie een keer opstaan nie"],
+			["“Ma was reg”", "hardop, met getuies"]
+		],
+		"back": "Volgende uitgawe: dieselfde tyd, volgende jaar. Ons bring self die koek."
+	},
+	"father": {
+		"masthead": "PA",
+		"coverLead": "“Dis nie stukkend nie, dis net los”",
+		"coverSub": "Baie meters kleeflint, van naby bekyk deur {from}",
+		"who": ["Die man", "met die", "flits"],
+		"profile": "Hy ken ’n korter pad, ’n beter knoop en presies die regte tyd om die vleis om te draai. Vra hoe dit gaan, en hy vertel hoe dit met die geut gaan.",
+		"profile2": "Ons span het hom ’n hele dag lank dopgehou. Hy het twee keer oor die weer gepraat, een keer oor bande, en toe iemand hartseer was, het hy sonder ’n woord ’n stoel nader getrek. Ons fotograaf het dit misgeloop. Hy moes ook help dra.",
+		"news": "{from} berig dat {name} vandag niks mag regmaak nie. Teen druktyd is hy nietemin in die garage gesien. “Ek kyk net,” was al kommentaar.",
+		"science": "Een knik van hierdie man weeg net soveel as drie toesprake van ander mense. Die skaal is twee keer nagegaan.",
+		"comic": "Intussen, by die vuur…",
+		"saying": "Ry versigtig.",
+		"tree": "Goed gebou, Pa. Dit staan almal nog regop.",
+		"memory": "Party dae hou ’n mens sonder om te weet hoekom. Pa se voetstappe op die gruis, die geklingel van sleutels, en skielik was alles in die huis op sy plek. Daardie klank het ek nog.",
+		"coupons": [
+			["Middagslapie", "en niemand vat die afstandbeheer nie"],
+			["Paar hande om te help", "wat die lig regtig stil hou"],
+			["Ou grap", "met ’n eerlike lag aan die einde"]
+		],
+		"back": "Volgende jaar weer. Los solank die geut."
+	},
+	"grandmother": {
+		"masthead": "OUMA",
+		"coverLead": "“Daar is niks in die huis nie” en ander fabels",
+		"coverSub": "Ons tel vyf soorte tert. Ondersoek deur {from}",
+		"who": ["Die vrou", "agter die", "beskuitblik"],
+		"profile": "Sy groet by die voordeur, by die hek en deur die karvenster, en by elkeen kom daar nog iets te ete by. Niemand het nog ooit met leë hande by haar weggery nie.",
+		"profile2": "Ons korrespondent het die beste sitplek gekry, die een langs haar, met die kussing. Daar het die tyd gaan stilstaan. Eers was daar tee, toe stories, toe die verhaal agter die stories. Ons moes drie uur gelede al teruggewees het. Ons het gevra of ons môre weer mag kom.",
+		"news": "{from} meld dat {name} vandag glo net “iets kleins” voorberei het. Die tafel moes langer gemaak word. ’n Buurman het toevallig kom suiker leen en gebly.",
+		"science": "Een druk van haar verlaag alle bekende soorte kommer. Die navorsers het die proef uit eie beweging herhaal.",
+		"comic": "Intussen, by die beskuitblik…",
+		"saying": "Vat nog, daar is baie.",
+		"tree": "Kyk net, Ouma. Alles uit een steggie.",
+		"memory": "Party plekke bly heel in ’n mens se kop. Ouma se kombuis is so een: die lappie oor die deeg, die lig op die tafel, en ’n stoel wat klaar vir my uitgetrek is. Ek gaan sit nog dikwels daar.",
+		"coupons": [
+			["Kuier sonder horlosie", "foon in die sak, skoene uit"],
+			["Bord vol", "sonder om een keer nee te sê"],
+			["Middag se fotoalbums", "met al die name, van voor af"]
+		],
+		"back": "Volgende jaar weer hier. Hou asseblief vir ons ’n stukkie eenkant."
+	},
+	"grandfather": {
+		"masthead": "OUPA",
+		"coverLead": "Hy het gesê dit gaan Donderdag reën",
+		"coverSub": "Dit het. ’n Gesprek onder die afdak met {from}",
+		"who": ["Die legende", "met die", "knipmes"],
+		"profile": "Hy het ’n mening oor wolke, ’n stelsel vir tou en ’n sak waarin daar altyd iets vir ’n kind is. Hy stap stadig, want anders sien ’n mens mos niks.",
+		"profile2": "Ons wou hom tien vrae vra. By die tweede een het hy begin vertel van ’n rivier in vloed, en toe het niemand meer aan die ander agt gedink nie. Die storie het intussen gegroei, sê die familie. Die rivier ook. Ons het elke woord neergeskryf, en ons glo almal.",
+		"news": "{name} het vandag die beste stoel op die stoep ingeneem en gee dit nie prys nie. {from} was ter plaatse en berig dat die skare tevrede is.",
+		"science": "Hy steek altyd die regte kant toe af by ’n vurk in die pad. Dit is nie geluk nie. Ons het dit agt keer probeer.",
+		"comic": "Intussen, op die stoep…",
+		"saying": "Toe maar, dit kom reg.",
+		"tree": "Oupa het ’n boom geplant. Ons sit daarin.",
+		"memory": "Van die stories onthou ek nie altyd die einde nie. Ek onthou Oupa se stem, die stoel wat kraak, en hoe die skemer om ons kom sit het om ook te luister. Dit was genoeg.",
+		"coupons": [
+			["Stap om die blok", "op Oupa se tempo"],
+			["Storie met alle draaie", "en niemand sê “ons ken dit al” nie"],
+			["Potjie dambord", "waarin ek regtig probeer"]
+		],
+		"back": "Die volgende uitgawe kom oor ’n jaar, as die miere reg is."
+	},
+	"partner_f": {
+		"masthead": "LIEFLING",
+		"coverLead": "Sy neem net een skyfie. Dan nog een",
+		"coverSub": "’n Verliefde verslag deur {from}, met ’n eie bord op die tafel",
+		"who": ["Sy lag,", "en ek", "is weg"],
+		"profile": "Sy lees die einde van ’n boek eerste en sê dit is om voor te berei. Sy ken my gesig beter as ek, en sy weet wat ek wil eet voordat ek honger is.",
+		"profile2": "Ons redakteur is hopeloos bevooroordeeld en het dit al op die eerste bladsy erken. Tog is die feite nagegaan: die lag is eg, die koue voete ook, en die kamer word werklik ligter as sy inkom. Pogings om afstand te bewaar het telkens op die bank geëindig, onder een kombers.",
+		"news": "{name} het vanoggend geglimlag, en {from} het iets laat val. Dit is al die soveelste keer. Deskundiges verwag nie dat dit gaan verbeter nie.",
+		"science": "Hoe langer ’n mens haar ken, hoe meer is daar om te ontdek. Dit druis in teen alles wat ons van studie weet.",
+		"comic": "Intussen, onder die kombers…",
+		"saying": "Kom kyk gou hier!",
+		"tree": "En dit het begin met een kyk van jou, my lief.",
+		"memory": "Dit was nie een van die groot dae nie. Jy het teen die toonbank gestaan en iets vertel, met ’n teelepel in jou hand, en ek het skaars geluister. Ek het gedink: hier wil ek bly.",
+		"coupons": [
+			["Oggend in die bed", "met koffie wat na jou toe kom"],
+			["Aand sonder skerms", "net jy, ek en die lang gesprek"],
+			["Laaste happie", "van my bord, sonder ’n sug"]
+		],
+		"back": "Ek teken in vir al die volgende uitgawes. Lewenslank."
+	},
+	"partner_m": {
+		"masthead": "MY LIEF",
+		"coverLead": "Hy sê hy is nie verdwaal nie",
+		"coverSub": "En dis waar: hy is presies waar ek hom wil hê. Deur {from}",
+		"who": ["Hierdie man", "is nie", "te koop nie"],
+		"profile": "Hy soek sy bril met sy bril op. Hy sing net in die stort, en dan vir die hele buurt. As hy omdraai en glimlag, vergeet ’n mens wat jy wou sê.",
+		"profile2": "Hierdie profiel moes een bladsy lank wees. Ons redakteur het agt ingehandig, met ’n afdeling oor sy hande en ’n voetnoot oor sy nek. Ons het probeer sny. Elke keer het iemand gesê: nee, dit is die mooiste deel. Wat volg, is die kort weergawe.",
+		"news": "{from} bevestig dat {name} vandag bederf gaan word en dat verset nutteloos is. “Dis regtig nie nodig nie,” het hy gesê, en gaan sit.",
+		"science": "Sy skouer pas presies by een sekere kop. Die kans hierop is so klein dat ons die berekening ingeraam het.",
+		"comic": "Intussen, in die stort…",
+		"saying": "Los dit, ek maak dit reg.",
+		"tree": "Jy en ek, en kyk net wat het daarvan gekom.",
+		"memory": "Ons het in die donker gery en nie gepraat nie. Jou hand het van die ratte af na myne gekom en daar gebly tot by die volgende stopstraat. Meer het nie gebeur nie. Ek dink steeds daaraan.",
+		"coupons": [
+			["Rugkrap", "tot jy sê dis genoeg"],
+			["Saterdag sonder lysie", "ook nie ’n kleintjie nie"],
+			["Dans in die kombuis", "jy kies die liedjie"]
+		],
+		"back": "Volgende jaar dieselfde man op die voorblad. Die redakteur weier enige ander."
+	},
+	"daughter": {
+		"masthead": "MEISIEKIND",
+		"coverLead": "Sy het ’n beter idee",
+		"coverSub": "En {from} het intussen geleer om eers te luister",
+		"who": ["Pasop,", "sy het", "planne"],
+		"profile": "Haar eerste vraag was “hoekom”, en die antwoord was nie goed genoeg nie. Sy dra haar hart waar almal dit kan sien en haar wil net daaronder.",
+		"profile2": "Hierdie blad volg haar van die heel eerste dag af. Ons het gesien hoe sy val, opstaan, die sypaadjie die skuld gee en dit weer probeer. Ons argief is vol tekeninge, briefies en een klein sokkie. Die redaksie bestaan uit mense wat haar liefhet, en dit wys.",
+		"news": "Trots gemeet tot in die volgende straat: {from} kon vandag nie ophou vertel van {name} nie. Die bure ken die stories al en vra beleefd vir nog.",
+		"science": "Ons het probeer bereken hoeveel sy vir haar mense beteken. Die rekenaar het gevra of ons ernstig is.",
+		"comic": "Intussen, midde-in ’n plan…",
+		"saying": "Ek kan dit self doen.",
+		"tree": "Kyk hoe mooi groei dit van jou af verder.",
+		"memory": "Jy het in die deur gestaan met iets agter jou rug en gesê ek moet raai. Ek onthou nie meer wat dit was nie. Ek onthou jou gesig, en dat ek gedink het: stadig, tyd, asseblief.",
+		"coupons": [
+			["Luisterbeurt", "sonder raad, net met koekies"],
+			["Rit na enige plek", "en jy kies die musiek"],
+			["“Ons doen dit jou manier”", "op skrif, met handtekening"]
+		],
+		"back": "Ons grootste storie loop nog. Vervolg volgende jaar."
+	},
+	"son": {
+		"masthead": "MY SEUN",
+		"coverLead": "“Wat eet ons?” Die volledige onderhoud",
+		"coverSub": "Vrae deur {from}, antwoorde deur ’n mond vol brood",
+		"who": ["Daar gaan", "hy, met", "my hart"],
+		"profile": "Hy sê die dag was “goed” en vertel dan drie weke later wat regtig gebeur het. Hy maak goed oop om te kyk hoe hulle werk. Die meeste gaan weer toe.",
+		"profile2": "Ons het om ’n lang onderhoud gevra en vier woorde gekry, waarvan een ’n skouerophaal was. Ons moes dus na ander bewyse kyk: ’n deur wat hy vir iemand oophou, ’n vinnige drukkie, die laaste stuk koek wat hy tog laat staan het. Die saak is duidelik. Hy is goud.",
+		"news": "{name} het vandag die kombuis binnegekom en die yskas het gesug. {from} het klaar ekstra brood gekoop en noem die stemming uitstekend.",
+		"science": "Sokkies verdwyn in sy nabyheid teen ’n vaste tempo. Glimlagte verskyn vinniger. Netto is dit pure wins.",
+		"comic": "Intussen, voor die yskas…",
+		"saying": "Is daar nog?",
+		"tree": "Dit gaan verder, my seun, en dit begin hier by jou.",
+		"memory": "Dit was al donker en jy wou nog nie inkom nie. Ek het nie weer geroep nie. Ek het op die trappie gaan sit en gekyk hoe jy klaarmaak waarmee jy besig was. Ek was so bly jy is myne.",
+		"coupons": [
+			["Gunstelingkos", "’n dubbele porsie, sonder vrae"],
+			["Uur saam", "ons bou, speel of staar na niks"],
+			["Reddingsdiens", "dag of nag, sonder preek"]
+		],
+		"back": "Oor ’n jaar weer. Ons koop solank nog brood."
+	},
+	"sister": {
+		"masthead": "SUS",
+		"coverLead": "Wie het my trui? ’n Onthulling",
+		"coverSub": "{from} noem name. Een naam, om presies te wees",
+		"who": ["My sus,", "die een", "en enigste"],
+		"profile": "Sy ken al die geheime, ook dié wat ek self al vergeet het. Sy kan met een wenkbrou ’n hele gesprek voer, en ek verloor dit elke keer.",
+		"profile2": "Die redaksie het beloof om haar met respek te behandel. Dit was voordat ons die ou foto’s gekry het. Ná onderhandelinge, waartydens sy ook ’n paar foto’s van die redakteur op die tafel gesit het, publiseer ons net die mooi goed. Daar was gelukkig baie.",
+		"news": "{name} en {from} het glo net gou gebel. Die lyn was vier uur lank beset. Oor die inhoud weier albei kommentaar, en albei lag nog.",
+		"science": "Sy hoor in twee woorde dat iets fout is. Ons toestel van drie miljoen rand het elf woorde nodig.",
+		"comic": "Intussen, agter ’n toe deur…",
+		"saying": "Ek sê mos.",
+		"tree": "Alles van jou af, sus. Geen wonder dit raas so nie.",
+		"memory": "Ons het eenkeer so gelag dat nie een van ons meer kon sê waaroor dit gaan nie. Elke keer as dit stil word, het een van ons weer begin. My maag onthou dit nog.",
+		"coupons": [
+			["Kaskeuse", "vat wat jy wil, ek kyk weg"],
+			["Skindersessie", "wat nooit plaasgevind het nie"],
+			["Laaste woord", "geldig vir presies een argument"]
+		],
+		"back": "Tot volgende jaar. Bring die trui saam."
+	},
+	"brother": {
+		"masthead": "BOET",
+		"coverLead": "Hy het begin. Die bewyse op bladsy 3",
+		"coverSub": "Die ander kant van die storie, volgens {from}",
+		"who": ["Skuldig", "tot die", "teendeel"],
+		"profile": "Hy antwoord op ’n lang, ernstige boodskap met ’n duim. En dan staan hy ’n halfuur later voor die deur, met pastei, en vra waar die probleem is.",
+		"profile2": "Vir hierdie profiel is vriende, familie en een voormalige afrigter genader. Almal het begin lag voordat hulle iets kon sê. Uiteindelik was hulle dit eens: as jy vasval in die modder, is hy die een wat jy bel. Hy sal eers ’n foto neem, maar dan stoot hy.",
+		"news": "In ’n skokwending het {from} vandag erken dat {name} eintlik ’n goeie ou is. Die verklaring is glo onder die invloed van koek afgelê.",
+		"science": "Hy kan ’n sak skyfies van drie kamers ver hoor oopgaan. Vir “help gou dra” is hy, vreemd genoeg, doof.",
+		"comic": "Intussen, aan die ander kant…",
+		"saying": "Dit was nie ek nie.",
+		"tree": "Kyk net, boet. En jy het gesê jy doen niks.",
+		"memory": "Jy het die flits gedra en ek het gedra wat jy gesê het ons nodig gaan hê. Ons het niks daarvan gebruik nie. Maar vir een aand was ons ontdekkers, en jy het geweet waarheen.",
+		"coupons": [
+			["Hulp met trek", "ook as daar trappe is"],
+			["Voorste sitplek", "sonder om eers te hardloop"],
+			["Ware kompliment", "nie herhaalbaar nie, luister goed"]
+		],
+		"back": "Volgende jaar gee ons hom ’n kans om te antwoord. Dalk."
+	},
+	"granddaughter": {
+		"masthead": "HARTLAM",
+		"coverLead": "Sy kom in, en die gordyne staan op aandag",
+		"coverSub": "’n Eksklusiewe blik deur ’n baie trotse {from}",
+		"who": ["Ons eie", "klein", "sonskyn"],
+		"profile": "Sy vra waarom iets altyd so gedoen word, en dan weet niemand nie. Sy gee drukkies met aanloop. As sy weer weg is, lê daar haarrekkies op die vreemdste plekke.",
+		"profile2": "Die foto’s in hierdie uitgawe kom uit ’n beursie, waar hulle elke dag aan vreemdelinge gewys word. Ons het vir die eienaar gevra of daar dalk ook ’n swak foto is, vir balans. Daar was ’n lang stilte. Toe is ons gevra om te loop. Ons het verskoning gevra en nog foto’s gekry.",
+		"news": "Volgens {from} het {name} vandag weer iets gesê wat neergeskryf moes word. Die boekie is byna vol en ’n tweede een is reeds aangekoop.",
+		"science": "Haar foto is in een week aan 214 mense gewys. Nie een kon ’n mooier kleinkind noem nie. Hulle mag ook nie.",
+		"comic": "Intussen, voor die spieël…",
+		"saying": "Mag ek help?",
+		"tree": "Uit so ’n mooi takkie kom mooi blare.",
+		"memory": "Jy het stil langs my kom sit en jou kop teen my arm laat sak, sonder om iets te wil hê. Ek het my tee koud laat word. Jy weet nie hoe ryk ’n mens van so iets word nie.",
+		"coupons": [
+			["Bakdag", "jy lek die lepel én die bak"],
+			["Geheim", "wat ek graf toe neem"],
+			["Bederf sonder perke", "jou ouers hoef dit nie te weet nie"]
+		],
+		"back": "Ons spaar solank bladsye op. Sy sal hulle volgende jaar nodig hê."
+	},
+	"grandson": {
+		"masthead": "MAATJIE",
+		"coverLead": "Hy het “niks” in sy sakke nie",
+		"coverSub": "Die inhoud is nou bekend. {from} was daar toe hulle leeggemaak is",
+		"who": ["Hy is hier,", "bêre die", "porselein"],
+		"profile": "Hy kom by die agterdeur in, vat wat op die tafel staan en vra dan eers of hy mag. Niemand het nog ooit nee gesê nie. Dit sou ook te laat wees.",
+		"profile2": "Hierdie blad het ’n eenvoudige beleid oor hom: hy is reg, hy is honger, en wie kla, moet buite gaan speel. Lesers wat dink dit is oordrewe, word genooi om vyf minute lank langs hom te sit. Die meeste skryf daarna terug. Hulle wil weet of hy weer kom.",
+		"news": "Drie sakke lemoene, een bal op die dak: {name} was hier. {from} beskryf die skade as heerlik en het klaar gevra wanneer hy terugkom.",
+		"science": "Hy eet twee keer soveel as wat in hom pas. Fisici is ingelig. Sy grootouers was nie verbaas nie.",
+		"comic": "Intussen, op die dak…",
+		"saying": "Kyk wat kan ek doen!",
+		"tree": "Klim maar, my kind. Die takke hou.",
+		"memory": "Jy het vir my iets verduidelik, met jou hande en jou hele lyf, en ek het nie alles gevolg nie. Ek het net geknik en gekyk. So wil ek jou onthou, dink ek toe, al groei jy hoe vinnig.",
+		"coupons": [
+			["Nog een speletjie", "ook as dit al laat is"],
+			["Avontuur", "met toebroodjies en vuil skoene"],
+			["Pannekoekstapel", "so hoog soos jy durf"]
+		],
+		"back": "Volgende jaar weer. Die bal is dan seker af van die dak."
+	},
+	"mother_in_law": {
+		"masthead": "SKOONMA",
+		"coverLead": "Die beste ding wat saam met die liefde gekom het",
+		"coverSub": "’n Bedankbrief wat te lank geword het, deur {from}",
+		"who": ["Twee families,", "een groot", "tafel"],
+		"profile": "Sy onthou hoe elkeen sy eiers eet. Sy skuif die sout nader voordat iemand vra en maak of sy nie sien wie die tweede stuk poeding vat nie.",
+		"profile2": "Ons is met notaboek en al na haar toe, en daar het sy vir ons skottelgoed gegee om af te droog. Binne tien minute het ons van onsself vertel. So werk sy: ’n mens kom as gas en gaan weg as iemand wat weet waar die lepels bly. Die notaboek lê nog daar.",
+		"news": "{from} is vandag met ’n potlood by {name} se resepteboek betrap. “Vra maar net,” sê sy, en gee toe ’n heel ander een.",
+		"science": "Welkom is by haar deur gemeet, twee sekondes voordat iemand geklop het. Ons kan dit nie verklaar nie.",
+		"comic": "Intussen, by die eettafel…",
+		"saying": "Neem gerus nog.",
+		"tree": "Dankie vir hierdie boom, en vir die tak wat ek mag deel.",
+		"memory": "Daar was ’n oomblik, tussen die koffie en die groet, toe Skoonma sommer my kraag reggetrek het. Niemand anders het dit gesien nie. Ek het regop huis toe gegaan.",
+		"coupons": [
+			["Middag uit", "net ons twee, sonder haas"],
+			["Kombuisdiens", "en alles kom op die regte plek"],
+			["Blommetjie", "op ’n heel gewone dag"]
+		],
+		"back": "Volgende jaar weer, met beter foto’s van almal wat kou."
+	},
+	"father_in_law": {
+		"masthead": "SKOONPA",
+		"coverLead": "“Het julle maklik gery?” en ander groot vrae",
+		"coverSub": "{from} antwoord eindelik volledig, met roete en brandstof",
+		"who": ["Min gesê,", "alles", "bedoel"],
+		"profile": "Hy skud ’n mens se hand asof hy die gewig daarvan wil weet. Daarna is dit klaar, en kry jy ’n stoel, ’n bord en ’n mening oor die pad.",
+		"profile2": "Vir ’n eerlike beeld het ons een aand lank langs hom by die vuur gestaan. Hy het vier sinne gesê. Die derde een was snaaks, en die vierde het oor sy kinders gegaan, en toe moes hy skielik hout gaan haal. Ons dink dit is alles wat ’n leser hoef te weet.",
+		"news": "Die waterpas is weer in gebruik: {name} het vandag na {from} se rak kom kyk. Hy het lank gestaan, een oog toegemaak en gesê: “Dit sal hou.”",
+		"science": "Sy geduld met skoonkinders en kruiwaens is getoets tot die toets opgehou het. Hy was toe nog kalm.",
+		"comic": "Intussen, by die sleepwa…",
+		"saying": "Watter pad het julle gekom?",
+		"tree": "Stewige stam. Ek leun graag hier.",
+		"memory": "Skoonpa het vir my die heel koppie aangegee en self die een met die barsie gevat. Ons het gekyk hoe die dag verbygaan. Ek het geweet dit was nie toevallig nie.",
+		"coupons": [
+			["Helper met handskoene", "wat nie raad gee nie"],
+			["Aand by die vuur", "Skoonpa hou die tang"],
+			["Geleende goed terug", "skoon, en met dankie"]
+		],
+		"back": "Volgende uitgawe oor ’n jaar. Ons ry met die grootpad."
+	},
+	"godmother": {
+		"masthead": "PEETMA",
+		"coverLead": "Geen towerstaf nie, en tog werk dit",
+		"coverSub": "Jare se bewyse, versamel deur ’n dankbare {from}",
+		"who": ["Sy het", "ja gesê", "vir my"],
+		"profile": "Sy verskyn op die regte oomblik, sonder rook of vonke, meestal met iets in ’n bruin papiersak. Sy vra een vraag, en dit is altyd die regte een.",
+		"profile2": "In die sprokies kry die peetma een bladsy, swaai haar arm en verdwyn. Ons vind dit onverskoonbaar. Hierdie een het gebly vir die gewone hoofstukke ook: die skewe tande, die groot woorde, die planne wat nie gewerk het nie. Ons gee haar dus die hele tydskrif.",
+		"news": "Geen koets, geen pampoen: {name} het vandag met gewone skoene opgedaag en is dadelik omhels. {from} noem dit die beste intog van die jaar.",
+		"science": "Haar pos het geen salaris, geen kantoor en geen verlof nie. Sy is nog nooit een dag afwesig aangeteken nie.",
+		"comic": "Intussen, sonder towerstaf…",
+		"saying": "Vertel my alles.",
+		"tree": "Hier is Peetma se eie boom. Ek hang eenkant, en ek hang lekker.",
+		"memory": "Peetma het my jas toegeknoop en by die boonste knoop vir ’n oomblik gestop en na my gekyk, asof daar iets was om te onthou. Ek het nie geweet wat nie. Ek dink nou dit was ek.",
+		"coupons": [
+			["Geheime vergadering", "met koek en sonder notule"],
+			["Goeie nuus", "Peetma hoor dit eerste"],
+			["Uitstappie", "hierdie keer op my"]
+		],
+		"back": "Middernag slaan, en ons is steeds hier. Tot volgende jaar."
+	},
+	"godfather": {
+		"masthead": "PEETPA",
+		"coverLead": "Die man wat nooit gevra het waarom nie",
+		"coverSub": "Hy het net sy sleutels gevat. Onthul deur {from}",
+		"who": ["Stil", "op die", "agtergrond"],
+		"profile": "Hy gee raad net as jy dit twee keer vra, en dan in een sin. Op foto’s staan hy heel agter. As iets misloop, staan hy skielik heel voor.",
+		"profile2": "Ons redaksie het verwag om ’n geheimsinnige figuur in ’n donker kamer te ontmoet. Hy het in die son gesit en ertjies uitgedop. Hy het ons laat help. Eers op pad terug het ons agtergekom dat ons al ons probleme genoem het, en dat drie daarvan opgelos is.",
+		"news": "{name} het vandag ’n groot pakkie vir {from} gebring “omdat dit op die pad was”. Volgens die kaart was dit nie op enige pad nie.",
+		"science": "As hy sê “ons maak ’n plan”, daal ’n mens se polsslag. Die plan self was by geen toets nodig nie.",
+		"comic": "Intussen, half in die skadu…",
+		"saying": "Ons maak ’n plan.",
+		"tree": "’n Hele boom, en Peetpa het nog plek gehad vir my.",
+		"memory": "Almal het gelyk gepraat, en Peetpa het oor hulle koppe heen vir my geknipoog. Net een keer. Ek het die res van die middag geweet dat ek ’n bondgenoot in die vertrek het.",
+		"coupons": [
+			["Kop koffie", "en ek vra hierdie keer die vrae"],
+			["Guns", "sonder om te sê waarvoor"],
+			["Ereplek", "by alles wat ek vier"]
+		],
+		"back": "Volgende jaar weer. Moenie vra hoe ons dit weet nie."
+	},
+	"goddaughter": {
+		"masthead": "PEETKIND",
+		"coverLead": "Sy is nie myne nie, maar ek spog tog",
+		"coverSub": "Onverskaamde reklame deur {from}",
+		"who": ["Met trots", "aan jou", "voorgestel"],
+		"profile": "Sy lag met haar neus op ’n plooi en kan ’n mens binne een minuut ompraat. Haar bewonderaars het ’n klub. Die klub het ’n voorsitter, en die voorsitter skryf hierdie blad.",
+		"profile2": "’n Peetkind is ’n vreemde geskenk: jy kry dit klaar toegedraai van ander mense en jy hoef nooit te sê jy het so iets nie. Ons blad volg haar vordering met groot belangstelling en baie min kritiek. Lesers het gevra vir meer kritiek. Ons het gesoek. Sy knip haar brood skeef.",
+		"news": "Die klub van {name} se bewonderaars het vandag vergader. {from} is eenparig herkies as voorsitter, as die enigste een wat betyds was.",
+		"science": "Ons het haar glimlag met sonligpanele getoets. Drie huise in die straat het die hele aand krag gehad.",
+		"comic": "Intussen, by die ondersteuners…",
+		"saying": "Raai wat het gebeur!",
+		"tree": "Kyk nou net. My peetkind het ’n eie boom.",
+		"memory": "Jy het oor die gras aangehardloop gekom en eers op die laaste oomblik besluit of jy gaan stop. Jy het nie. Ek het omgeval, met jou in my arms, en ons het net so bly lê en na die wolke gekyk.",
+		"coupons": [
+			["Roomys met alles op", "ook as dit winter is"],
+			["Advies van buite", "jou ouers se weergawe apart"],
+			["Applous", "staande, op enige oomblik"]
+		],
+		"back": "Die klub vergader weer oor ’n jaar. Lidmaatskap is vol."
+	},
+	"godson": {
+		"masthead": "PEETSEUN",
+		"coverLead": "Knap gedoen, en nie by my geleer nie",
+		"coverSub": "{from} eis nietemin ’n deel van die eer",
+		"who": ["Hou hom", "dop, ek", "sê maar net"],
+		"profile": "Hy begin by die moeilike kant en lees eers daarna die instruksies. As dit misluk, haal hy sy skouers op, en as dit werk, is hy self die meeste verbaas.",
+		"profile2": "Toe hierdie blad gevra is om ’n ogie oor hom te hou, het ons gedink dit gaan ’n rustige pos wees. Ons het intussen gate toegegooi, balle gesoek en een keer ’n hoender teruggegee. Ons sou dit vir geen ander pos verruil nie. Die hoender groet ook.",
+		"news": "{from} is vandag gesien met ’n geskenk wat amper so groot soos {name} se glimlag is. Die drakrag van die tafel is vooraf nagegaan.",
+		"science": "Hy vra gemiddeld een vraag per dag waarop niemand ’n antwoord het nie. Ons departement is oor hom gestig.",
+		"comic": "Intussen, midde-in ’n proefneming…",
+		"saying": "Wag, ek wil iets probeer.",
+		"tree": "So lyk dit as ’n peetseun self wortel skiet.",
+		"memory": "Jy het my iets gewys wat jy ontdek het, en ek moes op my hurke kom om dit te sien. Ons koppe was langs mekaar. Dit was iets heel kleins, en jy het gefluister, en ek ook.",
+		"coupons": [
+			["Mal idee", "ek help, sonder om te sug"],
+			["Pizza-aand", "jy kies, ek ry"],
+			["Alibi", "een keer, vir iets onskuldigs"]
+		],
+		"back": "Oor ’n jaar meer. Ons span is reeds op soek na die hoender."
+	},
+	"aunt": {
+		"masthead": "TANNIE",
+		"coverLead": "Sy het gesê sy gaan niks sê nie",
+		"coverSub": "Bladsye 2 tot 11: wat sy toe gesê het. Opgeteken deur {from}",
+		"who": ["Die een", "met die", "harde lag"],
+		"profile": "Sy kan ’n hele kamer groet sonder om iemand oor te slaan, en elkeen dink hy is haar gunsteling. Haar handsak kan ’n klein dorp drie dae lank aan die gang hou.",
+		"profile2": "Ons moes eers teen haar bordjie “net familie” verbykom, wat toe nie bestaan nie. Almal is familie. Daar was sewe mense aan haar tafel, van wie sy vyf geken het. Teen nagereg was dit sewe uit sewe. Ons fotograaf bel haar nou nog elke Sondagaand.",
+		"news": "“Ek kan nie lank bly nie,” het {name} vanoggend om tien gesê. {from} berig dat sy teen skemer nog by die hek staan en gesels.",
+		"science": "Nuus reis deur haar vinniger as lig. Dit kom ook vriendeliker aan as wat dit vertrek het.",
+		"comic": "Intussen, op die familiegroep…",
+		"saying": "Kom binne, kom binne!",
+		"tree": "Tannie se mense. ’n Mens hoor hulle tot hier.",
+		"memory": "Tannie het my naam oor die hele grasperk geroep, met arms wat al oop was voor ek kon begin hardloop. Dit was net ’n gewone Saterdag. Ek dink daaraan as ek êrens alleen aankom.",
+		"coupons": [
+			["Vars nuus", "eerstehands en met al die name"],
+			["Vraag oor my liefdeslewe", "eerlik beantwoord, net een"],
+			["Teetyd", "ek bring die tert, vir ’n slag"]
+		],
+		"back": "Volgende jaar weer, tensy sy dit reeds vir almal vertel het."
+	},
+	"uncle": {
+		"masthead": "OOM",
+		"coverLead": "Die vis was glo só groot",
+		"coverSub": "Nuwe getuienis, en langer arms, deur {from}",
+		"who": ["Hy sê", "dis ’n", "ware storie"],
+		"profile": "Hy steek muntstukke agter kinders se ore weg en vergeet dan waar. Hy ken ’n grap vir elke geleentheid, en dit is meestal dieselfde een.",
+		"profile2": "Ons feitespan het drie van sy stories probeer bevestig. Die trekker bestaan. Die brug bestaan ook, al is dit laer as wat ons verwag het. Oor die bobbejaan duur die ondersoek voort. Wat wel vasstaan, is dat almal nader skuif as hy sê: “Luister hier.”",
+		"news": "{name} het vandag die braai oorgeneem “net om te help”. {from} en ses ander staan nou om hom en gee raad. Niemand is haastig nie.",
+		"science": "Sy grappe is getoets op 80 mense. Almal het gekreun. Almal het gevra of hy nog een het.",
+		"comic": "Intussen, langs die dam…",
+		"saying": "Luister hier…",
+		"tree": "Oom se familie. Die stories pas nie almal op die bladsy nie.",
+		"memory": "Oom het my hoed afgehaal, dit skeef teruggesit en gesê: “So ja, nou lyk jy reg.” Ek het dit die hele dag so skeef gehou en niemand toegelaat om dit reguit te trek nie.",
+		"coupons": [
+			["Dag by die water", "en ek sê ek het dit gesien"],
+			["Lagbui", "vir ’n grap van Oom se keuse"],
+			["Gehoor", "vir die storie, met pouses"]
+		],
+		"back": "Teen volgende jaar is die vis nog groter."
+	},
+	"niece": {
+		"masthead": "NIGGIE",
+		"coverLead": "Sy kry my altyd aan die praat",
+		"coverSub": "{from} wou net gou hallo sê. ’n Rekonstruksie",
+		"who": ["Kyk,", "daar is", "sy weer!"],
+		"profile": "Sy ken my wagwoord vir alles, naamlik “asseblief”. Sy vertel met geluide en gebare, en teen die einde van die storie staan die hele kamer op sy tone.",
+		"profile2": "Navrae by haar ouers het ’n lang lys van sterk punte opgelewer, en toe ’n klein stilte. By ons kantoor is daardie stilte nie bekend nie. Hier was sy nog altyd net pret. Dit is die voordeel van ’n niggie, sê kenners: jy kry die beste dele en jy gee haar moeg terug.",
+		"news": "Ooggetuies sê {from} het vandag spesiaal vir {name} geoefen om “nee” te sê. Dit het elf sekondes geduur en in koeldrank geëindig.",
+		"science": "Een besoek van haar laat ’n huis twee dae lank vrolik. Daarna is ’n opvolgdosis sterk aanbeveel.",
+		"comic": "Intussen, op pad hierheen…",
+		"saying": "Jy gaan dit nie glo nie!",
+		"tree": "My niggie, met haar eie takke. Ek bly verstom.",
+		"memory": "Jy het my hand gevat om my iets te gaan wys, en vergeet om dit te los toe ons daar was. Ek het ook niks gesê nie. Ons het seker tien minute so gestaan.",
+		"coupons": [
+			["Oornagkuier", "met bedtyd na eie keuse"],
+			["Inkopietog", "ek dra, jy wys"],
+			["Storie oor jou ouers", "die een wat hulle weglaat"]
+		],
+		"back": "Volgende jaar weer. Sy het al gesê wat op die voorblad moet kom."
+	},
+	"nephew": {
+		"masthead": "NEFIE",
+		"coverLead": "Hy het nie geval nie, hy het geland",
+		"coverSub": "Die vertelling van {from}, met sketse en pleisters",
+		"who": ["Op julle", "merke…", "Hy is weg"],
+		"profile": "Hy vra of iets gevaarlik is, en as jy ja sê, trek hy sy skoene aan. Hy groet met ’n stamp van die skouer en bedoel dit baie lief.",
+		"profile2": "Ons het vir hom ’n rustige onderhoud beplan, met glase water. Die water het nie gehou nie. Tussen die eerste en tweede vraag was hy al in ’n boom, en van daar af het hy ons uitstekende antwoorde gegee. Ons dink ernstig daaraan om al ons onderhoude so te doen.",
+		"news": "Net een ruit, en dit was al gekraak: {from} tree op as woordvoerder vir {name} en vra dat almal nou eers koek eet.",
+		"science": "Sy energie kon nog nie gemeet word nie. Die toestel is gevat, uitmekaargehaal en verbeter teruggebring.",
+		"comic": "Intussen, bo in ’n boom…",
+		"saying": "Tel hoe lank ek vat!",
+		"tree": "Kyk hoe hoog, nefie. En dit was glad nie gevaarlik nie.",
+		"memory": "Jy het op pad huis toe aan die slaap geraak met jou hand nog om iets toe. Toe dit oopval, was dit ’n eikel. Ek het dit in my sak gesit, en ek het dit nooit weggegooi nie.",
+		"coupons": [
+			["Middag in die modder", "ek was die klere"],
+			["Wedren", "met ’n eerlike voorsprong vir my"],
+			["Vraag", "wat jy nie tuis wil vra nie"]
+		],
+		"back": "Oor ’n jaar weer. Die glasmaker is ingelig."
+	},
+	"cousin_f": {
+		"masthead": "MY NIGGIE",
+		"coverLead": "Wat regtig by die familiefees gebeur het",
+		"coverSub": "Twee getuies, een weergawe. Deur {from}",
+		"who": ["Sy weet,", "en sy", "sê niks"],
+		"profile": "Sy kom by familiedae aan met een slaai en genoeg stof vir vier uur se gesels. Sy onthou wie met wie nie praat nie, en ook hoekom, en sy gaan sit reg tussen hulle.",
+		"profile2": "Hierdie blad het toegang gekry tot die gesprekke agter die gesprekke. Ons publiseer niks daarvan nie, want ons redakteur kom ook daarin voor. Ons kan net sê dat haar gesig by lang toesprake in ’n museum hoort, en dat ’n mens nie moet drink terwyl jy daarna kyk nie.",
+		"news": "{name} en {from} is vandag gevra om nie langs mekaar te sit nie. Hulle het toe oorkant mekaar gaan sit. Dit was erger.",
+		"science": "Twee niggies kan met net hul oë ’n uur lank praat. Ons vertaler het ná vyf minute rooi in die gesig geloop.",
+		"comic": "Intussen, buite hoorafstand…",
+		"saying": "Kom gou saam buitentoe.",
+		"tree": "Jou tak van die familie. Die gesellige een, soos bekend.",
+		"memory": "Ons het tussen die geparkeerde karre gestaan omdat dit binne te warm was, en gepraat tot iemand ons kom soek het. Toe het ons nog vyf minute gevra. Ek sou weer.",
+		"coupons": [
+			["Ontsnapping", "uit een toespraak na keuse"],
+			["Kuier sonder rede", "sonder troue of feesdag"],
+			["Skermskoot gratis", "maar jy het dit nie van my nie"]
+		],
+		"back": "Tot by die volgende familiedag. Ek hou vir jou ’n plek."
+	},
+	"cousin_m": {
+		"masthead": "NEEF",
+		"coverLead": "Neef verloor nie, hy “laat ander wen”",
+		"coverSub": "Die telbord praat egter duidelik, skryf {from}",
+		"who": ["Dis nie", "my skuld,", "dis my neef"],
+		"profile": "Hy daag altyd met ’n bal op, en met ’n rede waarom dit nie sy skuld was nie. Gee hom ’n vuur en ’n stoel, en hy bly tot die laaste kool.",
+		"profile2": "Vir hierdie uitgawe is alle ou uitslae uit die argief gehaal: krieket, kaarte, wie die meeste vetkoek kon eet. Die syfers word deur beide partye betwis. ’n Onafhanklike kommissie het ondersoek ingestel, gebly vir die braai, en toe self om ’n beurt gevra.",
+		"news": "Die herontmoeting van {name} en {from} is vandag met ’n slag op die rug beklink. Albei het gesê dit was nie seer nie.",
+		"science": "Die sin “kyk hier” is by hom altyd deur ’n knal gevolg. Ons staan nou agter glas.",
+		"comic": "Intussen, op die agterplaas…",
+		"saying": "Nog een rondte.",
+		"tree": "Goeie span, neef. En jy het nie eers gekies nie.",
+		"memory": "Dit was al koel en die ander het ingegaan. Ons het nog op die muurtjie gesit, voete wat teen die stene skop, en niks gesê wat ek kan onthou nie. Tog het ek dit gehou.",
+		"coupons": [
+			["Herkansing", "in enige spel, jou reëls"],
+			["Tjop van die rooster af", "voordat die ander kom"],
+			["Belofte om te kuier", "en hierdie keer met ’n datum"]
+		],
+		"back": "Volgende jaar tel ons weer van nul af."
+	}
+}

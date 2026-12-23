@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "¿Y tú, papá, cómo estás?",
+			"body": "Siempre contestas «bien, tirando» y cambias de tema antes de que respire. Hoy, Día del Hombre, te lo pregunto otra vez y me quedo sin decir nada hasta que contestes. Puede ser largo. Puede no ser «bien». Aquí estoy."
+		},
+		{
+			"title": "Se te metió algo en el ojo",
+			"body": "Fue en aquella película, la del perro que vuelve. Te frotaste la cara y culpaste al polvo. Yo no dije nada, pero me acerqué un poco en el sofá. Me gustó mucho mi padre en ese momento. Feliz Día del Hombre, y que haya polvo cuando haga falta."
+		},
+		{
+			"title": "Tus amigos de toda la vida",
+			"body": "Cuando te juntas con ellos te cambia la risa y te sale un apodo que en casa no usamos. Por un rato no eres padre de nadie. Me encanta verlo desde lejos. Ojalá este Día del Hombre te traiga una de esas llamadas largas."
+		},
+		{
+			"title": "Deja la caja en el suelo",
+			"body": "No tienes que poder con todo, papá. Te lo digo porque a lo mejor nadie te lo ha dicho en voz alta. La levantamos entre dos, o mañana, o nunca. Te quiero igual con los brazos vacíos. Feliz Día del Hombre."
+		}
+	],
+	"funny": [
+		{
+			"title": "El hombre y la ferretería",
+			"body": "Entraste por un tornillo y saliste cuarenta minutos después, sin el tornillo, con una linterna y una nueva visión del mundo. Te esperamos en la puerta con paciencia y con frío. Feliz Día del Hombre, papá. ¿Y el tornillo?"
+		},
+		{
+			"title": "El árbitro no te oye",
+			"body": "Está en la tele, papá, a cientos de kilómetros. Aun así le has explicado su error con argumentos, con las manos y levantándote. Un día va a girarse hacia la cámara para pedirte perdón. Feliz Día del Hombre."
+		},
+		{
+			"title": "Mirar la nevera abierta",
+			"body": "Hay una técnica que he heredado de ti: abrir, contemplar, suspirar, cerrar. A los cinco minutos, repetir por si ha cambiado algo. No ha cambiado nada, papá. Ni falta que hace. Feliz Día del Hombre de tu colega de contemplación."
+		},
+		{
+			"title": "Silbas antes de avisar",
+			"body": "Si silbas la canción entera, va todo bien. Si silbas tres notas y paras, se ha roto algo y estás decidiendo a quién se lo cuentas. Lo sabe toda la familia menos tú. Feliz Día del Hombre, papá. Hoy te deseo la canción entera."
+		}
+	],
+	"proud": [
+		{
+			"title": "Pediste ayuda",
+			"body": "Marcaste un número y dijiste «mira, no sé cómo hacer esto». Lo hiciste delante de mí, sin bajar la voz. No sabes lo que me ahorraste en la vida con esa llamada, papá. Es de lo más valiente que te he visto. Feliz Día del Hombre."
+		},
+		{
+			"title": "El que se queda a recoger",
+			"body": "Cuando se acaba la fiesta y los demás buscan el abrigo, tú ya estás apilando sillas y hablando con alguien de cualquier cosa. Nadie te lo pide nunca. Yo te miro y pienso: ese es el mío. Feliz Día del Hombre, papá."
+		},
+		{
+			"title": "Y toma la sal",
+			"body": "Me he ido enterando por otros de los favores que has hecho. Tú no los mencionas ni cuando salen en la conversación: miras el plato y pides la sal. Pues en el Día del Hombre sí se mencionan, papá. Me siento {orgulloso|orgullosa} de ti."
+		},
+		{
+			"title": "Fuerte y suave",
+			"body": "Hay quien dedica la vida a elegir una de las dos cosas. Tú abres un frasco imposible y con esa misma mano sacas una astilla sin que duela. De ti aprendí que no había que elegir. Feliz Día del Hombre, papá."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Tu reloj en mi muñeca",
+			"body": "Me lo dejabas un rato y me llegaba casi al codo. Yo no miraba la hora, me lo acercaba al oído. Tac, tac, tac. Ese ruidito me ha parecido siempre el sonido de que hay alguien al cargo. Feliz Día del Hombre, papá."
+		},
+		{
+			"title": "«Espera, que ahora viene lo bueno»",
+			"body": "Tus canciones no se ponían de fondo. Se escuchaban contigo, sin hablar, y en ese momento exacto levantabas un dedo y cerrabas los ojos. Yo te miraba a ti. Todavía hoy, cuando viene lo bueno, levanto el dedo. Feliz Día del Hombre, papá."
+		},
+		{
+			"title": "El chaquetón detrás de la puerta",
+			"body": "Me metía debajo para esconderme y nadie me encontraba, o eso decías tú muy alto por toda la casa. Olía a calle, a madera y a algo que solo eras tú. Era el mejor escondite del mundo. Feliz Día del Hombre, papá."
+		},
+		{
+			"title": "Me dejabas sujetar la linterna",
+			"body": "Tú debajo del fregadero y yo alumbrando, casi siempre donde no era. «Un poco más a la izquierda. Ahí. Perfecto.» No entendí nada de tuberías. Entendí que me necesitabas, y eso me duró semanas. Feliz Día del Hombre."
+		}
+	],
+	"short": [
+		{
+			"title": "Un hombre bueno",
+			"body": "Con eso está dicho todo, papá. Feliz Día del Hombre."
+		},
+		{
+			"title": "Te lo digo de frente",
+			"body": "Te admiro, papá. Ya puedes cambiar de tema."
+		},
+		{
+			"title": "19 de noviembre",
+			"body": "Hoy no arreglas nada, papá. Hoy te dejas querer."
+		},
+		{
+			"title": "De quien te mira desde siempre",
+			"body": "Y sigue aprendiendo. Feliz Día del Hombre, papá."
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "The girl in the old photograph", "body": "One sock down, squinting, about to run off somewhere. I’ve got her chin, I think. I always want to ask her what happened next, and then I remember that I can ask you. Happy Women’s Day, Grandma." },
+		{ "title": "You do your lipstick for us", "body": "It’s only family, and still you go to the mirror before you open the door. I used to think it was a habit. I think now it’s a compliment. Happy Women’s Day, Grandma. You look lovely." },
+		{ "title": "Cold hands, come here", "body": "You take both of mine and rub them as if you were lighting a fire. You did it last time as well. I could have worn gloves, Grandma. I left them in my pocket on purpose. Happy Women’s Day." },
+		{ "title": "You tell me the truth softly", "body": "Other people tell me what I’d like to hear. You pat the seat, you wait till I’ve sat down, and then you tell me what you think. I’ve always gone home lighter. Happy International Women’s Day, Grandma." }
+	],
+	"funny": [
+		{ "title": "He underestimated you", "body": "He thought he’d sell you the big one with the extra guarantee. An hour later he’d given you a discount, a chair and his mother’s recipe for plums. Happy International Women’s Day, Grandma. I nearly felt sorry for him." },
+		{ "title": "“I’m not one to gossip”", "body": "Then you check the window, pull your chair in and lower your voice, and I know that the next half hour is going to be superb. Happy Women’s Day, Grandma. I’m not one to listen. Start from the beginning." },
+		{ "title": "Don’t open the door to him!", "body": "You’ve warned that poor woman in the series many times. You’ve told her loudly, from the armchair, with a biscuit. She never listens, Grandma. Happy Women’s Day from someone who, on the whole, does." },
+		{ "title": "Elbows of steel", "body": "I’ve seen you at the market when the good cherries come in. You say “excuse me, dear” so sweetly, and people simply find themselves further back. Happy Women’s Day, Grandma. I carry the bag and learn." }
+	],
+	"proud": [
+		{ "title": "You did it when it wasn’t done", "body": "People said things. You put your hat on straight and went anyway. You tell it as if it were nothing, Grandma, and I sit there with my mouth open. I’ve walked through doors you had to push. Happy Women’s Day." },
+		{ "title": "You ask what I think", "body": "And then you change your mind if it’s any good. You did that when I could barely see over the table. I’ve expected to be taken seriously ever since. Thank you for that, Grandma. Happy Women’s Day." },
+		{ "title": "Always learning something", "body": "There’s always a book face down somewhere at yours, or a word you’ve written on an envelope to look up later. You’ve never once told me you knew enough. I love that about you, Grandma. Happy Women’s Day." },
+		{ "title": "The women at our table", "body": "They speak up, they laugh with their heads back, they don’t wait to be asked. I look along the row and then I look at the end of it, at you. It’s no mystery, Grandma. Happy International Women’s Day." }
+	],
+	"nostalgic": [
+		{ "title": "Dressing up from your wardrobe", "body": "Beads to my knees, a hat over my eyes, one glove. You curtsied and asked whether Your Majesty would be taking the carriage. We had toast in it. I’ve never been so elegant since, Grandma. Happy Women’s Day." },
+		{ "title": "You taught me that song", "body": "We sang it hanging out the washing, you doing the high part with pegs in your mouth. I still only know the second verse with the pegs in. Happy Women’s Day, Grandma. I hum it at the oddest times." },
+		{ "title": "You raced me", "body": "Nobody expected it, least of all me. You put down your bag, said “to the lamp post” and went. I can still see your coat flying. You won, Grandma, and you never let me forget it. Happy Women’s Day." },
+		{ "title": "Your hand cream", "body": "It was in a tin, and you’d always taken too much, so you’d rub the rest into mine. I caught it on somebody in a queue once and nearly followed them home. Happy International Women’s Day, Grandma." }
+	],
+	"short": [
+		{ "title": "Look at you", "body": "Just look at you. Happy Women’s Day, Grandma." },
+		{ "title": "You walked so we could be cheeky", "body": "Happy International Women’s Day, Grandma. We’re very grateful." },
+		{ "title": "What a woman", "body": "I tell everyone I’m related. Happy Women’s Day, Grandma." },
+		{ "title": "Wear the good earrings", "body": "It’s Women’s Day, and you’re the occasion. Love you, Grandma." }
+	]
+}

@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Quand tu te concentres",
+			"body": "Tu mords un peu ta lèvre, tu remets la même mèche derrière ton oreille, et le monde n’existe plus. Moi, je fais semblant de chercher quelque chose dans la pièce. En ce 8 mars, je t’avoue tout : je ne cherchais rien."
+		},
+		{
+			"title": "Garde ton jardin",
+			"body": "Tes amies, tes silences, tes projets que tu ne racontes pas encore. Je n’ai pas besoin de la clé. J’aime te voir en revenir avec les joues roses. Belle journée des femmes à toi, mon amour, tout entière."
+		},
+		{
+			"title": "Ton prénom",
+			"body": "Je le dis au téléphone, dans l’escalier, dans une liste d’invités, et il me fait toujours le même effet. J’ai l’impression de prononcer un endroit où il fait bon. En cette journée des femmes, je le dis encore, rien que pour le plaisir."
+		},
+		{
+			"title": "La lumière de la salle de bains",
+			"body": "Le matin, je l’aperçois avant de t’apercevoir. J’entends l’eau, le tiroir, un bout de chanson. La journée n’a pas commencé et elle est déjà réussie. Je te souhaite un doux 8 mars, mon cœur, du premier café au dernier baiser."
+		}
+	],
+	"funny": [
+		{
+			"title": "Trahison à l’épisode six",
+			"body": "On avait dit « ensemble ». Or tu savais que le frère était vivant, je l’ai vu dans tes yeux. J’ai mené l’enquête, tu avais même refait le creux du canapé. Pour la journée des femmes, je t’accorde le pardon. Mais donne le nom du tueur."
+		},
+		{
+			"title": "Tu n’as rien à te mettre",
+			"body": "Je confirme. J’ai fait le tour du placard, je n’ai trouvé que des vêtements. J’ai aussi trouvé trois pulls à moi que je croyais perdus. Belle journée du 8 mars, mon amour. Garde le bleu, il te va mieux."
+		},
+		{
+			"title": "On devrait demander à quelqu’un",
+			"body": "Tu l’as proposé au premier carrefour. Au quatrième, tu as baissé ta vitre sans attendre mon avis. On était à deux rues. En cette journée des femmes, je te remets solennellement le plan, la boussole et la direction des opérations."
+		},
+		{
+			"title": "« Je t’écoute, continue »",
+			"body": "Tu réponds à un message, tu cherches tes clés, tu goûtes la sauce, et tu peux me répéter ma phrase au mot près. Moi, si je marche, je n’entends plus. Belle journée du 8 mars à un cerveau que la science devrait venir voir."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu ne t’es pas faite petite",
+			"body": "On t’a coupé la parole, et tu as repris ta phrase exactement là où elle s’était arrêtée. Même ton, même sourire. J’ai failli applaudir. En ce 8 mars, je le fais pour de bon. Ne laisse jamais personne finir tes phrases."
+		},
+		{
+			"title": "Ton succès me va très bien",
+			"body": "Quand on me parle de toi, on me voit prendre un air modeste comme si j’y étais pour quelque chose. Je n’y suis pour rien, c’est toi, tout ce chemin. Laisse-moi juste tenir ton manteau et être {fier|fière}. Belle journée des femmes."
+		},
+		{
+			"title": "Tu te relèves en râlant",
+			"body": "Et j’adore ça. Pas de grande phrase, pas de violons : tu jures un bon coup, tu te fais un thé, et tu recommences. Je n’ai jamais vu une force aussi drôle. Belle journée du 8 mars à la femme que j’admire le plus."
+		},
+		{
+			"title": "Avec toi, je dis les choses",
+			"body": "Avant, je répondais « ça va » à tout. Toi, tu attends la vraie réponse, sans pousser, en épluchant une carotte. Il en faut, de l’intelligence, pour être aussi patiente. Merci d’être cette femme-là. Belle journée à toi."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Sous le porche",
+			"body": "Il pleuvait trop pour repartir et on n’avait qu’un seul parapluie, fermé, parce que ni {l’un|l’une} ni l’autre n’avait envie que ça s’arrête. J’ai gardé une affection ridicule pour les averses. Belle journée du 8 mars, mon amour."
+		},
+		{
+			"title": "La photo floue",
+			"body": "Tu bouges, tu ris, on voit surtout une épaule. J’en ai de bien plus réussies, mais c’est celle que je regarde. On entend presque ce que tu étais en train de dire. Pour la journée des femmes, je te préfère toujours en mouvement."
+		},
+		{
+			"title": "Une valise pour trois jours",
+			"body": "Notre premier voyage, et tu avais prévu la neige, la plage et une soirée à l’ambassade. J’ai tout porté dans les escaliers en jurant que c’était léger. J’étais {heureux|heureuse} comme jamais. Belle journée du 8 mars, ma voyageuse."
+		},
+		{
+			"title": "Ta brosse à dents dans mon verre",
+			"body": "Elle est arrivée un vendredi, l’air de rien. Le dimanche soir, elle était encore là. Je n’ai fait aucun commentaire, mais je suis {allé|allée} la regarder deux fois. Ce jour-là, j’ai compris. Belle journée des femmes, mon cœur."
+		}
+	],
+	"short": [
+		{
+			"title": "8 mars, 9 mars, 10 mars",
+			"body": "J’ai prévu de t’admirer un peu tous les jours."
+		},
+		{
+			"title": "Marche devant",
+			"body": "J’aime te voir aller où tu veux. Belle journée des femmes, mon amour."
+		},
+		{
+			"title": "Quelle chance j’ai",
+			"body": "Je me le suis encore dit ce matin. Belle journée du 8 mars, ma chérie."
+		},
+		{
+			"title": "Tu es ma personne",
+			"body": "Et une femme incroyable. Je cumule. Belle journée du 8 mars."
+		}
+	]
+}

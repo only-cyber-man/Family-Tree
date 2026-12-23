@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Une écharpe de deux mètres",
+			"body": "Tu l’avais tricotée un peu longue, « comme ça tu auras chaud longtemps ». Elle fait trois tours et il en reste. Les jours de grand vent, c’est exactement ce qu’il me faut : toi, enroulée autour de mon cou. Bonne fête, Mamie."
+		},
+		{
+			"title": "Le lait qui chauffe",
+			"body": "Tu restais debout devant la casserole pour qu’il ne déborde pas. Tu ne faisais rien d’autre, tu surveillais. Voilà comment tu aimes les gens, Mamie : sans bruit, le feu doux, et sans tourner le dos. Bonne fête des Grands-Mères."
+		},
+		{
+			"title": "Une vraie carte, avec un timbre",
+			"body": "Tu m’en écris encore, avec le temps qu’il fait et trois lignes sur la marge parce qu’il n’y avait plus de place. Je les garde toutes. En voici une qui vient dans l’autre sens. Il fait beau, je pense à toi, je t’embrasse."
+		},
+		{
+			"title": "Tes mains toujours occupées",
+			"body": "Elles épluchent, elles recousent, elles lissent la nappe en parlant. Et puis parfois elles s’arrêtent, et elles prennent les miennes. Je sais alors que ce que tu vas dire compte. Bonne fête, Mamie, à toi et à elles deux."
+		}
+	],
+	"funny": [
+		{
+			"title": "Recette, telle que dictée par toi",
+			"body": "« Tu mets de la farine. Combien ? Ben, ce qu’il faut. Tu laisses cuire. Jusqu’à quand ? Jusqu’à ce que ce soit cuit. » J’ai tout noté, Mamie. J’ai obtenu une brique. Bonne fête à celle qui garde ses secrets sans le savoir."
+		},
+		{
+			"title": "Mon jean est réparé",
+			"body": "Les trous étaient d’origine, Mamie. Je les avais payés. Tu les as recousus pendant la nuit, au point invisible, avec un petit renfort. C’est maintenant mon vêtement le plus solide et le plus aimé. Bonne fête des Grands-Mères !"
+		},
+		{
+			"title": "BONJOUR C’EST MAMIE STOP",
+			"body": "Tes messages arrivent en majuscules, signés, avec la date et parfois une photo de ton pouce. Ce sont mes préférés. Je les montre à tout le monde. BONNE FÊTE MAMIE JE T’AIME GROS BISOUS SIGNÉ TON PETIT."
+		},
+		{
+			"title": "Une photo de famille par toi",
+			"body": "De gauche à droite : un coude, un menton, le lustre, et moi jusqu’au nez. Tu l’as fait encadrer. Personne ne sait mieux que toi garder les gens, même coupés en deux. Bonne fête, Mamie."
+		}
+	],
+	"proud": [
+		{
+			"title": "Ma grand-mère en visio",
+			"body": "On voit surtout ton front, mais tu es là. Tu as appris un truc qui t’agaçait, juste pour voir nos têtes. Moi, je râle quand on déplace un bouton. Je suis {fier|fière} de ton front, Mamie, et de tout ce qu’il y a derrière."
+		},
+		{
+			"title": "Rien ne se perd chez toi",
+			"body": "Le pain dur devient dessert, le drap devient torchon, la ficelle retourne dans le tiroir à ficelles. On appelle ça une grande idée moderne. Toi, tu le fais depuis toujours sans te vanter. Bonne fête à une femme en avance."
+		},
+		{
+			"title": "Tu chantes à pleine voix",
+			"body": "À table, en voiture, au milieu d’une histoire, sans te demander si c’est juste. Moi, il m’a fallu des années pour oser. Tu m’as montré qu’on pouvait prendre sa place avec un refrain. Bonne fête des Grands-Mères, Mamie."
+		},
+		{
+			"title": "Tu sais attendre",
+			"body": "Que la pâte lève, que l’orage passe, que quelqu’un soit prêt à parler. Autour de toi, tout le monde pianote et soupire. Toi, tu fais confiance au temps. Si je pouvais hériter d’un seul talent, Mamie, ce serait celui-là."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Écosser les petits pois",
+			"body": "Une cuvette entre nous, le bruit des cosses, et ces petites billes vertes que je croquais crues en croyant que tu ne comptais pas. On parlait de tout, les yeux baissés. C’est plus facile, avec les mains prises. Bonne fête, Mamie."
+		},
+		{
+			"title": "Le genou rouge",
+			"body": "Tu sortais le flacon, tu disais « ça ne pique pas », et tu mentais très mal. Je repartais avec une grosse tache rouge que je montrais à tout le monde comme une décoration. Bonne fête à la plus tendre des infirmières."
+		},
+		{
+			"title": "La malle aux déguisements",
+			"body": "Un chapeau à voilette, des gants dépareillés, une robe qui traînait par terre. J’entrais au salon et tu te levais : « Madame la comtesse, quel honneur. » Tu n’as jamais ri au mauvais moment. Bonne fête des Grands-Mères."
+		},
+		{
+			"title": "Le nain jaune",
+			"body": "Le plateau en carton, les haricots secs à la place des jetons, et ta main qui en repoussait trois vers moi quand je n’en avais plus. Tu disais que c’était la banque. J’aimerais tant que toutes les banques te ressemblent. Bonne fête, Mamie."
+		}
+	],
+	"short": [
+		{
+			"title": "Bonne fête, ma mamie à moi",
+			"body": "Je veux bien te prêter, mais pas longtemps."
+		},
+		{
+			"title": "Garde-moi le fond du plat",
+			"body": "Le bout qui a grillé. J’arrive. Bonne fête, Mamie."
+		},
+		{
+			"title": "Un dimanche pour toi",
+			"body": "Et tous les autres où tu me manques un peu. Bonne fête, Mamie."
+		},
+		{
+			"title": "Dis-moi encore « mon trésor »",
+			"body": "Je ne m’en lasse pas. Bonne fête des Grands-Mères."
+		}
+	]
+}

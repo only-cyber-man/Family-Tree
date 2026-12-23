@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Você já era você antes de mim",
+			"body": "Tinha apelido, tinha planos, tinha uma música preferida que tocava até gastar. Às vezes penso nessa moça e fico com vontade de conhecê-la. Hoje o parabéns é para ela também, mãe. Feliz Dia da Mulher."
+		},
+		{
+			"title": "Quando você ri ao telefone",
+			"body": "Aquela gargalhada solta, com uma amiga do outro lado, que você nem sabe que eu escuto. Nessa hora você não é mãe de ninguém, é só você, inteira. É o meu som favorito da casa. Feliz Dia da Mulher."
+		},
+		{
+			"title": "Seus cinco minutos na janela",
+			"body": "Com o café na mão, olhando para lugar nenhum. Eu sempre chegava nessa hora com uma pergunta, claro. Hoje não tenho pergunta. Fica aí o tempo que quiser, mãe, pensando no que é só seu. Eu cuido do barulho."
+		},
+		{
+			"title": "E você, o que quer?",
+			"body": "Percebi que a gente quase nunca te pergunta isso. E que, quando pergunta, você responde o que é melhor para os outros. Então hoje, no Dia da Mulher, pergunto de novo, e desta vez espero a resposta verdadeira. Tenho tempo, mãe."
+		}
+	],
+	"funny": [
+		{
+			"title": "Esta ou esta?",
+			"body": "Você levanta duas blusas e pede minha opinião sincera. Eu penso, avalio, escolho a azul. Você agradece e sai com uma terceira, verde, que eu nunca vi. Feliz Dia da Mulher para quem me consulta com tanto respeito e ignora com tanta classe."
+		},
+		{
+			"title": "Quanto de farinha? “O quanto baste”",
+			"body": "Pedi a receita. Você mandou: um punhado, um fio, uma pitadinha, até dar o ponto. Que ponto, mãe? “Você vai ver.” Eu não vi. Eu nunca vi. Feliz Dia da Mulher para a única pessoa que entende as suas próprias instruções."
+		},
+		{
+			"title": "Não vim com uma rosa murcha",
+			"body": "Nem com bombom de balcão, nem com uma batedeira embrulhada para presente dizendo que é para você. Vim com esta mensagem e com a promessa de não perguntar onde estão as coisas até amanhã. Feliz Dia da Mulher, mãe. Aproveita, é raro."
+		},
+		{
+			"title": "Quem é ela, como se chama, de onde veio",
+			"body": "Você entra numa fila de banco sem conhecer ninguém e sai com duas amigas, uma receita e a história completa de um divórcio. Eu não consigo nem pedir licença. Feliz Dia da Mulher para o maior talento social que já me fez passar vergonha."
+		}
+	],
+	"proud": [
+		{
+			"title": "Você diz não e não dá explicação",
+			"body": "Demorou, eu sei. Teve época em que vinha junto um pedido de desculpas e três justificativas. Hoje é só “não, obrigada”, com um sorriso. Acho isso uma das coisas mais bonitas que vi você aprender. Feliz Dia da Mulher, mãe."
+		},
+		{
+			"title": "Ninguém te contou que podia",
+			"body": "Você simplesmente foi lá e fez. Perguntou o que não sabia, errou na frente dos outros, tentou de novo com a mesma cara. Quando me falta coragem, não penso em herói nenhum. Penso em você, mãe, resolvendo a vida de sandália."
+		},
+		{
+			"title": "Você ri de si mesma",
+			"body": "Conta o próprio tropeço melhor do que qualquer um contaria, com gestos e tudo. Quem é capaz disso não precisa provar mais nada para ninguém. É a forma de força que eu mais admiro em você. Feliz Dia da Mulher, mãe."
+		},
+		{
+			"title": "Do jeito que você entra num lugar",
+			"body": "Sem pressa, cumprimentando quem está na porta, como se tivesse sido convidada para tudo. Eu ando atrás e penso: estou com ela. Feliz Dia da Mulher para quem me ensinou, só andando, que a gente não precisa pedir desculpa por ocupar espaço."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Ver você se arrumando para sair",
+			"body": "Eu me sentava na cama e assistia: o brinco, o batom, a última olhada no espelho. Você virava e perguntava “que tal?”, e eu achava que nenhuma mulher da televisão chegava perto. Continuo achando. Feliz Dia da Mulher, mãe."
+		},
+		{
+			"title": "O mistério da sua bolsa",
+			"body": "Tinha elástico, bala, remédio, uma nota fiscal de outro século e a chave de não sei onde. Eu enfiava a mão até o fundo como quem procura tesouro. No fim o que eu gostava era do cheiro, mãe. Cheirava a você."
+		},
+		{
+			"title": "Você dançando na sala",
+			"body": "Começou a tocar no rádio, você largou o pano de prato e me puxou pelas duas mãos. Eu pisava no seu pé, você girava, a música acabava cedo demais. Foi ali que descobri que você era divertida. Feliz Dia da Mulher para a minha primeira parceira de dança."
+		},
+		{
+			"title": "Aquela foto que eu achei na gaveta",
+			"body": "Você de óculos enormes, rindo para alguém que não aparece. Perguntei quem tinha tirado e você disse “ah, isso faz tempo” com uma cara ótima. Nunca esqueci essa cara. Um dia me conta tudo, mãe? Feliz Dia da Mulher."
+		}
+	],
+	"short": [
+		{
+			"title": "Para a mulher, não só para a mãe",
+			"body": "As duas são minhas pessoas favoritas. Feliz Dia da Mulher."
+		},
+		{
+			"title": "Hoje você não é de ninguém",
+			"body": "Faz só o que der vontade. Feliz Dia da Mulher, mãe."
+		},
+		{
+			"title": "Se eu não fosse da família",
+			"body": "Ia querer ser sua amiga. Feliz Dia da Mulher, mãe."
+		},
+		{
+			"title": "Que mulher, hein, mãe",
+			"body": "Eu precisava dizer isso por escrito pelo menos uma vez."
+		}
+	]
+}

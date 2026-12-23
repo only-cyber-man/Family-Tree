@@ -143,7 +143,7 @@ export const pt: Dict = {
 		deleteAccount: "Excluir conta",
 		signIn: "Entrar",
 		privacyTitle: "Política de privacidade",
-		privacyEffective: "Em vigor desde 25 de setembro de 2026",
+		privacyEffective: "Em vigor desde 23 de dezembro de 2026",
 		deleteTitle: "Excluir sua conta",
 		deleteAppliesTo:
 			"Aplica-se ao site Family Tree e ao app Family Tree para Android e iOS (pl.cyberman.familytree).",
@@ -322,7 +322,7 @@ export const pt: Dict = {
 		deleteBodyBefore:
 			"Exclui sua conta e todas as árvores que você criou, com todas as pessoas, fotos e relações nelas. Árvores que outras pessoas compartilharam com você não são afetadas. Veja a ",
 		deleteBodyLink: "política de privacidade",
-		deleteBodyAfter: ".",
+		deleteBodyAfter: ". Os links dos presentes que você enviou param de funcionar.",
 		failed: (error) => `Não foi possível excluir sua conta (${error}). Nada foi apagado; tente novamente.`,
 		deleteButton: "Excluir conta…",
 		confirmTitle: "Excluir sua conta?",

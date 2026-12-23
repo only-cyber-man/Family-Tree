@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Le bol de mon côté",
+			"body": "Tu te lèves, et quand j’arrive il y a déjà une cuillère, une serviette et la confiture que je préfère. Tu ne dis pas bonjour, tu dis « elle est neuve ». Je n’ai jamais eu de plus belle déclaration. Joyeux anniversaire, mon amour."
+		},
+		{
+			"title": "Le trajet jusqu’à ton épaule",
+			"body": "Il fait quinze centimètres, et c’est le plus beau de ma journée. Tout ce que j’ai porté dehors reste de l’autre côté. Tu ne bouges plus, tu regardes le film d’un seul bras. Bon anniversaire à mon endroit préféré."
+		},
+		{
+			"title": "« Bien {arrivé|arrivée} ? »",
+			"body": "Deux mots, un point d’interrogation, à chaque fois que je prends la route. Je te réponds avant même d’enlever ma ceinture. Avant toi, j’arrivais quelque part. Maintenant, on m’attend. Joyeux anniversaire, mon cœur."
+		},
+		{
+			"title": "Tu te souviens de tout",
+			"body": "De la glace que j’avais prise à la mer, du nom de mon doudou, d’une phrase que j’avais dite en passant. Moi, j’avais oublié. Tu gardes ma vie avec plus de soin que moi. Bon anniversaire, mon amour, et merci pour les archives."
+		}
+	],
+	"funny": [
+		{
+			"title": "« J’arrive, je suis en route »",
+			"body": "J’entends la douche, chéri. J’entends même que tu chantes. Mais je t’attends, parce que tu finis toujours par arriver, les cheveux mouillés et l’air sincèrement étonné par l’heure. Joyeux anniversaire, si tu lis ceci à temps."
+		},
+		{
+			"title": "Il n’y a qu’une façon de remplir le lave-vaisselle",
+			"body": "La tienne, apparemment. Je t’ai vu tout ressortir, soupirer, et recommencer avec la précision d’un démineur. J’avoue que maintenant je le fais exprès, pour le spectacle. Bon anniversaire à mon ingénieur."
+		},
+		{
+			"title": "« Tu dors ? »",
+			"body": "Plus maintenant, mon amour. Mais vas-y, dis-moi pourquoi les manchots n’ont pas froid aux pattes. Il est une heure du matin et je suis tout ouïe. Joyeux anniversaire à la conversation la plus mal placée de mes nuits."
+		},
+		{
+			"title": "Tu as un rhume",
+			"body": "Le monde a donc cessé de tourner. J’ai apporté le plaid, la tisane, les derniers sacrements et le chargeur. Tu as murmuré que tu ne voulais pas déranger. Pour ton anniversaire, je te souhaite une santé de fer, pour nous deux."
+		}
+	],
+	"proud": [
+		{
+			"title": "La douceur, chez toi, c’est du solide",
+			"body": "On prend souvent les gens doux pour des gens faibles. Moi, je t’ai vu rester calme quand tout le monde perdait la tête, et tenir la porte en plus. Je suis {fier|fière} d’être à ton bras. Joyeux anniversaire, mon amour."
+		},
+		{
+			"title": "Tu as demandé de l’aide",
+			"body": "Je sais ce que ça t’a coûté. Tu as tourné autour pendant trois jours et puis tu l’as dit, comme on pose un sac trop lourd. Je t’ai trouvé immense ce soir-là. Bon anniversaire à l’homme que je choisis."
+		},
+		{
+			"title": "Tu fais briller les autres",
+			"body": "Quand quelqu’un raconte une histoire, tu lui lances la bonne question au bon moment. Personne ne remarque que c’est toi, tout le monde passe une bonne soirée. Moi, je remarque. Joyeux anniversaire, mon cœur."
+		},
+		{
+			"title": "Obstiné comme pas deux",
+			"body": "Tu as recommencé six fois, en parlant tout seul, avec de la farine ou de la colle jusqu’aux coudes. À la septième, tu m’as appelé pour voir. J’étais plus {fier|fière} que toi. Bon anniversaire, champion."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Tu étais en avance",
+			"body": "Je t’ai vu avant que tu me voies. Tu te recoiffais dans une vitrine, tu répétais quelque chose à voix basse. J’ai attendu un peu au coin de la rue, juste pour en profiter. Joyeux anniversaire à ce garçon dans la vitrine."
+		},
+		{
+			"title": "La chanson de ce fameux soir",
+			"body": "Elle n’était même pas bonne. Elle passait trop fort, on hurlait pour s’entendre, et je répondais « oui » à des phrases dont je n’avais pas compris un mot. Quand elle repasse, je monte le son. Bon anniversaire, mon amour. Oui à tout."
+		},
+		{
+			"title": "Ton pull, gardé par erreur",
+			"body": "Tu me l’avais prêté parce qu’il faisait frais. J’ai mis des semaines à y penser, à te le rendre. Disons que j’y pensais tous les jours, mais pas dans ce sens-là. Joyeux anniversaire. Il est toujours dans mon tiroir, au fait."
+		},
+		{
+			"title": "Un banc et un sandwich pour deux",
+			"body": "Il faisait gris, on n’avait nulle part où aller, et la moitié des miettes est partie aux pigeons. On a parlé jusqu’à ce que les lampadaires s’allument. Je donnerais tous les restaurants pour ce banc-là. Bon anniversaire, mon cœur."
+		}
+	],
+	"short": [
+		{
+			"title": "Bon anniversaire, mon amour",
+			"body": "Le gâteau est pour toi. Moi aussi, d’ailleurs."
+		},
+		{
+			"title": "Je te reprends",
+			"body": "Pour un an, et puis pour tous les suivants. Joyeux anniversaire."
+		},
+		{
+			"title": "Rentre tôt ce soir",
+			"body": "Il y a des bougies, et quelqu’un qui t’aime derrière."
+		},
+		{
+			"title": "C’était toi, évidemment",
+			"body": "J’aurais dû m’en douter dès le premier bonjour. Bon anniversaire."
+		}
+	]
+}

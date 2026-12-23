@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Raconte-moi tes vingt ans",
+			"body": "Pas la version courte, l’autre. Les chaussures qui faisaient mal, la chanson que tu écoutais en boucle, ce que tu voulais faire de ta vie. En ce 8 mars, Mamie, j’ai envie de rencontrer cette jeune femme-là."
+		},
+		{
+			"title": "Ton carnet d’adresses",
+			"body": "Des noms rayés, des vieux numéros, des petits cœurs dans la marge. Toute une vie de femme tient là-dedans, avec ses amitiés et ses déménagements. Merci d’y avoir écrit mon nom au stylo, Mamie. Belle journée du 8 mars."
+		},
+		{
+			"title": "Le silence de cinq heures",
+			"body": "Parfois je te surprends à la fenêtre, une tasse à la main, loin. Je ne te dérange pas. J’aime savoir que tu as un endroit rien qu’à toi, où personne ne réclame de sirop. Belle journée des femmes, Mamie."
+		},
+		{
+			"title": "Merci pour la confiance",
+			"body": "Un jour, tu m’as parlé comme à une grande personne. Tu m’as confié une vraie peine, avec de vrais mots. Je n’ai pas su quoi répondre, mais j’ai grandi d’un coup. En ce 8 mars, je te dis merci pour ce moment-là."
+		}
+	],
+	"funny": [
+		{
+			"title": "Tu as ton mot à dire",
+			"body": "Et l’expérience montre qu’il y en a plusieurs. Sur le gouvernement, la cuisson des pâtes et la fin du feuilleton, tu es formelle. Pour la journée des femmes, je t’accorde un droit de réponse illimité. Comme d’habitude, en somme."
+		},
+		{
+			"title": "File d’attente, guichet trois",
+			"body": "Un monsieur a voulu passer devant toi. Il ne recommencera pas. Tu as juste dit « je vous en prie », avec un tout petit temps avant. Je n’avais jamais entendu autant de choses dans une formule de politesse. Vive le 8 mars, Mamie !"
+		},
+		{
+			"title": "Les secrets sont bien gardés",
+			"body": "« Je ne devrais pas te le dire. » Et tu tires ta chaise. Avec toi, une information confidentielle voyage plus vite que la fibre, mais toujours avec tendresse et une part de tarte. Belle journée des femmes à ma source la mieux placée."
+		},
+		{
+			"title": "Le chariot de la victoire",
+			"body": "Tu le tires d’une main, droite comme une reine, et la foule s’écarte entre les poireaux et les fromages. J’ai essayé de suivre, j’étais {essoufflé|essoufflée} aux œufs. Belle journée des femmes à la plus rapide du marché."
+		}
+	],
+	"proud": [
+		{
+			"title": "Les portes que tu as poussées",
+			"body": "Certaines étaient lourdes, et on ne tenait pas toujours la poignée aux femmes. Moi, je passe sans même y penser. Aujourd’hui, 8 mars, j’y pense. Merci d’avoir poussé, Mamie. Je suis {fier|fière} de marcher derrière toi."
+		},
+		{
+			"title": "Tu as gardé ton caractère",
+			"body": "On a sûrement essayé de te l’arrondir, plus d’une fois. Raté. Il est intact, avec ses angles, sa franchise et son grand rire. C’est ce que je préfère chez toi. Belle journée des femmes, Mamie, et surtout ne te lisse pas."
+		},
+		{
+			"title": "Tu ne fais pas semblant",
+			"body": "Quand un cadeau ne te plaît pas, ça se voit, et quand tu es émue, ça se voit aussi. À côté de toi, je n’ai pas besoin de deviner. Cette honnêteté est un luxe immense. Je t’admire, Mamie, le 8 mars et les autres jours."
+		},
+		{
+			"title": "Merci, avec les intérêts",
+			"body": "On t’a sûrement demandé beaucoup et remerciée trop peu. Tu n’en as pas fait une plainte, tu en as fait une allure. Je te remercie donc aujourd’hui, avec du retard et tous les intérêts. Belle journée du 8 mars, Mamie."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Bras dessus, bras dessous",
+			"body": "Un foulard noué en deux gestes, et on sortait affronter la pluie. Tu marchais côté route, tu tenais le parapluie penché vers moi. À chaque averse, je cherche encore un coude. Belle journée des femmes à celle qui tenait le mien."
+		},
+		{
+			"title": "La boîte à photos",
+			"body": "Tu les étalais sur le lit et tu disais les prénoms. Et puis tu tombais sur toi, jeune, les cheveux au vent, et tu te taisais une seconde. C’est cette seconde que je préfère. Belle journée du 8 mars, Mamie."
+		},
+		{
+			"title": "Ton parfum du dimanche",
+			"body": "Une goutte derrière chaque oreille, une goutte sur mon poignet « pour essayer ». Je le respirais jusqu’au soir en évitant de me laver les mains. J’avais l’impression d’être dans la confidence. Belle journée des femmes, Mamie."
+		},
+		{
+			"title": "Le tabouret près de toi",
+			"body": "Des voisines passaient, le café coulait, vous parliez de choses que je ne comprenais qu’à moitié. Tu ne m’as jamais demandé de sortir. J’ai appris là, sans bouger, comment des femmes se soutiennent. Merci, Mamie."
+		}
+	],
+	"short": [
+		{
+			"title": "Une sacrée bonne femme",
+			"body": "Dans ma bouche, c’est une médaille. Belle journée du 8 mars, Mamie."
+		},
+		{
+			"title": "8 mars, chère Mamie",
+			"body": "Avant d’être ma grand-mère, tu étais déjà quelqu’un. Bravo à elle."
+		},
+		{
+			"title": "Reste comme tu es",
+			"body": "Entière. Belle journée des femmes, Mamie."
+		},
+		{
+			"title": "Je lève le menton",
+			"body": "C’est toi qui m’as montré comment. Merci, Mamie."
+		}
+	]
+}

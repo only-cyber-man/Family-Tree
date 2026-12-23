@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Quand il y a de l’orage",
+			"body": "Je pense à toi avant de penser aux fenêtres. Je me demande si tu dors, si tu as fermé les volets, si le tonnerre te fait encore compter jusqu’à dix. Ça ne me quittera pas, et je n’y tiens pas. Joyeux anniversaire, ma fille."
+		},
+		{
+			"title": "Un papier dans mon portefeuille",
+			"body": "Il est usé aux plis, ton écriture part vers le haut, et il n’y est question de rien d’important. Je l’ai sur moi depuis tout ce temps. Quand la journée est longue, je sais qu’il est là. Bon anniversaire, ma fille."
+		},
+		{
+			"title": "Le monde a pris des couleurs",
+			"body": "Avant toi, je passais devant les coccinelles sans m’arrêter. Tu m’as appris à m’accroupir. Il y a une foule de choses que je ne vois que parce que tu me les as montrées du doigt. Joyeux anniversaire à celle qui m’a ouvert les yeux."
+		},
+		{
+			"title": "Tu peux toujours revenir t’asseoir",
+			"body": "Avec une bonne nouvelle, une mauvaise, ou sans rien dire du tout. Je ferai de la place sur le canapé et je ne poserai qu’une question : sucré ou salé ? Bon anniversaire, ma fille. Je t’aime très simplement."
+		}
+	],
+	"funny": [
+		{
+			"title": "Pourquoi ?",
+			"body": "Pourquoi le ciel, pourquoi les fourmis, pourquoi non. J’ai donné des réponses dont la science ne se remettra pas. Aujourd’hui, c’est moi qui demande : pourquoi est-ce que j’ai eu autant de chance ? Prends ton temps. Joyeux anniversaire."
+		},
+		{
+			"title": "J’avais dit non",
+			"body": "Fermement. Avec le doigt. Tu as penché la tête, tu as dit « d’accord » d’une toute petite voix, et dix minutes plus tard j’étais en train de t’aider. Bon anniversaire à ma fille, qui n’a jamais eu besoin de crier."
+		},
+		{
+			"title": "Assistance technique",
+			"body": "J’ai appuyé sur le bouton et tout a disparu. Tu es arrivée, tu as touché une seule chose, tu as dit « voilà » avec une infinie bonté. Pour ton anniversaire, je promets de noter la manipulation. Je sais, j’ai déjà promis."
+		},
+		{
+			"title": "La salle de bains est occupée",
+			"body": "Elle l’est depuis un certain temps. On y entend de la musique, un discours, puis plus rien, puis un rire. J’ai appris à me brosser les dents dans la cuisine. Joyeux anniversaire à la plus belle raison d’attendre."
+		}
+	],
+	"proud": [
+		{
+			"title": "« Moi, toute seule »",
+			"body": "Tu l’as dit très tôt, en m’écartant la main, devant une fermeture qui te résistait. J’ai vu ce petit front plissé et j’ai su que tu irais loin. Tu l’as toujours, ce front-là. Je suis {fier|fière} de toi. Bon anniversaire, ma fille."
+		},
+		{
+			"title": "Tu t’es mise à côté d’elle",
+			"body": "Il y avait quelqu’un dont personne ne voulait à sa table, et tu as posé ton plateau en face, sans faire d’histoires. Tu crois que je n’ai pas su. J’ai su. C’est la plus belle note que tu m’aies rapportée. Joyeux anniversaire."
+		},
+		{
+			"title": "Tu n’as pas fait comme les autres",
+			"body": "Tu as hésité, je l’ai vu, et puis tu es restée toi. Même la fois où ça t’a coûté un après-midi de solitude. Je n’aurais pas eu ce cran. Bon anniversaire à ma fille, que je regarde faire avec un immense respect."
+		},
+		{
+			"title": "La question que personne n’ose poser",
+			"body": "Toi, tu la poses, au milieu du repas, avec tes yeux bien ouverts. Il y a un silence, puis on se met enfin à parler pour de vrai. Garde ça, ma fille. Le monde en manque terriblement. Joyeux anniversaire."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Ta main dans ma poche",
+			"body": "Tu la glissais à côté de la mienne parce que tu avais perdu un gant. Toujours le même, toujours le gauche. J’ai fini par ne plus le chercher très sérieusement. Bon anniversaire, ma fille. La poche est toujours là."
+		},
+		{
+			"title": "Le mot que tu as inventé",
+			"body": "Tu n’arrivais pas à prononcer le vrai, alors tu en as fabriqué un autre, bien meilleur. On l’utilise encore, et les invités nous regardent bizarrement. Tu as changé notre langue, ma fille. Joyeux anniversaire."
+		},
+		{
+			"title": "Les bottes à l’envers",
+			"body": "La droite à gauche, la gauche à droite, et un air de général victorieux. Je n’ai rien dit. Tu as marché comme un canard jusqu’au bout du trottoir, très droite. Je n’ai jamais été aussi {ému|émue} par une paire de bottes. Bon anniversaire."
+		},
+		{
+			"title": "Endormie sur mon bras",
+			"body": "Il était tout engourdi, et j’avais mille choses à faire. Je n’ai pas bougé d’un centimètre pendant une heure. Je regardais tes cils. Ces mille choses, je les ai oubliées depuis. Joyeux anniversaire, ma fille."
+		}
+	],
+	"short": [
+		{
+			"title": "Ma fille",
+			"body": "Deux petits mots, et je me tiens déjà plus droit. Joyeux anniversaire."
+		},
+		{
+			"title": "Souffle fort",
+			"body": "Moi, mon vœu, il est de l’autre côté des bougies."
+		},
+		{
+			"title": "Bon anniversaire, mon soleil",
+			"body": "Même les jours où tu boudes. Surtout ces jours-là."
+		},
+		{
+			"title": "Je te laisse la dernière part",
+			"body": "Tu sais que je ne ferais ça pour personne d’autre. Bon anniversaire."
+		}
+	]
+}

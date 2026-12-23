@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "You showed me where the spare key is", "body": "Under the third pot, no, the other third pot. You said it as though it were nothing, just useful information. I knew what I was being told. I was very touched, and I’ve never said so. Happy birthday." },
+		{ "title": "You shook my hand and kept it", "body": "It was only a second longer than necessary. I’d been bracing myself for questions. You just looked at me and said, “Good. Come and see the garden.” I’ve felt welcome ever since. Happy birthday." },
+		{ "title": "You check our tyres", "body": "We’re saying our goodbyes and you’re walking slowly round the outside, giving each of them a little kick. I used to think it was about the tyres. Thank you for wanting us to get home. Happy birthday." },
+		{ "title": "You speak up for me", "body": "I’d told a joke and nobody had got it. From behind the newspaper came one short laugh. I could have hugged you across the table. Happy birthday to a man who’s been on my side from quite early on." }
+	],
+	"funny": [
+		{ "title": "I touched the barbecue", "body": "I only meant to turn one over. The whole garden went quiet. You took the tongs out of my hand, very gently, as you’d take scissors from a child. Happy birthday. I’m on salad and I know it." },
+		{ "title": "“Which way did you come?”", "body": "I hadn’t got my coat off. I told you, and you closed your eyes in pain. There’d been roadworks there since Tuesday. Happy birthday. I’ve learned the numbers of all the roads and I’m ready for you now." },
+		{ "title": "You asked what I know about drills", "body": "I said “a fair bit”. We both looked at the wall afterwards, and at the light coming through it. You put a picture up over it and never told a soul. Happy birthday, and thank you for the picture." },
+		{ "title": "The handover", "body": "You took me to one side and told me, very seriously, that a certain person gets cross when they’re hungry and must never be given a map. It’s the best briefing I’ve ever had. Happy birthday." }
+	],
+	"proud": [
+		{ "title": "You’ve got nothing to prove", "body": "Other people get louder as the evening goes on. You lean back, you listen, and at the end you say one thing, and that’s what everybody remembers on the way home. I’d like to learn that from you. Happy birthday." },
+		{ "title": "I see you in the way we live", "body": "A screwdriver put back where it belongs. A bill dealt with the day it comes. Someone you brought up brought all that with them, and I’m the one who benefits. Happy birthday, with great respect." },
+		{ "title": "Gone for a newspaper", "body": "You come back two hours later, because somebody had a flat tyre, or a cat up a tree, or a pram and no lift. I love how you tell it, as though anyone at all would have stopped. Happy birthday." },
+		{ "title": "You ask me to explain my work", "body": "Or my music, or whatever I’m on about. You put your cup down and you really want to know. Then a month later you’ve cut something out of the paper for me. I’m honoured, truly. Happy birthday." }
+	],
+	"nostalgic": [
+		{ "title": "Our first job together", "body": "It was a gate, or a shelf, or somebody’s boiler. You said “pass me that” and I passed you the right one by pure luck. You nodded. I’ve had qualifications that meant less to me. Happy birthday." },
+		{ "title": "You walked us to the gate", "body": "In your slippers, in the cold, one hand up in the light from the hall. I looked back and you were still there. I thought, so that’s what I’ve married into, or as good as. Happy birthday." },
+		{ "title": "You had a new audience", "body": "The rest of the family groaned and went to make coffee. I was new, I hadn’t heard the story, and you couldn’t believe your luck. I’ve heard it many times since. I still don’t go for coffee. Happy birthday." },
+		{ "title": "You gave me the good chair", "body": "I didn’t know it was yours. I sat there all evening while the others tried to signal to me with their eyebrows. You said to leave me be. I found out weeks later, and I blushed. Happy birthday." }
+	],
+	"short": [
+		{ "title": "I’ll hold the ladder", "body": "Any time, no questions. Happy birthday." },
+		{ "title": "It wasn’t in the brochure", "body": "That I’d get you as well. Lovely surprise. Happy birthday." },
+		{ "title": "A nod from you", "body": "Is worth ten speeches. Here’s one back. Happy birthday." },
+		{ "title": "The kettle’s on, the map’s out", "body": "We’d love to hear which way you came. Happy birthday." }
+	]
+}

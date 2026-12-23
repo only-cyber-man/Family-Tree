@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Tu as mis une assiette de plus",
+			"body": "La première fois, je cherchais où m’asseoir. Tu avais déjà tiré une chaise. Tu ne t’en souviens peut-être pas, mais moi, très bien. C’est le genre de geste qu’on n’oublie pas. Joyeux anniversaire, et merci pour cette chaise."
+		},
+		{
+			"title": "Tu avais remarqué",
+			"body": "Que je n’aime pas la coriandre, que je bois mon café sans sucre, que je dis « ça va » un peu vite quand je suis {fatigué|fatiguée}. Tu ne fais pas de remarque, tu t’adaptes. Joyeux anniversaire à une femme très attentive."
+		},
+		{
+			"title": "Merci de m’avoir fait de la place",
+			"body": "On n’entre pas dans une famille comme dans un magasin. Il y a des habitudes, des histoires que tout le monde connaît. Tu me les as expliquées une par une, à voix basse, pendant le repas. Bon anniversaire, avec toute mon affection."
+		},
+		{
+			"title": "Un appel juste pour moi",
+			"body": "Tu voulais savoir comment j’allais. Moi, pas le reste de la famille. J’ai raccroché avec une drôle de chaleur dans le ventre. Aujourd’hui je t’appelle, je t’écris et je t’embrasse, juste pour toi. Joyeux anniversaire."
+		}
+	],
+	"funny": [
+		{
+			"title": "Les albums photo",
+			"body": "Tu avais promis « juste deux ou trois ». Trois heures plus tard, j’avais vu des coupes au bol, des maillots en laine et assez de preuves pour tenir des années de négociations. Joyeux anniversaire à ma précieuse informatrice."
+		},
+		{
+			"title": "J’ai demandé la recette",
+			"body": "Tu me l’as donnée sans hésiter. J’ai tout suivi, au gramme près. Ce n’était pas ça du tout. Tu m’as alors dit : « ah oui, j’ai peut-être oublié un détail ». Joyeux anniversaire. Je ne lâcherai pas l’affaire."
+		},
+		{
+			"title": "{Reparti|Repartie} avec six boîtes",
+			"body": "J’étais {venu|venue} les mains presque vides. Je suis {rentré|rentrée} avec un gratin, de la compote, un plaid et une plante. J’ai dû attacher la compote avec la ceinture. Bon anniversaire, et merci, les boîtes reviendront, c’est promis."
+		},
+		{
+			"title": "Nous sommes du même côté",
+			"body": "Toi et moi, on sait très bien qui laisse traîner ses chaussures. On échange juste un regard au-dessus de la table, et rien n’est dit. J’adore cette alliance secrète. Joyeux anniversaire, chère complice."
+		}
+	],
+	"proud": [
+		{
+			"title": "J’aime la personne que tu as élevée",
+			"body": "Cette façon de demander pardon, d’éplucher une clémentine pour les autres, de tenir parole : je sais d’où ça vient. On te félicite rarement pour ça, alors je le fais. Joyeux anniversaire, avec toute mon admiration."
+		},
+		{
+			"title": "Tu ne donnes de conseil que si on t’en demande",
+			"body": "Je vois parfois que tu te mords la langue. Tu souris, tu ressers des haricots, et tu attends. Et quand je pose enfin la question, ta réponse vaut de l’or. Joyeux anniversaire. Je t’admire pour les deux."
+		},
+		{
+			"title": "Tu as l’art de recevoir",
+			"body": "Il y en a pour tout le monde, personne n’est oublié, et tu as l’air d’avoir fait ça en cinq minutes. Je t’ai vue en cuisine, je sais que c’est faux. Joyeux anniversaire à une femme qui fait passer le travail pour de la magie."
+		},
+		{
+			"title": "Une vraie élégance",
+			"body": "Celle qui consiste à ne pas relever une maladresse, à changer de sujet pour sauver quelqu’un, à rire la première de soi-même. Tu m’as {sauvé|sauvée} plus d’une fois comme ça. Bon anniversaire, et merci d’avoir fait semblant de ne rien voir."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Le jour où on s’est {rencontrés|rencontrées}",
+			"body": "J’avais répété une phrase dans l’escalier et je l’ai oubliée à la porte. J’ai dit bonjour deux fois. Tu as souri comme si c’était parfaitement normal. J’y repense chaque année avec tendresse. Joyeux anniversaire."
+		},
+		{
+			"title": "Côte à côte devant l’évier",
+			"body": "Tu lavais, j’essuyais, et je ne savais pas où allaient les verres. On a commencé à bavarder sans se regarder. Quand on a eu fini, je connaissais les placards, et toi un peu mieux. Bon anniversaire, et garde-moi le torchon."
+		},
+		{
+			"title": "La première fois que tu m’as fait la bise sans hésiter",
+			"body": "Au début, on se cognait un peu le nez, gauche ou droite, deux ou trois. Et puis un jour c’est tombé juste, tout seul. Je me suis {senti|sentie} de la maison. Joyeux anniversaire. Je t’en envoie deux, côté droit d’abord."
+		},
+		{
+			"title": "Ton histoire du dimanche",
+			"body": "Tout le monde la connaissait, moi non. Tu l’as racontée depuis le début, avec les voix, rien que pour moi. Maintenant je la connais aussi, et je ris une seconde avant la fin, comme les autres. Joyeux anniversaire."
+		}
+	],
+	"short": [
+		{
+			"title": "Joyeux anniversaire à toi",
+			"body": "J’ai gagné une famille, et toi avec. C’est beaucoup pour une seule personne."
+		},
+		{
+			"title": "La chaise à côté de la tienne",
+			"body": "Je la prends volontiers, comme toujours. Bon anniversaire."
+		},
+		{
+			"title": "Merci pour ton enfant",
+			"body": "Très beau travail. Joyeux anniversaire, avec toute mon affection."
+		},
+		{
+			"title": "J’ai eu de la chance avec toi",
+			"body": "On me le dit souvent et je le confirme. Bon anniversaire."
+		}
+	]
+}

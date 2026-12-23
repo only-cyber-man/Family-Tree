@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Il y a un crochet à ta hauteur",
+			"body": "Je l’ai vissé plus bas que les autres, pour ton blouson. Quand tu n’es pas là, il ne sert à rien et je refuse de l’enlever. J’aime passer devant. Belle journée de l’enfance, mon petit-fils. Il t’attend, et moi aussi."
+		},
+		{
+			"title": "Ton silence quand je lis",
+			"body": "Tu bouges tout le temps, sauf là. Tu te colles, tu écoutes avec la bouche un peu ouverte, et ta main se pose sur la page pour qu’elle ne tourne pas trop vite. Je lis lentement exprès. Belle journée de l’enfance."
+		},
+		{
+			"title": "Tu peux avoir peur ici",
+			"body": "Du noir, de l’eau, de lundi. Je ne dirai pas que ce n’est rien. Je dirai « montre-moi », et on ira voir ensemble, avec la grosse lampe. J’ai eu les mêmes peurs, tu sais. Belle journée de l’enfance, mon petit-fils."
+		},
+		{
+			"title": "Une journée rien qu’à toi",
+			"body": "Si je pouvais, je te la donnerais comme un gâteau entier, sans la couper. Avec de l’herbe, un ballon, personne qui regarde sa montre. On va déjà faire de notre mieux. Belle journée de l’enfance, mon petit-fils."
+		}
+	],
+	"funny": [
+		{
+			"title": "J’ai été {arrêté|arrêtée} ce matin",
+			"body": "Par un policier en pyjama. Motif : mes pantoufles roulaient trop vite dans le couloir. J’ai écopé de trois bisous, dont deux avec sursis. Bonne journée de l’enfance, monsieur l’agent. Je récidiverai demain."
+		},
+		{
+			"title": "Où est passé le chocolat ?",
+			"body": "Il y en a sur ton nez, sur le mur et sur le chien du calendrier. Mais tu maintiens que tu n’en as pas vu. J’apprécie ta fermeté. Bonne journée de l’enfance, mon petit-fils, et viens là que je te débarbouille."
+		},
+		{
+			"title": "Tu cours moins vite que moi",
+			"body": "C’est ce que je raconte. Il me faut seulement trente mètres d’avance, un départ surprise et que tu t’arrêtes pour une sauterelle. Bonne journée de l’enfance, mon petit-fils. On refait la course, mais préviens la sauterelle."
+		},
+		{
+			"title": "La blague du « devine quoi »",
+			"body": "« Devine quoi ? » Quoi ? « Rien. » Et tu te roules par terre. Tu me l’as faite dix-sept fois hier et je suis {tombé|tombée} dans le panneau dix-sept fois. Bonne journée de l’enfance. Devine quoi, mon petit-fils ?"
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu as dit bonjour en premier",
+			"body": "À un monsieur tout seul sur un banc. Tu lui as même montré ta voiture. Il a souri pendant dix minutes et moi, tout l’après-midi. Ça ne coûte rien et ça change tout, continue. Belle journée de l’enfance, mon petit-fils."
+		},
+		{
+			"title": "La plus haute tour",
+			"body": "Elle est tombée et tu as regardé les cubes un moment. Je craignais un drame. Tu as dit : « il faut un plus gros en bas ». J’ai connu de grandes personnes qui n’en sont jamais arrivées là. Belle journée de l’enfance, mon bâtisseur."
+		},
+		{
+			"title": "Tu as rendu la bille",
+			"body": "Elle était magnifique, elle n’était pas à toi, et personne n’avait rien vu. Tu l’as rendue avec un soupir énorme. Je suis {fier|fière} de ce soupir, mon petit-fils. Belle journée de l’enfance à un garçon droit."
+		},
+		{
+			"title": "Tu as nourri tout le jardin",
+			"body": "Un peu de pain pour les moineaux, de l’eau pour la fleur qui penchait, et une miette pour une fourmi, « parce qu’elle travaille ». Tu n’as oublié personne. Belle journée de l’enfance, mon petit-fils. J’ai beaucoup à apprendre de toi."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Tu dormais dans le creux de mon coude",
+			"body": "Tu pesais comme un chat et tu faisais de petits bruits de souris. On voulait te reprendre, je disais « encore cinq minutes » avec une parfaite mauvaise foi. Belle journée de l’enfance, mon petit-fils. Encore cinq minutes."
+		},
+		{
+			"title": "Tes trois premiers pas",
+			"body": "On me les a racontés, puis tu me les as refaits, les bras en l’air comme un funambule. Tu es tombé assis, très surpris, et on a tous applaudi. Je t’applaudis encore quand tu traverses une pièce. Belle journée de l’enfance."
+		},
+		{
+			"title": "Le chapeau sur les yeux",
+			"body": "Tu avais trouvé le mien et tu ne voyais plus rien. Tu avançais quand même, les mains devant, en riant là-dessous. J’ai cherché ce rire toute ma vie sans le savoir. Belle journée de l’enfance, mon petit-fils."
+		},
+		{
+			"title": "Le goût du sable",
+			"body": "Tu l’as testé, tu as fait une grimace, et tu en as repris pour être sûr. Ensuite tu m’en as offert, très poliment. J’ai dit que je n’avais plus faim. Belle journée de l’enfance à mon petit-fils, un vrai scientifique."
+		}
+	],
+	"short": [
+		{
+			"title": "Bonne journée de l’enfance, mon loup",
+			"body": "J’ai prévu des bottes pour deux."
+		},
+		{
+			"title": "Devine qui pense à toi",
+			"body": "Un indice : c’est moi. Belle journée de l’enfance, mon petit-fils."
+		},
+		{
+			"title": "Bruit autorisé",
+			"body": "Toute la journée, et même en chaussures. Belle journée de l’enfance."
+		},
+		{
+			"title": "Un petit-fils pareil",
+			"body": "Je n’aurais pas osé en demander autant. Belle journée de l’enfance."
+		}
+	]
+}

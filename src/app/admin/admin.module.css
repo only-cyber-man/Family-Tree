@@ -92,3 +92,25 @@
 	color: var(--ink2);
 	line-height: 1.6;
 }
+
+.tabs {
+	display: flex;
+	gap: 24px;
+	padding: 0 24px;
+	background: var(--surface);
+	border-bottom: 1px solid var(--border);
+}
+
+.tabs a {
+	padding: 12px 0 10px;
+	border-bottom: 2px solid transparent;
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--ink2);
+	text-decoration: none;
+}
+
+.tabs a[aria-current] {
+	border-color: var(--accent);
+	color: var(--ink);
+}

@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "How are you, though?", "body": "You always say “can’t complain” and hand the question straight back. It’s International Men’s Day, so I’m asking a second time, Dad. You can complain. I’ve got all evening and I’d really like to know." },
+		{ "title": "Pat, pat, and then a bit longer", "body": "Your hugs have a rhythm. Two claps on the back to show we’re finished, and then you don’t let go. I’ve always loved that extra second, Dad. Most of what you never say is in it." },
+		{ "title": "You cried at the cartoon", "body": "You said it was dust. I was sitting right next to you, and I thought: oh, so that’s allowed. You have no idea how useful that has been, Dad. Happy International Men’s Day." },
+		{ "title": "Keep an hour for yourself", "body": "You give them all away: a lift here, a look at someone’s boiler there. Today I’d like you to have one that belongs to nobody else. Do something pointless in it, Dad. You’ve earned a great deal of pointless." }
+	],
+	"funny": [
+		{ "title": "Yes, there is a day for it", "body": "I can hear you now: “A day? For what?” For you, Dad. For men who call a day off “just popping out to look at the drain”. Happy International Men’s Day. Leave the drain." },
+		{ "title": "“It’s only a scratch”", "body": "You said it with a tea towel round your hand, having gone rather white, still holding the saw. Dad, for International Men’s Day I’ve bought you some plasters. I’d love you to use an actual plaster." },
+		{ "title": "How’s your friend, Dad?", "body": "“Fine.” What did you talk about for four hours? “This and that.” Has anything happened to him since we last spoke? “Don’t think so.” Happy Men’s Day to a true and thoroughly uninformative friendship." },
+		{ "title": "Saved for best", "body": "Somewhere in your wardrobe lies a shirt I gave you, folded, pinned and waiting for an occasion worthy of it. Dad, this is the occasion. It’s International Men’s Day. Take the pins out." }
+	],
+	"proud": [
+		{ "title": "Too much change", "body": "They’d given you too much at the till and you walked back to say so. When somebody asks me what a good man is like, I don’t give a definition. I tell them about that, and about you, Dad." },
+		{ "title": "Gentle on purpose", "body": "You could always have been louder. You had the shoulders for it and the voice. You chose to be the one people weren’t afraid to bring bad news to. I admire that choice, Dad, today more than ever." },
+		{ "title": "You listen right to the end", "body": "You don’t jump in, you don’t solve it before I’ve finished the sentence. You wait, you nod, and then you ask one good question. Do you know how few people can do that? Happy Men’s Day, Dad." },
+		{ "title": "You can ask for help", "body": "You ring and say you can’t manage it on your own, and could I hold the other side. I’m always more honoured than you’d think. It takes a certain kind of man, and I’m proud he’s my father. Happy International Men’s Day." }
+	],
+	"nostalgic": [
+		{ "title": "Foam on my nose", "body": "I’d sit on the edge of the bath and watch you shave, and every time, without looking, you’d put a dab on the end of my nose. I felt initiated into something. Happy International Men’s Day, Dad." },
+		{ "title": "Clomping down the hall", "body": "In your shoes, both hands on the wall, sounding like a horse. You asked very politely whether I’d be back for supper. I’ve been trying to fill them one way or another ever since, Dad." },
+		{ "title": "Your one great dish", "body": "When you cooked, it was always that. Every pan in the house, the windows steamed up, you with a tea towel on your shoulder like a chef in a film. I’d order it again tonight, Dad." },
+		{ "title": "Singing in the next room", "body": "You didn’t know anyone could hear. Half the words were missing, so you filled them in with “da da dum”. I used to stay very still on the stairs so you wouldn’t stop. Happy Men’s Day, Dad." }
+	],
+	"short": [
+		{ "title": "No speech", "body": "Just a long handshake that turns into a hug. Happy International Men’s Day, Dad." },
+		{ "title": "You choose the film", "body": "Yes, even that one again. Happy Men’s Day, Dad." },
+		{ "title": "“You shouldn’t have”", "body": "I should, Dad. A lot more often." },
+		{ "title": "You’re allowed to be tired", "body": "And looked after. Happy International Men’s Day, Dad." }
+	]
+}

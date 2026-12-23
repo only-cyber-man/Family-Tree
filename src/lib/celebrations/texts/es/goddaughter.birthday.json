@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Me preguntaron si quería",
+			"body": "Ser tu {padrino|madrina}. Contesté que sí tan deprisa que se rieron. Luego me fui a casa y me asusté un poco: iba a importarme mucho alguien nuevo. Acerté en las dos cosas, en decir que sí y en asustarme. Hoy cumples años, ahijada, y volvería a contestar igual de rápido."
+		},
+		{
+			"title": "No soy de tu casa, pero casi",
+			"body": "Soy esa persona a la que puedes llamar cuando no quieres llamar a casa. Sin informes, sin castigos, con galletas. No caduca y no tiene horario. Feliz cumpleaños, ahijada. Apunta el número en un sitio que encuentres."
+		},
+		{
+			"title": "Una caja con cosas tuyas",
+			"body": "Tengo una entrada, una pulsera de hilo y un papel en el que pone solo «hola». Nadie más entendería por qué guardo eso. Yo la abro y me acuerdo de lo afortunado que es quien te conoce de cerca. De este cumpleaños guardaré la vela, ahijada."
+		},
+		{
+			"title": "Qué bien que me saludes así",
+			"body": "Se te suben los hombros, das un saltito y dices mi nombre como si llevaras el día entero esperando. No hay persona cansada que resista eso. Yo entro con una edad y salgo con otra. Feliz cumpleaños, ahijada querida."
+		}
+	],
+	"funny": [
+		{
+			"title": "Regalo revisado por expertos",
+			"body": "Pregunté a tres dependientas, a una niña que pasaba y a un foro. Todos coincidieron en que no tengo ni idea. Al final elegí con el corazón y con el recibo guardado. Feliz cumpleaños, ahijada. Pon cara de sorpresa, por favor."
+		},
+		{
+			"title": "Mis poderes son limitados",
+			"body": "No convierto nada en carroza. Puedo, sin embargo, convencer a tu familia de casi cualquier cosa si me avisas con dos días. Úsalo con cabeza, ahijada. Feliz cumpleaños. Lo del poni ya lo intenté y hubo votos en contra."
+		},
+		{
+			"title": "Me ganas en todos los idiomas",
+			"body": "El de los gestos, el de los memes y el de poner cara de buena. A mí me hablas despacio, como a un turista. Te lo agradezco, ahijada. Feliz cumpleaños. He traído diccionario y voluntad."
+		},
+		{
+			"title": "Acta de una merienda",
+			"body": "Asistentes: tú y yo. Temas tratados: si los fantasmas estornudan y quién canta peor. Acuerdos: pedir otro trozo. Se levanta la mesa sin que nadie la recoja. Feliz cumpleaños, ahijada. Convoco la próxima reunión cuanto antes."
+		}
+	],
+	"proud": [
+		{
+			"title": "Lo hiciste por ti",
+			"body": "No para que te lo aplaudieran ni para subir una foto. Me lo contaste de pasada, mientras buscabas otra cosa, y yo tuve que sentarme. Me gusta esa manera tuya de avanzar sin megáfono, ahijada. Hoy lo pongo yo. Feliz cumpleaños."
+		},
+		{
+			"title": "Tienes tu propio paso",
+			"body": "Unas corren y otras miran a las que corren. Tú te detienes a mirar algo en el suelo, lo recoges y resulta que era justo lo que hacía falta. No te apures nunca por lo que digan, ahijada. Feliz cumpleaños de quien va a tu lado sin prisa."
+		},
+		{
+			"title": "No te dio vergüenza que te gustara",
+			"body": "Era una cosa rara y tú la contaste con brillo en los ojos, sin bajar la voz ni pedir perdón. Al rato había tres personas preguntándote detalles. Quien defiende así lo que le gusta tiene mucho ganado, ahijada. Feliz cumpleaños."
+		},
+		{
+			"title": "Si me pides una lista de tus virtudes",
+			"body": "Empezaría por cómo das las gracias: paras, miras y lo dices entero. Parece poca cosa y se me quedan las ganas de hacerte otro favor. El resto de la lista es largo, ahijada, y te lo leo cuando quieras. Feliz cumpleaños."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Te dormiste en la foto oficial",
+			"body": "Con toda la familia bien colocada, el fotógrafo haciendo ruiditos y tú, en mis brazos, a lo tuyo. Es mi foto preferida. Todos miran a la cámara menos {uno, que te mira|una, que te mira} a ti. Feliz cumpleaños, ahijada."
+		},
+		{
+			"title": "Me agarraste de la nariz",
+			"body": "Fue nuestra presentación. Me acerqué a decir algo solemne y tú apretaste fuerte, con cara de estudiar el material. Desde entonces me llevas por donde quieres, ahijada, y a veces ni necesitas la nariz. Feliz cumpleaños."
+		},
+		{
+			"title": "El peluche que elegí a última hora",
+			"body": "Yo quería uno blanco y elegante. Quedaba un pulpo naranja con un ojo más alto que otro. Me disculpé al dártelo y tú lo abrazaste como si lo hubieras pedido. Nunca he vuelto a comprar con tanto éxito. Felicidades, ahijada, y recuerdos al pulpo."
+		},
+		{
+			"title": "«Otra vez, {padrino|madrina}»",
+			"body": "Lo decías al acabar el truco, el salto, la canción. Yo no podía ni con mi alma y respondía «la última». Hicimos unas cuarenta últimas. Las sumo a veces, cuando el día va flojo. Feliz cumpleaños, ahijada. Venga, otra."
+		}
+	],
+	"short": [
+		{
+			"title": "Ahijada, felicidades",
+			"body": "El título más bonito que tengo depende de ti."
+		},
+		{
+			"title": "De parte de tu {padrino|madrina}",
+			"body": "Que presume mucho y disimula mal. Feliz cumpleaños."
+		},
+		{
+			"title": "Aquí me tienes",
+			"body": "Con regalo o sin él, siempre con ganas. Feliz cumpleaños, ahijada."
+		},
+		{
+			"title": "Eres un acierto",
+			"body": "Y lo digo sin haber hecho casi nada. Feliz cumpleaños, ahijada."
+		}
+	]
+}

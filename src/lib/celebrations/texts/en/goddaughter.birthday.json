@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "I said yes before they’d finished asking", "body": "They’d prepared a little speech about it. I didn’t let them get to the end. It’s the quickest decision I’ve ever made and the one I’ve been surest of. Happy birthday to my goddaughter." },
+		{ "title": "A spare grown-up, for you", "body": "That’s how I’ve always understood the job. Someone a bit to one side, with a sofa, no opinion on your room and plenty of time. The position’s still filled. Happy birthday, my dear goddaughter." },
+		{ "title": "Your date in my diary", "body": "I copy it over first, before the dentist and the holidays, in ink. The rest of the year gets arranged round it. It’s a small thing, but I enjoy it more than you’d think. Happy birthday." },
+		{ "title": "You were handed to me", "body": "Only for a minute, so somebody could find a bag. You were warm and very serious and you held on to my thumb. I remember thinking: right, then. I’m in. Happy birthday, my lovely goddaughter." }
+	],
+	"funny": [
+		{ "title": "There was no training", "body": "They tell you that you’re a godparent and then they hand round sandwiches. Nobody mentions what it involves. I’ve been improvising ever since, mainly with cake. Happy birthday. How am I doing?" },
+		{ "title": "Let me check my duties", "body": "Presents, yes. Good advice, on request. Bad advice, if it’s funnier. Taking your side in family arguments without knowing what they’re about: always. Happy birthday to my goddaughter, who is right." },
+		{ "title": "I gave you a drum once", "body": "Your parents still mention it. They mention it quite slowly, looking at me. You were extremely happy, and that’s what I was there for. Happy birthday. I’ve seen a very good trumpet." },
+		{ "title": "I never know your size", "body": "Every time I hold up a jumper in a shop and think, she’s about so big, and every time I’m describing you from three birthdays ago. So here’s a card. It fits. Happy birthday, my dear goddaughter." }
+	],
+	"proud": [
+		{ "title": "“That’s my goddaughter”", "body": "I say it very casually, as if it had only just occurred to me. Then I wait for them to ask. They always ask. I’ve got about twenty minutes of material and it’s all good. Happy birthday." },
+		{ "title": "No thanks to me", "body": "I’d love to say I had a hand in it. The truth is that I’ve stood at the side with my mouth open and watched you turn into yourself. It’s been the best seat in the house. Happy birthday." },
+		{ "title": "You wrote me a thank-you note", "body": "It wasn’t the sort you’re made to write. You’d put in what you’d really done with it, and a drawing of the disaster. I’ve kept it in my wallet. Happy birthday to someone who does things properly." },
+		{ "title": "You choose your friends well", "body": "I’ve met a few of them. They’re funny, they’re kind, and they look at you before they laugh. You can tell a lot from the company somebody keeps, and yours made me very happy. Happy birthday." }
+	],
+	"nostalgic": [
+		{ "title": "You hid behind a leg", "body": "It took you most of that afternoon to decide about me. Then you came out, put a wooden cow in my lap and went away again. I understood it was an honour. I still feel it was. Happy birthday, goddaughter." },
+		{ "title": "Our day out", "body": "I’d planned something educational. You liked the stairs. We went up and down them eleven times, greeted everyone we met on the way, and then we had chips. I’ve never told anyone we missed the rest. Happy birthday." },
+		{ "title": "You counted the candles for me", "body": "You pointed at each one so I wouldn’t get it wrong, and then you let me help blow. There was a certain amount of spit. It’s still the best cake I’ve had. Happy birthday." },
+		{ "title": "My coat was heavy that evening", "body": "When I got home, I found out why. You’d filled the pockets with acorns so that I’d have something to eat on the way. I kept one on my desk for years. Happy birthday, my thoughtful goddaughter." }
+	],
+	"short": [
+		{ "title": "I got the good one", "body": "All godparents say that. I’m right. Happy birthday." },
+		{ "title": "Best promise I ever made", "body": "And easily the most fun to keep. Happy birthday, goddaughter." },
+		{ "title": "Call it a hotline", "body": "Day, night, or just bored. Happy birthday from your godparent." },
+		{ "title": "Still honoured", "body": "Every single birthday. Many happy returns, dear goddaughter." }
+	]
+}

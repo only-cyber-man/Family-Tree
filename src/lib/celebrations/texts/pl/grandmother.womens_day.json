@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Dziewczyna z warkoczem",
+			"body": "Na tamtej fotografii patrzysz gdzieś poza kadr i widać, że zaraz się roześmiejesz. Lubię myśleć, że to był dobry dzień. Tej dziewczynie i Tobie, Babciu, życzę dziś takich samych. Wszystkiego najlepszego w Dniu Kobiet."
+		},
+		{
+			"title": "Kwiat na środku stołu",
+			"body": "Obejrzysz go z każdej strony, podetniesz łodygę po swojemu i przez tydzień będziesz mu zmieniać wodę. Nikt tak nie dba o tulipany jak Ty. O ludzi zresztą też. Dziś niech zadbają o Ciebie, Babciu."
+		},
+		{
+			"title": "Krem do rąk i radio",
+			"body": "Wieczorem, kiedy wszystko zrobione, siadasz i smarujesz dłonie, powoli, palec po palcu. To chyba jedyna chwila dnia, którą zostawiasz sobie. Babciu, życzę Ci ich znacznie więcej. Dobrego Dnia Kobiet."
+		},
+		{
+			"title": "Znam Cię jako babcię",
+			"body": "A przecież jesteś też kimś, kto lubi tańczyć, nie znosi pośpiechu i ma swoje zdanie o wszystkich premierach. {Chciałbym|Chciałabym} znać Cię całą. Opowiesz mi coś, czego jeszcze nie wiem? Dziś jest dobry dzień."
+		}
+	],
+	"funny": [
+		{
+			"title": "Rajstopy i goździk",
+			"body": "Podobno tak kiedyś wyglądał ósmy marca, a do tego trzeba było pokwitować. Babciu, w tym roku bez rajstop i bez podpisu. Kwiatek zostaje, bo tradycja. Wszystkiego najlepszego w Dniu Kobiet!"
+		},
+		{
+			"title": "Torebka bez dna",
+			"body": "Chusteczki, igła z nitką, krople, rozkład jazdy sprzed reformy i cukierek na czarną godzinę. Babciu, z Twoją torebką można przetrwać zimę w Tatrach. Na Dzień Kobiet życzę Ci, żeby klucze zawsze były na wierzchu."
+		},
+		{
+			"title": "Babcia i czerwone światło",
+			"body": "Nic nie jechało. Do horyzontu nic. A Ty stałaś i trzymałaś mnie za kaptur, bo dzieci patrzą. Babciu, dzieckiem {byłem|byłam} tam tylko ja. Zielonego światła we wszystkim z okazji Dnia Kobiet!"
+		},
+		{
+			"title": "Kwiaty dla kierowniczki",
+			"body": "Dowodzisz z krzesła przy oknie, samym uniesieniem brwi. Wszyscy wiedzą, co robić, nikt nie wie skąd. Załoga wręcza Ci, Babciu, bukiet i melduje, że ziemniaki obrane. Trochę za grubo, wiemy."
+		}
+	],
+	"proud": [
+		{
+			"title": "Upomniałaś się",
+			"body": "O wiele rzeczy, które ja {dostałem|dostałam} bez pytania, Ty musiałaś się najpierw upomnieć. Nie robisz z tego wykładu. Ale ja wiem, Babciu, i w Dniu Kobiet kłaniam Ci się nisko."
+		},
+		{
+			"title": "Szminka na trudne dni",
+			"body": "Im gorszy tydzień, tym prostsze plecy i staranniej ułożone włosy. Kiedyś {myślałem|myślałam}, że to z przyzwyczajenia. Teraz wiem, że to odwaga. Wszystkiego najlepszego w Dniu Kobiet, Babciu."
+		},
+		{
+			"title": "Twoje „nie”",
+			"body": "Spokojne, bez tłumaczeń, z filiżanką w ręku. {Słyszałem|Słyszałam}, jak ktoś próbował Cię po nim jeszcze przekonywać. Wyszedł z ciastem i bez zgody. Babciu, uczę się tego słowa od najlepszej."
+		},
+		{
+			"title": "Każda umiała coś od Ciebie",
+			"body": "Koleżanki, sąsiadki, dziewczyny z pracy: jednej pokazałaś ścieg, drugiej, jak napisać podanie, trzeciej, że da sobie radę. Pół miasta chodzi z Twoją pomocą w kieszeni. Jestem {dumny|dumna}, Babciu."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Twoje korale",
+			"body": "Zakładałaś mi je przed lustrem, trzy razy okręcone, a ja {udawałem|udawałam} wielką damę i {żądałem|żądałam} herbaty. Podawałaś ją z ukłonem. Dziś ja się kłaniam. Wszystkiego najlepszego w Dniu Kobiet, Babciu."
+		},
+		{
+			"title": "Kwiatek z papieru",
+			"body": "Bibuła, drut i zielone palce przez trzy dni. Robiło się takie w szkole na ósmego marca, a najładniejszy {zaniosłem|zaniosłam} Tobie. Wstawiłaś go do wody, żeby nie było mu przykro. Pamiętam, Babciu."
+		},
+		{
+			"title": "Tapir i lakier",
+			"body": "Szykowałaś się do wyjścia, a cała łazienka była w chmurze. {Siedziałem|Siedziałam} na pralce i {podawałem|podawałam} wsuwki, jedną po drugiej, jak asystent przy operacji. Byłaś taka piękna, Babciu. Jesteś."
+		},
+		{
+			"title": "Taniec w kapciach",
+			"body": "Poleciała Twoja piosenka, odłożyłaś ścierkę i porwałaś mnie do walca między stołem a kredensem. {Deptałem|Deptałam} Ci po palcach, a Ty liczyłaś „raz, dwa, trzy”. Zatańczymy dziś jeszcze, Babciu?"
+		}
+	],
+	"short": [
+		{
+			"title": "Kobieta z klasą i z zakalcem",
+			"body": "Jednym na sto. Kocham Cię, Babciu, wszystkiego najlepszego."
+		},
+		{
+			"title": "Tulipan dla Babci",
+			"body": "Pani w kwiaciarni pytała, dla kogo. Dla najważniejszej, {powiedziałem|powiedziałam}."
+		},
+		{
+			"title": "Całuję rączki",
+			"body": "Staroświecko, bo tak lubisz. I szczerze, bo tak czuję."
+		},
+		{
+			"title": "Marzec zaczyna się od Ciebie",
+			"body": "Dobrego Dnia Kobiet, Babciu. I niech już będzie wiosna."
+		}
+	]
+}

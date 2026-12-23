@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "La navaja y la manzana",
+			"body": "Cortas una rodaja y me la tiendes en la punta de la hoja, con mucho cuidado. La primera nunca es para ti. Llevo toda la vida comiendo manzana así y todavía no te he visto empezar por tu parte. Hoy es tu cumpleaños, abuelo: la primera rodaja va para ti y sostengo yo la navaja."
+		},
+		{
+			"title": "A tu paso",
+			"body": "Me gusta caminar contigo porque te paras. En un muro, en una nube, en un perro que pasa. Yo venía con prisa y se me olvida adónde iba. Que cumplas muchos más, abuelo, y que los andemos así, parándonos en todo."
+		},
+		{
+			"title": "Llegas antes que el autobús",
+			"body": "Sabes a qué hora vengo y aun así bajas a la parada con media hora de margen, por si acaso me adelanto. Te veo desde la ventanilla, con las manos a la espalda. No hay recibimiento oficial que se le parezca. Feliz cumpleaños, abuelo."
+		},
+		{
+			"title": "El hueco a tu lado en el sofá",
+			"body": "Tiene mi forma desde hace mucho. No hablamos demasiado; tú me pasas la manta, yo te paso el periódico. Si me dan a elegir plan, abuelo, elijo ese. Feliz cumpleaños. No dejes que se siente nadie ahí."
+		}
+	],
+	"funny": [
+		{
+			"title": "El seis doble ya ha salido",
+			"body": "Lo has puesto tú, abuelo, hace dos rondas. Qué casualidad que tengas otro. Llevas haciendo trampas al dominó desde que te conozco y jamás te he visto perder la dignidad. Hoy, por tu cumpleaños, vale. Mañana cuento las fichas."
+		},
+		{
+			"title": "«¿Cuánto te ha costado?»",
+			"body": "Diga lo que diga, te llevas la mano a la frente y conoces un sitio donde lo venden por la mitad. El sitio cerró hace mucho, abuelo, pero la mano en la frente sigue abierta todo el año. Feliz cumpleaños. Tu regalo ha sido baratísimo."
+		},
+		{
+			"title": "Va a llover",
+			"body": "Miras el cielo, hueles el aire y das el parte. A veces aciertas. Cuando no, resulta que ha llovido «por allí detrás». Feliz cumpleaños, abuelo, con cielo despejado en toda la comarca. Llevo paraguas, por respeto."
+		},
+		{
+			"title": "La moneda en la oreja",
+			"body": "He crecido, he estudiado tus manos fotograma a fotograma, y sigo sin saber cómo llega ahí. Empiezo a pensar que de verdad tengo una fuga. Feliz cumpleaños, abuelo. Hazlo otra vez, más despacio. No, más despacio."
+		}
+	],
+	"proud": [
+		{
+			"title": "Quedó mejor que nueva",
+			"body": "La silla estaba para tirarla, según todos. Tú le diste la vuelta, la miraste un rato y pediste pegamento y una cuerda. Ahí sigue. Creo que miras igual a las personas, abuelo. A mí me ha venido bien. Feliz cumpleaños."
+		},
+		{
+			"title": "Sabes cómo se llaman los árboles",
+			"body": "Yo digo «ese», tú dices su nombre, cuándo florece y para qué sirve la madera. Lo sueltas sin darte importancia, mientras andas. A tu lado el paisaje tiene letra. Me siento {afortunado|afortunada} de ir leyendo contigo. Que cumplas tantos como un roble, abuelo."
+		},
+		{
+			"title": "Un nudo cualquiera",
+			"body": "Yo tiro y lo aprieto más. Tú te sientas, buscas la punta y no tienes prisa ninguna. Te he visto deshacer así cuerdas, collares y alguna pelea de familia. Ojalá herede los dedos, abuelo. Y sobre todo la calma. Feliz cumpleaños."
+		},
+		{
+			"title": "Un apretón de manos tuyo",
+			"body": "Vale más que muchos papeles con sello. Lo sé porque me lo dice gente que ha tratado contigo y me mira mejor en cuanto se entera de que soy de los tuyos. Voy por ahí con tu buen nombre, abuelo. Lo cuido. Feliz cumpleaños."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Tomates calientes de sol",
+			"body": "Me enseñaste a girarlos, no a tirar. Comíamos el primero allí mismo, con un poco de sal que llevabas en el bolsillo. He buscado ese sabor en muchos mercados, abuelo, y lo que me falta es el bolsillo. Feliz cumpleaños."
+		},
+		{
+			"title": "Migas para las palomas",
+			"body": "Un banco, una bolsa con pan duro y tú explicándome quién era la jefa de todas. Había que estarse quieto. Conté catorce una vez, casi en mis zapatos. Nos fuimos a casa como si volviéramos de un safari. Felicidades, abuelo, también de parte de la jefa."
+		},
+		{
+			"title": "Olor a madera y a grasa",
+			"body": "Tu rincón de las herramientas, con cada cosa colgada en su sitio y botes llenos de clavos según tamaño. Me dabas un martillo pequeño y una tabla que no servía para nada. Salíamos los dos de allí muy cansados. La tabla la tengo yo, abuelo, y hoy lleva un lazo."
+		},
+		{
+			"title": "No picó ninguno",
+			"body": "Nos levantamos de noche, preparamos las cañas y estuvimos horas mirando el agua. Luego dijiste a todos que se había escapado uno enorme y me guiñaste un ojo. Es la mejor pesca que he hecho nunca. Feliz cumpleaños, abuelo."
+		}
+	],
+	"short": [
+		{
+			"title": "Abuelo, un año más contigo",
+			"body": "Lo celebro yo, que salgo ganando. Felicidades."
+		},
+		{
+			"title": "Hoy pagas con un cuento",
+			"body": "La tarta la llevo yo. Feliz cumpleaños, abuelo."
+		},
+		{
+			"title": "Tu mano grande",
+			"body": "Todavía es donde mejor me siento. Feliz cumpleaños, abuelo."
+		},
+		{
+			"title": "Para el mejor narrador que conozco",
+			"body": "Que haya muchos capítulos. Feliz cumpleaños, abuelo."
+		}
+	]
+}

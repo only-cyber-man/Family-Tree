@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Le jour où j’ai signé",
+			"body": "Il y avait un papier, un stylo qui bavait, et un tout petit bonhomme qui dormait à côté. J’ai signé très lisiblement pour que ça tienne. Ça tient toujours. Joyeux anniversaire, mon filleul."
+		},
+		{
+			"title": "Tu peux frapper à n’importe quelle heure",
+			"body": "Je serai mal {coiffé|coiffée}, je mettrai de l’eau à chauffer et je n’allumerai pas la grande lumière. On parlera, ou on ne parlera pas. C’est compris dans le rôle, mon filleul, et c’est mon passage préféré. Bon anniversaire."
+		},
+		{
+			"title": "Un fil entre nous",
+			"body": "Il est long, il passe par-dessus les semaines où l’on ne s’appelle pas, il fait des nœuds. Mais si tu tires un peu de ton côté, je le sens tout de suite du mien. Essaie, pour voir. Joyeux anniversaire, mon filleul."
+		},
+		{
+			"title": "Je fais partie de ton public",
+			"body": "Pas au premier rang, c’est réservé. Un peu sur le côté, près de la sortie, avec des mains qui applaudissent fort. J’étais là au début et je compte rester pour la suite. Bon anniversaire, mon filleul."
+		}
+	],
+	"funny": [
+		{
+			"title": "Je t’ai promis un poney",
+			"body": "J’étais dans l’euphorie du moment et tu savais à peine parler. Je pensais que tu oublierais. Tu n’as pas oublié. Pour ton anniversaire, voici donc une carte, avec toute l’affection d’un poney. Je travaille au reste, mon filleul."
+		},
+		{
+			"title": "Au nom de la sagesse",
+			"body": "On attendait de moi que je t’enseigne des choses importantes. À ce jour : siffler avec les doigts, plier une serviette en lapin, finir un paquet de chips sans bruit. Mission accomplie, je crois. Bon anniversaire, mon filleul."
+		},
+		{
+			"title": "Trois victoires à une",
+			"body": "Tu en comptes huit, mais je conteste toutes celles où j’avais le soleil dans l’œil, à l’intérieur. Je m’entraîne en secret. Joyeux anniversaire, mon filleul, et profite bien de ta dernière année de domination."
+		},
+		{
+			"title": "Le mot de passe",
+			"body": "Il fallait le dire pour entrer, tu l’avais changé et tu ne me l’avais pas dit. J’ai attendu dans le couloir, avec le goûter. J’ai finalement négocié contre deux madeleines. Bon anniversaire à mon filleul, homme d’affaires."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu ne fais pas ton malin",
+			"body": "Tu avais réussi, tu aurais pu le crier. Tu as juste montré du doigt celui qui t’avait aidé. Je me suis redressé{|e} sur ma chaise, comme si c’était moi. Je suis {fier|fière} de toi, mon filleul. Joyeux anniversaire."
+		},
+		{
+			"title": "Quelque chose de calme en toi",
+			"body": "Autour de toi, ça court, ça crie, ça tombe. Toi, tu regardes, tu réfléchis, et tu vas ramasser la bonne chaise. Je me suis surpris{|e} à te chercher des yeux dans un moment de pagaille. Bon anniversaire, mon filleul."
+		},
+		{
+			"title": "Tu as choisi ce que tu aimes",
+			"body": "Pas ce qui fait bien, pas ce que faisaient les copains. Tu en parles avec des mots que je ne connais pas et des mains qui s’envolent. Ne laisse personne éteindre ça. Joyeux anniversaire, mon filleul passionné."
+		},
+		{
+			"title": "Ton cadeau me ressemblait",
+			"body": "L’emballage partait de travers et le contenu était exactement ce que j’aurais choisi. Tu m’avais donc écouté{|e}, un jour où je croyais parler dans le vide. Peu de gens savent offrir comme ça. Bon anniversaire, mon filleul, à ton tour."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Tu as éternué sur la photo",
+			"body": "C’est la seule où l’on est tous les deux, et on dirait une explosion. On nous avait fait poser pendant dix minutes. Elle est encadrée chez moi, évidemment. Les photos réussies, tout le monde en a. Joyeux anniversaire, mon filleul."
+		},
+		{
+			"title": "Le ticket de la fête foraine",
+			"body": "Je l’ai retrouvé dans un vieux manteau. Tu avais voulu refaire le petit train jusqu’à la fermeture, et tu saluais les gens comme un président. J’avais mal au cœur, et j’étais très {heureux|heureuse}. Bon anniversaire, mon filleul."
+		},
+		{
+			"title": "Un trou jusqu’en Australie",
+			"body": "Tu creusais avec une cuillère et moi avec un seau. À quarante centimètres, tu as entendu un kangourou. On a rebouché, pour ne pas le déranger. J’ai gardé le secret jusqu’ici. Joyeux anniversaire, mon filleul."
+		},
+		{
+			"title": "Tes chaussures à côté des miennes",
+			"body": "Tu avais enlevé les tiennes en entrant et tu les avais rangées tout contre, bien parallèles. On aurait dit un cargo et son remorqueur. J’ai pris une photo sans te le dire. Bon anniversaire, mon filleul."
+		}
+	],
+	"short": [
+		{
+			"title": "Joyeux anniversaire, mon filleul",
+			"body": "Le poney arrive. Il est très lent."
+		},
+		{
+			"title": "Signé et jamais regretté",
+			"body": "Bon anniversaire à mon filleul."
+		},
+		{
+			"title": "Tire sur le fil",
+			"body": "Je suis au bout, comme promis. Joyeux anniversaire, mon filleul."
+		},
+		{
+			"title": "Tu es mon filleul, et ça se fête",
+			"body": "Avec des chips, sans bruit, comme je t’ai appris."
+		}
+	]
+}

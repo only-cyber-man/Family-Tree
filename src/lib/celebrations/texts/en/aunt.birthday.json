@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "I could tell you first", "body": "Some things needed a practice run before I took them home. You’d listen, you’d put a biscuit in front of me, and you’d say, “Right, and how are we going to put it?” That “we” was everything. Happy birthday." },
+		{ "title": "You hug with your coat on", "body": "You haven’t even put your bags down. There’s cold wool and a brooch and something sharp in your pocket, and I’m squashed into the middle of it. I wouldn’t change a thing. Happy birthday to my dear aunt." },
+		{ "title": "Your perfume stays behind", "body": "For an hour or so after you’ve gone, the hall still smells as if something nice had happened. I go through it more often than I need to. Happy birthday, and please come and do it again soon." },
+		{ "title": "You were glad it was me", "body": "I’d only come to return a dish. You took your apron off, you turned the radio down and said this was exactly what the day had needed. I believed you. I think you meant it. Happy birthday, dear aunt." }
+	],
+	"funny": [
+		{ "title": "What really happened at that party", "body": "The official version is one sentence long and rather dull. Yours has a ladder, a trombone and somebody’s uncle in a hedge. Happy birthday to the only historian this family can truly rely on." },
+		{ "title": "“And is there anybody… special?”", "body": "You ask it with your fork in the air, and the table goes silent. I’ve tried coughing. I’ve tried being in the bathroom. Happy birthday. You’ll be the first to know, along with everyone in earshot." },
+		{ "title": "You brought your own salad", "body": "We’d said not to bring anything. You brought that, two cakes, a folding chair and a man to look at the tap. Happy birthday! On your special day we ask you once more, from the heart, not to bring anything." },
+		{ "title": "You wave until it’s dangerous", "body": "You wave from the door, then the path, then the middle of the road, with a tea towel. Buses have had to wait. I’m waving back as hard as I can, dear aunt. Happy birthday. Do mind the van." }
+	],
+	"proud": [
+		{ "title": "The aunt everybody wants", "body": "My friends met you for ten minutes and asked if you did other families. I said you were fully booked. I’ve never felt so well connected. Happy birthday to my aunt, for whom there’s a waiting list." },
+		{ "title": "You went and saw it for yourself", "body": "Other people have read about it. You bought a ticket and a pair of shoes, and you came back with sand in the lining and an opinion. I’ve wanted to be a bit like you ever since. Happy birthday." },
+		{ "title": "You smooth it over", "body": "Two people aren’t speaking, and then you walk between them with a tray and ask each of them to hold something. Ten minutes later they’re laughing. I’ve seen diplomats do worse. Happy birthday, dear aunt." },
+		{ "title": "You never pretended", "body": "I asked you something the others had wriggled out of. You sat down on the edge of the bath and told me. No fuss, no fairy tale. I’ve trusted you completely from that day on. Happy birthday." }
+	],
+	"nostalgic": [
+		{ "title": "Sleeping over at yours", "body": "A mattress on the floor, a pillowcase that smelled of somewhere else, and you saying “go to sleep” and then telling us one more thing. We ate breakfast at eleven. It felt like abroad. Happy birthday." },
+		{ "title": "You painted my face", "body": "I asked for a tiger. You did your best, I looked in the mirror and saw a sort of worried cat, and I roared anyway. I wouldn’t let anybody wash it off until Monday. Happy birthday to the artist." },
+		{ "title": "The postcard with the donkey", "body": "You’d sent it to me, with my own name on it, like a person. I kept it under my pillow until the donkey wore off. I can still tell you what you had for lunch there. Happy birthday, dear aunt." },
+		{ "title": "Shelling peas on the step", "body": "One for the bowl, one for us. You told me who everybody had been before they were grown up. I’d no idea they’d ever been anything else. The bowl never did get full. Happy birthday." }
+	],
+	"short": [
+		{ "title": "My aunt’s in town", "body": "Best sentence in the language. Happy birthday." },
+		{ "title": "Every family needs one of you", "body": "They can’t have ours. Happy birthday, dear aunt." },
+		{ "title": "I’ve told nobody", "body": "You know what about. Happy birthday." },
+		{ "title": "Brighter with you in it", "body": "The room, the day and the group photo. Happy birthday." }
+	]
+}

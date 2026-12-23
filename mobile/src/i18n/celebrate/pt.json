@@ -1,0 +1,68 @@
+{
+	"channel": "Comemorações da família",
+	"eve": {
+		"birthday": "Amanhã é aniversário: {name}",
+		"mothers_day": "Amanhã é Dia das Mães: {name}",
+		"fathers_day": "Amanhã é Dia dos Pais: {name}",
+		"grandmothers_day": "Amanhã é Dia dos Avós: {name}",
+		"grandfathers_day": "Amanhã é Dia dos Avós: {name}",
+		"womens_day": "Amanhã é Dia da Mulher: {name}",
+		"mens_day": "Amanhã é Dia do Homem: {name}",
+		"childrens_day": "Amanhã é Dia das Crianças: {name}"
+	},
+	"day": {
+		"birthday": "{name} faz aniversário hoje",
+		"mothers_day": "Hoje é Dia das Mães: {name}",
+		"fathers_day": "Hoje é Dia dos Pais: {name}",
+		"grandmothers_day": "Hoje é Dia dos Avós: {name}",
+		"grandfathers_day": "Hoje é Dia dos Avós: {name}",
+		"womens_day": "Hoje é Dia da Mulher: {name}",
+		"mens_day": "Hoje é Dia do Homem: {name}",
+		"childrens_day": "Hoje é Dia das Crianças: {name}"
+	},
+	"eveMany": "Amanhã: {names}",
+	"dayMany": "Hoje: {names}",
+	"andMore": "{names} e mais {n}",
+	"eveBody": "Vamos preparar alguma coisa? Escolha o tom, as palavras já estão prontas.",
+	"dayBody": "Ainda dá tempo. Escolha o tom e o cartão fica pronto em um minuto.",
+	"manyBody": "Escolha a pessoa, as palavras já estão prontas.",
+	"occasions": {
+		"birthday": "Aniversário", "mothers_day": "Dia das Mães", "fathers_day": "Dia dos Pais", "grandmothers_day": "Dia dos Avós", "grandfathers_day": "Dia dos Avós",
+		"womens_day": "Dia da Mulher", "mens_day": "Dia do Homem", "childrens_day": "Dia das Crianças"
+	},
+	"tones": { "tender": "Carinhoso", "funny": "Engraçado", "proud": "Com orgulho", "nostalgic": "Nostálgico", "short": "Curto" },
+	"toneHints": {
+		"tender": "Quentinho e calmo, para ler duas vezes",
+		"funny": "Para rir antes do bolo",
+		"proud": "O que você admira, dito em voz alta",
+		"nostalgic": "Uma pequena cena que ficou em vocês",
+		"short": "Uma frase que resolve"
+	},
+	"today": "Hoje",
+	"tomorrow": "Amanhã",
+	"inDays": "Em {n} dias",
+	"turns": "Faz {age}",
+	"title": "Comemorar",
+	"upcoming": "Em breve",
+	"upcomingEmpty": "Ainda não há ninguém para comemorar. Escolha “Sou eu” em Ajustes e adicione datas de nascimento.",
+	"chooseTone": "Como você quer dizer isso?",
+	"chooseHint": "Cada opção abre um cartão pronto no nosso site. Dá para mudar tudo antes de enviar.",
+	"make": "Criar presente",
+	"sent": "Presente enviado",
+	"myGifts": "Meus presentes",
+	"beta": "Beta",
+	"opening": "Abrindo…",
+	"openError": "O site não abriu. Verifique sua conexão e tente novamente.",
+	"settings": {
+		"title": "Comemorações",
+		"on": "Lembretes para comemorar",
+		"onSub": "Às 10:00 do dia anterior e às 9:00 do próprio dia, se você ainda não enviou nada",
+		"extended": "Família ampliada",
+		"extendedSub": "Tios, tias, primos, primas, sobrinhos e sobrinhas",
+		"country": "Datas comemorativas de",
+		"people": "Pessoas",
+		"peopleSub": "Desative quem você não quer nos lembretes",
+		"note": "Os lembretes são agendados neste celular. Quando você cria um presente, ele fica salvo no nosso servidor para o link funcionar.",
+		"permission": "As notificações do Family Tree estão desativadas. Ative-as nos ajustes do celular."
+	}
+}

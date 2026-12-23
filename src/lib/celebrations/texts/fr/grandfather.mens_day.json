@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Avant que tu sois Papi",
+			"body": "Il y a eu un jeune homme avec un peigne dans la poche, des copains et le cœur qui battait trop vite. J’aurais aimé marcher à côté de lui un bout de chemin. En cette journée de l’homme, dis-lui bonjour de ma part."
+		},
+		{
+			"title": "La main qui restait",
+			"body": "Dans les escaliers, tu tenais la rampe d’un côté et tu me tendais l’autre main. Tu n’as jamais dit « attention », tu la tendais, c’est tout. En cette journée de l’homme, je pense à cette paume ouverte. Merci, Papi."
+		},
+		{
+			"title": "Tes silences sont confortables",
+			"body": "Avec certains, il faut meubler. Avec toi, on peut regarder la pluie pendant une demi-heure et se quitter en ayant l’impression de s’être tout dit. Je te souhaite une belle journée de l’homme, Papi, aussi calme que ça."
+		},
+		{
+			"title": "Le mouchoir en tissu",
+			"body": "Repassé, plié en carré, toujours dans la même poche, et toujours pour les larmes de quelqu’un d’autre. Il m’a servi plus d’une fois. J’espère que tu sais que tu peux compter sur le mien, Papi. Il est en papier, mais le cœur y est."
+		}
+	],
+	"funny": [
+		{
+			"title": "Ne jetez rien, il arrive",
+			"body": "Une planche, deux charnières, un tuyau dont personne ne veut : tu ralentis devant les encombrants comme devant une vitrine. Et le pire, Papi, c’est que six mois plus tard on s’assoit dessus. Belle journée de l’homme au roi de la trouvaille."
+		},
+		{
+			"title": "Tu parles aux machines",
+			"body": "La tondeuse a droit à « allez, ma belle », l’imprimante à d’autres mots. Curieusement, elles t’obéissent. J’ai essayé avec mon ordinateur, en te copiant jusqu’à l’accent. Il a lancé une mise à jour. Belle journée de l’homme, Papi."
+		},
+		{
+			"title": "La pince à linge de secours",
+			"body": "Pour le bas de pantalon à vélo, le paquet de café, la nappe quand il y a du vent. D’autres sortent avec une carte de crédit, toi avec une pince à linge. Belle journée à l’homme qui ne sera jamais pris au dépourvu."
+		},
+		{
+			"title": "Trente secondes au téléphone",
+			"body": "« Oui. Bon. Très bien. Allez, je te laisse. » J’avais encore mon manteau. Et pourtant, Papi, tu avais entendu que j’étais {fatigué|fatiguée}, et le lendemain tu rappelais. Trente secondes aussi. Belle journée de l’homme."
+		}
+	],
+	"proud": [
+		{
+			"title": "Un gentleman sans le savoir",
+			"body": "Tu te lèves quand quelqu’un entre, tu portes le sac sans demander, tu ne le racontes à personne. On dit que c’est la vieille école. Moi, je dis que c’est de l’attention, et je prends modèle. Belle journée de l’homme, Papi."
+		},
+		{
+			"title": "Le monde a changé, toi aussi",
+			"body": "Celui de ton enfance n’a presque plus rien à voir avec le nôtre. Tu aurais pu te fâcher avec lui. Tu as préféré poser des questions, écouter la réponse et rire de toi. Belle journée de l’homme au plus moderne de nous tous, Papi."
+		},
+		{
+			"title": "Tes copains de toujours",
+			"body": "Celui qui parle trop, celui qui boude, celui qui triche aux cartes : tu les as tous gardés. Il faut une belle patience pour ça, et une belle fidélité. Belle journée de l’homme à quelqu’un qui ne laisse tomber personne."
+		},
+		{
+			"title": "Debout avant tout le monde",
+			"body": "Quand la maison se réveille, le pain est là et les volets sont ouverts. Tu n’en parles pas, on dirait que ça s’est fait tout seul. Moi, je sais qui c’est. Je t’admire, Papi, à toute heure et surtout à celle-là."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Au volant d’une chaise",
+			"body": "Tu me racontais tes premières routes en tournant un volant imaginaire, avec le bruit des vitesses. On allait loin sans quitter la cuisine. Belle journée de l’homme, Papi. Je veux bien refaire un tour, c’est toi qui conduis."
+		},
+		{
+			"title": "Le trieur de clous",
+			"body": "C’était mon premier métier. Les petits à gauche, les tordus dans un pot à part, parce qu’un clou, ça se redresse. Ça ne servait sûrement à rien et tu me remerciais comme un collègue. Je n’ai jamais eu de patron plus gentil, Papi."
+		},
+		{
+			"title": "Jusqu’au bout",
+			"body": "Du chemin, de la jetée, de la rue, peu importe : on y allait, on regardait, tu disais « bon », et on rentrait. J’ai longtemps cherché le but de ces promenades. Je crois bien que c’était « bon ». Belle journée de l’homme, Papi."
+		},
+		{
+			"title": "La pastille à la menthe",
+			"body": "Il y en avait toujours une au fond de ta poche, un peu collée au papier. Tu me la donnais avec gravité avant les longs trajets, comme un passeport. Rien que d’y penser, je me sens en route. Belle journée de l’homme, Papi."
+		}
+	],
+	"short": [
+		{
+			"title": "Droit dans tes bottes",
+			"body": "Et tendre à l’intérieur. Belle journée de l’homme, Papi."
+		},
+		{
+			"title": "Modèle unique",
+			"body": "Le moule n’a servi qu’une fois. Belle journée de l’homme, Papi."
+		},
+		{
+			"title": "Chapeau, Papi",
+			"body": "Enfin, casquette. Belle journée de l’homme."
+		},
+		{
+			"title": "Quand je serai {grand|grande}",
+			"body": "Je voudrais être toi, avec les mêmes poches. Belle journée, Papi."
+		}
+	]
+}

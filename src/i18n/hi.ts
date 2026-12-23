@@ -147,7 +147,7 @@ export const hi: Dict = {
 		deleteAccount: "खाता हटाएँ",
 		signIn: "साइन इन करें",
 		privacyTitle: "गोपनीयता नीति",
-		privacyEffective: "25 सितंबर 2026 से प्रभावी",
+		privacyEffective: "23 दिसंबर 2026 से प्रभावी",
 		deleteTitle: "अपना खाता हटाएँ",
 		deleteAppliesTo:
 			"Family Tree वेबसाइट और Android व iOS के लिए Family Tree ऐप (pl.cyberman.familytree) पर लागू होता है।",
@@ -326,7 +326,7 @@ export const hi: Dict = {
 		deleteBodyBefore:
 			"आपका खाता और आपके बनाए हर वंश वृक्ष को, उनके सभी लोगों, फ़ोटो और रिश्तों समेत, हटा देता है। दूसरों के आपके साथ शेयर किए वंश वृक्षों पर कोई असर नहीं पड़ता। देखें: ",
 		deleteBodyLink: "गोपनीयता नीति",
-		deleteBodyAfter: "।",
+		deleteBodyAfter: "। आपके भेजे तोहफ़ों के लिंक काम करना बंद कर देंगे।",
 		failed: (error) => `आपका खाता नहीं हटाया जा सका (${error})। कुछ भी नहीं हटाया गया; फिर से कोशिश करें।`,
 		deleteButton: "खाता हटाएँ…",
 		confirmTitle: "अपना खाता हटाएँ?",

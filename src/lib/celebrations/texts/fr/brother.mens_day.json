@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Dis-moi quand ça ne va pas",
+			"body": "Pas trois mois après, en rigolant. Sur le moment. Je ne donnerai pas de conseils, je peux même ne rien dire et venir avec des pizzas. Pour la journée de l’homme, mon frère, je voulais juste laisser la porte ouverte."
+		},
+		{
+			"title": "Tu marches côté route",
+			"body": "Je l’ai remarqué il y a peu. Tu passes derrière moi, tu changes de côté, et tu continues à parler de n’importe quoi. Je n’ai rien dit pour ne pas te gêner. Belle journée de l’homme, mon frère, et merci pour le trottoir."
+		},
+		{
+			"title": "Deux sur un muret",
+			"body": "On n’a pas besoin de grand-chose. Un muret, un paquet de biscuits, des jambes qui se balancent, et on refait le monde en mieux et en plus bête. En cette journée de l’homme, je t’attends sur le muret, mon frère."
+		},
+		{
+			"title": "Ton silence, je le connais",
+			"body": "Il y a celui où tu boudes, celui où tu réfléchis et celui où tu as besoin qu’on vienne te chercher. Je crois que je sais les distinguer. Fais-moi signe si je me trompe. Belle journée de l’homme, mon frère."
+		}
+	],
+	"funny": [
+		{
+			"title": "Ta définition de « presque prêt »",
+			"body": "En caleçon, une chaussette, à la recherche de l’autre et de ton portefeuille. J’ai appris à te donner rendez-vous une demi-heure plus tôt. Maintenant tu le sais, il va falloir que je trouve autre chose. Belle journée de l’homme !"
+		},
+		{
+			"title": "Tu as cuisiné",
+			"body": "Un seul plat, onze casseroles. Le plafond aussi a goûté. Je dois reconnaître, mon frère, que c’était excellent, et que j’ai lavé jusqu’à minuit. Belle journée de l’homme au chef, de la part du plongeur."
+		},
+		{
+			"title": "On ne lit pas la notice",
+			"body": "Principe de famille. La table basse a donc trois pieds, plus un quatrième purement décoratif. On pose les verres du bon côté. Belle journée de l’homme à celui qui m’a dit : « t’inquiète, j’en ai déjà monté une »."
+		},
+		{
+			"title": "Notre groupe à deux",
+			"body": "Des images idiotes, une photo de panneau mal écrit, et tous les dix jours : « t’es vivant ? ». Pour d’autres, ce n’est pas une conversation. Pour nous, c’est un roman. Belle journée de l’homme, mon frère. T’es vivant ?"
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu sais t’arrêter à temps",
+			"body": "Je t’ai vu avoir raison, avoir la réplique parfaite au bord des lèvres, et choisir de te taire pour ne blesser personne. J’aurais tiré, moi. Je suis {fier|fière} de toi pour ça, mon frère. Belle journée de l’homme."
+		},
+		{
+			"title": "L’ami que tu es",
+			"body": "Celui qui traverse la ville pour une batterie à plat, qui se souvient des mauvaises dates, qui reste pour ranger. Tes amis ont de la chance. Et moi, j’ai eu ça à la maison. Belle journée de l’homme, mon frère."
+		},
+		{
+			"title": "Tu as repris à zéro",
+			"body": "Tout le monde n’a pas le courage de regarder ce qu’il a construit et de dire « non, pas comme ça ». Toi, tu l’as fait, avec ton air de ne pas y toucher. Belle journée de l’homme. Je t’ai admiré, et je t’admire encore."
+		},
+		{
+			"title": "Tu n’as pas peur de la tendresse",
+			"body": "Tu serres les gens dans tes bras, vraiment, avec les deux et un peu trop longtemps. Au début, certains restent raides comme des planches. Puis ils fondent. Continue, mon frère. Le monde en a besoin. Belle journée de l’homme."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Le code secret",
+			"body": "Personne n’a jamais percé notre alphabet, nous compris. On avait écrit un message très important et perdu la clé le lendemain. Je crois que ça disait « rendez-vous à quatre heures ». J’y serai. Belle journée de l’homme."
+		},
+		{
+			"title": "Gardien à vie",
+			"body": "Entre deux arbres, avec un ballon mou et des règles qui changeaient selon le score. On rentrait quand on ne voyait plus la balle. Et même là, tu disais « le prochain but gagne ». Belle journée de l’homme, mon frère."
+		},
+		{
+			"title": "Le concours de grimaces",
+			"body": "À table, sans bruit, dès qu’on ne nous regardait pas. Le but était de faire rire l’autre quand il avait la bouche pleine. J’ai perdu un verre de lait et ma dignité. Belle journée de l’homme au tenant du titre."
+		},
+		{
+			"title": "La sieste obligatoire",
+			"body": "Les volets fermés, la chaleur, une mouche. On n’avait pas le droit de se lever, alors on inventait des pays en regardant les fissures du plafond. Le tien avait la mer. J’y vais encore, parfois. Belle journée, mon frère."
+		}
+	],
+	"short": [
+		{
+			"title": "T’es un type bien",
+			"body": "Ne me fais pas répéter. Belle journée de l’homme, mon frère."
+		},
+		{
+			"title": "Salut, complice",
+			"body": "Prends soin de toi, sinon c’est moi qui viens le faire."
+		},
+		{
+			"title": "Même sang, même humour",
+			"body": "Les autres ne comprennent pas et tant pis. Belle journée de l’homme."
+		},
+		{
+			"title": "Je suis de ton côté",
+			"body": "Même quand tu as tort, mais je te le dirai dans la voiture. Belle journée."
+		}
+	]
+}

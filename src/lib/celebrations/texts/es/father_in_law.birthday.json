@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Me acercaste una silla",
+			"body": "No dijiste nada especial. La arrastraste con el pie, la pusiste a tu lado y seguiste mirando la tele. Yo venía con muchos nervios y ese ruido de patas en el suelo me sonó a «aquí tienes sitio». Feliz cumpleaños."
+		},
+		{
+			"title": "«Avísame cuando salgan»",
+			"body": "Y luego, cuando avisamos: «vale». Sé que esperas despierto hasta ese mensaje. También sé que ahora esperas por mí, no solo por los tuyos. Me hace mucha ilusión que alguien me espere así. Feliz cumpleaños."
+		},
+		{
+			"title": "Lo bueno de no tener que hablar",
+			"body": "Contigo aprendí que un rato en silencio partiendo nueces puede ser muy buena compañía. Al principio buscaba tema a la desesperada. Ahora parto una yo, partes una tú, y qué tarde tan agradable. Feliz cumpleaños."
+		},
+		{
+			"title": "Me diste la mano y luego un abrazo",
+			"body": "La mano fue el primer día. El abrazo tardó algo más, y vino con palmada. No sabes lo que significó para mí ese cambio de saludo. Que tengas un cumpleaños lleno de los segundos."
+		}
+	],
+	"funny": [
+		{
+			"title": "Me prestaste tu destornillador bueno",
+			"body": "Con instrucciones, con fecha de devolución y con una mirada que duró nueve segundos. En mi vida había firmado un compromiso tan serio. Está limpio, está en su funda y no lo ha tocado nadie. Feliz cumpleaños."
+		},
+		{
+			"title": "Examen de ingreso en la familia",
+			"body": "Pregunta uno: por dónde he venido. Pregunta dos: por qué por ahí. Pregunta tres: cuánto he tardado. Creo que fallé las tres y aun así me pusiste más comida. Feliz cumpleaños. He mirado el mapa para hoy, estoy {listo|lista}."
+		},
+		{
+			"title": "La barbacoa no se toca",
+			"body": "Se puede mirar, se puede alabar y se puede sujetar el plato. Un día moví una brasa y se hizo un silencio que aún me visita por las noches. Feliz cumpleaños al director de orquesta. Yo llevo el pan, y no opino."
+		},
+		{
+			"title": "«Eso antes se hacía bien»",
+			"body": "Le diste dos golpecitos a mi mesa nueva, escuchaste como un médico y negaste despacio con la cabeza. Desde entonces la mesa cojea. Creo que se lo tomó a pecho. Feliz cumpleaños. ¿Vienes a decirle algo bonito?"
+		}
+	],
+	"proud": [
+		{
+			"title": "Lo que cuentan de ti en casa",
+			"body": "Que nunca faltaste a nada importante. Que sabías pedir disculpas. Que una vez cruzaste la ciudad por un cuaderno olvidado. Me lo dicen con una voz especial, y yo te miro cortar el pan y pienso: vaya tipo. Feliz cumpleaños."
+		},
+		{
+			"title": "Haces las cosas para que duren",
+			"body": "Un estante, una promesa, una amistad. Mides dos veces, no presumes y al cabo de los años aquello sigue recto. En un mundo que va tan deprisa, da mucho gusto conocerte. Que cumplas muchos más, todos rectos y bien medidos."
+		},
+		{
+			"title": "Me preguntaste qué opinaba yo",
+			"body": "Era un asunto de la familia y podías haberlo decidido sin mí. Giraste la cabeza y esperaste a que terminara de hablar. Luego dijiste «tiene sentido». Me fui a casa caminando un poco más {erguido|erguida}. Feliz cumpleaños."
+		},
+		{
+			"title": "Tu alegría por lo de los demás",
+			"body": "Le va bien a alguien y descuelgas el teléfono el primero. Se te nota en la voz que no hay ni una gota de otra cosa. Me parece una de las cualidades más raras y más limpias que existen. Hoy nos alegramos nosotros por ti, y con muchas ganas."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "La visita guiada a tus herramientas",
+			"body": "Me llevaste a verlas una por una, con la historia de cada quien. Entendí la mitad y asentí el doble. Al final dijiste «esta era de mi padre» y me dejaste sostenerla. Ahí supe que me habías dado algo. Feliz cumpleaños."
+		},
+		{
+			"title": "Aquel partido que vimos juntos",
+			"body": "Yo no era de tu equipo y tardé dos tiempos en confesarlo. Me miraste, suspiraste y me pasaste el queso igual. No sé cómo terminó. Me acuerdo del queso y de que me reí muchísimo. Feliz cumpleaños."
+		},
+		{
+			"title": "Bajaste a ayudar con las maletas",
+			"body": "La primera vez que nos quedamos unos días. Quisiste llevarlas todas y yo también, y acabamos tirando los dos de la misma por la escalera, muy educadamente. Creo que nos hicimos amigos en el segundo rellano. Feliz cumpleaños."
+		},
+		{
+			"title": "Tu historia de aquel invierno",
+			"body": "La contaste después de cenar, con la taza entre las manos y todo el mundo quieto. Yo era la única persona que no la había oído y me la contaste a mí. Hay noches que lo hacen a uno de la familia. Feliz cumpleaños."
+		}
+	],
+	"short": [
+		{
+			"title": "Un apretón, y del fuerte",
+			"body": "Hoy con abrazo incluido. Feliz cumpleaños."
+		},
+		{
+			"title": "Gracias por hacerme sitio",
+			"body": "En la mesa y en el resto. Feliz cumpleaños."
+		},
+		{
+			"title": "Me caes de maravilla",
+			"body": "Quería decirlo sin rodeos. Feliz cumpleaños."
+		},
+		{
+			"title": "Hoy el mejor trozo, para ti",
+			"body": "Yo sujeto el plato. Feliz cumpleaños."
+		}
+	]
+}

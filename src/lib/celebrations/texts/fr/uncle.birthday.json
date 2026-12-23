@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "« Salut, la compagnie ! »",
+			"body": "Tu entres, tu le lances à la cantonade, et la réunion de famille devient une fête. Il y a des gens qui apportent du vent frais avec eux. Joyeux anniversaire, mon oncle. La compagnie te salue bien bas."
+		},
+		{
+			"title": "Tu ne m’as jamais jugé{|e}",
+			"body": "J’ai raconté une bêtise, une vraie. Tu as réfléchi, tu as dit « bon », puis tu m’as raconté une des tiennes, bien pire. Je suis {reparti|repartie} avec le cœur deux fois plus léger. Bon anniversaire, mon oncle."
+		},
+		{
+			"title": "Une cloison de moins",
+			"body": "Tu parles aux enfants comme aux adultes et aux adultes comme à des enfants. Du coup, avec toi, je n’ai jamais eu l’impression d’être assis du mauvais côté. Merci pour ça, mon oncle, et très bon anniversaire."
+		},
+		{
+			"title": "Ça me fait plaisir, voilà",
+			"body": "Te voir arriver, te voir râler contre le stationnement, te voir ouvrir les bras. On ne se le dit pas dans la famille, alors je profite de l’occasion et du papier. Joyeux anniversaire, mon oncle. Je t’aime beaucoup."
+		}
+	],
+	"funny": [
+		{
+			"title": "Le roi du jeu de mots",
+			"body": "Tu l’annonces avec un sourire en coin, on supplie, tu le fais quand même. La table gémit, tu es heureux. J’en ai noté quelques-uns, à utiliser en cas d’urgence. Bon anniversaire, mon oncle. Vas-y, on est assis."
+		},
+		{
+			"title": "La raclette de tous les dangers",
+			"body": "Tu ne surveilles pas ton poêlon, tu surveilles les nôtres. J’ai tourné la tête une seconde et mon fromage avait changé de propriétaire. Joyeux anniversaire, mon oncle. Je t’ai à l’œil, toi et ta petite spatule."
+		},
+		{
+			"title": "Tu m’as appris un gros mot",
+			"body": "Sans le vouloir, avec un marteau et ton pouce. J’ai demandé ce que ça voulait dire, tu as dit que c’était un oiseau. J’ai cherché dans le livre d’oiseaux. Bon anniversaire, mon oncle, grand naturaliste."
+		},
+		{
+			"title": "Tu connais quelqu’un",
+			"body": "Pour des pneus, pour du miel, pour un appartement à Brest. Il s’appelle toujours Jean-Claude et il te doit un service. J’ai fini par me demander si ce n’était pas toi. Joyeux anniversaire, mon oncle, et bonjour à Jean-Claude."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu racontes comme personne",
+			"body": "La même histoire dans une autre bouche dure deux minutes et n’intéresse pas grand monde. Avec toi, on oublie de manger. J’ai compris en t’écoutant que les gens ordinaires n’existent pas. Bon anniversaire, mon oncle."
+		},
+		{
+			"title": "Tu as gardé ton feu",
+			"body": "Il y a des gens qui rangent leurs passions dans des cartons quand la vie devient sérieuse. Toi, tu en as une sur l’établi en permanence. Ça m’a donné la permission de garder les miennes. Joyeux anniversaire, mon oncle."
+		},
+		{
+			"title": "Ta générosité fait semblant de rien",
+			"body": "« Ça traînait », « je passais par là », « prends, ça m’encombre ». Tu n’as jamais offert quelque chose sans fournir une excuse. On n’est pas dupes, mon oncle. Bon anniversaire, et merci pour tout ce qui traînait."
+		},
+		{
+			"title": "Tu tiens la famille ensemble",
+			"body": "C’est toi qui appelles, qui proposes une date, qui dis « allez, on ne va pas attendre un mariage ». Sans toi, on se verrait en photo. Je ne crois pas qu’on t’ait remercié. Alors merci, mon oncle, et joyeux anniversaire."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "L’avion",
+			"body": "Tu me prenais par un bras et une jambe et tu tournais, tu tournais, jusqu’à ce que le jardin devienne un trait vert. On s’effondrait tous les deux dans l’herbe. Le ciel continuait sans nous. Bon anniversaire, mon oncle."
+		},
+		{
+			"title": "Ta guitare, ton harmonica ou tes casseroles",
+			"body": "Tu faisais de la musique avec ce que tu trouvais, tard, quand les grands traînaient à table. Je m’endormais sur deux chaises rapprochées, sous un manteau. Jamais je n’ai eu de meilleur lit. Joyeux anniversaire, mon oncle."
+		},
+		{
+			"title": "Les pommes de terre sous la cendre",
+			"body": "Noires dehors, brûlantes dedans. Tu les épluchais en te soufflant sur les doigts et tu me donnais la première. On avait tous les deux une moustache de charbon et personne ne nous l’a dit avant le lendemain. Bon anniversaire, mon oncle."
+		},
+		{
+			"title": "La partie de foot des mariages",
+			"body": "En chaussures vernies, sur le gravier, avec une bouteille en plastique. Tu étais dans mon équipe et tu avais déchiré ton pantalon. On n’a jamais été aussi élégants. Joyeux anniversaire, mon oncle, et rejouons."
+		}
+	],
+	"short": [
+		{
+			"title": "Bon anniversaire, tonton",
+			"body": "Fais ton jeu de mots. Un seul. On respire un grand coup."
+		},
+		{
+			"title": "Mon oncle préféré",
+			"body": "Ne le répète pas, on me ferait des histoires. Joyeux anniversaire."
+		},
+		{
+			"title": "Surveille ton poêlon",
+			"body": "J’ai eu un bon professeur. Bon anniversaire, mon oncle."
+		},
+		{
+			"title": "Demande à mon oncle",
+			"body": "Il connaît quelqu’un. Et moi, je connais mon oncle. Joyeux anniversaire."
+		}
+	]
+}

@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Comment tu fais, au juste ?",
+			"body": "Tu t’occupes de tout le monde et tu dis « moi, ça va » avec un petit geste de la main. Je connais ce geste. En ce 8 mars, assieds-toi, laisse ton téléphone, et dis-moi la vérité. Je suis ta famille, je ne m’enfuirai pas."
+		},
+		{
+			"title": "Je te vois changer",
+			"body": "Tu parles plus lentement, tu choisis mieux tes batailles, tu ris encore de tes propres blagues. J’aime beaucoup la femme que tu es en train de devenir, année après année. Belle journée des femmes, ma sœur."
+		},
+		{
+			"title": "On se ressemble de dos",
+			"body": "Quelqu’un nous a {confondus|confondues} une fois, à cause de la démarche. J’ai pris ça comme un prix littéraire. Si je peux avoir ton allure de dos, il me reste à travailler le courage, de face. Belle journée du 8 mars, ma sœur."
+		},
+		{
+			"title": "Tu m’as gardé une place",
+			"body": "Dans une rangée, dans une fête où je ne connaissais personne, dans ta vie très remplie. Ton manteau sur la chaise, ça voulait dire que j’étais {attendu|attendue}. Je te garde la mienne, ma sœur. Doux 8 mars à toi."
+		}
+	],
+	"funny": [
+		{
+			"title": "Message vocal de onze minutes",
+			"body": "Avec un feu rouge, une boulangerie, une digression sur les pigeons et « bref ». Le sujet arrivait à la neuvième minute. J’ai écouté deux fois, c’est mieux que la radio. Belle journée des femmes à ma chroniqueuse préférée."
+		},
+		{
+			"title": "Tu as un avis sur mes coups de cœur",
+			"body": "Un classement, même, avec des mentions. Certaines notes sont sévères et toutes sont justes. J’aurais gagné un temps fou en te consultant avant. Belle journée du 8 mars à la seule experte que je n’écoute jamais à temps."
+		},
+		{
+			"title": "Tu ne te fâches pas, tu t’organises",
+			"body": "J’ai vu la liste, les couleurs, la case « plan B ». Ils ne savent pas ce qui les attend. Moi, je sais, j’ai partagé des vacances avec toi. Belle journée des femmes à ma sœur et à ses surligneurs."
+		},
+		{
+			"title": "« Je te dis ça, je ne te dis rien »",
+			"body": "Et tu m’avais tout dit. Avec les noms, les dates et une imitation. Personne au monde ne garde aussi mal le silence avec autant de talent. En ce 8 mars, continue de ne rien me dire, ma sœur, j’apporte les biscuits."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu as claqué une porte",
+			"body": "Celle-là, il fallait la claquer. Tu tremblais un peu, tu es sortie quand même, et l’air était bon dehors. J’y pense quand je reste trop longtemps là où je ne suis pas bien. Belle journée du 8 mars à ma courageuse."
+		},
+		{
+			"title": "Tu ne t’excuses plus pour rien",
+			"body": "Avant, tu disais pardon aux portes et aux chaises. Je t’ai vue l’autre jour prendre ta place, tranquillement, sans demander si ça dérangeait. J’ai eu envie de faire la vague {tout seul|toute seule}. Belle journée des femmes, ma sœur."
+		},
+		{
+			"title": "Les autres femmes te font confiance",
+			"body": "Elles t’appellent quand c’est grave et quand c’est ridicule. Tu ne compares pas, tu ne répètes pas, tu fais du thé. Je trouve ça très beau, ce cercle autour de toi. Je suis {fier|fière} d’être ta famille. Beau 8 mars."
+		},
+		{
+			"title": "Tu as fait ça sans filet",
+			"body": "On t’avait donné douze raisons de ne pas y aller. Tu les as écoutées poliment et tu as acheté ton billet. Quoi qu’il arrive ensuite, tu auras été cette femme-là, sur le quai. Belle journée du 8 mars, ma sœur."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Le vernis sur la table",
+			"body": "Il y en avait plus sur la nappe que sur nos doigts, et l’odeur nous a dénoncés. On soufflait sur nos mains en agitant les coudes. Je n’ai jamais été aussi {élégant|élégante}. Belle journée des femmes, ma complice de toujours."
+		},
+		{
+			"title": "Notre liste de choses à faire",
+			"body": "Écrite en vacances, au stylo violet : voir une baleine, ouvrir un café, ne jamais devenir {ennuyeux|ennuyeuses}. Pour la baleine, il reste du temps. Pour le reste, tu t’en sors très bien. Belle journée du 8 mars."
+		},
+		{
+			"title": "La nuit où on n’a pas dormi",
+			"body": "On chuchotait, on nous disait de nous taire, on chuchotait plus bas. Tu voulais savoir ce que ça ferait d’être une femme. Moi, je voulais qu’il ne soit jamais demain. Regarde-toi maintenant, ma sœur. Beau 8 mars."
+		},
+		{
+			"title": "Tes lettres de vacances",
+			"body": "Il pleuvait, la nourriture était nulle, et tu avais dessiné ta tête à côté, avec une larme. J’ai ri et j’ai compté les jours. Tu savais déjà raconter une vie en huit lignes. Belle journée des femmes, ma sœur."
+		}
+	],
+	"short": [
+		{
+			"title": "Belle journée, ma sœur",
+			"body": "Le 8 mars, je lève ma tasse à toi. Le reste de l’année aussi."
+		},
+		{
+			"title": "Une femme à suivre",
+			"body": "Moi, je te suis depuis le début. Bon 8 mars, frangine."
+		},
+		{
+			"title": "N’arrondis pas les angles",
+			"body": "Je les connais par cœur et je les aime. Belle journée des femmes."
+		},
+		{
+			"title": "Appelle-moi quand tu veux",
+			"body": "Même onze minutes. Surtout onze minutes. Belle journée du 8 mars."
+		}
+	]
+}

@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Tu pañuelo de tela",
+			"body": "Doblado en cuatro, siempre limpio, siempre en el bolsillo derecho. Me ha secado mocos, rodillas y un par de penas grandes. Nadie más lleva de esos, abuelo. Yo he empezado a llevar uno. Feliz Día de los Abuelos."
+		},
+		{
+			"title": "Un caramelo en el bolsillo",
+			"body": "Metías la mano, ponías cara de no encontrar nada, revisabas el otro lado y ahí aparecía, medio pegado al papel. No me gustaban especialmente. Me gustaba que hubieras pensado en mí antes de salir. Feliz Día de los Abuelos."
+		},
+		{
+			"title": "«Tú dime y yo te escucho»",
+			"body": "Te conté el problema del principio al fin. No diste ni un consejo. Dijiste «ya», pusiste tu mano encima de la mía y seguimos mirando la calle. Al levantarme pesaba la mitad. Feliz Día de los Abuelos, abuelo."
+		},
+		{
+			"title": "Lo hiciste a mi medida",
+			"body": "Un taburete pequeño, con las esquinas lijadas para que no me hiciera daño. Ya no quepo, pero no permito que nadie lo mueva de su sitio. Pocas veces en la vida alguien me ha medido con tanto cariño. Gracias, abuelo."
+		}
+	],
+	"funny": [
+		{
+			"title": "«Adiós, adiós, recuerdos a tu madre»",
+			"body": "Saludas a ese señor con los dos brazos, le preguntas por todos, te despides con un abrazo. Seguimos andando. «¿Quién era, abuelo?» «Ni idea.» Feliz Día de los Abuelos al hombre más popular entre desconocidos."
+		},
+		{
+			"title": "El lobo era inocente",
+			"body": "En tu versión, Caperucita vendía seguros y los tres cerditos tenían un problema con el ayuntamiento. En el colegio defendí todo eso delante de la clase. Feliz Día de los Abuelos, abuelo. Sigo sin saber cómo acaban los cuentos de verdad."
+		},
+		{
+			"title": "Se buscan gafas",
+			"body": "Hemos levantado cojines, mirado en el baño y acusado a gente inocente. Las llevas en la cabeza, abuelo. Las llevabas también ayer. Feliz Día de los Abuelos. No te lo decimos antes porque nos encanta el operativo."
+		},
+		{
+			"title": "Retrato de familia sin cabezas",
+			"body": "Tienes un estilo propio como fotógrafo: mucho cielo, tu pulgar y nosotros del cuello para abajo. Nos reconocemos por los zapatos. En el Día de los Abuelos he puesto una en un marco, abuelo. Creo que soy el bulto de la derecha, o eso es una maceta."
+		}
+	],
+	"proud": [
+		{
+			"title": "Plantaste sombra",
+			"body": "Pusiste un árbol que era un palito y dijiste que daría buena sombra, sin hablar de para quién. Me parece la frase más generosa que te he oído, abuelo, y la dijiste con las manos llenas de tierra. Feliz Día de los Abuelos."
+		},
+		{
+			"title": "Subrayas los libros",
+			"body": "Con lápiz y regla, y a veces discutes con el autor en el margen. He abierto uno tuyo y me he quedado leyéndote a ti. Sigues queriendo entender las cosas, abuelo. No conozco nada más joven. Feliz Día de los Abuelos."
+		},
+		{
+			"title": "Me trataste como a alguien",
+			"body": "Me pedías opinión y esperabas la respuesta, aunque yo no llegara a la mesa. «Vamos a preguntarle, a ver qué dice.» Si hoy hablo en una sala sin que me tiemble la voz, abuelo, el primer micrófono me lo diste tú. Feliz día."
+		},
+		{
+			"title": "Nunca te oí hablar mal de nadie",
+			"body": "Cuando la conversación iba por ahí, te levantabas a mirar las plantas. Las plantas están preciosas, por cierto. De mayor he comprendido el truco y me sigue pareciendo elegantísimo. Feliz Día de los Abuelos, abuelo."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "«El caballo salta así»",
+			"body": "Las piezas eran de un juego viejo y a una torre le faltaba una esquina. Me dejaste repetir la jugada tantas veces que al final gané. Tú te rascaste la cabeza, muy impresionado. Echo de menos aquel tablero, abuelo. ¿Jugamos?"
+		},
+		{
+			"title": "Íbamos a ver pasar trenes",
+			"body": "Solo a eso. Nos apoyábamos en la valla, tú mirabas el reloj y anunciabas el siguiente. Yo saludaba y siempre me devolvía el saludo alguien. Decidíamos adónde iba cada uno. Gracias por aquellos viajes, abuelo. Feliz día."
+		},
+		{
+			"title": "Un conejo en la pared",
+			"body": "Se iba la luz, encendías una vela y tus manos hacían un conejo, un pato, un cocodrilo con hipo. Cuando volvía la electricidad yo me llevaba un disgusto. Nunca he visto mejor cine que aquel. Feliz Día de los Abuelos."
+		},
+		{
+			"title": "Una hoja de hierba entre los pulgares",
+			"body": "Soplabas y sonaba como un barco. Yo soplaba y sonaba a soplido. Tardé un verano entero en sacarle un pitido y viniste corriendo a felicitarme como si hubiera aprendido a volar. Lo conservo, abuelo. Feliz Día de los Abuelos."
+		}
+	],
+	"short": [
+		{
+			"title": "Mi abuelo, para servirles",
+			"body": "Así te presentaría yo. Feliz Día de los Abuelos."
+		},
+		{
+			"title": "Me pido contigo",
+			"body": "En el equipo, en la mesa y en el paseo. Feliz día, abuelo."
+		},
+		{
+			"title": "Sin prisa, abuelo",
+			"body": "Hoy tengo todo el día para tus historias."
+		},
+		{
+			"title": "Gracias por la parte buena",
+			"body": "La que me viene de ti. Feliz Día de los Abuelos."
+		}
+	]
+}

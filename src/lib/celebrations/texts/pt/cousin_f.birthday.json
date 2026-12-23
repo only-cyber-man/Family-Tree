@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "A gente retoma de onde parou",
+			"body": "Podem passar semanas ou podem passar meses. Você senta, tira o sapato e diz “então, continuando”. E eu sei exatamente do que você está falando. Prima, são poucas as pessoas com quem a conversa não esfria. Feliz aniversário."
+		},
+		{
+			"title": "Nas festas, eu procuro você primeiro",
+			"body": "Chego, dou os beijos de obrigação e vou passando os olhos por cima das cabeças. Quando te acho, relaxo. Já não é uma festa cheia de gente, é uma festa com você. Prima, que hoje a sua tenha muitos rostos que te deem essa alegria. Parabéns."
+		},
+		{
+			"title": "Você conhece as minhas raízes tortas",
+			"body": "Não preciso explicar a família para você. Basta dizer “aquilo de novo” e você já põe a mão no meu braço. Tem um descanso enorme em ser {entendido|entendida} sem legenda, prima. {Obrigado|Obrigada} por isso, e muitas felicidades no seu dia."
+		},
+		{
+			"title": "Prima foi o meu primeiro ensaio de amiga",
+			"body": "Com você eu treinei guardar segredo, pedir emprestado, brigar e fazer as pazes antes do lanche. Muito do que sei sobre gostar de alguém começou aí. Que sorte que a estreia foi com você, prima. Feliz aniversário."
+		}
+	],
+	"funny": [
+		{
+			"title": "Você me tirou no amigo secreto",
+			"body": "De novo. Eu soube porque você passou o mês me perguntando, com muita naturalidade, se por acaso eu gostava de meias com abacaxi. Prima, eu amei as meias. Feliz aniversário. Disfarçar não é o seu forte, mas presente é."
+		},
+		{
+			"title": "Comissão de fofocas da família",
+			"body": "Sessão aberta atrás da porta da cozinha, com brigadeiro roubado. Você apresenta os fatos, eu apresento as suposições, e votamos o título do capítulo. Prima, no seu aniversário declaro recesso. Brincadeira. Você soube da última?"
+		},
+		{
+			"title": "Sua foto para o convite",
+			"body": "Pediram que eu escolhesse uma. Tenho você de óculos escuros, linda, ao pôr do sol. E tenho você dormindo de boca aberta com uma azeitona na testa. Prima, decidi com muito carinho. Feliz aniversário. Desculpa pela azeitona."
+		},
+		{
+			"title": "“Vamos marcar!”",
+			"body": "Prima, segundo os meus cálculos já marcamos quarenta e um cafés. Tomamos dois. Num deles a gente combinou o próximo com tanta firmeza que até dei a mão. Feliz aniversário. Chego em vinte minutos, com bolo, para você não ter tempo de remarcar."
+		}
+	],
+	"proud": [
+		{
+			"title": "Eu falo “minha prima” com o peito cheio",
+			"body": "“Minha prima sabe.” “Minha prima fez um igual, só que melhor.” Já virou bordão entre os meus amigos, e eles nem desconfiam de que você acha tudo o que faz normal. Não é, prima. Feliz aniversário, da sua assessoria de imprensa."
+		},
+		{
+			"title": "Você saiu da fila",
+			"body": "Todo mundo andando na mesma direção, porque era a direção. Você parou, pensou e foi ver o que tinha do outro lado. Voltou com histórias que ninguém mais tem. Prima, até quem estranhou hoje te pede conselho. Eu inclusive. Parabéns."
+		},
+		{
+			"title": "Você trata tempo ruim com humor",
+			"body": "Num daqueles dias horríveis, você me mandou uma foto do guarda-chuva virado do avesso com a legenda “estamos bem, os dois”. Ri e tive vontade de te aplaudir. Prima, essa sua leveza dá trabalho, eu sei. Feliz aniversário."
+		},
+		{
+			"title": "Você juntou os primos",
+			"body": "Fez a lista, achou os sumidos, aguentou os indecisos e escolheu um lugar com sombra. Naquele dia a gente descobriu que ainda se gostava muito. Ninguém mais teria tido a paciência. Prima, esta família te deve uma festa. Pode ser hoje?"
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Colchões no chão da sala",
+			"body": "Um encostado no outro, para caber todo mundo, e a disputa pela ponta perto do ventilador. Alguém dizia “agora é sério, vamos dormir” e era sempre você que ria primeiro. Prima, eu trocaria muita cama boa por uma noite daquelas. Parabéns."
+		},
+		{
+			"title": "“Dorme aqui hoje?”",
+			"body": "Então vinha a estratégia: você pedia para um lado, eu pedia para o outro, com a mesma carinha. Se dava certo, a gente corria pelo corredor como quem ganhou a Copa. Prima, pergunta de novo qualquer dia. Já tenho a escova na bolsa."
+		},
+		{
+			"title": "Chifrinho na foto da família",
+			"body": "Trinta pessoas sérias, com roupa de domingo, e dois dedos aparecendo atrás da cabeça do tio mais bravo. Durante anos perguntaram de quem era a mão. Prima, nunca falei nada. Fica como presente de aniversário: levo comigo para sempre."
+		},
+		{
+			"title": "Pulseira de miçanga",
+			"body": "Você fez duas iguais, com as letras trocadas, porque o A tinha acabado. A minha durou um verão inteiro, piscina, areia e banho. Quando arrebentou, catei as continhas uma por uma. Prima, ainda tenho o seu E. Feliz aniversário."
+		}
+	],
+	"short": [
+		{
+			"title": "Prima, que sorte de sobrenome",
+			"body": "Veio com você junto. Feliz aniversário."
+		},
+		{
+			"title": "Se não fosse prima, eu ia atrás",
+			"body": "Para virar amiga. Feliz aniversário."
+		},
+		{
+			"title": "Hoje a gente não marca, a gente vai",
+			"body": "Feliz aniversário, prima!"
+		},
+		{
+			"title": "Prima, o melhor da festa é você",
+			"body": "A coxinha vem logo atrás. Parabéns."
+		}
+	]
+}

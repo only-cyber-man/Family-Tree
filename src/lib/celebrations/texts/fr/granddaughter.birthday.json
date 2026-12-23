@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Un aimant et ton dessin",
+			"body": "Il est sur mon frigo, un peu jauni, tenu par une coccinelle. Je le vois chaque matin en prenant le lait. Je ne sais toujours pas si c’est un chat ou une maison, et je te défends de me le dire. Joyeux anniversaire, ma petite-fille."
+		},
+		{
+			"title": "Tu entres et il fait clair",
+			"body": "Je ne sais pas comment tu t’y prends. Tu poses ton manteau n’importe où, tu dis « ça sent bon », et la pièce change de saison. Je t’attends toujours avec un quart d’heure d’avance. Bon anniversaire, ma petite-fille."
+		},
+		{
+			"title": "Je n’ai rien d’urgent",
+			"body": "C’est le grand privilège de ma place. Tu peux me raconter la même chose deux fois, te taire, chercher tes mots. Rien ne presse et rien ne brûle. Pour ton anniversaire, je t’offre tout ce temps-là, ma petite-fille."
+		},
+		{
+			"title": "L’étage du dessus",
+			"body": "Quand mon enfant est né, j’ai cru que mon cœur était complet. Et puis tu es arrivée, et on a découvert un étage de plus, avec une grande fenêtre. J’y passe beaucoup de temps. Joyeux anniversaire, ma petite-fille."
+		}
+	],
+	"funny": [
+		{
+			"title": "Le règlement a encore changé",
+			"body": "Tu avais perdu, puis tu m’as expliqué que le sept de cœur valait double les jours où il pleut. Il pleuvait. J’ai donc été {battu|battue} dans les règles, les tiennes. Joyeux anniversaire à la seule personne avec qui j’aime perdre."
+		},
+		{
+			"title": "Officiellement, tu n’as rien mangé",
+			"body": "Ni les deux crêpes, ni le chocolat, ni ce qu’il y avait dans la boîte ronde. Si l’on m’interroge, tu as pris une pomme. On est d’accord sur la pomme ? Bon anniversaire, ma petite-fille. Essuie-toi le menton."
+		},
+		{
+			"title": "Notre conversation par écrans",
+			"body": "Tu m’envoies un petit bonhomme jaune qui pleure. Je m’inquiète, je t’appelle, et tu m’expliques qu’il pleure de rire. J’ai donc retenu mes larmes pour rien. Joyeux anniversaire, ma petite-fille, avec un bonhomme de mon choix : le poulpe."
+		},
+		{
+			"title": "Demande-moi n’importe quoi",
+			"body": "Mais d’abord, laisse-moi faire semblant de réfléchir. Je dis « on verra » pour avoir l’air sérieux, et j’ai déjà mes chaussures. Tu l’as compris il y a longtemps et tu as la gentillesse de patienter. Bon anniversaire, ma petite-fille."
+		}
+	],
+	"proud": [
+		{
+			"title": "Je te cite",
+			"body": "« Ma petite-fille dit que… » C’est devenu ma façon de commencer une conversation. Tu as des idées sur tout et elles me réveillent mieux que le café. Je suis {fier|fière} de répéter tes mots. Joyeux anniversaire, et envoie la suite."
+		},
+		{
+			"title": "Tu as demandé à essayer encore",
+			"body": "C’était raté, on aurait pu ranger, personne n’aurait rien dit. Tu as soufflé sur ta frange et tu as recommencé. J’ai reconnu dans ce petit souffle quelque chose de très ancien dans la famille. Bon anniversaire, ma petite-fille."
+		},
+		{
+			"title": "Tu vois ce que les autres ne voient pas",
+			"body": "La personne qui n’a pas de verre, le chat derrière le rideau, la tristesse dans une blague. Tu le remarques et tu fais quelque chose. On peut apprendre beaucoup, mais pas ça. Joyeux anniversaire, ma petite-fille. Je t’admire."
+		},
+		{
+			"title": "Le plus beau bout de l’arbre",
+			"body": "Il y a eu beaucoup de monde avant toi, des gens courageux, des gens drôles, quelques casse-pieds. Et tout ça a donné toi. Je trouve qu’ils peuvent être contents du travail. Bon anniversaire, ma petite-fille. Moi, je suis {ravi|ravie}."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "La valise à roulettes",
+			"body": "Tu arrivais pour une nuit avec onze peluches et pas de brosse à dents. On installait tout le monde sur le lit, par ordre de politesse. Il te restait une petite bande au bord. Joyeux anniversaire, ma petite-fille, il y a toujours de la place."
+		},
+		{
+			"title": "Tu tournais la cuillère",
+			"body": "Debout sur une chaise, avec un tablier qui te faisait une robe, tu surveillais la pâte comme un chimiste. Il y avait une coquille dedans, on l’a mangée et on n’en a parlé à personne. Bon anniversaire à ma petite cheffe."
+		},
+		{
+			"title": "Un pas, une question",
+			"body": "Il nous fallait une demi-heure pour aller au bout de la rue. Pourquoi les pavés, pourquoi ce monsieur, pourquoi pas de chapeau. Je n’ai jamais autant regardé cette rue que depuis ta hauteur. Joyeux anniversaire, ma petite-fille."
+		},
+		{
+			"title": "La main par la vitre",
+			"body": "La voiture partait et je voyais une petite main s’agiter jusqu’au virage. Ensuite je rentrais et je trouvais une barrette sous le coussin. Je la gardais jusqu’à la fois suivante. Bon anniversaire, ma petite-fille. J’en ai cinq."
+		}
+	],
+	"short": [
+		{
+			"title": "Ma petite-fille chérie",
+			"body": "Le cadeau, c’est toi. Le paquet, c’est pour la forme. Joyeux anniversaire."
+		},
+		{
+			"title": "Bon anniversaire, ma puce",
+			"body": "J’ai mis une bougie sur ma tartine ce matin, en ton honneur."
+		},
+		{
+			"title": "Tu me mets le cœur en fête",
+			"body": "Le reste suit comme il peut. Joyeux anniversaire, ma petite-fille."
+		},
+		{
+			"title": "Je garde ton dernier rire",
+			"body": "Mais il m’en faudra bientôt un nouveau. Bon anniversaire."
+		}
+	]
+}

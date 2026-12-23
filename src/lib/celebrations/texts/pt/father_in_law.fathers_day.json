@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Alguém ensinou a andar de mãos dadas",
+			"body": "A pessoa que eu amo me dá a mão de um jeito firme e tranquilo, como quem aprendeu cedo que ali estava segura. Penso em você quando reparo nisso. Feliz Dia dos Pais, e {obrigado|obrigada} por uma coisa que você fez sem saber que era para mim também."
+		},
+		{
+			"title": "Você me poupou o sermão",
+			"body": "Eu esperava aquela conversa séria, a dois, com pausas. Você me levou para ver as plantas, falou das plantas e, no fim, disse “se cuidem”. Era a conversa. Curta e completa. Feliz Dia dos Pais para quem diz muito com quase nada."
+		},
+		{
+			"title": "Sua torcida aumentou",
+			"body": "Quando você conta uma vitória da família, seus olhos dão a volta olímpica. Eu fico assistindo e quero bem a você por isso. Neste Dia dos Pais, me conta aquela de novo. Prometo comemorar como se não soubesse o resultado."
+		},
+		{
+			"title": "Você deixou uma luz acesa para nós",
+			"body": "A gente avisou que ia chegar tardíssimo e que não era para esperar. Você não esperou, claro. Só esqueceu a luz da entrada acesa, uma garrafa de café cheia e a coberta no sofá. Feliz Dia dos Pais. Seus esquecimentos são ótimos."
+		}
+	],
+	"funny": [
+		{
+			"title": "Quem criou, responde",
+			"body": "Venho informar que a teimosia continua, a mania de dar volta no quarteirão procurando vaga melhor também, e que ontem houve uma palestra sobre como se fecha o pacote de pão. Reconheço a escola. Feliz Dia dos Pais ao professor titular."
+		},
+		{
+			"title": "Você contou outra versão",
+			"body": "Me haviam dito que a janela quebrou sozinha, que o gato comeu o bilhete da escola e que as notas eram ótimas. Aí você sentou do meu lado, serviu um suco e abriu os arquivos. Feliz Dia dos Pais para a minha fonte oficial."
+		},
+		{
+			"title": "Nós dois e uma barraca",
+			"body": "Você tinha um método, eu tinha outro, e a barraca, mais cedo, já tinha escolhido o dela. No fim dormimos embaixo de uma coisa com formato de pastel. Achei confortável. Feliz Dia dos Pais. Ano nenhum aquilo volta para a sacola."
+		},
+		{
+			"title": "“Está bom assim, não mexe mais”",
+			"body": "Seu conselho para churrasqueira, para antena e para casamento dos outros. Confesso que mexi, nos três primeiros casos possíveis, e me arrependi em todos. Feliz Dia dos Pais ao dono da frase mais sábia e menos obedecida desta família."
+		}
+	],
+	"proud": [
+		{
+			"title": "Reconheço você nos detalhes",
+			"body": "Alguém que confere duas vezes se trancou, que segura a porta para quem vem longe, que não deixa ninguém comer sozinho. Convivo com isso todos os dias e não canso de achar bonito. Tem um pai por trás. Feliz Dia dos Pais, com admiração."
+		},
+		{
+			"title": "Você diz “tenho orgulho” na cara",
+			"body": "Sem esperar formatura nem discurso de fim de ano. Diz numa quarta, com o pano de prato no ombro. Vi o que essa frase faz no rosto de um filho adulto e quase precisei sair da cozinha. Feliz Dia dos Pais. Hoje a frase é para você."
+		},
+		{
+			"title": "Você não competiu comigo",
+			"body": "Podia ter medido força, testado, feito aquela cara. Preferiu me perguntar o que eu achava e ouvir a resposta. A segurança de um homem assim ensina mais do que qualquer aviso. Feliz Dia dos Pais, com o respeito de quem prestou atenção."
+		},
+		{
+			"title": "Uma família não se segura sozinha",
+			"body": "Tem alguém que lembra da data, que telefona para o primo sumido, que atravessa a sala para sentar perto de quem está quieto. Nesta aqui, reparei logo, muitas vezes é você. Feliz Dia dos Pais, e conte comigo para dividir os telefonemas."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "O carrinho que você consertou duas vezes",
+			"body": "Ainda está guardado, com fita na roda e a pintura refeita à mão. Me mostraram com um cuidado enorme, como peça de museu: “foi meu pai”. Eu nem te conhecia direito e já gostei de você ali. Feliz Dia dos Pais."
+		},
+		{
+			"title": "Você me ensinou o caminho de trás",
+			"body": "“Pela avenida não, vem por aqui.” Uma ruazinha com mangueiras, uma ponte, um cachorro que late em horário comercial. Poupa quatro minutos, e eu até hoje vou por ela, mesmo quando não tenho pressa. Feliz Dia dos Pais."
+		},
+		{
+			"title": "O almoço em que todos falaram juntos",
+			"body": "Eu vinha de mesas mais silenciosas e fiquei olhando de um lado para o outro, como em jogo de tênis. Você percebeu, se inclinou e disse “é só ir gritando que uma hora te escutam”. Escutaram. Feliz Dia dos Pais, com saudade desse dia."
+		},
+		{
+			"title": "A sua música no carro",
+			"body": "Lado A inteiro, volume baixo, você batucando no volante e fingindo que não sabia a letra. No refrão se entregou. Eu, no banco de trás, aprendi a cantar também. Quando toca por aí, já não consigo só ouvir. Feliz Dia dos Pais."
+		}
+	],
+	"short": [
+		{
+			"title": "Você fez um bom trabalho",
+			"body": "Falo como parte interessada. Feliz Dia dos Pais."
+		},
+		{
+			"title": "Pai de quem eu amo",
+			"body": "Isso já te faz importante. O resto você conquistou. Feliz Dia dos Pais."
+		},
+		{
+			"title": "Cheguei e fui ficando",
+			"body": "A culpa também é sua. Feliz Dia dos Pais."
+		},
+		{
+			"title": "{Obrigado|Obrigada} não cobre tudo",
+			"body": "Então vai com abraço. Feliz Dia dos Pais."
+		}
+	]
+}

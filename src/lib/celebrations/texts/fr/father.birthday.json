@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Le moteur qui tourne",
+			"body": "Quand tu me déposes, tu ne repars pas tout de suite. Tu attends que la lumière s’allume là-haut. Puis un petit coup de phares, et tu t’en vas. Personne ne m’a jamais dit « je t’aime » aussi clairement. Bon anniversaire, Papa."
+		},
+		{
+			"title": "Bulletin météo personnel",
+			"body": "« Il va geler demain, fais attention sur la route. » Tu m’envoies ça comme d’autres envoient des poèmes. J’ai gardé plusieurs de ces messages. Aujourd’hui, je t’annonce du beau temps toute la journée. Joyeux anniversaire, Papa."
+		},
+		{
+			"title": "Ta veste sur mes épaules",
+			"body": "Elle descendait jusqu’aux genoux et les manches me cachaient les mains. Tu disais que tu n’avais pas froid. Je sais maintenant que si, un peu. Pour ton anniversaire, Papa, j’aimerais te rendre toute cette chaleur d’un coup."
+		},
+		{
+			"title": "Deux tapes dans le dos",
+			"body": "La première dit bonjour. La deuxième dit tout le reste. Il m’a fallu du temps pour comprendre qu’il y avait autant de choses dans la paume d’une main. Bon anniversaire, Papa. Considère cette carte comme deux tapes en retour."
+		}
+	],
+	"funny": [
+		{
+			"title": "On ne chauffe pas la rue",
+			"body": "Et ce n’est pas Versailles ici, et l’argent ne pousse pas sur les arbres. Ce matin, j’ai fermé une porte derrière quelqu’un en soupirant. C’est arrivé, Papa. La relève est assurée. Joyeux anniversaire, j’éteins en partant."
+		},
+		{
+			"title": "Ça rentre, je te dis que ça rentre",
+			"body": "Trois valises, la glacière, un parasol, et tout le monde prié de reculer pendant que tu fermais le coffre. Aucune loi de la physique ne t’a jamais résisté. Bon anniversaire au champion du monde de rangement, catégorie break."
+		},
+		{
+			"title": "Le GPS se trompe",
+			"body": "Lui dit à gauche. Toi, tu connais un raccourci. On a vu des hameaux magnifiques, un tracteur, deux fois la même église. Je n’aurais raté ça pour rien au monde. Joyeux anniversaire, Papa, et prends la route que tu veux."
+		},
+		{
+			"title": "Le carton des câbles",
+			"body": "Personne ne sait à quoi ils servent, toi non plus, mais les jeter est hors de question. Et le jour où il m’en a fallu un, tu l’as sorti en trois secondes avec un sourire insupportable. Bon anniversaire. Ça peut toujours servir."
+		}
+	],
+	"proud": [
+		{
+			"title": "Tu t’arrêtes toujours",
+			"body": "Une voiture en panne, des bagages trop lourds, quelqu’un qui tourne en rond avec un plan. Les autres accélèrent, toi tu dis « attends-moi deux minutes ». J’ai passé des heures à t’attendre. J’en suis {fier|fière}. Joyeux anniversaire, Papa."
+		},
+		{
+			"title": "Plutôt réparer que jeter",
+			"body": "Un grille-pain, une chaise, une dispute. Tu retournes la chose, tu cherches où ça coince, et tu prends le temps qu’il faut. J’ai appris de toi que presque rien n’est fichu. Bon anniversaire, Papa. C’est une sacrée leçon."
+		},
+		{
+			"title": "Quand tu dis samedi, c’est samedi",
+			"body": "Tu promets peu, à voix basse, et tu arrives cinq minutes en avance. Je ne me rendais pas compte que c’était rare. Maintenant que je connais le monde, je te trouve extraordinaire. Joyeux anniversaire, Papa."
+		},
+		{
+			"title": "Une poussière dans l’œil",
+			"body": "C’est ce que tu as dit, à la fin du film. Une grosse poussière, visiblement. Tu ne sauras jamais combien ça m’a rendu service, de voir que quelqu’un de solide pouvait aussi pleurer. Je suis {fier|fière} de toi, Papa. Bon anniversaire."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Départ à cinq heures du matin",
+			"body": "Le pyjama sous le blouson, la rue vide, les phares, et tes yeux dans le rétroviseur pour vérifier que je dormais. Je faisais semblant. Pour rien au monde je n’aurais manqué ce moment où il n’y avait que la route et nous. Joyeux anniversaire."
+		},
+		{
+			"title": "« Éclaire là. Non, là. »",
+			"body": "Je tenais la lampe pendant que tu réparais. Mal, paraît-il. Je regardais tes mains au lieu de regarder la vis. J’en ai retenu très peu de plomberie et beaucoup de tendresse. Bon anniversaire, Papa."
+		},
+		{
+			"title": "Tu avais déjà lâché la selle",
+			"body": "Tu courais derrière en criant « je te tiens ! », et ta voix était de plus en plus loin. J’ai compris au platane. C’est le seul mensonge que je te connaisse, et il m’a appris à rouler. Joyeux anniversaire, Papa."
+		},
+		{
+			"title": "La crêpe au plafond",
+			"body": "Enfin, presque. Tu prenais ton élan, tu demandais le silence, on reculait d’un pas. Une fois sur deux, elle retombait pliée en quatre, et tu saluais quand même. Ton public t’attend toujours. Bon anniversaire !"
+		}
+	],
+	"short": [
+		{
+			"title": "Papa, pose les outils",
+			"body": "Ça tiendra bien jusqu’à demain. Aujourd’hui, on te fête."
+		},
+		{
+			"title": "Bon anniversaire, Papa",
+			"body": "J’ai ton nez, tes silences et, avec un peu de chance, ton cœur."
+		},
+		{
+			"title": "Rien à signaler",
+			"body": "Sauf que je t’aime et que c’est ton anniversaire."
+		},
+		{
+			"title": "Demandez à mon père",
+			"body": "C’est ma réponse à tout. Joyeux anniversaire à celui qui sait."
+		}
+	]
+}

@@ -1,0 +1,482 @@
+{
+	"mother": {
+		"masthead": "MAMA",
+		"coverLead": "Kobieta, która wiedziała, że będzie padać",
+		"coverSub": "I wzięła drugi parasol. Tylko u nas: {from}",
+		"who": ["Kim jest", "ta", "kobieta?"],
+		"profile": "Zgubioną rękawiczkę znajduje siłą woli. Kłamstwo słyszy przez zamknięte drzwi, a potem pyta, czy zjesz zupę.",
+		"profile2": "Nasza redakcja obserwuje ją od urodzenia, najpierw trzymając za rękaw, później przez telefon. To nie będzie artykuł wyważony. Szukaliśmy kogoś, kto umie pisać o niej obiektywnie. Nie ma takich.",
+		"news": "Jak donosi nasz wysłannik {from}, świadkowie mówią o cieście. „Nic wielkiego”, twierdzi {name}, ale nikt jej nie wierzy.",
+		"science": "Mimo wielu prób nie udało się odtworzyć ani tego śmiechu, ani tej zupy. Wniosek: egzemplarz jest jeden.",
+		"comic": "Tymczasem w kuchni…",
+		"saying": "Weź kurtkę.",
+		"tree": "Każde z tych imion ma coś po Tobie. Zwykle upór.",
+		"memory": "Niektóre wspomnienia nie mają daty. Kuchnia, głos za ścianą i pewność, że ktoś nad wszystkim czuwa i że to Ty. Mam je wszystkie.",
+		"coupons": [
+			["Rozmowę przez telefon", "bez „muszę kończyć”"],
+			["Niedzielny obiad", "którego nie gotujesz"],
+			["„Miałaś rację”", "na głos i przy świadkach"]
+		],
+		"back": "Następny numer za rok. Nie przegapimy."
+	},
+	"father": {
+		"masthead": "TATA",
+		"coverLead": "Człowiek, który powiedział „da się zrobić”",
+		"coverSub": "I zrobił, bez instrukcji. Relacjonuje {from}",
+		"who": ["Kto to", "znowu", "naprawił?"],
+		"profile": "Skręca w prawo, zanim nawigacja skończy mówić, że w lewo. Żart opowiada zawsze do końca, także wtedy, gdy wszyscy znają koniec. Zwłaszcza wtedy.",
+		"profile2": "Redakcja zna go od zawsze, początkowo z wysokości kolana. Ustaliliśmy, że nigdy nie jest mu zimno, nigdy nie jest zmęczony i nigdy nie śpi przed telewizorem, tylko daje odpocząć oczom. Dowodów przeciwnych mamy trzy albumy.",
+		"news": "{from} melduje z miejsca zdarzenia: prezent rozpakowano scyzorykiem, a papier złożono w kostkę, bo się przyda. „Po co ten kłopot”, mówi {name} i wyraźnie się cieszy.",
+		"science": "Badany oświadczył, że „zaraz przyjdzie”. Pomiar trwa. W pozostałych kategoriach wynik najwyższy z możliwych.",
+		"comic": "Tymczasem na drabinie…",
+		"saying": "Kto zostawił światło?",
+		"tree": "Tyle osób i każda gasi po sobie światło. Twoja szkoła.",
+		"memory": "Są chwile, które wracają bez zaproszenia. Twój głos w przedpokoju, kurtka na wieszaku i myśl, że teraz już wszyscy są w domu. Trzymam je blisko.",
+		"coupons": [
+			["Drzemkę na kanapie", "której nikt nie nazwie drzemką"],
+			["Pilota na cały wieczór", "bez głosowania"],
+			["Pytanie o radę", "i zastosowanie się do niej"]
+		],
+		"back": "Następny numer za rok. Wychodząc, zgasiliśmy światło."
+	},
+	"grandmother": {
+		"masthead": "BABCIA",
+		"coverLead": "„Tylko mały kawałeczek” i inne słynne nieprawdy",
+		"coverSub": "Śledztwo z dokładką. Prowadzi {from}",
+		"who": ["Legenda", "zwana", "Babcią"],
+		"profile": "Historycy spierają się o wiele rzeczy, ale nie o to: nikt nigdy nie wyszedł od niej głodny i nikomu nie udało się wyjść za pierwszym razem.",
+		"profile2": "Nasza redakcja prowadzi badania z najlepszego miejsca w domu, czyli tuż obok niej. Wnioski są jasne. Czas płynie tam wolniej, herbata smakuje lepiej, a każdy gość wygląda mizernie i trzeba go dokarmić.",
+		"news": "{from} melduje z najlepszego fotela: zapowiadana drobna przekąska miała cztery dania. „I tak było w domu”, wyjaśnia {name}.",
+		"science": "W przepisie jest „na oko” i „aż będzie dobre”. Żadne laboratorium tego nie powtórzyło. Egzemplarz jest jeden.",
+		"comic": "Tymczasem przy piekarniku…",
+		"saying": "Jedz, jedz, jest więcej.",
+		"tree": "Zobacz, jak daleko sięga jedna osoba.",
+		"memory": "Niektóre wspomnienia nie mają daty. Ścieżka do Twoich drzwi, zapach czegoś słodkiego i Ty, która już do nas wychodzisz. Mam je wszystkie.",
+		"coupons": [
+			["Długą wizytę", "bez kurtki i bez telefonu"],
+			["Porcję wszystkiego", "bez słowa sprzeciwu"],
+			["Tę samą opowieść", "wysłuchaną z uwagą"]
+		],
+		"back": "Następny numer za rok. Zostaw nam kawałek."
+	},
+	"grandfather": {
+		"masthead": "DZIADEK",
+		"coverLead": "Zna skrót, dowcip i najlepsze miejsce na grzyby",
+		"coverSub": "Wielki wywiad na ławce. Słucha {from}",
+		"who": ["Pan,", "który", "wie lepiej"],
+		"profile": "Nosi przy sobie scyzoryk, sznurek i historię na każdą okazję. Pogodę odczytuje z nieba, ludzi z butów, a gazetę od ostatniej strony.",
+		"profile2": "Rozmowę planowaliśmy na kwadrans. Po trzech godzinach doszliśmy do momentu, w którym kupił rower. Notatki zajęły dwa zeszyty, dyktafon poprosił o przerwę, a my już wiemy, że wrócimy. Nie powiedział przecież, co było dalej z tym rowerem.",
+		"news": "Partia warcabów kończy się o zmroku. {from} przegrywa z honorem, a {name} zapewnia, że pionek sam się przesunął. Protestu nie będzie.",
+		"science": "Zbadano cukierek z kieszeni. Pochodzenie nieznane, skuteczność w pocieszaniu: sto procent.",
+		"comic": "Tymczasem na ławce…",
+		"saying": "Powoli, mamy czas.",
+		"tree": "Dobrze posadzone. Rośnie do dziś.",
+		"memory": "Idziemy gdzieś bez pośpiechu, Ty z rękami za plecami, ja też, bo tak się chodzi. Nie pamiętam, dokąd. Pamiętam, jak było spokojnie.",
+		"coupons": [
+			["Spacer bez celu", "w Twoim tempie"],
+			["Partię w co zechcesz", "forów nie przewidziano"],
+			["Lekcję obsługi telefonu", "cierpliwą, z powtórkami"]
+		],
+		"back": "Następny numer za rok. Ten proszę schować do szuflady."
+	},
+	"partner_f": {
+		"masthead": "UKOCHANA",
+		"coverLead": "Ona, czyli wszystko, co dobre, w jednym swetrze",
+		"coverSub": "Wyznanie na dwanaście stron. Podpisuje {from}",
+		"who": ["Skąd", "się bierze", "taka ona?"],
+		"profile": "Śmieje się, zanim dojdzie do puenty, i to wystarcza za puentę. Zasypia na filmach, które sama wybrała, a rano pyta, jak się skończyły.",
+		"profile2": "Redakcja ostrzega, że tekst powstał pod wpływem uczuć. Próbowaliśmy zachować dystans, ale ona weszła do pokoju i dystans wyszedł. Zostały fakty: przy niej herbata jest cieplejsza, niedziela dłuższa, a świat jakoś łatwiejszy.",
+		"news": "Dziś rano {name} uśmiecha się znad kubka. Jedyny świadek, {from}, nie jest w stanie składać zeznań. Eksperci mówią, że to nie minie.",
+		"science": "Mierzono tętno na dźwięk jej kroków. Za każdym razem to samo. Przyczyna znana, leczenia nie podjęto.",
+		"comic": "Tymczasem pod kocem…",
+		"saying": "Jeszcze pięć minut.",
+		"tree": "Tyle dobrego zaczyna się od Ciebie. Patrzę i się uśmiecham.",
+		"memory": "Kolejka w sklepie, koszyk między nami, a Ty czytasz mi na głos skład ciastek, jakby to był wiersz. Zwykły wtorek. Wracam do niego częściej niż do wakacji.",
+		"coupons": [
+			["Śniadanie do łóżka", "okruszki po mojej stronie"],
+			["Wieczór bez telefonów", "oba leżą w szufladzie"],
+			["Ostatni kawałek pizzy", "oddany bez westchnienia"]
+		],
+		"back": "Następny numer za rok. Uczucia bez zmian, tylko większe."
+	},
+	"partner_m": {
+		"masthead": "UKOCHANY",
+		"coverLead": "On. Po prostu on. Redakcja nie ma więcej pytań",
+		"coverSub": "Materiał całkowicie stronniczy. Pisze {from}",
+		"who": ["Co on", "w sobie", "ma?"],
+		"profile": "Mówi, że nie jest głodny, i siada obok z drugim widelcem. Zapomina, po co przyszedł do kuchni, ale pamięta każde zdanie z pierwszego spotkania.",
+		"profile2": "Śledztwo trwało długo i odbywało się głównie na kanapie. Sprawdziliśmy ramię (wygodne), poczucie humoru (działa) i obietnice (dotrzymane). Na pytanie o wady nasze źródło długo milczało, a potem poszło go przytulić. Uznajemy to za odpowiedź.",
+		"news": "Według naszych informacji {name} kupuje kwiaty bez okazji. {from} potwierdza i szuka wazonu. Sąsiedzi pytają, gdzie takich rozdają.",
+		"science": "Uścisk trwający ponad dwadzieścia sekund usuwa skutki poniedziałku. Wynik jest powtarzalny.",
+		"comic": "Tymczasem w drugim pokoju…",
+		"saying": "Chodź tu do mnie.",
+		"tree": "Zobacz, ile szczęścia ma początek w Tobie.",
+		"memory": "Późny wieczór, pełen zlew, Ty myjesz, ja wycieram. Radio gra coś starego i nagle tańczymy z mokrymi rękami. Nic wielkiego. A wracam tam najczęściej.",
+		"coupons": [
+			["Drapanie po plecach", "do odwołania"],
+			["Kolację przy świecach", "zapałki już znalezione"],
+			["Jedną rundę więcej", "nikt nie patrzy na zegar"]
+		],
+		"back": "Następny numer za rok. W roli głównej znowu on."
+	},
+	"daughter": {
+		"masthead": "CÓRKA",
+		"coverLead": "Miała być mała sensacja, jest największa",
+		"coverSub": "Rodzic zaczyna mówić i nie umie skończyć. Wyznaje {from}",
+		"who": ["Zobaczcie,", "kto nam", "się udał"],
+		"profile": "Własne zdanie miała, zanim jeszcze miała słowa. Potrafi zadać pytanie, po którym dorośli patrzą w sufit, i odejść, gdy szukają odpowiedzi.",
+		"profile2": "Redakcja przyznaje się do konfliktu interesów: to miłość od pierwszej minuty. Archiwum zdjęć liczy kilka tysięcy pozycji, w tym osiemdziesiąt tej samej miny. Próba wybrania najlepszego skończyła się wzruszeniem i przełożeniem terminu.",
+		"news": "{name} wchodzi do pokoju i od razu robi się ciekawiej. {from} przeprasza za czterdzieści zdjęć z tej jednej chwili. Wszystkie są udane.",
+		"science": "Zmierzono dumę rodzica. Skala się skończyła. Zamówiono dłuższą.",
+		"comic": "Tymczasem w rodzicielskim sercu…",
+		"saying": "Sama dam radę.",
+		"tree": "Kiedyś robiło się Tobie miejsce przy stole. Teraz Ty robisz je innym.",
+		"memory": "Siedzisz po turecku na podłodze, zajęta czymś bardzo ważnym, i nie wiesz, że ktoś stoi w drzwiach. Nic się nie dzieje. Cały mój świat jest w jednym pokoju.",
+		"coupons": [
+			["Powstrzymanie się od kazań", "także tych krótkich"],
+			["Naleśniki o każdej porze", "z tym, co lubisz"],
+			["Ratunek w środku nocy", "bez jednego pytania"]
+		],
+		"back": "Następny numer za rok. Zdjęcia już wybieramy."
+	},
+	"son": {
+		"masthead": "SYN",
+		"coverLead": "Chłopak, który sprawdził, co jest w środku",
+		"coverSub": "Budzik nadal nie chodzi. Śledzi sprawę {from}",
+		"who": ["Nasz", "człowiek", "od przygód"],
+		"profile": "Zapytany, jak było, odpowiada „dobrze”. Po tygodniu okazuje się, że było ognisko, pościg i nowa przyjaźń na całe życie.",
+		"profile2": "Materiał zbieraliśmy latami, głównie z kieszeni przed praniem: śrubka, bilet, kasztan, coś lepkiego. Wyłania się z tego człowiek ciekawy świata, wierny przyjaciołom i niezdolny do zamknięcia szafki. Dwie pierwsze cechy uważamy za wybitne.",
+		"news": "Lodówka otwarta po raz dziewiąty, donosi {from}. {name} wyjaśnia, że tylko patrzy. Redakcja dokłada kiełbasę i nie wnosi zastrzeżeń.",
+		"science": "Ustalono, że jego uścisk trwa dwie sekundy, a na rodzica działa przez trzy dni.",
+		"comic": "Tymczasem pod stertą ubrań…",
+		"saying": "Spokojnie, zdążę.",
+		"tree": "I pomyśleć, że zaczęło się od kogoś, kto nie chciał spać.",
+		"memory": "Biegniesz przede mną i co chwilę się oglądasz, czy idę. Idę. Tyle zostało mi z tamtego dnia i wcale nie potrzebuję więcej.",
+		"coupons": [
+			["Obiad z dokładką", "i drugi na wynos"],
+			["Dzień bez dobrych rad", "liczony od rana"],
+			["Wysłuchanie do końca", "nawet o silnikach"]
+		],
+		"back": "Następny numer za rok. Szafkę zamknęliśmy za Ciebie."
+	},
+	"sister": {
+		"masthead": "SIOSTRA",
+		"coverLead": "Wie wszystko i jeszcze nic nie powiedziała",
+		"coverSub": "Kulisy wieloletniej umowy o milczeniu. Ujawnia {from}",
+		"who": ["Główny", "świadek", "mojego życia"],
+		"profile": "Pamięta, kto zaczął. Pamięta też, co kto miał na sobie i co powiedział, a w razie potrzeby odegra całą scenę na dwa głosy.",
+		"profile2": "Negocjacje w sprawie tego artykułu były trudne. Bohaterka zażądała wglądu w tekst, lepszego zdjęcia i usunięcia akapitu o wakacjach. Akapit usunęliśmy. Zostało najważniejsze: przy niej można być sobą i nikomu nie trzeba tego tłumaczyć.",
+		"news": "Zaginiony sweter odnaleziono na siostrze. {name} mówi, że tylko go przechowuje. {from} rozważa pozew albo wspólną kawę.",
+		"science": "Jedno jej spojrzenie zawiera około trzystu słów. Tłumacz nie był potrzebny.",
+		"comic": "Tymczasem w jej wersji zdarzeń…",
+		"saying": "A nie mówiłam?",
+		"tree": "Wszyscy mają po Tobie ten śmiech. Współczuję i gratuluję.",
+		"memory": "Światło zgaszone, powinna być cisza, a my dusimy się ze śmiechu i nikt już nie wie, z czego. Do dziś nie wiem. Do dziś mnie to śmieszy.",
+		"coupons": [
+			["Przyznanie Ci racji", "raz, bez świadków"],
+			["Buszowanie w mojej szafie", "za zwrotem rzeczy"],
+			["Rozmowę po północy", "bez podania tematu"]
+		],
+		"back": "Następny numer za rok. Akapit o wakacjach nadal mamy."
+	},
+	"brother": {
+		"masthead": "BRAT",
+		"coverLead": "Ostatni kawałek zniknął. Podejrzany się uśmiecha",
+		"coverSub": "Reportaż zza ściany. Oskarża i ściska {from}",
+		"who": ["Niewinny", "aż do", "deseru"],
+		"profile": "Porozumiewa się za pomocą mruknięć, kuksańców i filmików bez komentarza. Znawcy tego języka wiedzą, że każdy z tych znaków oznacza sympatię.",
+		"profile2": "Próbowaliśmy przeprowadzić wywiad. Na pytanie o rodzeństwo odpowiedział „normalnie”. Poproszony o rozwinięcie dodał „no, spoko”. W przekładzie na polszczyznę literacką daje to cztery strony i dwa wzruszenia. Publikujemy skrót.",
+		"news": "{name} pomaga nosić kartony i nie chce nic w zamian. „Może pizzę”, dodaje po namyśle. {from} zamawia dwie, bo zna bohatera.",
+		"science": "Odporność na argumenty: całkowita. Odporność na prośbę o pomoc: zerowa.",
+		"comic": "Tymczasem przy stole z ciastem…",
+		"saying": "No weź.",
+		"tree": "Kto by pomyślał, że będzie z Ciebie taki poważny początek.",
+		"memory": "Droga powrotna, plecy mokre od biegania i jedna butelka wody na spółkę. Podajesz mi ją pierwszy, choć nikt nie kazał. Nikt tego nie widział. Ja pamiętam.",
+		"coupons": [
+			["Ostatni kawałek ciasta", "bez walki i bez śladów"],
+			["Pomoc przy noszeniu szafy", "nawet na czwarte piętro"],
+			["Dzień bez docinków", "nie łączy się z imieninami"]
+		],
+		"back": "Następny numer za rok. Bohater mówi, że no, spoko."
+	},
+	"granddaughter": {
+		"masthead": "WNUCZKA",
+		"coverLead": "Weszła na chwilę i zabrała całą uwagę",
+		"coverSub": "Dowody i trzysta zdjęć. Przedstawia {from}",
+		"who": ["Oto ona,", "duma", "całej ulicy"],
+		"profile": "Umie zadać pytanie, do którego trzeba zaparzyć herbatę. Po jej wyjściu poduszki leżą inaczej i nikt nie chce ich poprawić.",
+		"profile2": "W tym numerze oddajemy głos osobom zupełnie bezkrytycznym. Twierdzą, że śpiewa najpiękniej, rysuje najlepiej i je akurat tyle, ile trzeba, choć mogłaby trochę więcej. Próba sprawdzenia tych informacji skończyła się podaniem nam drugiego talerza.",
+		"news": "{from} od rana pokazuje zdjęcia listonoszowi. Na zdjęciach {name}: w czapce, bez czapki i z czapką w ręku. Listonosz prosi o odbitkę.",
+		"science": "Serce dziadków nie ma dna. Spuszczono sondę. Sonda też się wzruszyła.",
+		"comic": "Tymczasem przy oknie…",
+		"saying": "Opowiedz jeszcze raz.",
+		"tree": "Byłaś najmłodszą gałązką. Zobacz, co z niej wyrosło.",
+		"memory": "Kroki na schodach, szybsze niż wszystkie inne, i dzwonek, choć drzwi były otwarte już od kwadransa. I tak zawsze dzwoniłaś. Lubię ten dźwięk najbardziej na świecie.",
+		"coupons": [
+			["Nocowanie bez pory spania", "ze śniadaniem w południe"],
+			["Opowieść o dawnych czasach", "z odpowiedziami na pytania"],
+			["Trzymanie Twojej strony", "w każdej sprawie rodzinnej"]
+		],
+		"back": "Następny numer za rok. Odbitka dla listonosza osobno."
+	},
+	"grandson": {
+		"masthead": "WNUK",
+		"coverLead": "Wpadł na chwilę, został legendą",
+		"coverSub": "Kronika wizyt i dokładek. Prowadzi {from}",
+		"who": ["Ten,", "na którego", "się czeka"],
+		"profile": "Wchodzi, mówi „cześć” i w tym jednym słowie mieści się cała dobra wiadomość dnia. Krzesło odsuwa głośno, talerz oddaje pusty.",
+		"profile2": "Świadkowie opisują go jako chłopaka o wielkim sercu i nieco mniejszej cierpliwości do czapki. Kiedy coś naprawi, zapomina o tym wspomnieć. Kiedy pomaga, twierdzi, że i tak przechodził obok. Redakcja sprawdziła mapę. Nie przechodził.",
+		"news": "{name} odkręca słoik, którego nikt nie ruszył od miesięcy. {from} nagradza bohatera zawartością. Ogórki oceniono bardzo wysoko.",
+		"science": "Porównano ciszę przed wizytą i po wizycie. Ta druga jest o wiele cieplejsza.",
+		"comic": "Tymczasem w spiżarni…",
+		"saying": "Jest coś do jedzenia?",
+		"tree": "Rośniesz i ciągniesz za sobą cały las. Tak trzymaj.",
+		"memory": "Śpisz na kanapie, cały powykręcany, jedna skarpetka na podłodze, a telewizor cicho gra. Siedzę obok i pilnuję, żeby nikt nie trzasnął drzwiami.",
+		"coupons": [
+			["Wspólne nicnierobienie", "całe popołudnie"],
+			["Prowiant na drogę", "bez limitu wagi"],
+			["Kibicowanie na głos", "także w deszczu"]
+		],
+		"back": "Następny numer za rok. Czapkę dołączamy do wydania."
+	},
+	"mother_in_law": {
+		"masthead": "TEŚCIOWA",
+		"coverLead": "Dziękujemy za to, kogo nam wychowała",
+		"coverSub": "Wydanie z podziękowaniami. Składa je {from}",
+		"who": ["Serce", "tego", "stołu"],
+		"profile": "Pamięta, kto nie je cebuli, i bez słowa stawia osobną miseczkę. Z gości robi domowników, zwykle między zupą a drugim daniem.",
+		"profile2": "Reporter pojechał na jeden obiad i wrócił z trzema słoikami, szalikiem oraz historią rodziny od podszewki. Twierdzi, że nikt go o nic nie wypytywał, a jednak opowiedział wszystko. Redakcja prosi o kolejne zaproszenie, najchętniej na niedzielę.",
+		"news": "{name} stawia na stole „takie tam, na szybko”. {from} liczy półmiski i przestaje przy siódmym. Goście nie zgłaszają uwag, bo mają pełne usta.",
+		"science": "Dowiedziono, że czułość przechodzi z pokolenia na pokolenie. Żywy dowód mieszka z nami.",
+		"comic": "Tymczasem przy drugiej herbacie…",
+		"saying": "Zostańcie jeszcze chwilę.",
+		"tree": "Jest w tym drzewie ktoś, bez kogo nie wyobrażam sobie życia.",
+		"memory": "Talerze już zebrane, nikt nie wstaje, a Ty opowiadasz coś z dawnych lat i patrzysz, czy się śmiejemy. Śmiejemy się. Dobrze mi wtedy przy tym stole.",
+		"coupons": [
+			["Obiad u nas", "przychodzisz z pustymi rękami"],
+			["Kawę bez zrywania się", "my podajemy i sprzątamy"],
+			["Album z komentarzem", "od pierwszej strony"]
+		],
+		"back": "Następny numer za rok. Słoiki oddamy wcześniej."
+	},
+	"father_in_law": {
+		"masthead": "TEŚĆ",
+		"coverLead": "Przyjechał pomóc. Wiertarkę miał już w ręku",
+		"coverSub": "Relacja spod samej ściany. Trzyma odkurzacz {from}",
+		"who": ["Fachowiec", "i dobry", "człowiek"],
+		"profile": "Puka w ścianę, słucha i kiwa głową, jakby odpowiedziała. Chwali rzadko, ale kiedy mówi „no, nieźle”, można to oprawić w ramkę.",
+		"profile2": "W pierwszej godzinie wywiadu rozmawialiśmy o pogodzie i o trasie. W drugiej o narzędziach. W trzeciej, zupełnie mimochodem, powiedział o swojej rodzinie jedno zdanie, po którym reporter wyszedł poprawić mikrofon. Nie cytujemy. Jest zbyt dobre.",
+		"news": "Kran przestaje kapać o 14.05, podaje {from}. „Uszczelka”, komentuje {name} i myje ręce. Wdzięczni mieszkańcy proponują sernik.",
+		"science": "Zważono słowa badanego. Niewiele ich, ale każde ciężkie i na swoim miejscu.",
+		"comic": "Tymczasem z poziomicą w ręku…",
+		"saying": "Pokaż, jak to trzymasz.",
+		"tree": "Solidna konstrukcja. Widać, kto kładł fundamenty.",
+		"memory": "Stoimy na balkonie z kubkami i patrzymy na nic konkretnego. Mówisz „dobrze jest” i naprawdę jest. Dużo się wtedy między nami ułożyło.",
+		"coupons": [
+			["Mecz w dobrym towarzystwie", "przekąski po naszej stronie"],
+			["Wysłuchanie rad o trasie", "i jazdę właśnie nią"],
+			["Potrzymanie czegoś prosto", "tak długo, jak trzeba"]
+		],
+		"back": "Następny numer za rok. Wydrukowany prosto, sprawdzone."
+	},
+	"godmother": {
+		"masthead": "CHRZESTNA",
+		"coverLead": "Powiedziała „tak” i dotrzymała słowa",
+		"coverSub": "Historia pewnej obietnicy. Wspomina {from}",
+		"who": ["Dobra", "wróżka", "z telefonem"],
+		"profile": "Pojawia się, kiedy trzeba, i znika, zanim ktoś zdąży podziękować. Prezenty wybiera tak, jakby czytała w myślach albo przynajmniej między wierszami.",
+		"profile2": "W bajkach takie osoby mają różdżkę i karetę z dyni. Nasza ma telefon, cierpliwość i zapasowy komplet pościeli. Redakcja porównała oba zestawy i jednogłośnie wybrała drugi. Z karetą po północy i tak są same kłopoty.",
+		"news": "{name} pyta „co u Ciebie” i czeka na całą odpowiedź. {from} mówi już drugą godzinę. Herbata wystygła i nikomu to nie przeszkadza.",
+		"science": "Kontrola dawnej umowy: wszystkie punkty wykonane, kilka z dużą nadwyżką.",
+		"comic": "Tymczasem z różdżką w torebce…",
+		"saying": "Mów, co u Ciebie.",
+		"tree": "Masz tyle własnych gałęzi, a i dla mnie znalazło się miejsce w cieniu.",
+		"memory": "Siadasz obok mnie, trochę z boku od reszty, i pytasz o coś, o co nikt nie pytał. Pytania nie pamiętam. Pamiętam, jak to jest być dla kogoś ważną sprawą.",
+		"coupons": [
+			["Telefon bez okazji", "w zwykły wtorek"],
+			["Kawę w mieście", "ja stawiam, Ty opowiadasz"],
+			["List na papierze", "pismem do odczytania"]
+		],
+		"back": "Następny numer za rok. Dynię odesłaliśmy."
+	},
+	"godfather": {
+		"masthead": "CHRZESTNY",
+		"coverLead": "Propozycja była jedna, a on się zgodził",
+		"coverSub": "Historia bez smokingu i bez kota. Opowiada {from}",
+		"who": ["Człowiek", "od spraw", "ważnych"],
+		"profile": "Ma przy sobie żart, dobrą radę i coś słodkiego, w tej kolejności. Poważnie traktuje tylko to, co naprawdę jest poważne.",
+		"profile2": "Szukaliśmy kogoś, kto powie o nim złe słowo. Zgłosił się jeden pan, ale okazało się, że chodzi mu o mecz sprzed lat i niepodyktowany karny. Pozostali rozmówcy mówili to samo: jak obieca, to jest. Zamykamy śledztwo.",
+		"news": "{name} uczy żonglowania mandarynkami, a {from} ćwiczy od świtu. Postępy są widoczne. Mandarynek już nie ma.",
+		"science": "Odległość w kilometrach nie wpływa na jakość chrzestnego. Potwierdzono telefonicznie.",
+		"comic": "Tymczasem na tajnej naradzie…",
+		"saying": "Jakby co, dzwoń.",
+		"tree": "Dobrze mieć w Twoim drzewie choćby gościnną gałąź.",
+		"memory": "Podajesz mi rękę tak samo jak dorosłym, mocno i z kiwnięciem głową. Miejsce i rok mi uciekły. Ten uścisk nie.",
+		"coupons": [
+			["Zapiekankę i długą rozmowę", "kolejność dowolna"],
+			["Dobrą wiadomość", "dowiesz się pierwszy"],
+			["Naukę żonglowania", "mandarynki po mojej stronie"]
+		],
+		"back": "Następny numer za rok. Tej propozycji nie odrzucamy."
+	},
+	"goddaughter": {
+		"masthead": "CHRZEŚNICA",
+		"coverLead": "Mieliśmy na nią uważać. Kto na kogo uważa?",
+		"coverSub": "Śledztwo w toku, śmiechu dużo. Prowadzi {from}",
+		"who": ["Miał być", "honor,", "jest radość"],
+		"profile": "Zadziwia dorosłych i rozśmiesza poważnych. Kiedy się zamyśli, lepiej poczekać, bo zaraz powie coś, co warto będzie zapisać.",
+		"profile2": "Rola przy niej miała być honorowa: kwiaty, zdjęcie, miłe słowo. Nikt nie uprzedził, że człowiek będzie się tak przejmował jej katarem, jej planami i tym, czy ktoś ją dziś rozśmieszył. Redakcja nie składa zażalenia. Redakcja prosi o więcej.",
+		"news": "{name} przechodzi przez salę, a {from} tłumaczy wszystkim, kto to. Wszyscy już wiedzą. Słuchają jednak z przyjemnością.",
+		"science": "Zbadano, czy można pękać z dumy z powodu cudzego dziecka. Można, i to na głos.",
+		"comic": "Tymczasem w drugim rzędzie…",
+		"saying": "A mogę spróbować?",
+		"tree": "Kiedyś to Ciebie noszono na rękach. A teraz takie drzewo.",
+		"memory": "Bierzesz mnie za rękę, jakby to było oczywiste, i prowadzisz zobaczyć coś bardzo ważnego. Było to mrowisko. Ważniejszych spraw tamtego dnia nie pamiętam.",
+		"coupons": [
+			["Wyprawę w nieznane", "zabierz tylko kurtkę"],
+			["Sekret pod ochroną", "zamknięty na cztery spusty"],
+			["Coś zupełnie zbędnego", "ale bardzo ładnego"]
+		],
+		"back": "Następny numer za rok. Honor nadal po naszej stronie."
+	},
+	"godson": {
+		"masthead": "CHRZEŚNIAK",
+		"coverLead": "Rośnie, rozrabia i nie prosi o pozwolenie",
+		"coverSub": "Raport z trybuny honorowej. Składa {from}",
+		"who": ["Uwaga,", "człowiek", "z pomysłem"],
+		"profile": "Najpierw robi, potem tłumaczy, a na końcu okazuje się, że miał trochę racji. Uśmiecha się półgębkiem, co u niego oznacza zachwyt.",
+		"profile2": "Wysłaliśmy mu ankietę. Wróciła z odpowiedziami „tak”, „nie” i rysunkiem rakiety na marginesie. Rakieta jest bardzo dobra. Na jej podstawie ustaliliśmy, że bohater myśli samodzielnie, mierzy wysoko i nie lubi ankiet. Nam to wystarczy.",
+		"news": "{name} pokazuje, jak to się robi, a {from} próbuje powtórzyć. Straty: jedna doniczka i kawałek dumy. Lekcja druga jutro.",
+		"science": "Pytanie, kto tu kogo uczy, pozostaje otwarte. Wstępne wyniki są dla nas niekorzystne.",
+		"comic": "Tymczasem na wyrzutni…",
+		"saying": "Patrz na to!",
+		"tree": "Zaczęło się od jednego łobuza i proszę, co za las.",
+		"memory": "Zachodzi słońce, a Ty chcesz mi pokazać jeszcze jedną rzecz. Potem jeszcze jedną. Robi się zimno i nikt z nas nie mówi, że pora wracać.",
+		"coupons": [
+			["Udział w głupim pomyśle", "jeden, do uzgodnienia"],
+			["Bilet na mecz albo koncert", "Ty wybierasz, ja klaszczę"],
+			["Wsparcie na trudny dzień", "razem z frytkami"]
+		],
+		"back": "Następny numer za rok. Rakieta czeka na paliwo."
+	},
+	"aunt": {
+		"masthead": "CIOCIA",
+		"coverLead": "Przyszła z ciastem i najnowszymi wiadomościami",
+		"coverSub": "Ciasto potwierdzamy, reszty nie wolno. Podsłuchuje {from}",
+		"who": ["Radość", "w kolorowym", "szalu"],
+		"profile": "Wita się tak serdecznie, że nowi goście oglądają się, czy to do nich. To do nich. Po pięciu minutach są już rodziną.",
+		"profile2": "Do redakcji wpłynęło wiele listów z pytaniem, skąd ona to wszystko wie. Odpowiadamy: pyta, słucha i pamięta, co dziś graniczy z magią. Zna imiona, daty i ulubione smaki, a także to, kto kogo lubi, choć sam jeszcze o tym nie wie.",
+		"news": "{name} zapowiada, że wpada tylko na chwilę. Trwa szósta godzina wizyty, relacjonuje {from}. Nikt nie chce, żeby się skończyła.",
+		"science": "Śmiech badanej słychać dwa piętra niżej. Sąsiedzi zgłosili, że im to pomaga.",
+		"comic": "Tymczasem na gorącej linii…",
+		"saying": "A wiesz, co słyszałam?",
+		"tree": "Połowa z nich śmieje się identycznie. Zgadnij, po kim.",
+		"memory": "Wpadasz do pokoju razem z wiatrem i czymś dobrym w torebce, i nagle wszyscy mówią głośniej. Bardzo lubię ten moment. Mieszkanie robi się wtedy większe.",
+		"coupons": [
+			["Plotki przy kawie", "wszystko zostaje między nami"],
+			["Wspólne zdjęcie", "powtarzane do skutku"],
+			["Zachwyt nad ciastem", "szczery, z prośbą o przepis"]
+		],
+		"back": "Następny numer za rok. Tylko nikomu ani słowa."
+	},
+	"uncle": {
+		"masthead": "WUJEK",
+		"coverLead": "Prawdziwa historia łodzi. Wydanie poprawione",
+		"coverSub": "Fakty sprawdza, kompot dolewa {from}",
+		"who": ["Dusza", "każdego", "wesela"],
+		"profile": "Nigdy nie przychodzi z pustymi rękami ani bez anegdoty. Anegdota za każdym razem zyskuje jedną nową postać i jedno wiadro.",
+		"profile2": "Zbadaliśmy słynną opowieść o łodzi. W pierwszej wersji było jezioro i dwie osoby. W obecnej jest sztorm, orkiestra i koza. Zapytaliśmy wprost, ile w tym prawdy. „Łódź była”, powiedział i dołożył nam ciasta. Więcej pytań nie mieliśmy.",
+		"news": "{name} wychodzi na parkiet i wyciąga na środek najbardziej nieśmiałych. Jest wśród nich {from}. Zdjęć nie będzie, tak ustalono.",
+		"science": "Potwierdzono istnienie łodzi. Koza pozostaje w fazie badań.",
+		"comic": "Tymczasem na środku jeziora…",
+		"saying": "To ja wam coś opowiem.",
+		"tree": "Cała załoga. I każdy opowiada to trochę inaczej.",
+		"memory": "Wszyscy już się żegnają, kurtki na sobie, a Ty zaczynasz jeszcze jedną historię. Stoimy w drzwiach kolejne pół godziny. Najlepsze rzeczy działy się właśnie tam.",
+		"coupons": [
+			["Śmiech ze znanego żartu", "szczery, gwarantowany"],
+			["Taniec na środku sali", "jeden, bez nagrywania"],
+			["Wiarę w całą historię", "razem z kozą"]
+		],
+		"back": "Następny numer za rok. Koza się zgodziła."
+	},
+	"niece": {
+		"masthead": "GWIAZDA",
+		"coverLead": "Po kim ona to ma? Rodzina zgłasza się po zasługi",
+		"coverSub": "Zgłoszenie numer jeden wysyła {from}",
+		"who": ["Uwaga,", "wchodzi", "nasza"],
+		"profile": "Mówi, co myśli, i nosi, co chce. Na rodzinnych zdjęciach łatwo ją znaleźć, bo to jedyna osoba, która naprawdę dobrze się bawi.",
+		"profile2": "Na pytanie, po kim jest taka zdolna, redakcja otrzymała jedenaście zgłoszeń, każde z uzasadnieniem. Do jednego dołączono zdjęcie z podstawówki jako dowód. Komisja uznała, że wszystkie są przesadzone i że bohaterka ma to po sobie.",
+		"news": "{name} przysyła jedno serduszko. {from} odczytuje wiadomość na głos przy obiedzie i prosi zebranych o oklaski.",
+		"science": "Kiedy to ona wybiera muzykę, dorośli zaczynają tupać. Twierdzą, że nieświadomie.",
+		"comic": "Tymczasem w świetle reflektorów…",
+		"saying": "Czekaj, najlepsze teraz.",
+		"tree": "Widzę tu kilka nowych gwiazd. Ta pierwsza nadal świeci.",
+		"memory": "Ktoś puszcza muzykę, a Ty bez pytania łapiesz mnie za rękę i ciągniesz na środek pokoju. Nie umiem tańczyć i nie miało to żadnego znaczenia.",
+		"coupons": [
+			["Dzień według Twojego planu", "bez marudzenia"],
+			["Lody w środku zimy", "dla zasady"],
+			["Brawa na stojąco", "na każdym występie"]
+		],
+		"back": "Następny numer za rok. Po autograf ustawiamy się wcześniej."
+	},
+	"nephew": {
+		"masthead": "MŁODY",
+		"coverLead": "Mało mówi? Proszę zapytać go o to, co lubi",
+		"coverSub": "Czterdzieści minut później nadal słucha {from}",
+		"who": ["Nasz", "tajny", "talent"],
+		"profile": "W kieszeni ma kabel, którego akurat komuś brakuje. W głowie pomysł, o którym powie dopiero wtedy, gdy już działa.",
+		"profile2": "Fotoreporter prosił, żeby się uśmiechnął. W odpowiedzi zobaczył minę, którą rodzina zna od lat i która oznacza „rób już to zdjęcie”. Kto go zna, ten wie, że uśmiech był, tylko w kąciku oka i sekundę po błysku. Prosimy szukać uważnie.",
+		"news": "Wi-Fi znowu działa, ogłasza {from}. {name} nie komentuje, tylko wraca do pierogów. Ludność świętuje na wszystkich urządzeniach.",
+		"science": "Odpowiedź „może być” zbadano pod mikroskopem. Wykryto śladowe ilości entuzjazmu.",
+		"comic": "Tymczasem pod kapturem…",
+		"saying": "Może być.",
+		"tree": "Młody, ale narozrabiałeś. Pięknie to wygląda.",
+		"memory": "Siedzimy na krawężniku z lodami, patrzymy każde na swoje buty i w pewnej chwili mówisz mi coś naprawdę ważnego. Nie ruszam się, żeby nie spłoszyć.",
+		"coupons": [
+			["Pizzę z tym, co chcesz", "także z ananasem"],
+			["Milczenie we dwie osoby", "bez ograniczeń czasowych"],
+			["Wymówkę od nudnej imprezy", "jednorazowo, uciekamy razem"]
+		],
+		"back": "Następny numer za rok. Bohater zapytany o zgodę: może być."
+	},
+	"cousin_f": {
+		"masthead": "KUZYNKA",
+		"coverLead": "Kto naprawdę ruszył tort? Milczy od lat",
+		"coverSub": "Drugą tajemnicę zna {from}",
+		"who": ["Wspólniczka", "z bocznej", "gałęzi"],
+		"profile": "Na rodzinnych uroczystościach wystarczy stanąć obok niej, a wszystko dostaje komentarz. Szeptany, celny i zupełnie nie do powtórzenia.",
+		"profile2": "Łączy nas kawałek rodziny, kilka wesel i jedna sprawa dotycząca tortu. Przez lata nikt z obecnych nie zaczął mówić. W tym wydaniu też niczego nie zdradzimy. Kto tam był, ten wie, że bohaterka ma pewną rękę i stalowe nerwy.",
+		"news": "{name} i {from} spotykają się na krótką kawę. Lokal zamykają za dziesięć minut, a rozmowa dopiero dochodzi do sedna.",
+		"science": "Dwie osoby, dwa krańce stołu i ten sam moment wybuchu śmiechu. Przypadek wykluczono.",
+		"comic": "Tymczasem obok wielkiego tortu…",
+		"saying": "Muszę Ci coś opowiedzieć.",
+		"tree": "Nasza strona rodziny gratuluje Twojej. Przyjedźcie wszyscy.",
+		"memory": "Wielki stół, dorośli mówią jeden przez drugiego, a my uciekamy z talerzykami na schody. Stamtąd rodzina zawsze wyglądała najlepiej.",
+		"coupons": [
+			["Ewakuację z imprezy", "na umówiony znak"],
+			["Weekend bez planu", "śpiwór zapasowy jest"],
+			["Milczenie w sprawie tortu", "dożywotnio"]
+		],
+		"back": "Następny numer za rok. O torcie nadal ani słowa."
+	},
+	"cousin_m": {
+		"masthead": "KUZYN",
+		"coverLead": "Budowaliśmy kiedyś tamę. Rzeka wygrała",
+		"coverSub": "Na miejsce zdarzenia wraca {from}",
+		"who": ["Swój", "chłopak", "z rodziny"],
+		"profile": "Można go nie widzieć pół roku i zacząć rozmowę od „no i?”. Odpowie dokładnie od miejsca, w którym ją przerwano.",
+		"profile2": "Kroniki rodzinne wspominają o nim głównie w zdaniach zaczynających się od „a kto wlazł na…”. Bohater twierdzi, że był to eksperyment. Redakcja widziała dach, widziała ślady i stoi murem za nauką. Zwłaszcza że na górze, jak ustalono, nie był sam.",
+		"news": "Na pytanie rodziny, kto to zrobił, {name} i {from} odpowiadają jednym głosem, że wiatr. Meteorolodzy odmawiają komentarza.",
+		"science": "Wiatr uniewinniono. Nowi podejrzani są ze sobą spokrewnieni.",
+		"comic": "Tymczasem na pewnym dachu…",
+		"saying": "Co może pójść nie tak?",
+		"tree": "I to wszystko od chłopaka, którego ściągano z dachu.",
+		"memory": "Letni wieczór, kolana zielone od trawy, a dorośli wołają nas już trzeci raz. Patrzymy na siebie i wiadomo, że zaczekamy na czwarty.",
+		"coupons": [
+			["Alibi na każdą okazję", "spójne i sprawdzone"],
+			["Ognisko do rana", "drewno po mojej stronie"],
+			["Odbudowę tamy", "rzeka jeszcze nie wie"]
+		],
+		"back": "Następny numer za rok. Dach już nie przecieka."
+	}
+}

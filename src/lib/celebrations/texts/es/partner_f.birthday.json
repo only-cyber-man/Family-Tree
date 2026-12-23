@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Hasta que no te lo cuento, no ha pasado",
+			"body": "Me ocurre algo bueno y lo primero que hago es ensayar cómo te lo voy a decir. A veces lo adorno un poco para verte abrir los ojos. Mi vida ocurre dos veces, y la segunda, contigo, es la buena. Hoy cumples años, amor, y la noticia que tengo que contarte eres tú."
+		},
+		{
+			"title": "Te duermes leyendo",
+			"body": "Con el libro abierto sobre el pecho y un dedo marcando la página, por si vuelves. Te quito las gafas, apago tu lámpara y me quedo un momento más de lo necesario. Hoy es tu cumpleaños, y yo no hago otra cosa que darme cuenta de mi suerte."
+		},
+		{
+			"title": "Tu lado de la cama",
+			"body": "Cuando te levantas antes, me paso a tu hueco, que todavía está caliente. No te lo había dicho nunca porque me parecía una tontería. Pues ya lo sabes. Feliz cumpleaños a quien me hace falta incluso cuando está en la cocina."
+		},
+		{
+			"title": "Mi parte preferida de volver",
+			"body": "Es ese «¿eres tú?» desde el fondo de la casa. Llevo todo el día siendo mucha gente distinta, y ahí, con las llaves en la mano, digo «soy yo» y es verdad. Feliz cumpleaños, mi amor. Contigo sé quién llega."
+		}
+	],
+	"funny": [
+		{
+			"title": "Informe sobre la manta",
+			"body": "A las once estaba repartida a partes iguales. A las tres eras un rollito y yo tenía una esquina y mis recuerdos. No presento denuncia, porque dormida pones cara de no saber nada. Feliz cumpleaños. Mi regalo son dos mantas. Las dos para ti."
+		},
+		{
+			"title": "Tus pies, qué valientes",
+			"body": "Cada noche cruzan la cama en silencio y se instalan en mis piernas a cuatro grados bajo cero. Tú suspiras de gusto y yo veo mi vida pasar. Si eso no es amor, que venga la ciencia y lo explique. Feliz cumpleaños, mi glaciar."
+		},
+		{
+			"title": "Has visto otro capítulo sin mí",
+			"body": "Lo sé porque pusiste cara de sorpresa medio segundo antes del disparo. Tenemos un pacto, cariño. Hoy es tu cumpleaños y te lo perdono. Pero quiero saber hasta dónde has llegado, y no me digas quién fue. ¿Fue el jardinero?"
+		},
+		{
+			"title": "«Elige tú, a mí me da igual»",
+			"body": "He propuesto cuatro sitios para cenar y ninguno era el que te daba igual. Voy mejorando: ya reconozco el silencio que significa pizza. Feliz cumpleaños, amor. Hoy he reservado yo. Tiemblo un poco."
+		}
+	],
+	"proud": [
+		{
+			"title": "Te miro desde la otra punta",
+			"body": "En las reuniones, cuando estás contando algo y la gente se va acercando. No oigo lo que dices, solo veo cómo te escuchan. Tengo ganas de tocar a alguien en el hombro y decirle «está conmigo». Feliz cumpleaños, amor. Qué suerte llevo."
+		},
+		{
+			"title": "Lo empezaste con miedo",
+			"body": "Me lo dijiste la noche anterior, a oscuras. Y por la mañana te lavaste la cara y fuiste igual. Yo me quedé en la puerta sintiendo una admiración que no me cabía en el pijama. En tu cumpleaños quería recordártelo: eres así."
+		},
+		{
+			"title": "Hasta discutir contigo me gusta",
+			"body": "No guardas facturas antiguas ni buscas ganar. Dices lo que te duele, te enfadas de frente y luego preguntas si quiero té. He aprendido más de querer en nuestras peleas que en las canciones. Pero hoy es tu cumpleaños, mi amor, y tienes razón en todo."
+		},
+		{
+			"title": "Lo notas antes que nadie",
+			"body": "Al que se ha quedado solo en la fiesta. A la camarera que tiene un mal día. Te cambias de silla, dices una bobada y le arreglas la noche. Luego ni lo mencionas. Yo sí: estoy {enamorado|enamorada} de eso. Feliz cumpleaños."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "«Escribiendo…»",
+			"body": "Aparecía, desaparecía, volvía a aparecer. Yo miraba esas letras con el teléfono a dos centímetros de la nariz. Era al principio, cuando cada mensaje tuyo me duraba la tarde. Hoy me escribes «trae leche» y me sigue haciendo ilusión. Feliz cumpleaños."
+		},
+		{
+			"title": "Llegué veinte minutos antes",
+			"body": "Di tres vueltas a la manzana para parecer {tranquilo|tranquila}. A la tercera te vi en la acera de enfrente, haciendo lo mismo. Ninguna vuelta me ha llevado nunca a un lugar mejor. Hoy, por tu cumpleaños, volveré a llegar antes."
+		},
+		{
+			"title": "Nos perdimos y no nos importó",
+			"body": "Aquel primer viaje con el mapa al revés, el hotel que no aparecía y una bolsa de papas fritas compartida en un escalón. Te reíste con la boca llena y pensé: con esta mujer me pierdo donde haga falta. Aquí seguimos. Feliz cumpleaños."
+		},
+		{
+			"title": "La cena que se quemó",
+			"body": "Quería impresionarte y saltó la alarma. Abriste la ventana, agitaste un paño y dijiste que por dentro estaba riquísimo. No lo estaba. Repetiste. Esa noche supe varias cosas a la vez. Feliz cumpleaños, mi amor. Hoy traigo comida hecha."
+		}
+	],
+	"short": [
+		{
+			"title": "Contigo, por favor",
+			"body": "Lo que sea y donde sea. Feliz cumpleaños, amor."
+		},
+		{
+			"title": "Me sigues poniendo {nervioso|nerviosa}",
+			"body": "Del modo bueno. Feliz cumpleaños."
+		},
+		{
+			"title": "Bésame antes de soplar",
+			"body": "Y después también. Feliz cumpleaños, mi vida."
+		},
+		{
+			"title": "Yo ya tengo mi deseo",
+			"body": "Está a punto de cortar la tarta. Feliz cumpleaños."
+		}
+	]
+}

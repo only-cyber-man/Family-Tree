@@ -1,0 +1,32 @@
+{
+	"tender": [
+		{ "title": "One look across the table", "body": "Somebody says something, I don’t dare turn my head, and I know you’ve got exactly the same face on. I’ve never had to explain our family to you. You can’t imagine what a relief that is. Happy birthday, sis." },
+		{ "title": "You didn’t say anything", "body": "I rang you that time and couldn’t get a word out, and you just stayed on. I could hear you washing up, very quietly, so that I’d know you were there. I’ve never forgotten it. Happy birthday, my dear sister." },
+		{ "title": "I wouldn’t need the photo", "body": "If they put a hundred people behind a curtain and asked them all to sigh, I’d find you. I know your walk through a ceiling. I love knowing somebody that well. Happy birthday, sis." },
+		{ "title": "Before friends, there was you", "body": "I didn’t choose you and you certainly didn’t choose me. Then I went out and met thousands of people, and I’d still go to you first with the good bit and the awful bit. Happy birthday, dear sister." }
+	],
+	"funny": [
+		{ "title": "She started it", "body": "I’ve said so all along, and I’m prepared to say it again under oath. In honour of your birthday I’ll admit I may have breathed on you first. On purpose. For most of an afternoon. Happy birthday, sis." },
+		{ "title": "I’ve still got your cardigan", "body": "You asked me about it once and I said “which one?” It was on me at the time, under my coat. It’s been very happy here. Happy birthday, sis. You’re getting a card instead, because I can’t part with it." },
+		{ "title": "Your message was eleven minutes long", "body": "I listened to it on a walk. There was a plot, there was a guest, you ordered a coffee in the middle and argued with a gull. When’s the next one? Happy birthday to my favourite podcast." },
+		{ "title": "It was me who told", "body": "You’ve suspected the neighbours all this time. You were quite cold to them for a whole summer. I’ve carried this long enough, and I thought a birthday, with cake between us, was safest. Happy birthday. I love you. I’m faster now." }
+	],
+	"proud": [
+		{ "title": "I only tell other people", "body": "To you I say “not bad”. Then I go away and tell the neighbours, the hairdresser and a man selling onions what my sister’s done. I thought that on your birthday you might like to hear it as well. You’re remarkable." },
+		{ "title": "You left when it was time to leave", "body": "Everybody had an opinion. You listened to all of it, washed your cup and did what you’d known for weeks you had to do. I think about that whenever I’m dithering. Happy birthday to my brave sister." },
+		{ "title": "You make things nicer", "body": "You move one lamp, you put something in a jug, and suddenly people sit down and start telling the truth. I’ve tried it at my place. It’s just a jug. It must be you. Happy birthday, sis." },
+		{ "title": "“Are you her…?”", "body": "People ask, and their faces light up before I’ve even answered. I get better service because of you. I’ve been let off things. Happy birthday, sis. Yours is a very good name to drop." }
+	],
+	"nostalgic": [
+		{ "title": "Are you asleep?", "body": "“Yes.” And then we’d start, whispering into the dark about nothing, with a pillow to laugh into, until somebody’s footsteps came. The best conversations of my life were all after lights out. Happy birthday, sis." },
+		{ "title": "The line down the back seat", "body": "You drew it with your finger, and I put one fingernail across it, and that was us until the seaside. I’ve got a whole seat to myself these days. There’s nobody to annoy. It’s awful. Happy birthday, sis." },
+		{ "title": "Our dance show", "body": "Tickets were free and nobody was allowed to leave. You’d worked out every step, I came in from behind the curtain at the wrong time, and we bowed for longer than we’d danced. Happy birthday to my director." },
+		{ "title": "We blamed the wind", "body": "We hadn’t planned it. They came in, we looked at the thing on the floor, and we both said it at the same moment with the window shut. I’ve never felt so close to anybody. Happy birthday, sis." }
+	],
+	"short": [
+		{ "title": "You had me at “don’t tell anyone”", "body": "I haven’t. Happy birthday, sis." },
+		{ "title": "You can have the last one", "body": "Look at this card. It’s proof, and it’s for today only. Happy birthday, sis." },
+		{ "title": "Same nonsense, same laugh", "body": "I’d be lost without you. Happy birthday, sis." },
+		{ "title": "My first best friend", "body": "And my first worst enemy. Lovely work on both. Happy birthday, sis." }
+	]
+}

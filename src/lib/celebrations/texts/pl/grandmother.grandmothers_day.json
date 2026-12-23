@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Dzień z Twoim imieniem",
+			"body": "Powiesz, że nie trzeba było. I właśnie dlatego trzeba. Za sweter na ramionach, zanim powiem, że mi zimno, za to, że pytasz i naprawdę słuchasz: dziękuję, Babciu."
+		},
+		{
+			"title": "Co mam od Ciebie",
+			"body": "Nie prezenty, choć i te pamiętam. Pewność, że jest na świecie jedna kuchnia, w której nie da się zrobić nic złego. Noszę ją ze sobą wszędzie. Wszystkiego najlepszego, Babciu."
+		},
+		{
+			"title": "Mówię Twoim głosem",
+			"body": "Pocieszam kogoś, komu jest ciężko, i w połowie słyszę, że to Twoje zdanie. Bierzesz udział w większej liczbie rozmów, niż myślisz, Babciu. W samych dobrych."
+		},
+		{
+			"title": "Posiedź jeszcze",
+			"body": "Mówisz to zawsze, kiedy stoję już w kurtce. Dziś ja mówię to Tobie, i to o wszystkim. Posiedź z nami jeszcze, Babciu. Bycia Twoim wnuczęciem nie mam wcale dosyć."
+		}
+	],
+	"funny": [
+		{
+			"title": "Sąd Babciny ogłasza wyrok",
+			"body": "Jak zwykle: wnuczę niewinne, rodzice przesadzili, a na kolację będą naleśniki. Żadna apelacja nie przeszła. Wszystkiego najlepszego, Wysoki Sądzie."
+		},
+		{
+			"title": "Wyszukiwarka, wersja oryginalna",
+			"body": "Plamy, przeziębienie, pierogi, kto z kim i dlaczego nie powinien. Wynik natychmiast, bez reklam, czasem z plotką. Wszystkiego najlepszego dla jedynego źródła, któremu naprawdę ufam."
+		},
+		{
+			"title": "Dziękuję, już się {najadłem|najadłam}",
+			"body": "Najmniej skuteczne zdanie w naszej rodzinie. {Próbowałem|Próbowałam} na siedząco, {próbowałem|próbowałam} w drzwiach. Wszystkiego najlepszego dla kobiety, która nie uwierzyła w nie ani razu."
+		},
+		{
+			"title": "Prześlij dalej dziesięciu babciom",
+			"body": "Albo szczęście opuści Cię na siedem lat. Żartuję, Babciu! Przecież umawialiśmy się, że takich nie przesyłamy. Tę jedną wolno Ci zachować. Wszystkiego najlepszego!"
+		}
+	],
+	"proud": [
+		{
+			"title": "Moja babcia",
+			"body": "Mówię to specjalnym tonem. „Moja babcia robi lepsze”. „Moja babcia by na to nie pozwoliła”. Ludzie zaczynają się Ciebie trochę bać. Jestem bardzo {dumny|dumna}. Wszystkiego najlepszego, Babciu."
+		},
+		{
+			"title": "Głowa rodziny",
+			"body": "Nikt nie głosował, bo nie musiał. Kiedy mówisz, przy stole robi się cicho, a kiedy się śmiejesz, śmieją się wszyscy. Wszystkiego najlepszego dla osoby, na którą po cichu patrzymy wszyscy."
+		},
+		{
+			"title": "Korzenie",
+			"body": "Robią najcięższą robotę i nikt nie robi im zdjęć. Wszystko, co w tej rodzinie zielone, stoi na Tobie. Dziś patrzymy w dół, Babciu, i mówimy: dziękujemy."
+		},
+		{
+			"title": "Chcę być jak Ty",
+			"body": "I nie mówię o starości. Mówię o teraz. Tak samo mówić wprost, tak samo dawać i tak samo nie dać się przewrócić. Ćwiczę. Wszystkiego najlepszego dla najlepszej nauczycielki."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "Wakacje u Babci",
+			"body": "Bose stopy, chleb z cukrem, dzień bez brzegów. Nie {wiedziałem|wiedziałam} wtedy, że zbieram to wszystko na później. Dziękuję, Babciu, że mam dokąd wracać."
+		},
+		{
+			"title": "Opowiedz to o…",
+			"body": "Wiesz, które. Znam je na pamięć, razem z głosami. I tak opowiedz. Nie przychodzę po historię, Babciu. Przychodzę zobaczyć Twoją minę, kiedy ją opowiadasz."
+		},
+		{
+			"title": "Okno w Twojej kuchni",
+			"body": "Pelargonie na parapecie, para, radio, które mruczy samo do siebie. Gdyby ktoś poprosił, żebym {narysował|narysowała} słowo „bezpiecznie”, właśnie to bym {narysował|narysowała}. Wszystkiego najlepszego, Babciu."
+		},
+		{
+			"title": "Pudełko z guzikami",
+			"body": "{Wysypywałem|Wysypywałam} wszystkie, a Ty nigdy nie mówiłaś „ostrożnie”. Mówiłaś, który był od czyjego płaszcza. Całą rodzinę znam z guzików. Wszystkiego najlepszego, Babciu."
+		}
+	],
+	"short": [
+		{
+			"title": "Myślę o Tobie, Babciu",
+			"body": "Dziś oficjalnie. W inne dni też."
+		},
+		{
+			"title": "Dziękuję, Babciu",
+			"body": "Za miłość, za opowieści i za dokładki."
+		},
+		{
+			"title": "Wstaw wodę na herbatę",
+			"body": "Już do Ciebie jadę, choćby w myślach. Wszystkiego najlepszego, Babciu."
+		},
+		{
+			"title": "Najlepsza w rodzinie",
+			"body": "Tylko nie mów reszcie. Wszystkiego najlepszego, Babciu."
+		}
+	]
+}

@@ -1,0 +1,92 @@
+{
+	"tender": [
+		{
+			"title": "Na sua casa a regra era outra",
+			"body": "Podia comer na almofada, podia dormir de meia, podia contar uma coisa e pedir para ficar só entre nós. Não era bagunça, tia, era um respiro. Acho que todo mundo precisa de uma tia assim. Que bom que me coube você. Feliz aniversário."
+		},
+		{
+			"title": "Você tem as mãos quentes",
+			"body": "Quando me cumprimenta, segura a minha com as duas e só solta depois de saber como eu estou. O corredor pode estar cheio, a comida pode estar saindo. Você espera. Tia, é um jeito simples de mostrar que a gente importa. Feliz aniversário."
+		},
+		{
+			"title": "Você me conta como eles eram",
+			"body": "É com você que eu descubro as travessuras, os apelidos, os amores de colégio dos adultos que me criaram. Tia, você devolveu juventude a gente que eu só conhecia dando bronca. É um presente e tanto. Hoje o presente é seu. Parabéns."
+		},
+		{
+			"title": "Vem cá, deixa eu te ver direito",
+			"body": "Você afasta um pouco, olha de cima a baixo e conclui: “está {lindo|linda}”. Pode ser dia de cabelo ruim, de olheira, de camisa amassada. A conclusão é sempre a mesma. Tia, deixa eu te ver direito também. Está linda. Feliz aniversário."
+		}
+	],
+	"funny": [
+		{
+			"title": "“E os namoradinhos?”",
+			"body": "Tia, vim responder oficialmente, por escrito, para constar em ata. A resposta é: depois eu te conto. E conto mesmo, porque você sempre tem opinião e ela costuma ser divertida. Feliz aniversário. Pergunta de novo no Natal."
+		},
+		{
+			"title": "Marca de batom, bochecha esquerda",
+			"body": "Vermelho, formato perfeito, resistente a água, sabão e vergonha. Já fui a uma festa inteira assim, tia, achando que as pessoas sorriam por simpatia. Feliz aniversário. Hoje eu ofereço a direita, para equilibrar."
+		},
+		{
+			"title": "O áudio foi para o grupo errado",
+			"body": "Era para uma pessoa só, falava de quatro, e todos os quatro estavam lá. O silêncio que se seguiu entrou para a história, tia. Depois veio a sua figurinha de gato pedindo desculpa. Feliz aniversário. Você é o motivo de eu não silenciar o grupo."
+		},
+		{
+			"title": "Gelatina em sete camadas",
+			"body": "Uma de cada cor, um dia de trabalho, e ninguém teve coragem de tirar a primeira colherada. Fiz isso eu, tia, com cara de quem presta um serviço. Desabou lindamente. Feliz aniversário. Sonho com ela, inclusive em cores."
+		}
+	],
+	"proud": [
+		{
+			"title": "Você nunca pediu desculpa por ser diferente",
+			"body": "Pela roupa, pelas ideias, pela risada no meio do discurso. Na foto da família dá para achar você em um segundo. Eu olhava e pensava que devia existir mais de um jeito certo de viver. Existe, tia. Aprendi olhando para você. Parabéns."
+		},
+		{
+			"title": "Você ouve criança como quem ouve notícia",
+			"body": "Pergunta detalhes, quer nomes, se indigna na hora certa. Nunca vi você dizer “que gracinha” e virar o rosto. Fui essa criança, tia, e saía das nossas conversas com a coluna mais reta. Feliz aniversário, com muita admiração."
+		},
+		{
+			"title": "É você que leva a conversa difícil",
+			"body": "Quando ninguém quer ir, você pega a chave e vai. Volta dizendo “pronto, está resolvido, quem quer café?”. A família fica devendo, tia, e disfarça bem. Hoje não vou disfarçar: que mulher admirável você é. Feliz aniversário."
+		},
+		{
+			"title": "Você ficou fã das minhas coisas",
+			"body": "Foi à apresentação chatíssima, leu o texto comprido, usou a pulseira torta que eu fiz. E no dia seguinte ainda falou bem para as amigas. Tia, eu acreditei em mim porque você parecia ter tanta certeza. Feliz aniversário, agora o fã-clube é seu."
+		}
+	],
+	"nostalgic": [
+		{
+			"title": "{Promovido|Promovida} à mesa dos grandes",
+			"body": "Foi você quem abriu a vaga: “aperta aí, tem espaço”. Sentei na ponta, com os pés no ar e um copo de vidro de verdade. Não entendi uma piada, tia, e ri de todas. Feliz aniversário para quem me achou {crescido|crescida} antes dos outros."
+		},
+		{
+			"title": "Disco na vitrola, tapete enrolado",
+			"body": "Você punha uma música e dizia que tinha dançado aquela “quando a coisa era boa”. Depois me ensinava, contando no meu ouvido. Eu girava para o lado contrário. Tia, ainda sei os quatro primeiros passos. O resto invento, igual a você. Parabéns."
+		},
+		{
+			"title": "Sua sacola de praia",
+			"body": "Saía dela sanduíche embrulhado, uva gelada, toalha, livro, esparadrapo e uma muda de roupa que servia em qualquer um. A gente apostava no que vinha depois. Tia, um dia apareceu um guarda-chuva e choveu. Feliz aniversário, minha maga."
+		},
+		{
+			"title": "Dormir fora pela primeira vez",
+			"body": "Bateu a saudade de casa lá pelas dez, e fiz força para você não notar. Você notou. Não disse nada, só trouxe um copo de leite e perguntou se eu queria ajudar a escolher o café da manhã. Tia, dormi pensando em bolo de fubá. Feliz aniversário."
+		}
+	],
+	"short": [
+		{
+			"title": "Tia boa é patrimônio",
+			"body": "A minha está tombada. Feliz aniversário."
+		},
+		{
+			"title": "Festa sem você é só reunião",
+			"body": "Hoje, então, é festa mesmo. Parabéns, tia."
+		},
+		{
+			"title": "Tia, me adota por um domingo?",
+			"body": "Eu levo a sobremesa. Feliz aniversário."
+		},
+		{
+			"title": "Um beijo com batom e tudo",
+			"body": "Devolvo com juros. Feliz aniversário, tia."
+		}
+	]
+}
