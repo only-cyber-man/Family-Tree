@@ -28,6 +28,7 @@ import { useT } from "../src/i18n";
 import * as ScreenOrientation from "expo-screen-orientation";
 import { Dimensions } from "react-native";
 import { orientationPolicy } from "../src/lib/responsive";
+import { SideSafeArea } from "../src/components/SideSafeArea";
 
 SplashScreen.preventAutoHideAsync().catch(() => undefined);
 SplashScreen.setOptions({ duration: 220, fade: true });
@@ -112,6 +113,7 @@ function Root() {
 	return (
 		<NavThemeProvider value={navTheme}>
 			<StatusBar style={t.scheme === "dark" ? "light" : "dark"} />
+			<SideSafeArea>
 			<Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: t.c.bg } }}>
 				<Stack.Protected guard={!signedIn}>
 					<Stack.Protected guard={!onboardingDone && !expired}>
@@ -137,6 +139,7 @@ function Root() {
 			</Stack>
 			<OfflineBanner message={signedIn ? undefined : T.offline.short} />
 			<ToastHost />
+			</SideSafeArea>
 		</NavThemeProvider>
 	);
 }

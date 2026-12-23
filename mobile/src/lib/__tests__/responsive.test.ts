@@ -3,6 +3,7 @@ import {
 	breakpoint,
 	cappedWidth,
 	columnCount,
+	fitArtWidth,
 	contentWidth,
 	FORM_MAX,
 	navMode,
@@ -71,6 +72,15 @@ describe("breakpoints", () => {
 		expect(personPanelMode(800)).toBe("sheet"); // 10" portrait: 708 - 360 < 480
 		expect(personPanelMode(960)).toBe("panel"); // 7" landscape
 		expect(personPanelMode(1280)).toBe("panel"); // 10" landscape
+	});
+
+	it("shrinks the onboarding art to the room it has, keeping its shape", () => {
+		// width / height = 300 / 260
+		expect(fitArtWidth(300, 320, 400, 300 / 260)).toBe(300);
+		// iPhone Duo outer display: about 150 dp of height left above the text
+		expect(fitArtWidth(300, 320, 150, 300 / 260)).toBeCloseTo(173.08, 1);
+		expect(fitArtWidth(300, 200, 400, 300 / 260)).toBe(200);
+		expect(fitArtWidth(300, 320, 0, 300 / 260)).toBe(0);
 	});
 
 	it("puts the hero beside the form only in roomy landscape", () => {

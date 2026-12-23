@@ -4,7 +4,7 @@ import { StyleSheet, View } from "react-native";
 import Animated, { FadeIn } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Button } from "../src/components/Button";
-import { GraphIllustration, Mark } from "../src/components/Illustrations";
+import { GRAPH_ILLUSTRATION_ASPECT, GraphIllustration, Mark } from "../src/components/Illustrations";
 import { Text } from "../src/components/Text";
 import { requestPermission } from "../src/services/notifications";
 import { useSettings } from "../src/store/settings";
@@ -12,7 +12,9 @@ import { useTheme } from "../src/theme/useTheme";
 import { useT } from "../src/i18n";
 import { QuickPrefs } from "../src/components/Preferences";
 import { useLayout } from "../src/hooks/useLayout";
-import { FORM_MAX, sideBySideHero } from "../src/lib/responsive";
+import { FORM_MAX, fitArtWidth, sideBySideHero } from "../src/lib/responsive";
+
+const ART_TOP_PADDING = 40;
 
 /** Two screens: the value, then the one permission that matters. */
 export default function Onboarding() {
@@ -27,6 +29,8 @@ export default function Onboarding() {
 	const finish = useSettings((s) => s.finishOnboarding);
 	const setReminders = useSettings((s) => s.setReminders);
 	const [busy, setBusy] = useState(false);
+	// Room left for the illustration; unknown until the first layout pass.
+	const [artRoom, setArtRoom] = useState({ width: Infinity, height: Infinity });
 
 	const toSignUp = () => {
 		finish();
@@ -40,8 +44,17 @@ export default function Onboarding() {
 			</View>
 			{/* Tablets: centred content; roomy landscape puts the art beside the text. */}
 			<View style={hero ? styles.heroRow : { flex: 1 }}>
-			<Animated.View key={page} entering={FadeIn.duration(220)} style={hero ? styles.heroArt : styles.art}>
-				{page === 0 ? <GraphIllustration width={layout.isTablet ? 380 : 300} /> : <NotificationPreview />}
+			<Animated.View
+				key={page}
+				entering={FadeIn.duration(220)}
+				style={hero ? styles.heroArt : styles.art}
+				onLayout={(e) => setArtRoom({ width: e.nativeEvent.layout.width, height: e.nativeEvent.layout.height - (hero ? 0 : ART_TOP_PADDING) })}
+			>
+				{page === 0 ? (
+					<GraphIllustration width={fitArtWidth(layout.isTablet ? 380 : 300, artRoom.width, artRoom.height, GRAPH_ILLUSTRATION_ASPECT)} />
+				) : (
+					<NotificationPreview />
+				)}
 			</Animated.View>
 			<View style={[styles.bottom, cap, hero && { flex: 1, justifyContent: "center" }]}>
 				<View style={{ gap: 10 }}>
@@ -134,7 +147,7 @@ const styles = StyleSheet.create({
 	fill: { flex: 1, paddingHorizontal: 24 },
 	heroRow: { flex: 1, flexDirection: "row", alignItems: "center", gap: 48 },
 	heroArt: { flex: 1, alignItems: "center", justifyContent: "center" },
-	art: { flex: 1, alignItems: "center", justifyContent: "center", paddingTop: 40 },
+	art: { flex: 1, alignItems: "center", justifyContent: "center", paddingTop: ART_TOP_PADDING },
 	bottom: { gap: 20 },
 	dots: { flexDirection: "row", gap: 6, justifyContent: "center" },
 	dot: { height: 6, borderRadius: 3 },

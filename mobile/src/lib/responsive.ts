@@ -86,3 +86,12 @@ export function personPanelMode(windowWidth: number): "panel" | "sheet" {
 export function sideBySideHero(windowWidth: number, windowHeight: number): boolean {
 	return windowWidth >= WIDE_MIN && windowWidth > windowHeight;
 }
+
+/**
+ * Width for a fixed-shape illustration: the preferred width, shrunk so it fits
+ * the room it has (short screens such as a closed iPhone Duo).
+ * `aspect` is width / height.
+ */
+export function fitArtWidth(preferred: number, availableWidth: number, availableHeight: number, aspect: number): number {
+	return Math.max(0, Math.min(preferred, availableWidth, availableHeight * aspect));
+}

@@ -1,7 +1,9 @@
 """Compose App Store screenshots: caption + rounded device capture on brand green.
 
-Usage: python3 store/app-store/compose.py <raw-dir>
-Raw captures are simulator screenshots named like iphone-en-1-tree.png / ipad-en-1-tree.png.
+Usage: python3 store/app-store/compose.py <raw-dir> [device]
+Raw captures are simulator screenshots named like iphone-en-1-tree.png / ipad-en-1-tree.png /
+duo-en-1-tree.png (iPhone Duo inner display, portrait). Pass a device (iphone, ipad, duo) to
+compose only that set.
 Output goes to store/app-store/screenshots/<device>-<lang>/, at the exact sizes App Store Connect accepts.
 """
 
@@ -31,12 +33,16 @@ CAPTIONS = {
     "ipad-en-2-related": "See exactly how you’re related",
     "ipad-en-3-home": "Birthdays and remembrance days, ahead of time",
     "ipad-en-4-dates": "A quiet reminder the day before",
+    "duo-en-1-tree": "The whole family on one screen",
+    "duo-en-2-person": "Every person, every relationship",
+    "duo-en-3-dates": "Birthdays and remembrance days, ahead of time",
 }
 
 # Per device: output size, caption band height, font size, device width share, corner radius.
 LAYOUT = {
     "iphone": {"size": (1320, 2868), "band": 600, "font": 100, "scale": 0.74, "radius": 100},
     "ipad": {"size": (2064, 2752), "band": 420, "font": 112, "scale": 0.80, "radius": 60},
+    "duo": {"size": (2007, 2853), "band": 520, "font": 108, "scale": 0.76, "radius": 70},
 }
 
 
@@ -101,15 +107,19 @@ def compose(raw_path, out_path, caption, layout):
 
 
 def main():
-    if len(sys.argv) != 2:
+    if len(sys.argv) not in (2, 3):
         sys.exit(__doc__)
     raw_dir = Path(sys.argv[1])
+    only = sys.argv[2] if len(sys.argv) == 3 else None
+    if only and only not in LAYOUT:
+        sys.exit(f"Unknown device '{only}'; expected one of: {', '.join(LAYOUT)}")
+    captions = {name: text for name, text in CAPTIONS.items() if not only or name.startswith(f"{only}-")}
     if not FONT.exists():
         sys.exit(f"Font not found: {FONT}\nRun `yarn install` in mobile/ first.")
-    missing = [name for name in CAPTIONS if not (raw_dir / f"{name}.png").exists()]
+    missing = [name for name in captions if not (raw_dir / f"{name}.png").exists()]
     if missing:
         sys.exit(f"Missing raw captures: {', '.join(missing)}")
-    for name, caption in CAPTIONS.items():
+    for name, caption in captions.items():
         device, lang, rest = name.split("-", 2)
         out = ROOT / "screenshots" / f"{device}-{lang}" / f"{rest}.png"
         compose(raw_dir / f"{name}.png", out, caption, LAYOUT[device])
