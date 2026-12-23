@@ -10,9 +10,7 @@ Prezenty dla rodziny (beta). Family Tree przypomni Ci dzień wcześniej o urodzi
 
 ## Order of release
 
-1. Upload both builds with **manual** release turned on. Reviewers sign in as `familytree-review`, which already sees gifts.
-2. When both stores have approved, open gifts to everyone in the site's admin, tab Gifts.
-3. Release both builds.
+Gifts are already open to everyone on the website. Android 1.1.0 (5) is submitted with managed publishing on, so it waits after approval. Submit iOS with manual release, then publish both when both are approved.
 
 ## Note for the reviewers
 
@@ -20,4 +18,4 @@ Gifts are in beta and free. To try one: in Settings choose “This is me” (for
 
 ## iOS, on the Mac
 
-`git pull`, then `cd mobile && yarn install && npx expo prebuild --platform ios --clean`, and archive in Xcode. Not run on an iPhone yet. Check there: the permission question, a reminder with its mood buttons, the website opening signed in, sharing the link, coming back to "Gift sent".
+See `docs/handoff-ios-1.1.0.md`.

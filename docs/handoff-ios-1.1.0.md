@@ -1,6 +1,6 @@
 # Handoff: Family Tree 1.1.0 for iPhone and iPad (MacBook agent)
 
-Version 1.1.0 adds **gifts**: the app reminds the user about a relative's birthday or family day, the user picks a mood, and our website opens inside the app, already signed in, to make and send a card or a magazine. The website and the database are live. Android 1.1.0 (5) is sent through Google Play with managed publishing on. **Your job is the iOS app: build it, test it, fix what is broken on iOS, upload it and submit it for review.** The older `docs/handoff-ios.md` still holds for App Store Connect details (contacts, privacy label, age rating); where the two differ, this file wins.
+Version 1.1.0 adds **gifts**: the app reminds the user about a relative's birthday or family day, the user picks a mood, and our website opens inside the app, already signed in, to make and send a card or a magazine. The website and the database are live. Android 1.1.0 (5) is sent through Google Play with managed publishing on. **Your job is the iOS app: build it, test it, fix what is broken on iOS, and upload the build to App Store Connect.** The agent on the Linux computer does everything on the App Store Connect website: version page, texts, privacy label, submission and release. The older `docs/handoff-ios.md` still holds for App Store Connect details (contacts, privacy label, age rating); where the two differ, this file wins.
 
 ## Start
 
@@ -16,7 +16,7 @@ Version `1.1.0`, `ios.buildNumber` `3`, bundle id `pl.cyberman.familytree`. App 
 - Do not change the PocketBase schema or existing data. If you ever import collections there, turn on "Merge with the existing collections" first; without it the import deletes every other project's collections.
 - Commit messages must not have a `Co-Authored-By` line. The commit is refused.
 - Never type the review account's password yourself, and never write it down. The user signs in on the simulator or phone.
-- Gifts are visible only to the owner (`ja@cyber-man.pl`, verified) and the review account `familytree-review`. Any other account sees the old app; that is not a bug.
+- Gifts are open to every user on the live site. Anything you send in a test is a real gift in production: use the review account and delete it afterwards.
 
 ## Test on iOS (nothing here has run on an iPhone yet)
 
@@ -36,17 +36,15 @@ Sign in as `familytree-review`, then Settings → "This is me" → Anna Wiśniew
 
 Large headings got more line height in 1.1.0 because Android cut off letters like "g". Check that headings still sit well on iOS.
 
-## App Store Connect
+## Upload
 
-- **What's New** in English and Polish, and the reviewer note: `store/release-1.1.0.md`.
-- **Privacy label:** add *Usage Data → Other Usage Data*, purpose *Analytics*, linked to the user, not used for tracking. It covers gift statistics and the price answer. Google Play already says the same.
-- **Export compliance:** already answered in `app.json`.
-- **Release:** choose **Manually release this version**. Then submit.
+Archive in Release and upload to App Store Connect (Xcode Organizer or `xcodebuild -exportArchive` with the account already signed in on the Mac). If Xcode asks for a password or a code, stop and ask the user. Wait until the build shows as processed. Do not create the version page, submit or release: the other agent does that in the browser.
 
-## Launch, after both stores have approved
+## Finish
 
-1. Website admin → Gifts → open gifts to everyone (sets `ft_gift_settings` `open` = `1`).
-2. Release the iOS version, and publish the waiting changes in Google Play → Publishing overview.
-3. Check with an ordinary account that "Make a gift" appears.
+Commit fixes to `mobile/` and `docs/` and push to `master` (this redeploys the unchanged website). Write `docs/ios-1.1.0-report.md`, push it too, and give the user a short summary with:
 
-Report what you tested with screenshots, what you fixed, and anything you could not check.
+- the uploaded version and build number, and whether processing finished
+- each numbered test: passed, failed or not tested, and on which device or simulator
+- what you fixed, and whether Android needs the same fix (Android 1.1.0 (5) is already in review)
+- anything on the App Store page that must change, such as screenshots
