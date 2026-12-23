@@ -1,4 +1,6 @@
-# Release 1.1.0 (Android versionCode 5, iOS build 3)
+# Gifts release: Android 1.1.0 (5), iOS 1.2.0 (1)
+
+iOS 1.1.0 was the iPhone Duo release of 2026-11-28, so gifts are 1.2.0 there.
 
 ## What's New
 

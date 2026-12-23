@@ -19,11 +19,14 @@ export function Mark({ size = 32, color, bottom }: { size?: number; color?: stri
 	);
 }
 
+/** Width / height of `GraphIllustration`. */
+export const GRAPH_ILLUSTRATION_ASPECT = 300 / 262;
+
 /** Onboarding 1: parents, a selected child, a dashed placeholder. */
 export function GraphIllustration({ width = 300 }: { width?: number }) {
 	const t = useTheme();
 	return (
-		<Svg width={width} height={(width * 262) / 300} viewBox="0 0 300 262">
+		<Svg width={width} height={width / GRAPH_ILLUSTRATION_ASPECT} viewBox="0 0 300 262">
 			<Rect x={0} y={0} width={300} height={70} rx={8} fill={t.c.band} />
 			<Rect x={0} y={140} width={300} height={70} rx={8} fill={t.c.band} />
 			<G stroke={t.c.bio} strokeWidth={2.5} fill="none">

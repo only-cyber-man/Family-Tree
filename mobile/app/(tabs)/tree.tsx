@@ -366,6 +366,10 @@ export default function TreeTab() {
 				</View>
 			) : (
 			<BottomSheet
+				// Remount when the window changes size (rotation, folding or unfolding an
+				// iPhone Duo): a closed sheet keeps its old off-screen position and would
+				// otherwise show up in the middle of the taller window.
+				key={`${layout.width}x${layout.height}`}
 				ref={sheet}
 				// Follows the selection, including when the sheet remounts (tree switch, rotation).
 				index={selectedId ? 0 : -1}

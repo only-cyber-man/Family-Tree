@@ -1,14 +1,16 @@
-# Handoff: Family Tree 1.1.0 for iPhone and iPad (MacBook agent)
+# Handoff: gifts for iPhone and iPad, Family Tree 1.2.0 (MacBook agent)
 
-Version 1.1.0 adds **gifts**: the app reminds the user about a relative's birthday or family day, the user picks a mood, and our website opens inside the app, already signed in, to make and send a card or a magazine. The website and the database are live. Android 1.1.0 (5) is sent through Google Play with managed publishing on. **Your job is the iOS app: build it, test it, fix what is broken on iOS, and upload the build to App Store Connect.** The agent on the Linux computer does everything on the App Store Connect website: version page, texts, privacy label, submission and release. The older `docs/handoff-ios.md` still holds for App Store Connect details (contacts, privacy label, age rating); where the two differ, this file wins.
+**The iOS version is 1.2.0.** 1.1.0 is already on the App Store since 2026-11-28 (the iPhone Duo release). Android ships the same gifts as 1.1.0 (5). The Duo work from the branch `tmp` is merged into `master`; do not work on `tmp`.
+
+This version adds **gifts**: the app reminds the user about a relative's birthday or family day, the user picks a mood, and our website opens inside the app, already signed in, to make and send a card or a magazine. The website and the database are live. Android 1.1.0 (5) is sent through Google Play with managed publishing on. **Your job is the iOS app: build it, test it, fix what is broken on iOS, and upload the build to App Store Connect.** The agent on the Linux computer does everything on the App Store Connect website: version page, texts, privacy label, submission and release. The older `docs/handoff-ios.md` still holds for App Store Connect details (contacts, privacy label, age rating); where the two differ, this file wins.
 
 ## Start
 
-1. `git pull` on `master`. Read `mobile/CLAUDE.md`, `mobile/README.md`, `store/release-1.1.0.md`.
-2. `cd mobile && yarn install && node_modules/.bin/tsc --noEmit && node_modules/.bin/jest` (213 tests pass).
+1. Your clone may be on old code. Run `git status`; if anything is uncommitted, save it on a new branch first. Then `git fetch origin && git switch -C master origin/master`. `git log -1` must show the merge of `tmp` or something newer, and `mobile/app/celebrate/` must exist. Read `mobile/CLAUDE.md`, `mobile/README.md`, `store/release-1.1.0.md`.
+2. `cd mobile && yarn install && node_modules/.bin/tsc --noEmit && node_modules/.bin/jest` (214 tests pass).
 3. `npx expo prebuild --platform ios --clean`, `pod install` in `ios/`, then build in Xcode. `ios/` is generated and git-ignored: put native changes in `app.json` or a config plugin.
 
-Version `1.1.0`, `ios.buildNumber` `3`, bundle id `pl.cyberman.familytree`. App Store Connect refuses a build number it has seen, so raise it for each new upload.
+Version `1.2.0`, `ios.buildNumber` `1`, bundle id `pl.cyberman.familytree`. App Store Connect refuses a build number it has seen, so raise it for each new upload.
 
 ## Rules
 
@@ -31,10 +33,11 @@ Sign in as `familytree-review`, then Settings → "This is me" → Anna Wiśniew
 7. **Opening a second gift** while a page is still open replaces the first one (`mobile/src/services/gifts.ts` dismisses it before opening).
 8. **Recipient:** open the link in Safari on a phone that is not signed in. Tap to open, turn the pages, try all five openings if you can. Then delete the gift in My gifts; the link must say it is gone. Delete every test gift.
 9. **iPad:** both orientations, split view, share sheet anchored correctly.
-10. **Languages and themes:** at least English, Polish and Hindi, light and dark. Large text size in iOS settings.
-11. **Old features:** sign in and out, tree, add a person with a photo, Dates, exporting a calendar file.
+10. **iPhone Duo** (simulator): closed and open, and folding while a gift page, the mood chooser and the person sheet are open. The clock rail must not cover anything on the new gift screens.
+11. **Languages and themes:** at least English, Polish and Hindi, light and dark. Large text size in iOS settings.
+12. **Old features:** sign in and out, tree, add a person with a photo, Dates, exporting a calendar file.
 
-Large headings got more line height in 1.1.0 because Android cut off letters like "g". Check that headings still sit well on iOS.
+Large headings got more line height in this version because Android cut off letters like "g". Check that headings still sit well on iOS.
 
 ## Upload
 
