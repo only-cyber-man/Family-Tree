@@ -40,7 +40,7 @@ export default function ChooseTone() {
 
 	return (
 		<RouteSheet snapPoints={["78%"]} header={<SheetHeader title={person?.name ?? C.title} onCancel={() => router.back()} />}>
-			<Text serif size={24} weight={600} style={{ lineHeight: 30 }}>
+			<Text serif size={24} weight={600} style={{ lineHeight: 32 }}>
 				{C.chooseTone}
 			</Text>
 			<Text variant="body" color={t.c.ink2} style={{ lineHeight: 22 }}>

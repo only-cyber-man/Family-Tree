@@ -5,10 +5,10 @@ import { useTheme } from "../theme/useTheme";
 type Variant = "display" | "title" | "sheetTitle" | "heading" | "serif" | "body" | "bodyLg" | "label" | "caption" | "overline" | "small";
 
 const VARIANTS: Record<Variant, { serif?: boolean; size: number; weight: BodyWeight | 400 | 600; line?: number; tone?: "ink" | "ink2" | "ink3"; extra?: TextStyle }> = {
-	display: { serif: true, size: 30, weight: 600, line: 34, extra: { letterSpacing: -0.3 } },
-	title: { serif: true, size: 26, weight: 600, line: 31 },
-	sheetTitle: { serif: true, size: 24, weight: 600, line: 28 },
-	heading: { serif: true, size: 22, weight: 600, line: 27 },
+	display: { serif: true, size: 30, weight: 600, line: 40, extra: { letterSpacing: -0.3 } },
+	title: { serif: true, size: 26, weight: 600, line: 35 },
+	sheetTitle: { serif: true, size: 24, weight: 600, line: 32 },
+	heading: { serif: true, size: 22, weight: 600, line: 30 },
 	serif: { serif: true, size: 18, weight: 600, line: 24 },
 	body: { size: 15, weight: 400, line: 21 },
 	bodyLg: { size: 16, weight: 400, line: 24 },

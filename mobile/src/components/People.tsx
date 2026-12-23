@@ -73,7 +73,7 @@ export function DateBlock({ date, kind }: { date: CalendarDate; kind: DateEvent[
 			<Text size={11} weight={700} color={kind === "birthday" ? t.c.accent : t.c.church} style={{ textTransform: "uppercase" }} allowFontScaling={false}>
 				{T.dateNames.weekdaysShort[dayOfWeek(date)]}
 			</Text>
-			<Text serif size={22} weight={600} style={{ lineHeight: 25 }} allowFontScaling={false}>
+			<Text serif size={22} weight={600} style={{ lineHeight: 30 }} allowFontScaling={false}>
 				{date.day}
 			</Text>
 		</View>

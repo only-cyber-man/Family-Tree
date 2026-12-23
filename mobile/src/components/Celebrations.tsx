@@ -37,7 +37,7 @@ export function CelebrationRow({ celebration: c }: { celebration: Celebration })
 			accessibilityLabel={`${c.name}, ${C.occasions[c.occasion]}${turns}, ${when(c)}${sent ? `, ${C.sent}` : ""}`}
 			leading={
 				<View style={styles.date}>
-					<Text serif size={22} weight={600} color={near ? t.c.accent : t.c.ink} style={{ lineHeight: 26 }} allowFontScaling={false}>
+					<Text serif size={22} weight={600} color={near ? t.c.accent : t.c.ink} style={{ lineHeight: 30 }} allowFontScaling={false}>
 						{c.date.day}
 					</Text>
 					<Text size={11} weight={600} color={t.c.ink2} allowFontScaling={false}>

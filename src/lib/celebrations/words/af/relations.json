@@ -67,7 +67,7 @@
 		"profile": "Hy het ’n mening oor wolke, ’n stelsel vir tou en ’n sak waarin daar altyd iets vir ’n kind is. Hy stap stadig, want anders sien ’n mens mos niks.",
 		"profile2": "Ons wou hom tien vrae vra. By die tweede een het hy begin vertel van ’n rivier in vloed, en toe het niemand meer aan die ander agt gedink nie. Die storie het intussen gegroei, sê die familie. Die rivier ook. Ons het elke woord neergeskryf, en ons glo almal.",
 		"news": "{name} het vandag die beste stoel op die stoep ingeneem en gee dit nie prys nie. {from} was ter plaatse en berig dat die skare tevrede is.",
-		"science": "Hy steek altyd die regte kant toe af by ’n vurk in die pad. Dit is nie geluk nie. Ons het dit agt keer probeer.",
+		"science": "Hy draai altyd na die regte kant af by ’n vurk in die pad. Dit is nie geluk nie. Ons het dit agt keer probeer.",
 		"comic": "Intussen, op die stoep…",
 		"saying": "Toe maar, dit kom reg.",
 		"tree": "Oupa het ’n boom geplant. Ons sit daarin.",
@@ -275,7 +275,7 @@
 		"coupons": [
 			["Helper met handskoene", "wat nie raad gee nie"],
 			["Aand by die vuur", "Skoonpa hou die tang"],
-			["Geleende goed terug", "skoon, en met dankie"]
+			["Geleende goed terug", "skoon, en met ’n dankie"]
 		],
 		"back": "Volgende uitgawe oor ’n jaar. Ons ry met die grootpad."
 	},
@@ -304,7 +304,7 @@
 		"coverLead": "Die man wat nooit gevra het waarom nie",
 		"coverSub": "Hy het net sy sleutels gevat. Onthul deur {from}",
 		"who": ["Stil", "op die", "agtergrond"],
-		"profile": "Hy gee raad net as jy dit twee keer vra, en dan in een sin. Op foto’s staan hy heel agter. As iets misloop, staan hy skielik heel voor.",
+		"profile": "Hy gee raad net as jy twee keer daarvoor vra, en dan in een sin. Op foto’s staan hy heel agter. As iets misloop, staan hy skielik heel voor.",
 		"profile2": "Ons redaksie het verwag om ’n geheimsinnige figuur in ’n donker kamer te ontmoet. Hy het in die son gesit en ertjies uitgedop. Hy het ons laat help. Eers op pad terug het ons agtergekom dat ons al ons probleme genoem het, en dat drie daarvan opgelos is.",
 		"news": "{name} het vandag ’n groot pakkie vir {from} gebring “omdat dit op die pad was”. Volgens die kaart was dit nie op enige pad nie.",
 		"science": "As hy sê “ons maak ’n plan”, daal ’n mens se polsslag. Die plan self was by geen toets nodig nie.",
@@ -313,7 +313,7 @@
 		"tree": "’n Hele boom, en Peetpa het nog plek gehad vir my.",
 		"memory": "Almal het gelyk gepraat, en Peetpa het oor hulle koppe heen vir my geknipoog. Net een keer. Ek het die res van die middag geweet dat ek ’n bondgenoot in die vertrek het.",
 		"coupons": [
-			["Kop koffie", "en ek vra hierdie keer die vrae"],
+			["Koppie koffie", "en ek vra hierdie keer die vrae"],
 			["Guns", "sonder om te sê waarvoor"],
 			["Ereplek", "by alles wat ek vier"]
 		],
@@ -431,7 +431,7 @@
 		"comic": "Intussen, bo in ’n boom…",
 		"saying": "Tel hoe lank ek vat!",
 		"tree": "Kyk hoe hoog, nefie. En dit was glad nie gevaarlik nie.",
-		"memory": "Jy het op pad huis toe aan die slaap geraak met jou hand nog om iets toe. Toe dit oopval, was dit ’n eikel. Ek het dit in my sak gesit, en ek het dit nooit weggegooi nie.",
+		"memory": "Jy het op pad huis toe aan die slaap geraak met jou hand nog om iets toe. Toe dit oopval, was dit ’n akker. Ek het dit in my sak gesit, en ek het dit nooit weggegooi nie.",
 		"coupons": [
 			["Middag in die modder", "ek was die klere"],
 			["Wedren", "met ’n eerlike voorsprong vir my"],
@@ -473,7 +473,7 @@
 		"tree": "Goeie span, neef. En jy het nie eers gekies nie.",
 		"memory": "Dit was al koel en die ander het ingegaan. Ons het nog op die muurtjie gesit, voete wat teen die stene skop, en niks gesê wat ek kan onthou nie. Tog het ek dit gehou.",
 		"coupons": [
-			["Herkansing", "in enige spel, jou reëls"],
+			["Tweede kans", "in enige spel, jou reëls"],
 			["Tjop van die rooster af", "voordat die ander kom"],
 			["Belofte om te kuier", "en hierdie keer met ’n datum"]
 		],
