@@ -1,4 +1,4 @@
-# Gifts release: Android 1.1.0 (5), iOS 1.2.0 (1)
+# Gifts release: Android 1.2.0 (6), iOS 1.2.0 (1)
 
 iOS 1.1.0 was the iPhone Duo release of 2026-11-28, so gifts are 1.2.0 there.
 
@@ -12,7 +12,7 @@ Prezenty dla rodziny (beta). Family Tree przypomni Ci dzień wcześniej o urodzi
 
 ## Order of release
 
-Gifts are already open to everyone on the website. Android 1.1.0 (5) is submitted with managed publishing on, so it waits after approval. Submit iOS with manual release, then publish both when both are approved.
+Gifts are already open to everyone on the website. Android 1.2.0 (6) replaces 1.1.0 (5), which could not save a person with a photo. It is submitted with managed publishing on, so it waits after approval. Submit iOS with manual release, then publish both when both are approved.
 
 ## Note for the reviewers
 
