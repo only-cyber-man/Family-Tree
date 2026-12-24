@@ -41,9 +41,12 @@ export function typeSentence(name: string, gender: Gender, L: Dict = en): string
 	return L.rel.types[name]?.sentence(gender) ?? humanizeName(name).toLowerCase();
 }
 
+/** Without a variation selector iOS draws these two as colour emoji. */
+const asText = (s: string) => s.replace(/[↔✝]/g, "$&\uFE0E");
+
 /** Chip label with direction: "Mother of →", "Married to ↔". */
 export function relationChipLabel(name: string, bidirectional: boolean, L: Dict = en): string {
-	return `${typeLabel(name, L)} ${bidirectional ? "↔" : "→"}`;
+	return `${typeLabel(name, L)} ${bidirectional ? asText("↔") : "→"}`;
 }
 
 export type Emphasis = "strong" | "normal" | "weak";
@@ -61,7 +64,7 @@ export function groupLabel(group: RelationshipGroup, L: Dict = en): string {
 }
 
 export function groupGlyph(group: RelationshipGroup): string {
-	return tokens.relationship[group].glyph;
+	return asText(tokens.relationship[group].glyph);
 }
 
 /** Parent -> child pairs derived from an edge, if it is a parent edge. */

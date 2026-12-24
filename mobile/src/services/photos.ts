@@ -15,8 +15,7 @@ const options: ImagePicker.ImagePickerOptions = {
 
 function toPhoto(res: ImagePicker.ImagePickerResult): PickResult {
 	if (res.canceled || !res.assets?.[0]) return { status: "cancelled" };
-	const a = res.assets[0];
-	return { status: "ok", photo: { uri: a.uri, mimeType: a.mimeType ?? "image/jpeg", fileName: a.fileName ?? undefined } };
+	return { status: "ok", photo: { uri: res.assets[0].uri } };
 }
 
 export async function takePhoto(): Promise<PickResult> {

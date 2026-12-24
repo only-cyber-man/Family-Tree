@@ -177,9 +177,9 @@ export default function AddPerson() {
 		<RouteSheet
 			snapPoints={tokens.mobile.sheetSnapPoints.addPerson as unknown as string[]}
 			header={<SheetHeader title={existing ? T.addPerson.edit : T.addPerson.add} onCancel={close} action={T.common.save} onAction={save} busy={busy} actionDisabled={!canWrite || !!conflict} />}
+			notice={saveError ? <SaveFailed message={saveError} onRetry={save} busy={busy || !canWrite} /> : null}
 		>
 			<OfflineWriteHint />
-			{saveError ? <SaveFailed message={saveError} onRetry={save} busy={busy || !canWrite} /> : null}
 			<View style={styles.photoBlock}>
 				<Pressable
 					onPress={() => choose("library")}

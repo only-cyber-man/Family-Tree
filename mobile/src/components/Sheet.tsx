@@ -55,6 +55,7 @@ export function RouteSheet({
 	children,
 	scroll = true,
 	header,
+	notice,
 	footer,
 	dynamic,
 	onChange,
@@ -65,6 +66,8 @@ export function RouteSheet({
 	children: ReactNode;
 	scroll?: boolean;
 	header?: ReactNode;
+	/** Pinned under the header, so it is seen however far the form is scrolled (e.g. a failed save). */
+	notice?: ReactNode;
 	/** Pinned to the bottom of the sheet (e.g. the Filters apply button). */
 	footer?: ReactNode;
 	dynamic?: boolean;
@@ -75,15 +78,23 @@ export function RouteSheet({
 }) {
 	const layout = useLayout();
 	const presentation = sheetPresentation(layout.bp, tablet);
+	const top = notice ? (
+		<>
+			{header}
+			<View style={styles.notice}>{notice}</View>
+		</>
+	) : (
+		header
+	);
 	if (presentation !== "bottom") {
 		return (
-			<PanelSheet presentation={presentation} header={header} footer={footer} scroll={scroll} onChange={onChange}>
+			<PanelSheet presentation={presentation} header={top} footer={footer} scroll={scroll} onChange={onChange}>
 				{children}
 			</PanelSheet>
 		);
 	}
 	return (
-		<BottomRouteSheet snapPoints={snapPoints} scroll={scroll} header={header} footer={footer} dynamic={dynamic} onChange={onChange} footerHeight={footerHeight}>
+		<BottomRouteSheet snapPoints={snapPoints} scroll={scroll} header={top} footer={footer} dynamic={dynamic} onChange={onChange} footerHeight={footerHeight}>
 			{children}
 		</BottomRouteSheet>
 	);
@@ -274,6 +285,7 @@ export function SheetHeader({
 }
 
 const styles = StyleSheet.create({
+	notice: { paddingHorizontal: 20, paddingBottom: 12 },
 	header: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: 20, paddingTop: 8, paddingBottom: 12, gap: 8 },
 	side: { minWidth: 64, minHeight: 44, justifyContent: "center" },
 });

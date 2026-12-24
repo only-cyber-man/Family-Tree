@@ -2,6 +2,7 @@ import { getT } from "../i18n";
 import { toISODate } from "./dates";
 import { isNotFound } from "./errors";
 import { changedFields, createOnce, isIdTaken } from "./idempotent";
+import { nodeForm } from "./nodeForm";
 import { pb } from "./pb";
 import type {
 	CalendarDate,
@@ -136,8 +137,6 @@ export async function fetchFullTree(treeId: string): Promise<FullTree> {
 
 export interface PhotoInput {
 	uri: string;
-	mimeType?: string | null;
-	fileName?: string | null;
 }
 
 export interface NodeInput {
@@ -150,26 +149,6 @@ export interface NodeInput {
 	note?: string;
 	/** Linked ft_users id; null / "" clears it. Undefined leaves it untouched. */
 	userId?: string | null;
-}
-
-function nodeForm(input: NodeInput, extra: { tree?: string; clearDeath?: boolean; id?: string }): FormData {
-	const data = new FormData();
-	if (extra.id) data.append("id", extra.id);
-	data.append("name", input.name.trim());
-	data.append("birthDate", toISODate(input.birthDate));
-	if (input.deathDate) data.append("deathDate", toISODate(input.deathDate));
-	else if (extra.clearDeath) data.append("deathDate", "");
-	data.append("gender", input.gender);
-	if (input.note !== undefined) data.append("note", input.note.trim());
-	if (input.userId !== undefined) data.append("user", input.userId ?? "");
-	if (input.photo) {
-		const type = input.photo.mimeType ?? "image/jpeg";
-		const ext = type.split("/")[1] ?? "jpg";
-		// React Native's FormData takes { uri, name, type } for files.
-		data.append("picture", { uri: input.photo.uri, name: input.photo.fileName ?? `photo.${ext}`, type } as unknown as Blob);
-	}
-	if (extra.tree) data.append("tree", extra.tree);
-	return data;
 }
 
 /** The plain fields a node record should have for `input` (dates as YYYY-MM-DD). */

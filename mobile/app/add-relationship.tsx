@@ -112,9 +112,9 @@ export default function AddRelationship() {
 		<RouteSheet
 			snapPoints={tokens.mobile.sheetSnapPoints.addPerson as unknown as string[]}
 			header={<SheetHeader title={T.addRel.title} onCancel={close} action={T.common.add} onAction={save} busy={busy} actionDisabled={!from || !to || !type || !canWrite} />}
+			notice={saveError ? <SaveFailed message={saveError} onRetry={save} busy={busy || !canWrite} /> : null}
 		>
 			<OfflineWriteHint />
-			{saveError ? <SaveFailed message={saveError} onRetry={save} busy={busy || !canWrite} /> : null}
 			<View style={[styles.sentence, { backgroundColor: t.c.surface2 }]} accessibilityLiveRegion="polite">
 				<Text serif size={17} style={{ lineHeight: 24 }}>
 					<Text serif size={17} weight={600}>

@@ -3,13 +3,14 @@ import { useRouter } from "expo-router";
 import * as WebBrowser from "expo-web-browser";
 import { Share } from "lucide-react-native";
 import { useState } from "react";
-import { Alert, Linking, View } from "react-native";
+import { Alert, Linking, Pressable, View } from "react-native";
 import { Avatar } from "../../src/components/Avatar";
 import { Button } from "../../src/components/Button";
+import { Notice } from "../../src/components/Feedback";
 import { Card, Row, SectionHeader, SwitchRow, ValueRow } from "../../src/components/List";
 import { Screen } from "../../src/components/Screen";
 import { Text } from "../../src/components/Text";
-import { useEnableReminders } from "../../src/hooks/useReminders";
+import { useAllowed, useEnableReminders } from "../../src/hooks/useReminders";
 import { useCountry } from "../../src/hooks/useCelebrations";
 import { useCountryNames, useC } from "../../src/i18n/celebrate";
 import { requestPermission } from "../../src/services/notifications";
@@ -45,6 +46,7 @@ export default function Settings() {
 	const [exporting, setExporting] = useState(false);
 	const C = useC();
 	const celebrations = useCelebrations();
+	const blocked = useAllowed() === false && celebrations.enabled && celebrations.asked;
 	const country = useCountry();
 	const countryNames = useCountryNames();
 
@@ -124,6 +126,23 @@ export default function Settings() {
 			{celebrations.open ? (
 				<View style={{ gap: 8 }}>
 					<SectionHeader title={C.settings.title} />
+					{blocked ? (
+						<Notice
+							actions={
+								<Pressable
+									onPress={() => Linking.openSettings()}
+									accessibilityRole="button"
+									style={{ height: 34, paddingHorizontal: 12, borderRadius: 999, justifyContent: "center", backgroundColor: t.c.ink }}
+								>
+									<Text size={13} weight={600} color={t.c.bg}>
+										{T.common.openSettings}
+									</Text>
+								</Pressable>
+							}
+						>
+							{C.settings.permission}
+						</Notice>
+					) : null}
 					<Card>
 						<SwitchRow title={C.settings.on} subtitle={C.settings.onSub} value={celebrations.enabled} onChange={toggleCelebrations} />
 						<SwitchRow title={C.settings.extended} subtitle={C.settings.extendedSub} value={celebrations.extended} onChange={(extended) => celebrations.set({ extended })} />

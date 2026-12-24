@@ -42,10 +42,10 @@ export function useCelebrationPlan(): CelebrationPlan | null {
 /**
  * Whether notifications are allowed, kept current: the answer to the system
  * question, or a change in the phone's settings, arrives while the app is
- * inactive, and nothing can be scheduled before it.
+ * inactive, and nothing can be scheduled before it. Null until it is known.
  */
-function useAllowed(): boolean {
-	const [allowed, setAllowed] = useState(false);
+export function useAllowed(): boolean | null {
+	const [allowed, setAllowed] = useState<boolean | null>(null);
 	useEffect(() => {
 		const check = () => {
 			hasPermission()

@@ -16,7 +16,7 @@ Gifts are already open to everyone on the website. Android 1.1.0 (5) is submitte
 
 ## Note for the reviewers
 
-Gifts are in beta and free. To try one: in Settings choose “This is me” (for example Anna Wiśniewska), then open Home and tap “Make a gift” on the next celebration, or tap a reminder. The gift is made on our website, opened inside the app and already signed in. The question "How much would you pay?" is a survey; nothing is sold or charged.
+Gifts are in beta and free. To try one: on Home, next to “Celebrate”, tap “See all”, choose a person and pick a mood. (The demo account is already linked to Krystyna Zielińska, so “This is me” is set.) The gift is made on our website, opened inside the app and already signed in. The question "How much would you pay?" is a survey; nothing is sold or charged.
 
 ## iOS, on the Mac
 
