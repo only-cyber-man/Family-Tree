@@ -464,6 +464,9 @@ export const af: Dict = {
 		roundEarly: "Mylpaalverjaarsdae 'n week vroeër",
 		roundAges: "18, 50, 55, 60, 65, 70…",
 		remindersNote: "Geskeduleer op hierdie foon vir die aktiewe stamboom. Niks word na 'n bediener gestuur nie.",
+		/** Push messages sent by hand (notify.sh). */
+		tips: "Boodskappe van Family Tree",
+		tipsSub: "Nou en dan: ’n idee vir jou stamboom of nuus",
 		whoCanSee: "Wie kan hierdie stamboom sien",
 		viewers: (n) => `${n} ${form("af", n, "kyker", "kykers")}`,
 		onlyYou: "Net jy",

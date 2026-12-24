@@ -142,7 +142,7 @@ export const af: Dict = {
 		deleteAccount: "Vee rekening uit",
 		signIn: "Meld aan",
 		privacyTitle: "Privaatheidsbeleid",
-		privacyEffective: "Van krag vanaf 23 Desember 2026",
+		privacyEffective: "Van krag vanaf 24 Desember 2026",
 		deleteTitle: "Vee jou rekening uit",
 		deleteAppliesTo:
 			"Geld vir die Family Tree-webwerf en die Family Tree-app vir Android en iOS (pl.cyberman.familytree).",

@@ -507,6 +507,9 @@ export const de: Dict = {
 		roundEarly: "Runde Geburtstage eine Woche früher",
 		roundAges: "18, 50, 55, 60, 65, 70…",
 		remindersNote: "Auf diesem Telefon für den aktiven Stammbaum geplant. Nichts wird an einen Server gesendet.",
+		/** Push messages sent by hand (notify.sh). */
+		tips: "Nachrichten von Family Tree",
+		tipsSub: "Ab und zu: eine Idee für deinen Stammbaum oder Neuigkeiten",
 		whoCanSee: "Wer diesen Stammbaum sehen kann",
 		viewers: (n) => personen(n),
 		onlyYou: "Nur du",

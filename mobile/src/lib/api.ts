@@ -268,3 +268,28 @@ export async function listSentGifts(userId: string, since: string): Promise<{ pe
 export function sessionToken(): string {
 	return pb.authStore.token;
 }
+
+// ---- push addresses (pocketbase/push.json, read by ../../notify.sh) ----
+
+export interface PushAddress {
+	/** Derived from the account and the token (src/lib/push.ts), so registering twice is one record. */
+	id: string;
+	user: string;
+	token: string;
+	platform: "android" | "ios";
+	lang: string;
+}
+
+export async function savePushAddress({ id, ...address }: PushAddress): Promise<void> {
+	try {
+		await pb.collection("ft_push").update(id, { lang: address.lang });
+	} catch (e) {
+		if (!isNotFound(e)) throw e;
+		await pb.collection("ft_push").create({ id, ...address });
+	}
+}
+
+/** `authToken`: sign-out clears the session before this request leaves the phone. */
+export async function deletePushAddress(id: string, authToken: string): Promise<void> {
+	await pb.collection("ft_push").delete(id, { headers: { Authorization: authToken } });
+}

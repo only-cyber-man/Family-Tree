@@ -62,4 +62,9 @@ export function useT(): Dict {
 	return dictionaries[resolveLang(pref)];
 }
 
+/** Current language code; re-renders when the setting changes. */
+export function useLang(): Lang {
+	return resolveLang(useSettings((s) => s.language));
+}
+
 export { en, pl };

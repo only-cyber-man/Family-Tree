@@ -141,7 +141,7 @@ export const de: Dict = {
 		deleteAccount: "Konto löschen",
 		signIn: "Anmelden",
 		privacyTitle: "Datenschutzerklärung",
-		privacyEffective: "Gültig ab 23. Dezember 2026",
+		privacyEffective: "Gültig ab 24. Dezember 2026",
 		deleteTitle: "Dein Konto löschen",
 		deleteAppliesTo:
 			"Gilt für die Website von Family Tree und die App Family Tree für Android und iOS (pl.cyberman.familytree).",

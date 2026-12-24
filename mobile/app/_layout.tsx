@@ -17,6 +17,7 @@ import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { OfflineBanner } from "../src/components/Feedback";
 import { ToastHost } from "../src/components/ToastHost";
 import { useCelebrationSync } from "../src/hooks/useCelebrations";
+import { usePushSync } from "../src/hooks/usePush";
 import { useReminderSync } from "../src/hooks/useReminders";
 import { giftPath, toneOfAction } from "../src/lib/celebrate";
 import { openCelebration } from "../src/services/gifts";
@@ -91,6 +92,7 @@ function Root() {
 	const onboardingDone = useSettings((s) => s.onboardingDone);
 	useReminderSync();
 	useCelebrationSync();
+	usePushSync();
 
 	useEffect(() => {
 		SystemUI.setBackgroundColorAsync(t.c.bg).catch(() => undefined);

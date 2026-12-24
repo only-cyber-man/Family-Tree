@@ -5,6 +5,7 @@ import { loadAuth, onUnauthorized, pb } from "../lib/pb";
 import type { UserRecord } from "../lib/types";
 import { getT } from "../i18n";
 import { wipeAccountData } from "../services/account";
+import { unregisterPush } from "../services/push";
 import { useSettings } from "./settings";
 
 interface SessionState {
@@ -66,6 +67,8 @@ export const useSession = create<SessionState>()((set, get) => ({
 		set({ user, expired: false });
 	},
 	signOut: async () => {
+		// Uses the token it starts with, so it need not finish before the session is cleared.
+		unregisterPush().catch(() => undefined);
 		// Token first: nothing that runs during the wipe (a trees refresh, a
 		// reload) can fetch or re-save the old account's data.
 		pb.authStore.clear();

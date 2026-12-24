@@ -481,6 +481,9 @@ export const fr: Dict = {
 		roundEarly: "Anniversaires ronds une semaine avant",
 		roundAges: "18, 50, 55, 60, 65, 70…",
 		remindersNote: "Programmés sur ce téléphone pour l’arbre actif. Rien n’est envoyé à un serveur.",
+		/** Push messages sent by hand (notify.sh). */
+		tips: "Messages de Family Tree",
+		tipsSub: "De temps en temps : une idée pour votre arbre ou des nouveautés",
 		whoCanSee: "Qui peut voir cet arbre",
 		viewers: (n) => count(n, "invité", "invités"),
 		onlyYou: "Seulement vous",

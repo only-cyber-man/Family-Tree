@@ -507,6 +507,9 @@ export const hi: Dict = {
 		roundEarly: "ख़ास जन्मदिन एक हफ़्ता पहले",
 		roundAges: "18, 50, 55, 60, 65, 70…",
 		remindersNote: "सक्रिय वंश वृक्ष के लिए इसी फ़ोन पर सेट होते हैं। सर्वर को कुछ नहीं भेजा जाता।",
+		/** Push messages sent by hand (notify.sh). */
+		tips: "Family Tree के संदेश",
+		tipsSub: "कभी-कभार: आपके वंश वृक्ष के लिए सुझाव या नई जानकारी",
 		whoCanSee: "यह वंश वृक्ष कौन देख सकता है",
 		viewers: (n) => `${n} दर्शक`,
 		onlyYou: "सिर्फ़ आप",

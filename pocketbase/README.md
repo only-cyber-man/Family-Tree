@@ -16,3 +16,12 @@ import deletes every other collection. The preview must list six additions only.
 | `ft_admin_gifts` | Statistics with the sender's email and when it was opened | The admin |
 
 Deleting an account cascades to its gifts, statistics and opens.
+
+# Push addresses
+
+`push.json` holds one collection, `ft_push`: one record per signed-in phone that
+allows notifications (user, push token, platform, app language). The app writes
+and deletes its own; the admin can read them and delete dead ones, which is what
+`notify.sh` in the repository root does. Import it the same way: replace
+`_USERS_`, turn on "Merge with the existing collections", and the preview must
+list one addition only.

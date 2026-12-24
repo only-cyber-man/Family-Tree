@@ -90,7 +90,7 @@ export const en = {
 		deleteAccount: "Delete account",
 		signIn: "Sign in",
 		privacyTitle: "Privacy policy",
-		privacyEffective: "Effective 23 December 2026",
+		privacyEffective: "Effective 24 December 2026",
 		deleteTitle: "Delete your account",
 		deleteAppliesTo:
 			"Applies to the Family Tree web site and the Family Tree app for Android and iOS (pl.cyberman.familytree).",

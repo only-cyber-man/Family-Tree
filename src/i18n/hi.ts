@@ -148,7 +148,7 @@ export const hi: Dict = {
 		deleteAccount: "खाता हटाएँ",
 		signIn: "साइन इन करें",
 		privacyTitle: "गोपनीयता नीति",
-		privacyEffective: "23 दिसंबर 2026 से प्रभावी",
+		privacyEffective: "24 दिसंबर 2026 से प्रभावी",
 		deleteTitle: "अपना खाता हटाएँ",
 		deleteAppliesTo:
 			"Family Tree वेबसाइट और Android व iOS के लिए Family Tree ऐप (pl.cyberman.familytree) पर लागू होता है।",

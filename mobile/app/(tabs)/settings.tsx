@@ -39,6 +39,8 @@ export default function Settings() {
 	const reminders = useSettings((s) => s.reminders);
 	const setReminders = useSettings((s) => s.setReminders);
 	const enableReminders = useEnableReminders();
+	const tips = useSettings((s) => s.tips);
+	const setTips = useSettings((s) => s.setTips);
 	const full = useTree((s) => s.full);
 	const { visible } = useVisibility();
 	const owner = useIsOwner();
@@ -55,6 +57,11 @@ export default function Settings() {
 		if (!on) return;
 		celebrations.set({ asked: true });
 		if (!(await requestPermission().catch(() => false))) toast(C.settings.permission, "error", { label: T.toastsReminders.settings, onPress: () => Linking.openSettings() });
+	};
+
+	const toggleTips = async (on: boolean) => {
+		setTips(on);
+		if (on && !(await requestPermission().catch(() => false))) toast(T.toastsReminders.off, "error", { label: T.toastsReminders.settings, onPress: () => Linking.openSettings() });
 	};
 
 	const toggle = (key: keyof Omit<ReminderSettings, "enabled">) => async (on: boolean) => {
@@ -163,6 +170,10 @@ export default function Settings() {
 				</Card>
 				<Text variant="small">{T.settings.remindersNote}</Text>
 			</View>
+
+			<Card>
+				<SwitchRow title={T.settings.tips} subtitle={T.settings.tipsSub} value={tips} onChange={toggleTips} />
+			</Card>
 
 			{full ? (
 				<View style={{ gap: 8 }}>

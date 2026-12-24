@@ -462,6 +462,9 @@ export const en = {
 		roundEarly: "Round birthdays a week early",
 		roundAges: "18, 50, 55, 60, 65, 70…",
 		remindersNote: "Scheduled on this phone for the active tree. Nothing is sent to a server.",
+		/** Push messages sent by hand (notify.sh). */
+		tips: "Messages from Family Tree",
+		tipsSub: "Now and then: an idea for your tree or news",
 		whoCanSee: "Who can see this tree",
 		viewers: (n: number) => `${n} ${enForm(n, "viewer", "viewers")}`,
 		onlyYou: "Only you",

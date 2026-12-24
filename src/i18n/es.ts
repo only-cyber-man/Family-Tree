@@ -143,7 +143,7 @@ export const es: Dict = {
 		deleteAccount: "Eliminar cuenta",
 		signIn: "Iniciar sesión",
 		privacyTitle: "Política de privacidad",
-		privacyEffective: "En vigor desde el 23 de diciembre de 2026",
+		privacyEffective: "En vigor desde el 24 de diciembre de 2026",
 		deleteTitle: "Eliminar tu cuenta",
 		deleteAppliesTo:
 			"Se aplica al sitio web de Family Tree y a la app de Family Tree para Android e iOS (pl.cyberman.familytree).",

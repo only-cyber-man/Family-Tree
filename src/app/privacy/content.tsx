@@ -37,6 +37,17 @@ const PrivacyEn = () => (
 					tree. Inviting someone looks up whether an account exists for the
 					email you type; it does not send them anything.
 				</li>
+				<li>
+					<strong>Push address:</strong> if you allow notifications in the
+					mobile app and keep &ldquo;Messages from Family Tree&rdquo; on, the
+					address Google or Apple gives your phone for notifications, whether
+					it is an Android phone or an iPhone, and your app language. We use
+					it only to send you an occasional message about the app, such as an
+					idea for your tree. The message travels through Google (Firebase
+					Cloud Messaging) or Apple (Apple Push Notification service).
+					Switching it off in Settings, signing out or deleting your account
+					deletes the address.
+				</li>
 			</ul>
 			<p>
 				We do not collect precise location, contacts, advertising
@@ -85,7 +96,8 @@ const PrivacyEn = () => (
 			<p>
 				There are no public trees and no search across families. We do not
 				share your data with third parties, except where the law requires
-				it.
+				it, and except for the push messages described above, which Google
+				or Apple delivers.
 			</p>
 		</section>
 
@@ -195,6 +207,18 @@ const PrivacyPl = () => (
 					przypisane do wpisanego adresu e-mail; zapraszana osoba nie otrzymuje
 					żadnej wiadomości.
 				</li>
+				<li>
+					<strong>Adres powiadomień:</strong> jeśli w aplikacji mobilnej
+					zezwolisz na powiadomienia i zostawisz włączone „Wiadomości od Family
+					Tree”, przechowujemy adres, który Google lub Apple nadaje Twojemu
+					telefonowi na potrzeby powiadomień, rodzaj telefonu (Android lub
+					iPhone) oraz język aplikacji. Służy on wyłącznie do wysłania Ci od
+					czasu do czasu wiadomości dotyczącej aplikacji, na przykład pomysłu
+					na drzewo. Wiadomość przechodzi przez usługę Google (Firebase Cloud
+					Messaging) lub Apple (Apple Push Notification service). Wyłączenie
+					tej opcji w ustawieniach, wylogowanie lub usunięcie konta usuwa ten
+					adres.
+				</li>
 			</ul>
 			<p>
 				Nie zbieramy dokładnej lokalizacji, kontaktów, identyfikatorów
@@ -244,7 +268,8 @@ const PrivacyPl = () => (
 			<p>
 				Nie ma publicznych drzew ani wyszukiwania między rodzinami. Nie
 				przekazujemy Twoich danych osobom trzecim, chyba że wymagają tego
-				przepisy prawa.
+				przepisy prawa; wyjątkiem są opisane wyżej powiadomienia, które
+				dostarcza Google lub Apple.
 			</p>
 		</section>
 

@@ -1,0 +1,80 @@
+[
+	{
+		"id": "pbc_ft_push00001",
+		"name": "ft_push",
+		"type": "base",
+		"listRule": "user = @request.auth.id || (@request.auth.collectionName = \"ft_users\" && @request.auth.email = \"ja@cyber-man.pl\" && @request.auth.verified = true)",
+		"viewRule": "user = @request.auth.id || (@request.auth.collectionName = \"ft_users\" && @request.auth.email = \"ja@cyber-man.pl\" && @request.auth.verified = true)",
+		"createRule": "@request.auth.collectionName = \"ft_users\" && @request.auth.id != \"\" && user = @request.auth.id",
+		"updateRule": "user = @request.auth.id && @request.body.user:isset = false && @request.body.token:isset = false",
+		"deleteRule": "user = @request.auth.id || (@request.auth.collectionName = \"ft_users\" && @request.auth.email = \"ja@cyber-man.pl\" && @request.auth.verified = true)",
+		"fields": [
+			{
+				"id": "text3208210256",
+				"name": "id",
+				"type": "text",
+				"primaryKey": true,
+				"required": true,
+				"system": true,
+				"min": 15,
+				"max": 15,
+				"pattern": "^[a-z0-9]+$",
+				"autogeneratePattern": "[a-z0-9]{15}"
+			},
+			{
+				"id": "relation2375276105",
+				"name": "user",
+				"type": "relation",
+				"collectionId": "_USERS_",
+				"cascadeDelete": true,
+				"maxSelect": 1,
+				"minSelect": 1,
+				"required": true
+			},
+			{
+				"id": "text1597481275",
+				"name": "token",
+				"type": "text",
+				"max": 500,
+				"required": true,
+				"pattern": "^[A-Za-z0-9_:.-]+$"
+			},
+			{
+				"id": "select2675529103",
+				"name": "platform",
+				"type": "select",
+				"maxSelect": 1,
+				"required": true,
+				"values": [
+					"android",
+					"ios"
+				]
+			},
+			{
+				"id": "text1155498519",
+				"name": "lang",
+				"type": "text",
+				"max": 5,
+				"required": true,
+				"pattern": "^[a-z]{2}$"
+			},
+			{
+				"id": "autodate1631943053",
+				"name": "created",
+				"type": "autodate",
+				"onCreate": true,
+				"onUpdate": false
+			},
+			{
+				"id": "autodate367220930",
+				"name": "updated",
+				"type": "autodate",
+				"onCreate": true,
+				"onUpdate": true
+			}
+		],
+		"indexes": [
+			"CREATE INDEX `idx_ft_push_user` ON `ft_push` (`user`)"
+		]
+	}
+]

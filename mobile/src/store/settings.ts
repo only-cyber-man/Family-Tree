@@ -25,6 +25,10 @@ interface SettingsState {
 	 */
 	meByTree: Record<string, string>;
 	reminders: ReminderSettings;
+	/** Occasional messages from Family Tree (push). */
+	tips: boolean;
+	/** Record id of this phone's push address, while it is on the server. */
+	pushId: string | null;
 	/** Remembered for the "Please sign in again" screen. */
 	lastLogin: string | null;
 	/** The account whose data (caches, choices) is on this device. */
@@ -38,6 +42,8 @@ interface SettingsState {
 	setActiveTree: (id: string | null) => void;
 	setMe: (treeId: string, nodeId: string | null) => void;
 	setReminders: (patch: Partial<ReminderSettings>) => void;
+	setTips: (on: boolean) => void;
+	setPushId: (id: string | null) => void;
 	setLastLogin: (login: string | null) => void;
 }
 
@@ -51,6 +57,8 @@ export const useSettings = create<SettingsState>()(
 			activeTreeId: null,
 			meByTree: {},
 			reminders: { enabled: false, birthdays: true, remembrance: true, roundEarly: false },
+			tips: true,
+			pushId: null,
 			lastLogin: null,
 			accountId: null,
 			setAccountId: (accountId) => set({ accountId }),
@@ -59,6 +67,8 @@ export const useSettings = create<SettingsState>()(
 					accountId: null,
 					lastLogin: null,
 					meByTree: {},
+					tips: true,
+					pushId: null,
 					reminders: { ...s.reminders, enabled: false },
 				})),
 			setTheme: (theme) => set({ theme }),
@@ -73,6 +83,8 @@ export const useSettings = create<SettingsState>()(
 					return { meByTree };
 				}),
 			setReminders: (patch) => set((s) => ({ reminders: { ...s.reminders, ...patch } })),
+			setTips: (tips) => set({ tips }),
+			setPushId: (pushId) => set({ pushId }),
 			setLastLogin: (lastLogin) => set({ lastLogin }),
 		}),
 		{

@@ -461,6 +461,9 @@ export const pl: Dict = {
 		roundEarly: "Okrągłe urodziny tydzień wcześniej",
 		roundAges: "18, 50, 55, 60, 65, 70…",
 		remindersNote: "Planowane na tym telefonie dla aktywnego drzewa. Nic nie trafia na serwer.",
+		/** Push messages sent by hand (notify.sh). */
+		tips: "Wiadomości od Family Tree",
+		tipsSub: "Od czasu do czasu: pomysł na drzewo lub nowości",
 		whoCanSee: "Kto widzi to drzewo",
 		viewers: (n) => `${n} ${plForm(n, "osoba", "osoby", "osób")}`,
 		onlyYou: "Tylko Ty",

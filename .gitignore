@@ -43,3 +43,7 @@ next-env.d.ts
 .dist/
 .env
 pm2.json
+
+# Push keys and app config for notify.sh and the Android build
+/.notify/
+mobile/google-services.json
