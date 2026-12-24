@@ -1,5 +1,6 @@
 import type { Dict, KinGender, KinTerm, KinWord, StepMove, TypeText } from "./en";
 import { form } from "./plural";
+import { relateWords } from "../lib/relateWords";
 
 // Français (France). Typed as Dict: a missing or mistyped key does not compile.
 // Register: "vous" throughout. French typography: a no-break space (U+00A0)
@@ -353,8 +354,6 @@ export const fr: Dict = {
 		linkOptional: "facultatif, fait gagner une étape",
 		linkExample: (name) => `par ex. mère de ${name}`,
 		newPerson: "Nouvelle personne",
-		parentNote: (child) => `La nouvelle personne est le parent ; ${child} est l’enfant.`,
-		theChosen: "la personne choisie",
 		dontLink: "Ne pas relier maintenant",
 		note: "Note",
 		notePlaceholder: "Tout ce qui mérite d’être retenu",
@@ -370,9 +369,6 @@ export const fr: Dict = {
 	addRel: {
 		title: "Ajouter une relation",
 		viewerOnly: "Seul le propriétaire de cet arbre peut ajouter des relations.",
-		chooseBoth: "Choisissez les deux personnes et leur lien.",
-		different: "Choisissez deux personnes différentes.",
-		duplicate: "Cette relation est déjà dans l’arbre.",
 		added: "Relation ajoutée",
 		isRelatedTo: "est en relation avec",
 		from: "De",
@@ -709,4 +705,7 @@ export const fr: Dict = {
 			return same(fallbackLabel.replace(/ (of|to|with)$/, "").toLowerCase());
 		},
 	},
+
+	/** "Add relationship": suggestions and what is possible. */
+	relate: relateWords.fr,
 };

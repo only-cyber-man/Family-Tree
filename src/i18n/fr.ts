@@ -1,6 +1,7 @@
 import type { Gender, Locale, ThemePref } from "./config";
 import type { Dict, KnownRelationship } from "./en";
 import { plural, simple } from "./plural";
+import { relateWords } from "@/lib/relateWords";
 
 // Français (France). Typed as Dict, so TypeScript fails when a key is missing.
 // Register: "vous" throughout. French typography: a no-break space before
@@ -518,7 +519,6 @@ export const fr: Dict = {
 		addToTree: "Ajouter à l’arbre",
 		search: "Rechercher…",
 		readAsSentence: "Lu comme une phrase :",
-		duplicate: "Cette relation est déjà dans l’arbre.",
 		fromPerson: "Personne de départ",
 		toPerson: "Personne d’arrivée",
 		relationType: "Type de relation",
@@ -574,4 +574,7 @@ export const fr: Dict = {
 		birthdayDescription: (name, born, gender) => `${name} est ${g(gender, "né", "née")} en ${born}.`,
 		fileFallback: "arbre-genealogique",
 	},
+
+	/** "Add relationship": suggestions and what is possible. */
+	relate: relateWords.fr,
 };

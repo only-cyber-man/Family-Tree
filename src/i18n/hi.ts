@@ -1,6 +1,7 @@
 import type { Gender, Locale, ThemePref } from "./config";
 import type { Dict, KnownRelationship } from "./en";
 import { plural, simple } from "./plural";
+import { relateWords } from "@/lib/relateWords";
 
 // हिन्दी. Typed as Dict, so TypeScript fails when a key is missing.
 // Respectful "आप", everyday vocabulary with the usual loanwords, danda "।" as the full stop.
@@ -518,7 +519,6 @@ export const hi: Dict = {
 		addToTree: "वंश वृक्ष में जोड़ें",
 		search: "खोजें…",
 		readAsSentence: "वाक्य की तरह पढ़ें:",
-		duplicate: "यह रिश्ता पहले से वंश वृक्ष में है।",
 		fromPerson: "किसकी ओर से",
 		toPerson: "किसके साथ",
 		relationType: "रिश्ते का प्रकार",
@@ -584,4 +584,7 @@ export const hi: Dict = {
 		birthdayDescription: (name, born, _gender) => `${name} का जन्म ${born} में हुआ था।`,
 		fileFallback: "vansh-vriksh",
 	},
+
+	/** "Add relationship": suggestions and what is possible. */
+	relate: relateWords.hi,
 };

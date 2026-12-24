@@ -1,5 +1,6 @@
 import type { Dict, KinGender, KinTerm, KinWord, StepMove, TypeText } from "./en";
 import { form } from "./plural";
+import { relateWords } from "../lib/relateWords";
 
 // हिन्दी. Typed as Dict: a missing or mistyped key does not compile.
 //
@@ -375,8 +376,6 @@ export const hi: Dict = {
 		linkOptional: "वैकल्पिक, एक कदम बचाता है",
 		linkExample: (name) => `जैसे ${name} की माँ`,
 		newPerson: "नया व्यक्ति",
-		parentNote: (child) => `नया व्यक्ति माता/पिता है; ${child} उनकी संतान है।`,
-		theChosen: "चुना गया व्यक्ति",
 		dontLink: "अभी न जोड़ें",
 		note: "नोट",
 		notePlaceholder: "कुछ भी जो याद रखने लायक हो",
@@ -392,9 +391,6 @@ export const hi: Dict = {
 	addRel: {
 		title: "रिश्ता जोड़ें",
 		viewerOnly: "रिश्ते सिर्फ़ इस वंश वृक्ष के मालिक जोड़ सकते हैं।",
-		chooseBoth: "दोनों लोग चुनें और यह भी कि उनका क्या रिश्ता है।",
-		different: "दो अलग-अलग लोग चुनें।",
-		duplicate: "यह रिश्ता पहले से वंश वृक्ष में है।",
 		added: "रिश्ता जोड़ दिया गया",
 		isRelatedTo: "इनके रिश्तेदार हैं",
 		from: "किसकी ओर से",
@@ -754,4 +750,7 @@ export const hi: Dict = {
 			return { nom: word, gen: word };
 		},
 	},
+
+	/** "Add relationship": suggestions and what is possible. */
+	relate: relateWords.hi,
 };

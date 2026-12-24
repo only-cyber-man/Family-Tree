@@ -1,6 +1,7 @@
 import type { Gender, Locale, ThemePref } from "./config";
 import type { Dict, KnownRelationship } from "./en";
 import { plural, pl as n } from "./plural";
+import { relateWords } from "@/lib/relateWords";
 
 // Polish strings. Typed as Dict, so TypeScript fails when a key is missing.
 
@@ -528,7 +529,6 @@ export const pl: Dict = {
 		addToTree: "Dodaj do drzewa",
 		search: "Szukaj…",
 		readAsSentence: "Czytaj jak zdanie:",
-		duplicate: "Ta relacja już jest w drzewie.",
 		fromPerson: "Od osoby",
 		toPerson: "Do osoby",
 		relationType: "Rodzaj relacji",
@@ -586,4 +586,7 @@ export const pl: Dict = {
 			`${name} ${g(gender, "urodził", "urodziła")} się w ${born} r.`,
 		fileFallback: "drzewo-genealogiczne",
 	},
+
+	/** "Add relationship": suggestions and what is possible. */
+	relate: relateWords.pl,
 };

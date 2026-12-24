@@ -1,5 +1,6 @@
 import type { Gender, Locale, ThemePref } from "./config";
 import { en as n, plural } from "./plural";
+import { relateWords } from "@/lib/relateWords";
 
 // English strings. This object is the source of truth: `Dict = typeof en`, and
 // pl.ts is typed as Dict, so a missing (or extra) Polish key is a TS error.
@@ -461,7 +462,6 @@ export const en = {
 		addToTree: "Add to tree",
 		search: "Search…",
 		readAsSentence: "Read it as a sentence:",
-		duplicate: "That relationship is already in the tree.",
 		fromPerson: "From person",
 		toPerson: "To person",
 		relationType: "Relation type",
@@ -522,6 +522,9 @@ export const en = {
 		birthdayDescription: (name: string, born: number, _gender: Gender) => `${name} was born in ${born}.`,
 		fileFallback: "family-tree",
 	},
+
+	/** "Add relationship": suggestions and what is possible. */
+	relate: relateWords.en,
 };
 
 export type Dict = typeof en;

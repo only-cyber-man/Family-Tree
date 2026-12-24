@@ -38,7 +38,7 @@ function deferred<T>() {
 }
 
 const input = { name: "new", gender: "male" as const, birthDate: { year: 1990, month: 1, day: 1 }, deathDate: null };
-const ids = { nodeId: "new", linkId: "l" };
+const ids = { nodeId: "new" };
 
 beforeEach(async () => {
 	jest.clearAllMocks();

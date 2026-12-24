@@ -1,6 +1,7 @@
 import type { Gender, Locale, ThemePref } from "./config";
 import type { Dict, KnownRelationship } from "./en";
 import { plural, simple } from "./plural";
+import { relateWords } from "@/lib/relateWords";
 
 // Brazilian Portuguese strings. Typed as Dict, so TypeScript fails when a key is missing.
 
@@ -513,7 +514,6 @@ export const pt: Dict = {
 		addToTree: "Adicionar à árvore",
 		search: "Buscar…",
 		readAsSentence: "Leia como uma frase:",
-		duplicate: "Essa relação já está na árvore.",
 		fromPerson: "De",
 		toPerson: "Para",
 		relationType: "Tipo de relação",
@@ -570,4 +570,7 @@ export const pt: Dict = {
 		birthdayDescription: (name, born, _gender) => `${name} nasceu em ${born}.`,
 		fileFallback: "arvore-genealogica",
 	},
+
+	/** "Add relationship": suggestions and what is possible. */
+	relate: relateWords.pt,
 };

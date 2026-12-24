@@ -44,9 +44,11 @@ export function typeSentence(name: string, gender: Gender, L: Dict = en): string
 /** Without a variation selector iOS draws these two as colour emoji. */
 const asText = (s: string) => s.replace(/[↔✝]/g, "$&\uFE0E");
 
+export const arrow = (bidirectional: boolean) => (bidirectional ? asText("↔") : "→");
+
 /** Chip label with direction: "Mother of →", "Married to ↔". */
 export function relationChipLabel(name: string, bidirectional: boolean, L: Dict = en): string {
-	return `${typeLabel(name, L)} ${bidirectional ? asText("↔") : "→"}`;
+	return `${typeLabel(name, L)} ${arrow(bidirectional)}`;
 }
 
 export type Emphasis = "strong" | "normal" | "weak";

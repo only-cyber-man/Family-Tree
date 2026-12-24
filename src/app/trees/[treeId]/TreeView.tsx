@@ -712,23 +712,29 @@ export const TreeView = ({
 					relationshipNames={current.relationshipNames}
 					initialFrom={modal.from}
 					onClose={() => setModal(null)}
-					onSave={async (from, to, type) => {
-						const created = await createRelationship({
-							sourceNode: from.id,
-							targetNode: to.id,
-							relationshipName: type.id,
-							tree: treeId,
-						});
-						setModal(null);
-						if (created) {
-							toast(tv.relationshipAdded, "success", {
-								label: t.common.undo,
-								fn: () => {
-									deleteRelationship(created.id).catch((err) =>
-										toast(getPocketbaseError(err), "error")
-									);
-								},
-							});
+					onAdd={async (links) => {
+						const added: string[] = [];
+						const undo = () =>
+							Promise.all(added.map((id) => deleteRelationship(id))).catch((err) => toast(getPocketbaseError(err), "error"));
+						try {
+							for (const link of links) {
+								const type = current.relationshipNames.find((n) => n.name === link.name);
+								const created =
+									type &&
+									(await createRelationship({
+										sourceNode: link.source,
+										targetNode: link.target,
+										relationshipName: type.id,
+										tree: treeId,
+									}));
+								if (created) {
+									added.push(created.id);
+								}
+							}
+						} finally {
+							if (added.length > 0) {
+								toast(tv.relationshipAdded, "success", { label: t.common.undo, fn: undo });
+							}
 						}
 					}}
 				/>

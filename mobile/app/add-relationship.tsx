@@ -1,26 +1,27 @@
 import { useLocalSearchParams, useRouter } from "expo-router";
+import { Plus } from "lucide-react-native";
 import { useMemo, useRef, useState } from "react";
-import { Pressable, StyleSheet, View } from "react-native";
+import { ActivityIndicator, Pressable, StyleSheet, View } from "react-native";
 import { Avatar } from "../src/components/Avatar";
-import { Chip } from "../src/components/Chip";
 import { Notice, OfflineWriteHint, SaveFailed, saveErrorMessage } from "../src/components/Feedback";
 import { PersonPicker } from "../src/components/PersonPicker";
+import { RelationFields, RelationSentence, useLinkRecords, useRelationDraft } from "../src/components/RelationFields";
 import { RouteSheet, SheetHeader } from "../src/components/Sheet";
 import { Text } from "../src/components/Text";
 import { useCanWrite, useGraph, useIsOwner, usePictures, useToday } from "../src/hooks/useTreeData";
 import { yearsLabel } from "../src/lib/format";
-import { GROUP_ORDER, groupGlyph, isDuplicateRelationship, relationChipLabel, typeSentence } from "../src/lib/relations";
+import { errorMessage } from "../src/lib/errors";
+import { suggestionsFor, type Suggestion } from "../src/lib/relate";
+import { familyOf, suggestionReason } from "../src/lib/relating";
+import { typeSentence } from "../src/lib/relations";
 import { haptics } from "../src/services/haptics";
-import { newRecordId } from "../src/lib/ids";
 import { toast } from "../src/store/toast";
 import { useTree } from "../src/store/tree";
 import { tokens } from "../src/theme/tokens";
 import { useTheme } from "../src/theme/useTheme";
 import { useT } from "../src/i18n";
 
-const COMMON = ["IS_MOTHER_OF", "IS_FATHER_OF", "IS_MARRIED_TO", "LIVES_WITH", "IS_GODPARENT_OF"];
-
-/** Searchable From / To pickers and the relationship type as chips. */
+/** Suggestions from the tree, then: who, what they are, and to whom (only what is possible). */
 export default function AddRelationship() {
 	const t = useTheme();
 	const T = useT();
@@ -28,6 +29,7 @@ export default function AddRelationship() {
 	const params = useLocalSearchParams<{ from?: string; to?: string }>();
 	const full = useTree((s) => s.full);
 	const addRelationship = useTree((s) => s.addRelationship);
+	const removeRelationship = useTree((s) => s.removeRelationship);
 	const graph = useGraph();
 	const canWrite = useCanWrite();
 	// Bound when the form opens.
@@ -36,52 +38,36 @@ export default function AddRelationship() {
 	// cannot redirect the write.
 	const boundTree = useRef<string | null>(full?.tree.id ?? null);
 	if (!boundTree.current && full) boundTree.current = full.tree.id;
-	// One client record id per chosen (from, to, type): "Try again" reuses it, so a
-	// retry after a lost response cannot duplicate; a different choice is a
-	// different relationship and gets its own id.
-	const idsByChoice = useRef(new Map<string, string>()).current;
-	const idFor = (key: string) => {
-		if (!idsByChoice.has(key)) idsByChoice.set(key, newRecordId());
-		return idsByChoice.get(key)!;
-	};
 	const [saveError, setSaveError] = useState<string | null>(null);
 	const pictures = usePictures();
 	const today = useToday();
 	const owner = useIsOwner();
 	const [from, setFrom] = useState<string | null>(params.from ?? null);
-	const [to, setTo] = useState<string | null>(params.to ?? null);
-	const [type, setType] = useState<string | null>(null);
 	const [pickFrom, setPickFrom] = useState(!params.from);
-	const [more, setMore] = useState(false);
-	const [error, setError] = useState<string | null>(null);
 	const [busy, setBusy] = useState(false);
+	const [adding, setAdding] = useState<string | null>(null);
 	const close = () => (router.canGoBack() ? router.back() : router.replace("/"));
 
-	const types = useMemo(() => {
-		const all = [...(full?.relationshipNames ?? [])].sort((a, b) => GROUP_ORDER.indexOf(a.group) - GROUP_ORDER.indexOf(b.group) || a.name.localeCompare(b.name));
-		const common = COMMON.map((n) => all.find((x) => x.name === n)).filter((x): x is NonNullable<typeof x> => !!x);
-		const top = common.length >= 3 ? common : all.slice(0, 5);
-		return { all, top };
-	}, [full]);
+	const types = useMemo(() => full?.relationshipNames ?? [], [full]);
+	const family = useMemo(() => (graph ? familyOf(graph, today) : null), [graph, today]);
+	const fromP = from ? graph?.byId[from] : undefined;
+	const draft = useRelationDraft(family, fromP, types, graph, params.to);
+	const records = useLinkRecords(types);
+	const suggestions = useMemo(() => (family ? suggestionsFor(family, from, types.map((x) => x.name)) : []), [family, from, types]);
+	const treeId = () => boundTree.current ?? useTree.getState().full?.tree.id ?? null;
 
 	const save = async () => {
-		if (!from || !to || !type) return setError(T.addRel.chooseBoth);
-		if (from === to) return setError(T.addRel.different);
-		const id = idFor(`${from}|${to}|${type}`);
-		// A retry of an attempt that did reach the server finds its own record here, not a duplicate.
-		if (full && isDuplicateRelationship(full.relationships.filter((r) => r.id !== id), full.relationshipNames, { sourceNode: from, targetNode: to, relationshipName: type }))
-			return setError(T.addRel.duplicate);
-		const treeId = boundTree.current ?? useTree.getState().full?.tree.id ?? null;
-		if (!treeId) {
+		if (!draft.links.length || busy || adding) return;
+		const tree = treeId();
+		if (!tree) {
 			haptics.error();
 			setSaveError(T.save.noTree);
 			return;
 		}
-		setError(null);
 		setSaveError(null);
 		setBusy(true);
 		try {
-			await addRelationship({ id, sourceNode: from, targetNode: to, relationshipName: type, tree: treeId });
+			for (const record of records(draft.links, tree)) await addRelationship(record);
 			haptics.success();
 			toast(T.addRel.added, "success");
 			close();
@@ -94,7 +80,29 @@ export default function AddRelationship() {
 		}
 	};
 
-	if (!full || !graph || !owner) {
+	/** One tap: saved at once, with Undo; the sheet stays open for the next one. */
+	const accept = async (s: Suggestion) => {
+		const tree = treeId();
+		const [record] = tree ? records([s], tree) : [];
+		if (!record || busy || adding) return;
+		setSaveError(null);
+		setAdding(record.id);
+		try {
+			await addRelationship(record);
+			haptics.success();
+			toast(T.addRel.added, "success", {
+				label: T.common.undo,
+				onPress: () => removeRelationship(record.id, record.tree).catch((e) => toast(errorMessage(e, T), "error")),
+			});
+		} catch (e) {
+			haptics.error();
+			toast(saveErrorMessage(e, T.save.theRelationship), "error");
+		} finally {
+			setAdding(null);
+		}
+	};
+
+	if (!full || !graph || !family || !owner) {
 		return (
 			<RouteSheet snapPoints={["92%"]} header={<SheetHeader title={T.addRel.title} onCancel={close} />}>
 				<Notice tone="neutral">{T.addRel.viewerOnly}</Notice>
@@ -102,32 +110,59 @@ export default function AddRelationship() {
 		);
 	}
 
-	const fromP = from ? graph.byId[from] : undefined;
-	const toP = to ? graph.byId[to] : undefined;
-	const typeRec = types.all.find((x) => x.id === type);
-	const shown = more ? types.all : types.top;
-	const glyphColor = (g: string) => (g === "BIOLOGICAL" ? t.c.bio : g === "IN-LAW" ? t.c.inlaw : g === "CHURCH" ? t.c.church : t.c.other);
-
 	return (
 		<RouteSheet
 			snapPoints={tokens.mobile.sheetSnapPoints.addPerson as unknown as string[]}
-			header={<SheetHeader title={T.addRel.title} onCancel={close} action={T.common.add} onAction={save} busy={busy} actionDisabled={!from || !to || !type || !canWrite} />}
+			header={<SheetHeader title={T.addRel.title} onCancel={close} action={T.common.add} onAction={save} busy={busy} actionDisabled={!draft.links.length || !!adding || !canWrite} />}
 			notice={saveError ? <SaveFailed message={saveError} onRetry={save} busy={busy || !canWrite} /> : null}
 		>
 			<OfflineWriteHint />
-			<View style={[styles.sentence, { backgroundColor: t.c.surface2 }]} accessibilityLiveRegion="polite">
-				<Text serif size={17} style={{ lineHeight: 24 }}>
-					<Text serif size={17} weight={600}>
-						{fromP?.name ?? "…"}
-					</Text>{" "}
-					{typeRec ? typeSentence(typeRec.name, fromP?.gender ?? "female", T) : T.addRel.isRelatedTo}
-					{T.addRel.sentenceJoin}
-					<Text serif size={17} weight={600}>
-						{toP?.name ?? "…"}
-					</Text>
-					.
-				</Text>
-			</View>
+			{suggestions.length ? (
+				<View style={{ gap: 8 }}>
+					<View style={{ gap: 2 }}>
+						<Text variant="label">{T.relate.suggestions}</Text>
+						<Text variant="small">{T.relate.suggestionsHint}</Text>
+					</View>
+					{suggestions.map((s) => {
+						const a = graph.byId[s.source];
+						const b = graph.byId[s.target];
+						const key = `${s.source}|${s.target}|${s.name}`;
+						return (
+							<Pressable
+								key={key}
+								onPress={() => accept(s)}
+								disabled={!canWrite || busy || !!adding}
+								accessibilityRole="button"
+								accessibilityLabel={`${T.common.add}: ${a.name} ${typeSentence(s.name, a.gender, T)}${T.addRel.sentenceJoin}${b.name}. ${suggestionReason(s, graph, T)}`}
+								style={({ pressed }) => [styles.suggestion, { borderColor: t.c.border, backgroundColor: pressed ? t.c.accentSoft : t.c.bg, opacity: canWrite ? 1 : 0.5 }]}
+							>
+								<View style={styles.pair}>
+									<Avatar name={a.name} gender={a.gender} size={36} uri={pictures[a.id]} deceased={!!a.death} />
+									<View style={{ marginLeft: -12 }}>
+										<Avatar name={b.name} gender={b.gender} size={36} uri={pictures[b.id]} deceased={!!b.death} />
+									</View>
+								</View>
+								<View style={{ flex: 1, gap: 2 }}>
+									<Text size={15} style={{ lineHeight: 20 }}>
+										<Text size={15} weight={600}>
+											{a.name}
+										</Text>{" "}
+										{typeSentence(s.name, a.gender, T)}
+										{T.addRel.sentenceJoin}
+										<Text size={15} weight={600}>
+											{b.name}
+										</Text>
+									</Text>
+									<Text variant="caption">{suggestionReason(s, graph, T)}</Text>
+								</View>
+								<View style={[styles.plus, { backgroundColor: t.c.accentSoft }]}>
+									{adding ? <ActivityIndicator size="small" color={t.c.accent} /> : <Plus size={18} color={t.c.accent} strokeWidth={2.5} />}
+								</View>
+							</Pressable>
+						);
+					})}
+				</View>
+			) : null}
 
 			<View style={{ gap: 6 }}>
 				<Text variant="label">{T.addRel.from}</Text>
@@ -159,46 +194,20 @@ export default function AddRelationship() {
 						}}
 						today={today}
 						pictures={pictures}
-						exclude={to ? [to] : undefined}
 						limit={4}
 					/>
 				)}
 			</View>
 
-			<View style={{ gap: 8 }}>
-				<Text variant="label">{T.addRel.relation}</Text>
-				<View style={styles.chips}>
-					{shown.map((rt) => (
-						<Chip
-							key={rt.id}
-							height={38}
-							selected={type === rt.id}
-							glyph={groupGlyph(rt.group)}
-							glyphColor={glyphColor(rt.group)}
-							label={relationChipLabel(rt.name, rt.isBidirectional, T)}
-							onPress={() => setType(rt.id)}
-						/>
-					))}
-					{types.all.length > types.top.length ? <Chip height={38} label={more ? T.addRel.fewer : T.addRel.more} onPress={() => setMore((m) => !m)} /> : null}
-				</View>
-			</View>
-
-			<View style={{ gap: 6 }}>
-				<Text variant="label">{T.addRel.to}</Text>
-				<PersonPicker inSheet persons={graph.persons} value={to} onChange={setTo} today={today} pictures={pictures} exclude={from ? [from] : undefined} limit={5} />
-			</View>
-
-			{error ? (
-				<Text size={13} color={t.c.danger}>
-					{error}
-				</Text>
-			) : null}
+			<RelationFields draft={draft} family={family} graph={graph} types={types} today={today} pictures={pictures} />
+			{fromP && draft.choice ? <RelationSentence draft={draft} fromName={fromP.name} /> : null}
 		</RouteSheet>
 	);
 }
 
 const styles = StyleSheet.create({
-	sentence: { padding: 14, borderRadius: 12 },
+	suggestion: { borderWidth: 1, borderRadius: 14, padding: 12, flexDirection: "row", alignItems: "center", gap: 12 },
+	pair: { flexDirection: "row" },
+	plus: { width: 32, height: 32, borderRadius: 16, alignItems: "center", justifyContent: "center" },
 	selected: { height: 56, borderWidth: 1, borderRadius: 12, paddingHorizontal: 12, flexDirection: "row", alignItems: "center", gap: 12 },
-	chips: { flexDirection: "row", flexWrap: "wrap", gap: 8 },
 });

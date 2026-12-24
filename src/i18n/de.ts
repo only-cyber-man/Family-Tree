@@ -1,6 +1,7 @@
 import type { Gender, Locale, ThemePref } from "./config";
 import type { Dict, KnownRelationship } from "./en";
 import { plural, simple } from "./plural";
+import { relateWords } from "@/lib/relateWords";
 
 // Deutsch. Typed as Dict, so TypeScript fails when a key is missing.
 // Register: the informal, lower-case "du" of consumer apps.
@@ -509,7 +510,6 @@ export const de: Dict = {
 		addToTree: "Zum Stammbaum hinzufügen",
 		search: "Suchen…",
 		readAsSentence: "Als Satz gelesen:",
-		duplicate: "Diese Beziehung ist bereits im Stammbaum.",
 		fromPerson: "Von Person",
 		toPerson: "Zu Person",
 		relationType: "Beziehungstyp",
@@ -566,4 +566,7 @@ export const de: Dict = {
 		birthdayDescription: (name, born) => `${name} wurde ${born} geboren.`,
 		fileFallback: "stammbaum",
 	},
+
+	/** "Add relationship": suggestions and what is possible. */
+	relate: relateWords.de,
 };

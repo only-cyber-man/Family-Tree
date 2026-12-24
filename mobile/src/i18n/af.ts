@@ -1,5 +1,6 @@
 import type { Dict, KinGender, KinTerm, KinWord, StepMove, TypeText } from "./en";
 import { form } from "./plural";
+import { relateWords } from "../lib/relateWords";
 
 // Afrikaans (South Africa). Typed as Dict: a missing or mistyped key does not compile.
 // Informal address ("jy/jou") and the everyday family register ("ma", "pa", "ouma",
@@ -336,8 +337,6 @@ export const af: Dict = {
 		linkOptional: "opsioneel, spaar 'n stap",
 		linkExample: (name) => `bv. ma van ${name}`,
 		newPerson: "Nuwe persoon",
-		parentNote: (child) => `Die nuwe persoon is die ouer; ${child} is die kind.`,
-		theChosen: "die gekose persoon",
 		dontLink: "Moenie nou koppel nie",
 		note: "Nota",
 		notePlaceholder: "Enigiets wat die moeite werd is om te onthou",
@@ -353,9 +352,6 @@ export const af: Dict = {
 	addRel: {
 		title: "Voeg verwantskap by",
 		viewerOnly: "Net die eienaar van hierdie stamboom kan verwantskappe byvoeg.",
-		chooseBoth: "Kies albei mense en hoe hulle verwant is.",
-		different: "Kies twee verskillende mense.",
-		duplicate: "Hierdie verwantskap is reeds in die stamboom.",
 		added: "Verwantskap bygevoeg",
 		isRelatedTo: "is verwant aan",
 		from: "Van",
@@ -693,4 +689,7 @@ export const af: Dict = {
 			return same(fallbackLabel.replace(/ (of|to|with)$/, "").toLowerCase());
 		},
 	},
+
+	/** "Add relationship": suggestions and what is possible. */
+	relate: relateWords.af,
 };

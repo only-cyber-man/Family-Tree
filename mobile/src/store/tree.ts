@@ -28,8 +28,10 @@ export interface AddNodeResult {
 /** Ids fixed for the lifetime of one form, reused by every retry of its submit. */
 export interface CreateIds {
 	nodeId: string;
-	linkId: string;
 }
+
+/** A relationship saved together with a new person; `id` is fixed like the ids above. */
+export type NewLink = api.RelationshipInput & { id: string };
 
 interface TreeState {
 	treeId: string | null;
@@ -42,7 +44,7 @@ interface TreeState {
 	filters: Filters;
 	load: (treeId: string, opts?: { silent?: boolean; attempt?: number }) => Promise<void>;
 	clear: () => void;
-	addNode: (treeId: string, input: api.NodeInput, ids: CreateIds, link?: { relationshipName: string; target: string }) => Promise<AddNodeResult>;
+	addNode: (treeId: string, input: api.NodeInput, ids: CreateIds, links?: NewLink[]) => Promise<AddNodeResult>;
 	editNode: (id: string, input: api.NodeInput) => Promise<NodeRecord>;
 	/** Links (or with "" unlinks) a person to an account. */
 	setNodeUser: (treeId: string, nodeId: string, userId: string) => Promise<NodeRecord>;
@@ -142,17 +144,18 @@ export const useTree = create<TreeState>()((set, get) => {
 
 		clear: () => set({ treeId: null, full: null, status: "idle", error: null, errorKind: null, stale: false, filters: DEFAULT_FILTERS }),
 
-		addNode: async (treeId, input, ids, link) => {
+		addNode: async (treeId, input, ids, links = []) => {
 			const valid = epochGuard();
 			// Idempotent for ids.nodeId: a retry after a lost response returns the saved person.
 			const node = await api.createNode(treeId, input, ids.nodeId);
 			writeSeq++;
 			if (valid()) upsertNode(treeId, node);
-			if (!link) return { node };
 			try {
-				const rel = await api.createRelationship({ id: ids.linkId, sourceNode: node.id, targetNode: link.target, relationshipName: link.relationshipName, tree: treeId });
-				writeSeq++;
-				if (valid()) upsertRelationship(treeId, rel);
+				for (const link of links) {
+					const rel = await api.createRelationship({ ...link, tree: treeId });
+					writeSeq++;
+					if (valid()) upsertRelationship(treeId, rel);
+				}
 				return { node };
 			} catch (e) {
 				return { node, linkError: errorMessage(e) };

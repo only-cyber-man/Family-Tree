@@ -1,5 +1,6 @@
 import type { Dict, KinGender, KinTerm, KinWord, StepMove, TypeText } from "./en";
 import { form } from "./plural";
+import { relateWords } from "../lib/relateWords";
 
 // Deutsch. Typed as Dict: a missing or mistyped key does not compile.
 // Register: the informal, lower-case "du" of consumer apps.
@@ -378,8 +379,6 @@ export const de: Dict = {
 		linkOptional: "optional, spart einen Schritt",
 		linkExample: (name) => `z. B. Mutter von ${name}`,
 		newPerson: "Neue Person",
-		parentNote: (child) => `Die neue Person ist der Elternteil; ${child} ist das Kind.`,
-		theChosen: "die gewählte Person",
 		dontLink: "Jetzt nicht verbinden",
 		note: "Notiz",
 		notePlaceholder: "Alles, was man sich merken sollte",
@@ -395,9 +394,6 @@ export const de: Dict = {
 	addRel: {
 		title: "Beziehung hinzufügen",
 		viewerOnly: "Nur der Besitzer dieses Stammbaums kann Beziehungen hinzufügen.",
-		chooseBoth: "Wähle beide Personen und wie sie verwandt sind.",
-		different: "Wähle zwei verschiedene Personen.",
-		duplicate: "Diese Beziehung ist bereits im Stammbaum.",
 		added: "Beziehung hinzugefügt",
 		isRelatedTo: "ist verwandt mit",
 		from: "Von",
@@ -743,4 +739,7 @@ export const de: Dict = {
 			return { nom: word, gen: word };
 		},
 	},
+
+	/** "Add relationship": suggestions and what is possible. */
+	relate: relateWords.de,
 };

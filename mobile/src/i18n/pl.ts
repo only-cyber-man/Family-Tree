@@ -1,5 +1,6 @@
 import type { Dict, KinGender, KinTerm, KinWord, StepMove, TypeText } from "./en";
 import { plForm } from "./plural";
+import { relateWords } from "../lib/relateWords";
 
 // Polski. Typed as Dict: a missing or mistyped key does not compile.
 
@@ -333,8 +334,6 @@ export const pl: Dict = {
 		linkOptional: "opcjonalnie, oszczędza krok",
 		linkExample: (name) => `np. matka: ${name}`,
 		newPerson: "Nowa osoba",
-		parentNote: (child) => `Nowa osoba jest rodzicem; ${child} to dziecko.`,
-		theChosen: "wybrana osoba",
 		dontLink: "Nie łącz teraz",
 		note: "Notatka",
 		notePlaceholder: "Coś, co warto zapamiętać",
@@ -350,9 +349,6 @@ export const pl: Dict = {
 	addRel: {
 		title: "Dodaj relację",
 		viewerOnly: "Relacje może dodawać tylko właściciel tego drzewa.",
-		chooseBoth: "Wybierz obie osoby i łączącą je relację.",
-		different: "Wybierz dwie różne osoby.",
-		duplicate: "Ta relacja jest już w drzewie.",
 		added: "Relacja dodana",
 		isRelatedTo: "jest spokrewniona(-y) z",
 		from: "Od",
@@ -700,4 +696,7 @@ export const pl: Dict = {
 			return { nom: word, gen: word };
 		},
 	},
+
+	/** "Add relationship": suggestions and what is possible. */
+	relate: relateWords.pl,
 };

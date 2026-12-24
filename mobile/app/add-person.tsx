@@ -6,7 +6,7 @@ import { Linking, Pressable, StyleSheet, Switch, View } from "react-native";
 import { Chip } from "../src/components/Chip";
 import { DateField } from "../src/components/DateField";
 import { Notice, OfflineWriteHint, SaveFailed, saveErrorMessage } from "../src/components/Feedback";
-import { PersonPicker } from "../src/components/PersonPicker";
+import { RelationFields, RelationSentence, useLinkRecords, useRelationDraft } from "../src/components/RelationFields";
 import { RouteSheet, SheetHeader } from "../src/components/Sheet";
 import { Text } from "../src/components/Text";
 import { TextField } from "../src/components/TextField";
@@ -15,7 +15,7 @@ import type { NodeInput, PhotoInput } from "../src/lib/api";
 import { compareDates, parseDate } from "../src/lib/dates";
 import { errorMessage } from "../src/lib/errors";
 import { firstName } from "../src/lib/format";
-import { classifyName, GROUP_ORDER, groupGlyph, relationChipLabel, typeSentence } from "../src/lib/relations";
+import { familyOf } from "../src/lib/relating";
 import type { CalendarDate, Gender } from "../src/lib/types";
 import { haptics } from "../src/services/haptics";
 import { pickPhoto, takePhoto } from "../src/services/photos";
@@ -54,7 +54,7 @@ export default function AddPerson() {
 	// cannot redirect the write.
 	const boundTree = useRef<string | null>(full?.tree.id ?? null);
 	if (!boundTree.current && full) boundTree.current = full.tree.id;
-	const ids = useRef<CreateIds>({ nodeId: newRecordId(), linkId: newRecordId() }).current;
+	const ids = useRef<CreateIds>({ nodeId: newRecordId() }).current;
 	const [saveError, setSaveError] = useState<string | null>(null);
 
 	const [name, setName] = useState(existing?.name ?? "");
@@ -65,8 +65,6 @@ export default function AddPerson() {
 	const [photo, setPhoto] = useState<PhotoInput | null>(null);
 	const [cameraDenied, setCameraDenied] = useState(false);
 	const [linkOpen, setLinkOpen] = useState(!!params.linkTo);
-	const [linkType, setLinkType] = useState<string | null>(null);
-	const [linkTarget, setLinkTarget] = useState<string | null>(params.linkTo ?? null);
 	const [errors, setErrors] = useState<{ name?: string; gender?: string; birth?: string; death?: string; link?: string }>({});
 	const [busy, setBusy] = useState(false);
 	const [note, setNote] = useState(existing?.note ?? "");
@@ -74,10 +72,15 @@ export default function AddPerson() {
 	const { accounts, loading: accountsLoading } = useTreeAccounts(full?.tree);
 	const conflict = graph ? linkConflict(graph.persons, linkedUser, existing?.id) : null;
 
-	const types = useMemo(
-		() => [...(full?.relationshipNames ?? [])].sort((a, b) => GROUP_ORDER.indexOf(a.group) - GROUP_ORDER.indexOf(b.group) || a.name.localeCompare(b.name)),
-		[full],
+	const types = useMemo(() => full?.relationshipNames ?? [], [full]);
+	const family = useMemo(() => (graph ? familyOf(graph, today) : null), [graph, today]);
+	// The person being added, as far as the form is filled in: the relations on offer follow it.
+	const draftPerson = useMemo(
+		() => (gender ? { id: ids.nodeId, name: name.trim(), gender, birth, death: deceased ? death : null } : undefined),
+		[ids, name, gender, birth, deceased, death],
 	);
+	const relation = useRelationDraft(family, draftPerson, types, graph, params.linkTo);
+	const records = useLinkRecords(types);
 	const close = () => (router.canGoBack() ? router.back() : router.replace("/"));
 
 	const photoUri = photo?.uri ?? (existing ? pictures[existing.id] : undefined);
@@ -98,7 +101,7 @@ export default function AddPerson() {
 		if (!birth) e.birth = T.addPerson.birthRequired;
 		if (deceased && !death) e.death = T.addPerson.deathRequired;
 		if (birth && deceased && death && compareDates(death, birth) < 0) e.death = T.addPerson.deathBeforeBirth;
-		if (!existing && linkOpen && (linkType || linkTarget) && !(linkType && linkTarget)) e.link = T.addPerson.linkIncomplete;
+		if (!existing && linkOpen && (relation.choice || relation.to) && !relation.links.length) e.link = T.addPerson.linkIncomplete;
 		setErrors(e);
 		if (Object.keys(e).length) {
 			haptics.error();
@@ -130,8 +133,7 @@ export default function AddPerson() {
 				close();
 				return;
 			}
-			const link = linkOpen && linkType && linkTarget ? { relationshipName: linkType, target: linkTarget } : undefined;
-			const { node, linkError } = await addNode(treeId, input, ids, link);
+			const { node, linkError } = await addNode(treeId, input, ids, linkOpen ? records(relation.links, treeId) : []);
 			if (linkError) {
 				// The person exists; "Try again" finishes the link (same ids, no duplicate).
 				haptics.error();
@@ -171,8 +173,6 @@ export default function AddPerson() {
 		);
 	}
 
-	const target = linkTarget ? graph?.byId[linkTarget] : undefined;
-	const typeName = types.find((x) => x.id === linkType);
 	return (
 		<RouteSheet
 			snapPoints={tokens.mobile.sheetSnapPoints.addPerson as unknown as string[]}
@@ -326,46 +326,24 @@ export default function AddPerson() {
 						</Pressable>
 					) : (
 						<>
-							<View style={[styles.sentence, { backgroundColor: t.c.surface2 }]}>
-								<Text serif size={17} style={{ lineHeight: 24 }}>
-									<Text serif size={17} weight={600}>
-										{name.trim() || T.addPerson.newPerson}
-									</Text>{" "}
-									{typeName ? typeSentence(typeName.name, gender ?? "female", T) : "…"}
-									{T.addRel.sentenceJoin}
-									<Text serif size={17} weight={600}>
-										{target?.name ?? "…"}
-									</Text>
-									.
-								</Text>
-							</View>
-							<View style={styles.chips}>
-								{types.map((rt) => (
-									<Chip
-										key={rt.id}
-										height={38}
-										selected={linkType === rt.id}
-										glyph={groupGlyph(rt.group)}
-										glyphColor={rt.group === "BIOLOGICAL" ? t.c.bio : rt.group === "IN-LAW" ? t.c.inlaw : rt.group === "CHURCH" ? t.c.church : t.c.other}
-										label={relationChipLabel(rt.name, rt.isBidirectional, T)}
-										onPress={() => setLinkType(linkType === rt.id ? null : rt.id)}
-									/>
-								))}
-							</View>
-							<PersonPicker inSheet persons={graph.persons} value={linkTarget} onChange={setLinkTarget} today={today} pictures={pictures} limit={5} />
+							{family && draftPerson ? (
+								<>
+									<RelationSentence draft={relation} fromName={name.trim() || T.addPerson.newPerson} />
+									<RelationFields draft={relation} family={family} graph={graph} types={types} today={today} pictures={pictures} />
+								</>
+							) : (
+								<Text variant="small">{T.addPerson.chooseGender}</Text>
+							)}
 							{errors.link ? (
 								<Text size={13} color={t.c.danger}>
 									{errors.link}
 								</Text>
 							) : null}
-							{typeName && classifyName(typeName.name).kind === "parent" && !classifyName(typeName.name).reversed ? (
-								<Text variant="small">{T.addPerson.parentNote(target ? firstName(target.name) : T.addPerson.theChosen)}</Text>
-							) : null}
 							<Pressable
 								onPress={() => {
 									setLinkOpen(false);
-									setLinkType(null);
-									setLinkTarget(null);
+									relation.setChoice(null);
+									relation.setTo(null);
 								}}
 								accessibilityRole="button"
 								style={{ alignSelf: "flex-start", minHeight: 44, justifyContent: "center" }}
@@ -391,6 +369,5 @@ const styles = StyleSheet.create({
 	swatch: { width: 12, height: 12, borderRadius: 3, borderWidth: 2 },
 	switchRow: { flexDirection: "row", alignItems: "center", gap: 12, paddingVertical: 4 },
 	linkRow: { height: 50, borderWidth: 1, borderRadius: 12, paddingHorizontal: 16, flexDirection: "row", alignItems: "center", gap: 10 },
-	sentence: { padding: 14, borderRadius: 12 },
 	chips: { flexDirection: "row", flexWrap: "wrap", gap: 8 },
 });

@@ -1,6 +1,7 @@
 import type { Gender, Locale, ThemePref } from "./config";
 import type { Dict, KnownRelationship } from "./en";
 import { plural, simple } from "./plural";
+import { relateWords } from "@/lib/relateWords";
 
 // Afrikaans strings. Typed as Dict, so TypeScript fails when a key is missing.
 // Informal address ("jy/jou") and the everyday family register ("pa", "ma", "skoonma").
@@ -511,7 +512,6 @@ export const af: Dict = {
 		addToTree: "Voeg by stamboom",
 		search: "Soek…",
 		readAsSentence: "Lees dit as 'n sin:",
-		duplicate: "Daardie verwantskap is reeds in die stamboom.",
 		fromPerson: "Van persoon",
 		toPerson: "Na persoon",
 		relationType: "Verwantskaptipe",
@@ -571,4 +571,7 @@ export const af: Dict = {
 		birthdayDescription: (name, born) => `${name} is in ${born} gebore.`,
 		fileFallback: "stamboom",
 	},
+
+	/** "Add relationship": suggestions and what is possible. */
+	relate: relateWords.af,
 };

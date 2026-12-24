@@ -1,5 +1,6 @@
 import type { Lang } from "./index";
 import { enForm } from "./plural";
+import { relateWords } from "../lib/relateWords";
 
 // English strings. This object is the source of truth: `Dict = typeof en`, and
 // pl.ts is typed as Dict, so a missing or mistyped Polish key is a TS error.
@@ -333,8 +334,6 @@ export const en = {
 		linkOptional: "optional, saves a step",
 		linkExample: (name: string) => `e.g. mother of ${name}`,
 		newPerson: "New person",
-		parentNote: (child: string) => `The new person is the parent; ${child} is the child.`,
-		theChosen: "the chosen person",
 		dontLink: "Don't link now",
 		note: "Note",
 		notePlaceholder: "Anything worth remembering",
@@ -350,9 +349,6 @@ export const en = {
 	addRel: {
 		title: "Add relationship",
 		viewerOnly: "Only the owner of this tree can add relationships.",
-		chooseBoth: "Choose both people and how they are related.",
-		different: "Choose two different people.",
-		duplicate: "This relationship is already in the tree.",
 		added: "Relationship added",
 		isRelatedTo: "is related to",
 		from: "From",
@@ -690,6 +686,9 @@ export const en = {
 			return { nom: word, gen: word };
 		},
 	},
+
+	/** "Add relationship": suggestions and what is possible. */
+	relate: relateWords.en,
 };
 
 export type Dict = typeof en;
