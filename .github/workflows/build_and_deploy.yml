@@ -44,7 +44,16 @@ jobs:
         run: ${{ steps.detect-package-manager.outputs.manager }} ${{ steps.detect-package-manager.outputs.command }}
       - name: Build with Next.js
         working-directory: ./
-        run: ${{ steps.detect-package-manager.outputs.runner }} build
+        # Google Fonts sometimes answers with links next/font 14 cannot read ("reading '1'").
+        # Another try gets the usual ones; any other error fails at once.
+        run: |
+          set -o pipefail
+          for try in 1 2 3 4 5; do
+            ${{ steps.detect-package-manager.outputs.runner }} build 2>&1 | tee build.log && exit 0
+            grep -q "An error occurred in .next/font" build.log || exit 1
+            sleep 10
+          done
+          exit 1
       - name: Add static JS scripts etc to the standalone app. In future consider uploading the static files to a CDN.
         working-directory: ./
         run: ${{ steps.detect-package-manager.outputs.runner }} add-static
