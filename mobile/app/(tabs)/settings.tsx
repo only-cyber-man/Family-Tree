@@ -41,6 +41,7 @@ export default function Settings() {
 	const enableReminders = useEnableReminders();
 	const tips = useSettings((s) => s.tips);
 	const setTips = useSettings((s) => s.setTips);
+	const allowed = useAllowed();
 	const full = useTree((s) => s.full);
 	const { visible } = useVisibility();
 	const owner = useIsOwner();
@@ -172,7 +173,7 @@ export default function Settings() {
 			</View>
 
 			<Card>
-				<SwitchRow title={T.settings.tips} subtitle={T.settings.tipsSub} value={tips} onChange={toggleTips} />
+				<SwitchRow title={T.settings.tips} subtitle={T.settings.tipsSub} value={tips && allowed !== false} onChange={toggleTips} />
 			</Card>
 
 			{full ? (

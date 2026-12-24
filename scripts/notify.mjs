@@ -200,7 +200,7 @@ const count = (platform) => phones.filter((x) => x.platform === platform).length
 const byLang = LANGS.map((l) => [l, phones.filter((x) => x.lang === l).length]).filter(([, n]) => n);
 
 console.log(`\n  ${title}\n  ${body}\n`);
-console.log(`${phones.length} phones: ${count("android")} Android, ${count("ios")} iPhone/iPad${byLang.length ? ` (${byLang.map(([l, n]) => `${l} ${n}`).join(", ")})` : ""}`);
+console.log(`${phones.length} phone${phones.length === 1 ? "" : "s"}: ${count("android")} Android, ${count("ios")} iPhone/iPad${byLang.length ? ` (${byLang.map(([l, n]) => `${l} ${n}`).join(", ")})` : ""}`);
 if (phones.length === 0 || values["dry-run"]) {
 	process.exit(0);
 }
