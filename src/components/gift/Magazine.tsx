@@ -378,6 +378,38 @@ export const Magazine = ({ gift, prevLabel, nextLabel, pageLabel }: MagazineProp
 	const [wide, setWide] = useState(true);
 	const [page, setPage] = useState(0);
 	const strip = useRef<HTMLDivElement>(null);
+	/** Page the arrows are heading to; null while the reader swipes on their own. */
+	const target = useRef<number | null>(null);
+	const touching = useRef(false);
+	const settleTimer = useRef<number>();
+
+	useEffect(() => () => window.clearTimeout(settleTimer.current), []);
+
+	/** Once the strip rests, make sure it rests on a page: Safari can stop between two. */
+	const settleSoon = useCallback(() => {
+		window.clearTimeout(settleTimer.current);
+		settleTimer.current = window.setTimeout(() => {
+			const el = strip.current;
+			if (!el || touching.current) {
+				return;
+			}
+			const left = (target.current ?? Math.round(el.scrollLeft / el.clientWidth)) * el.clientWidth;
+			if (Math.abs(el.scrollLeft - left) > 1) {
+				el.scrollTo({ left, behavior: "smooth" });
+			} else {
+				target.current = null;
+			}
+		}, 140);
+	}, []);
+
+	const takeOver = (isTouch: boolean) => {
+		target.current = null;
+		touching.current = isTouch;
+	};
+	const release = () => {
+		touching.current = false;
+		settleSoon();
+	};
 
 	useEffect(() => {
 		const query = window.matchMedia("(min-width: 820px) and (min-aspect-ratio: 1/1)");
@@ -393,10 +425,19 @@ export const Magazine = ({ gift, prevLabel, nextLabel, pageLabel }: MagazineProp
 				setTurned((t) => Math.max(0, Math.min(sheets, t + step)));
 			} else {
 				const el = strip.current;
-				el?.scrollBy({ left: step * el.clientWidth, behavior: "smooth" });
+				if (!el) {
+					return;
+				}
+				// Count from the page we are heading to, not from a half-finished scroll.
+				const from = target.current ?? Math.round(el.scrollLeft / el.clientWidth);
+				const next = Math.max(0, Math.min(pages.length - 1, from + step));
+				target.current = next;
+				setPage(next);
+				el.scrollTo({ left: next * el.clientWidth, behavior: "smooth" });
+				settleSoon();
 			}
 		},
-		[wide, sheets]
+		[wide, sheets, pages.length, settleSoon]
 	);
 
 	useEffect(() => {
@@ -447,7 +488,16 @@ export const Magazine = ({ gift, prevLabel, nextLabel, pageLabel }: MagazineProp
 				<div
 					className={s.strip}
 					ref={strip}
-					onScroll={(e) => setPage(Math.round(e.currentTarget.scrollLeft / e.currentTarget.clientWidth))}
+					onScroll={(e) => {
+						if (target.current === null) {
+							setPage(Math.round(e.currentTarget.scrollLeft / e.currentTarget.clientWidth));
+						}
+						settleSoon();
+					}}
+					onTouchStart={() => takeOver(true)}
+					onTouchEnd={release}
+					onTouchCancel={release}
+					onWheel={() => takeOver(false)}
 				>
 					{pages.map((p, i) => (
 						<div key={i} className={s.stripPage}>
