@@ -53,6 +53,31 @@ interface TreeCanvasProps {
 const DRAG_THRESHOLD = 4;
 /** Where names stop in the ages view while their bar scrolls on: just under the toolbar, in screen pixels. */
 const NAMES_TOP = 64;
+/** Size of names in the ages view (.lifeText). */
+const NAME_PX = 12.5;
+/** Below this size on screen a name turns to run along its bar, which leaves room for a larger one. */
+const TOO_SMALL_PX = 8.5;
+const FAR_NAME_PX = 13;
+/** Width of an average letter, in font sizes. */
+const LETTER = 0.58;
+
+/** Seen from afar: the size of a name that runs along its bar, and where it starts. Null while names stand across. */
+const farName = (node: Node, box: { w: number; h: number }, scale: number, top: number) => {
+	if (NAME_PX * scale >= TOO_SMALL_PX) {
+		return null;
+	}
+	const wanted = Math.min(box.w * 0.72, FAR_NAME_PX / scale);
+	const length = node.name.length * LETTER;
+	if (length * wanted > box.h * 0.95 && !node.deathDate) {
+		// Nothing stands under a bar that reaches today, so a child's name can run on below it.
+		return { size: wanted, top: box.h + wanted * 0.35 };
+	}
+	const size = Math.min(wanted, (box.h * 0.95) / length);
+	return { size, top: Math.max(0, Math.min(top, box.h - length * size)) };
+};
+
+/** Years between labels at the edge, so that they never touch. */
+const axisStep = (scale: number) => [10, 20, 50, 100, 200, 500].find((years) => years * YEAR_PX * scale >= 24) ?? 1000;
 
 export const TreeCanvas = ({
 	layout,
@@ -234,6 +259,8 @@ export const TreeCanvas = ({
 							return null;
 						}
 						const style = edgeStyle(r.relationshipName);
+						// Never thinner than a hair on screen, however far out.
+						const width = Math.max(style.width, 0.8 / view.scale);
 						const selected = r.id === selectedEdgeId;
 						const group = r.relationshipName?.group ?? "IRRELEVANT";
 						// Many long lines: with somebody chosen, only theirs stay bright.
@@ -256,7 +283,7 @@ export const TreeCanvas = ({
 								<path
 									d={geometry.d}
 									fill="none"
-									strokeWidth={selected ? style.width + 1 : style.width}
+									strokeWidth={selected ? width * 1.4 : width}
 									strokeDasharray={style.dash || undefined}
 									strokeLinecap="round"
 									markerEnd={
@@ -299,6 +326,7 @@ export const TreeCanvas = ({
 						return null;
 					}
 					const selected = node.id === selectedNodeId;
+					const along = lives ? farName(node, position, view.scale, namesTop - position.y) : null;
 					const link = node.userId
 						? node.userId === currentUserId
 							? "you"
@@ -329,12 +357,15 @@ export const TreeCanvas = ({
 						>
 							{lives ? (
 								<span
-									className={s.lifeText}
+									className={along ? `${s.lifeText} ${s.lifeAlong}` : s.lifeText}
 									// A long life keeps its name in sight for as long as any of it is.
-									style={{ top: Math.max(0, Math.min(namesTop - position.y, position.h - 2 * YEAR_PX)) || undefined }}
+									style={{
+										top: along ? along.top : Math.max(0, Math.min(namesTop - position.y, position.h - 2 * YEAR_PX)) || undefined,
+										fontSize: along?.size,
+									}}
 								>
 									{node.name}
-									{position.h >= 2 * YEAR_PX ? <small>{yearsText(node)}</small> : null}
+									{position.h >= 2 * YEAR_PX && !along ? <small>{yearsText(node)}</small> : null}
 								</span>
 							) : (
 								<>
@@ -363,11 +394,13 @@ export const TreeCanvas = ({
 			</div>
 			{lives ? (
 				<div className={s.axis} aria-hidden>
-					{layout.bands.map((band) => (
-						<span key={band.label} style={{ top: band.y * view.scale + view.ty }}>
-							{band.year}
-						</span>
-					))}
+					{layout.bands
+						.filter((band) => band.year % axisStep(view.scale) === 0)
+						.map((band) => (
+							<span key={band.label} style={{ top: band.y * view.scale + view.ty }}>
+								{band.year}
+							</span>
+						))}
 				</div>
 			) : null}
 		</div>

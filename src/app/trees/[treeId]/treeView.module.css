@@ -96,14 +96,15 @@
 
 .band {
 	position: absolute;
-	left: -2000px;
-	right: -2000px;
+	/* Wide enough to reach the edges of the window when zoomed far out. */
+	left: -20000px;
+	right: -20000px;
 	pointer-events: none;
 }
 
 .bandLabel {
 	position: absolute;
-	left: 2014px;
+	left: 20014px;
 	top: 8px;
 	font-size: 12px;
 	font-weight: 700;
@@ -196,6 +197,16 @@
 	font-weight: 700;
 	line-height: 16px;
 	white-space: nowrap;
+}
+
+/* Zoomed out: the name runs down the bar, as large as the bar allows. */
+.lifeAlong {
+	display: flex;
+	align-items: center;
+	inset: 0 0 auto;
+	width: 100%;
+	line-height: 1;
+	writing-mode: vertical-rl;
 }
 
 .lifeText small {
