@@ -16,7 +16,8 @@ export interface View {
 	scale: number;
 }
 
-export const MIN_SCALE = 0.2;
+/** Far enough out for any tree to fit; only there so that the scale never reaches zero. */
+export const MIN_SCALE = 0.005;
 export const MAX_SCALE = 2.5;
 
 export const clampScale = (scale: number) =>
