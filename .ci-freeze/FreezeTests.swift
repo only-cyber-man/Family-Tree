@@ -463,7 +463,12 @@ final class Robot {
 				drag(CGPoint(x: 200, y: 250), CGPoint(x: 130, y: 330))
 				pause(1)
 				shot("focus-after-drag")
-				_ = fromTree("from-tree")
+				if fromTree("from-tree") {
+					tab("Tree")
+					pause(2)
+					shot("focus-again")
+					_ = fromTree("from-tree-2")
+				}
 			}
 		}
 	}
@@ -525,8 +530,12 @@ final class Robot {
 		if accept() { _ = timed("accepting over the tree", 5) }
 		shot(name + "-accepted")
 		if rest("the person in the tree") {
+			// The script outside records what the app is busy with while it saves.
+			FileManager.default.createFile(atPath: "\(out)/cpu-\(name)", contents: nil)
+			pause(2)
 			save()
 			_ = timed("saving over the tree", 6)
+			say("after saving over the tree, blocked for up to \(String(format: "%.1f", blocked(6))) s")
 		} else {
 			cancel()
 		}

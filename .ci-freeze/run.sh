@@ -45,6 +45,13 @@ done
 sleep 20; xcrun simctl terminate "$udid" pl.cyberman.familytree || true
 (
 	while sleep 1; do
+		for f in /tmp/ft/cpu-*; do
+			case "$f" in *'*' | *.txt) continue ;; esac
+			[ -e "$f.txt" ] && continue
+			pid=$(xcrun simctl spawn "$udid" launchctl list | awk '/pl.cyberman.familytree/ {print $1}' | head -1)
+			: > "$f.txt"
+			sample "$pid" 10 -file "$f.txt" > /dev/null 2>&1 &
+		done
 		for f in /tmp/ft/need-*; do
 			[ -e "$f" ] || continue
 			n="${f#/tmp/ft/need-}"

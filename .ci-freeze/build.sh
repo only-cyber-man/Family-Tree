@@ -13,7 +13,7 @@ cd ios
 workspace=$(ls -d ./*.xcworkspace | head -1)
 scheme=$(basename "$workspace" .xcworkspace)
 xcodebuild -workspace "$workspace" -scheme "$scheme" -configuration Release -sdk iphonesimulator \
-	-destination "generic/platform=iOS Simulator" -derivedDataPath build ARCHS=arm64 ONLY_ACTIVE_ARCH=NO \
+	-destination "generic/platform=iOS Simulator" -derivedDataPath build ARCHS="$(uname -m)" ONLY_ACTIVE_ARCH=NO \
 	CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO DEVELOPMENT_TEAM= COMPILER_INDEX_STORE_ENABLE=NO > /tmp/build.log 2>&1 || {
 	grep -E "error:|fatal" /tmp/build.log | head -40
 	tail -40 /tmp/build.log
