@@ -1,7 +1,7 @@
-import { useRouter } from "expo-router";
+import { type Href, useRouter } from "expo-router";
 import { Search as SearchIcon } from "lucide-react-native";
 import { useMemo, useState } from "react";
-import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, View } from "react-native";
+import { Keyboard, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Notice } from "../src/components/Feedback";
 import { Card } from "../src/components/List";
@@ -24,6 +24,11 @@ export default function Search() {
 	const T = useT();
 	const router = useRouter();
 	const close = useClose();
+	/** A sheet opened with the keyboard up would sit behind it. */
+	const open = (href: Href) => {
+		Keyboard.dismiss();
+		router.navigate(href);
+	};
 	const insets = useSafeAreaInsets();
 	const graph = useGraph();
 	const me = useMe();
@@ -68,7 +73,7 @@ export default function Search() {
 				{!me && graph && graph.persons.length ? (
 					<Notice
 						actions={
-							<Pressable onPress={() => router.navigate("/pick-me")} accessibilityRole="button">
+							<Pressable onPress={() => open("/pick-me")} accessibilityRole="button">
 								<Text size={13} weight={700} color={t.c.accent}>
 									{T.search.chooseWho}
 								</Text>
@@ -88,7 +93,7 @@ export default function Search() {
 								uri={pictures[item.person.id]}
 								highlight={item.range}
 								subtitle={[yearsLabel(item.person, today), relation(item.person.id), item.noteSnippet].filter(Boolean).join(" · ")}
-								onPress={() => router.navigate({ pathname: "/person/[id]", params: { id: item.person.id } })}
+								onPress={() => open({ pathname: "/person/[id]", params: { id: item.person.id } })}
 							/>
 						))}
 					</Card>
