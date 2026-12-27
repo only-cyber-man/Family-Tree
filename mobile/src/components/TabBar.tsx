@@ -45,7 +45,7 @@ export function TabBar({ state, navigation }: BottomTabBarProps) {
 							accessibilityLabel={find ? T.tabs.findPerson : T.tabs.addPerson}
 							onPress={() => {
 								haptics.select();
-								router.push(find ? "/search" : "/add-person");
+								router.navigate(find ? "/search" : "/add-person");
 							}}
 							style={styles.tab}
 						>
@@ -112,7 +112,7 @@ function NavRail({ state, navigation }: Pick<BottomTabBarProps, "state" | "navig
 				accessibilityLabel={find ? T.tabs.findPerson : T.tabs.addPerson}
 				onPress={() => {
 					haptics.select();
-					router.push(find ? "/search" : "/add-person");
+					router.navigate(find ? "/search" : "/add-person");
 				}}
 				style={styles.railItem}
 			>

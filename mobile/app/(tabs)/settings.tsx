@@ -154,8 +154,8 @@ export default function Settings() {
 					<Card>
 						<SwitchRow title={C.settings.on} subtitle={C.settings.onSub} value={celebrations.enabled} onChange={toggleCelebrations} />
 						<SwitchRow title={C.settings.extended} subtitle={C.settings.extendedSub} value={celebrations.extended} onChange={(extended) => celebrations.set({ extended })} />
-						<ValueRow title={C.settings.people} onPress={() => router.push("/celebrate/people")} />
-						<ValueRow title={C.settings.country} value={countryNames[country] ?? country} onPress={() => router.push("/celebrate/country")} />
+						<ValueRow title={C.settings.people} onPress={() => router.navigate("/celebrate/people")} />
+						<ValueRow title={C.settings.country} value={countryNames[country] ?? country} onPress={() => router.navigate("/celebrate/country")} />
 						<ValueRow title={C.myGifts} onPress={() => openCelebration("/celebrate/gifts")} />
 					</Card>
 					<Text variant="small">{C.settings.note}</Text>
@@ -184,7 +184,7 @@ export default function Settings() {
 							<ValueRow
 								title={T.settings.whoCanSee}
 								value={full.tree.invited.length ? T.settings.viewers(full.tree.invited.length) : T.settings.onlyYou}
-								onPress={() => router.push("/invited")}
+								onPress={() => router.navigate("/invited")}
 							/>
 						) : null}
 						<ValueRow
@@ -192,8 +192,8 @@ export default function Settings() {
 							onPress={exportIcs}
 							icon={<Share size={18} color={t.c.ink3} strokeWidth={1.75} />}
 						/>
-						<ValueRow title={T.settings.thisIsMe} value={me?.name ?? T.settings.notSet} onPress={() => router.push("/pick-me")} />
-						<ValueRow title={T.settings.switchTree} onPress={() => router.push("/trees")} />
+						<ValueRow title={T.settings.thisIsMe} value={me?.name ?? T.settings.notSet} onPress={() => router.navigate("/pick-me")} />
+						<ValueRow title={T.settings.switchTree} onPress={() => router.navigate("/trees")} />
 					</Card>
 				</View>
 			) : null}
@@ -219,7 +219,7 @@ export default function Settings() {
 						T.settings.deleteBody,
 						[
 							{ text: T.common.cancel, style: "cancel" },
-							{ text: T.common.continue, style: "destructive", onPress: () => router.push("/delete-account") },
+							{ text: T.common.continue, style: "destructive", onPress: () => router.navigate("/delete-account") },
 						],
 					)
 				}

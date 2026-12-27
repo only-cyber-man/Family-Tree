@@ -1,10 +1,11 @@
-import { useLocalSearchParams, useRouter } from "expo-router";
+import { useLocalSearchParams } from "expo-router";
 import { Plus, Users } from "lucide-react-native";
 import { useEffect, useRef, useState } from "react";
 import { Pressable, StyleSheet, View } from "react-native";
 import { Button } from "../src/components/Button";
 import { Badge } from "../src/components/Chip";
 import { OfflineWriteHint, SaveFailed, saveErrorMessage } from "../src/components/Feedback";
+import { useClose } from "../src/hooks/useClose";
 import { useCanWrite } from "../src/hooks/useTreeData";
 import { newRecordId } from "../src/lib/ids";
 import { EmptyTreeIllustration } from "../src/components/Illustrations";
@@ -12,6 +13,7 @@ import { RouteSheet } from "../src/components/Sheet";
 import { Text } from "../src/components/Text";
 import { TextField } from "../src/components/TextField";
 import { relativeTime } from "../src/lib/format";
+import { createSingleRunner } from "../src/lib/serial";
 import { haptics } from "../src/services/haptics";
 import { useSettings } from "../src/store/settings";
 import { toast } from "../src/store/toast";
@@ -23,7 +25,7 @@ import { useT } from "../src/i18n";
 export default function Trees() {
 	const t = useTheme();
 	const T = useT();
-	const router = useRouter();
+	const close = useClose();
 	const params = useLocalSearchParams<{ create?: string }>();
 	const { items, status, refresh, create } = useTrees();
 	const activeTreeId = useSettings((s) => s.activeTreeId);
@@ -31,6 +33,7 @@ export default function Trees() {
 	const [creating, setCreating] = useState(params.create === "1");
 	const [name, setName] = useState("");
 	const [busy, setBusy] = useState(false);
+	const [single] = useState(createSingleRunner);
 	const [saveError, setSaveError] = useState<string | null>(null);
 	const canWrite = useCanWrite();
 	// One id per new-tree entry: reused by "Try again" (a retry after a lost
@@ -50,27 +53,28 @@ export default function Trees() {
 	const choose = (id: string) => {
 		haptics.select();
 		setActive(id);
-		router.back();
+		close();
 	};
 
-	const submit = async () => {
-		if (!name.trim()) return setSaveError(T.trees.giveName);
-		if (!canWrite) return setSaveError(T.offline.write);
-		setBusy(true);
-		setSaveError(null);
-		try {
-			const tree = await create(name, treeRecordId.current);
-			haptics.success();
-			setActive(tree.id);
-			toast(T.trees.created(tree.name), "success");
-			router.back();
-		} catch (e) {
-			haptics.error();
-			setSaveError(saveErrorMessage(e, T.save.theTree));
-		} finally {
-			setBusy(false);
-		}
-	};
+	const submit = () =>
+		single(async () => {
+			if (!name.trim()) return setSaveError(T.trees.giveName);
+			if (!canWrite) return setSaveError(T.offline.write);
+			setBusy(true);
+			setSaveError(null);
+			try {
+				const tree = await create(name, treeRecordId.current);
+				haptics.success();
+				setActive(tree.id);
+				toast(T.trees.created(tree.name), "success");
+				close();
+			} catch (e) {
+				haptics.error();
+				setSaveError(saveErrorMessage(e, T.save.theTree));
+			} finally {
+				setBusy(false);
+			}
+		});
 
 	const newTree = creating ? (
 		<View style={{ gap: 10 }}>

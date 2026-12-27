@@ -163,7 +163,7 @@ export function PersonSheetContent({
 						size="sm"
 						kind="ghost"
 						label={T.person.howRelated}
-						onPress={() => (onRelate ? onRelate(person.id) : router.push({ pathname: "/person/[id]/path", params: { id: person.id } }))}
+						onPress={() => (onRelate ? onRelate(person.id) : router.navigate({ pathname: "/person/[id]/path", params: { id: person.id } }))}
 					/>
 				) : null}
 			</View>
@@ -228,8 +228,8 @@ export function PersonSheetContent({
 				<View style={{ gap: 10 }}>
 				<OfflineWriteHint />
 				<View style={styles.actions}>
-					<Button flex kind="ghost" size="md" label={T.common.edit} disabled={!canWrite} onPress={() => router.push({ pathname: "/add-person", params: { id: person.id } })} />
-					<Button flex kind="ghost" size="md" label={T.tree.addRelationship} disabled={!canWrite} onPress={() => router.push({ pathname: "/add-relationship", params: { from: person.id } })} />
+					<Button flex kind="ghost" size="md" label={T.common.edit} disabled={!canWrite} onPress={() => router.navigate({ pathname: "/add-person", params: { id: person.id } })} />
+					<Button flex kind="ghost" size="md" label={T.tree.addRelationship} disabled={!canWrite} onPress={() => router.navigate({ pathname: "/add-relationship", params: { from: person.id } })} />
 					<IconButton label={T.person.removeA11y(person.name)} variant="plain" size={48} onPress={canWrite ? confirmRemovePerson : undefined} icon={<Trash size={18} color={t.c.danger} strokeWidth={1.75} />} style={{ borderWidth: 1, borderColor: t.c.border, borderRadius: 12, opacity: canWrite ? 1 : 0.45 }} />
 				</View>
 				</View>

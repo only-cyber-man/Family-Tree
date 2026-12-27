@@ -1,9 +1,10 @@
-import { useLocalSearchParams, useRouter } from "expo-router";
+import { useLocalSearchParams } from "expo-router";
 import { useState } from "react";
 import { ActivityIndicator } from "react-native";
 import { Card, Row } from "../../src/components/List";
 import { RouteSheet, SheetHeader } from "../../src/components/Sheet";
 import { Text } from "../../src/components/Text";
+import { useClose } from "../../src/hooks/useClose";
 import { useGraph, useMe } from "../../src/hooks/useTreeData";
 import { useC } from "../../src/i18n/celebrate";
 import { giftPath, TONES, type Tone } from "../../src/lib/celebrate";
@@ -17,7 +18,7 @@ import { useTheme } from "../../src/theme/useTheme";
 export default function ChooseTone() {
 	const t = useTheme();
 	const C = useC();
-	const router = useRouter();
+	const close = useClose();
 	const params = useLocalSearchParams<{ personId: string; occasion: string; date: string; tree?: string }>();
 	const graph = useGraph();
 	const activeTree = useTree((s) => s.treeId);
@@ -35,11 +36,11 @@ export default function ChooseTone() {
 		const opened = await openCelebration(giftPath({ treeId, personId: params.personId, occasion, date: params.date, tone }, mine));
 		setBusy(null);
 		// Done here: coming back from the website lands on the screen before this one.
-		if (opened && router.canGoBack()) router.back();
+		if (opened) close();
 	};
 
 	return (
-		<RouteSheet snapPoints={["78%"]} header={<SheetHeader title={person?.name ?? C.title} onCancel={() => router.back()} />}>
+		<RouteSheet snapPoints={["78%"]} header={<SheetHeader title={person?.name ?? C.title} onCancel={close} />}>
 			<Text serif size={24} weight={600} style={{ lineHeight: 32 }}>
 				{C.chooseTone}
 			</Text>

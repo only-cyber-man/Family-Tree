@@ -1,4 +1,4 @@
-import { createLatestRunner } from "../serial";
+import { createLatestRunner, createSingleRunner } from "../serial";
 
 const tick = () => new Promise((r) => setTimeout(r, 0));
 
@@ -44,5 +44,28 @@ describe("latest-only serial runner", () => {
 		const run = createLatestRunner();
 		await expect(run(async () => Promise.reject(new Error("x")), 0)).rejects.toThrow("x");
 		await expect(run(async () => 1, 0)).resolves.toBe(1);
+	});
+});
+
+describe("one job at a time", () => {
+	it("drops a second tap while the first save is running", async () => {
+		const run = createSingleRunner();
+		let saves = 0;
+		const save = async () => {
+			saves++;
+			await tick();
+		};
+		await Promise.all([run(save), run(save)]);
+		expect(saves).toBe(1);
+	});
+
+	it("takes the next one afterwards, also after a failure", async () => {
+		const run = createSingleRunner();
+		await expect(run(() => Promise.reject(new Error("offline")))).rejects.toThrow("offline");
+		let saved = false;
+		await run(async () => {
+			saved = true;
+		});
+		expect(saved).toBe(true);
 	});
 });

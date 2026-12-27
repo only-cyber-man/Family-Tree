@@ -1,5 +1,5 @@
 import { Image } from "expo-image";
-import { useLocalSearchParams, useRouter } from "expo-router";
+import { useLocalSearchParams } from "expo-router";
 import { Camera, Link2 } from "lucide-react-native";
 import { useMemo, useRef, useState } from "react";
 import { Linking, Pressable, StyleSheet, Switch, View } from "react-native";
@@ -10,6 +10,7 @@ import { RelationFields, RelationSentence, useLinkRecords, useRelationDraft } fr
 import { RouteSheet, SheetHeader } from "../src/components/Sheet";
 import { Text } from "../src/components/Text";
 import { TextField } from "../src/components/TextField";
+import { useClose } from "../src/hooks/useClose";
 import { useCanWrite, useGraph, useIsOwner, usePictures, useToday } from "../src/hooks/useTreeData";
 import type { NodeInput, PhotoInput } from "../src/lib/api";
 import { compareDates, parseDate } from "../src/lib/dates";
@@ -27,6 +28,7 @@ import { useTheme } from "../src/theme/useTheme";
 import { useT } from "../src/i18n";
 import { useTreeAccounts } from "../src/hooks/useAccounts";
 import { linkConflict } from "../src/lib/links";
+import { createSingleRunner } from "../src/lib/serial";
 
 /** Add person (camera one tap away) or, with ?id=, edit an existing one. */
 /** ft_nodes.note is a plain text field; the app caps it here. */
@@ -35,7 +37,6 @@ const NOTE_MAX = 2000;
 export default function AddPerson() {
 	const t = useTheme();
 	const T = useT();
-	const router = useRouter();
 	const params = useLocalSearchParams<{ id?: string; linkTo?: string }>();
 	const full = useTree((s) => s.full);
 	const addNode = useTree((s) => s.addNode);
@@ -67,6 +68,7 @@ export default function AddPerson() {
 	const [linkOpen, setLinkOpen] = useState(!!params.linkTo);
 	const [errors, setErrors] = useState<{ name?: string; gender?: string; birth?: string; death?: string; link?: string }>({});
 	const [busy, setBusy] = useState(false);
+	const [single] = useState(createSingleRunner);
 	const [note, setNote] = useState(existing?.note ?? "");
 	const [linkedUser, setLinkedUser] = useState<string>(existing?.user ?? "");
 	const { accounts, loading: accountsLoading } = useTreeAccounts(full?.tree);
@@ -81,7 +83,7 @@ export default function AddPerson() {
 	);
 	const relation = useRelationDraft(family, draftPerson, types, graph, params.linkTo);
 	const records = useLinkRecords(types);
-	const close = () => (router.canGoBack() ? router.back() : router.replace("/"));
+	const close = useClose();
 
 	const photoUri = photo?.uri ?? (existing ? pictures[existing.id] : undefined);
 	const choose = async (source: "camera" | "library") => {
@@ -92,68 +94,69 @@ export default function AddPerson() {
 		} else if (res.status === "denied") setCameraDenied(true);
 	};
 
-	const save = async () => {
-		// One account ↔ one person per tree, same rule as the web dialog.
-		if (conflict) return;
-		const e: typeof errors = {};
-		if (!name.trim()) e.name = T.addPerson.nameRequired;
-		if (!gender) e.gender = T.addPerson.chooseGender;
-		if (!birth) e.birth = T.addPerson.birthRequired;
-		if (deceased && !death) e.death = T.addPerson.deathRequired;
-		if (birth && deceased && death && compareDates(death, birth) < 0) e.death = T.addPerson.deathBeforeBirth;
-		if (!existing && linkOpen && (relation.choice || relation.to) && !relation.links.length) e.link = T.addPerson.linkIncomplete;
-		setErrors(e);
-		if (Object.keys(e).length) {
-			haptics.error();
-			return;
-		}
-		const input: NodeInput = {
-			name: name.trim(),
-			gender: gender!,
-			birthDate: birth!,
-			deathDate: deceased ? death : null,
-			photo,
-			note: note.slice(0, NOTE_MAX),
-			// "" clears the link on the server.
-			userId: linkedUser,
-		};
-		const treeId = boundTree.current ?? useTree.getState().full?.tree.id ?? null;
-		if (!treeId) {
-			haptics.error();
-			setSaveError(T.save.noTree);
-			return;
-		}
-		setBusy(true);
-		setSaveError(null);
-		try {
-			if (existing) {
-				await editNode(existing.id, input);
-				haptics.success();
-				toast(T.addPerson.saved(firstName(input.name)), "success");
-				close();
-				return;
-			}
-			const { node, linkError } = await addNode(treeId, input, ids, linkOpen ? records(relation.links, treeId) : []);
-			if (linkError) {
-				// The person exists; "Try again" finishes the link (same ids, no duplicate).
+	const save = () =>
+		single(async () => {
+			// One account ↔ one person per tree, same rule as the web dialog.
+			if (conflict) return;
+			const e: typeof errors = {};
+			if (!name.trim()) e.name = T.addPerson.nameRequired;
+			if (!gender) e.gender = T.addPerson.chooseGender;
+			if (!birth) e.birth = T.addPerson.birthRequired;
+			if (deceased && !death) e.death = T.addPerson.deathRequired;
+			if (birth && deceased && death && compareDates(death, birth) < 0) e.death = T.addPerson.deathBeforeBirth;
+			if (!existing && linkOpen && (relation.choice || relation.to) && !relation.links.length) e.link = T.addPerson.linkIncomplete;
+			setErrors(e);
+			if (Object.keys(e).length) {
 				haptics.error();
-				setSaveError(T.addPerson.linkFailed(firstName(input.name), linkError));
 				return;
 			}
-			haptics.success();
-			toast(T.addPerson.added(firstName(input.name)), "success", {
-				label: T.common.undo,
-				onPress: () => removeNode(node.id, node.tree).catch((err) => toast(errorMessage(err, T), "error")),
-			});
-			close();
-		} catch (err) {
-			// Save failed: the form stays open with everything the user entered.
-			haptics.error();
-			setSaveError(saveErrorMessage(err, existing ? T.save.theChanges : firstName(input.name) || T.save.thisPerson));
-		} finally {
-			setBusy(false);
-		}
-	};
+			const input: NodeInput = {
+				name: name.trim(),
+				gender: gender!,
+				birthDate: birth!,
+				deathDate: deceased ? death : null,
+				photo,
+				note: note.slice(0, NOTE_MAX),
+				// "" clears the link on the server.
+				userId: linkedUser,
+			};
+			const treeId = boundTree.current ?? useTree.getState().full?.tree.id ?? null;
+			if (!treeId) {
+				haptics.error();
+				setSaveError(T.save.noTree);
+				return;
+			}
+			setBusy(true);
+			setSaveError(null);
+			try {
+				if (existing) {
+					await editNode(existing.id, input);
+					haptics.success();
+					toast(T.addPerson.saved(firstName(input.name)), "success");
+					close();
+					return;
+				}
+				const { node, linkError } = await addNode(treeId, input, ids, linkOpen ? records(relation.links, treeId) : []);
+				if (linkError) {
+					// The person exists; "Try again" finishes the link (same ids, no duplicate).
+					haptics.error();
+					setSaveError(T.addPerson.linkFailed(firstName(input.name), linkError));
+					return;
+				}
+				haptics.success();
+				toast(T.addPerson.added(firstName(input.name)), "success", {
+					label: T.common.undo,
+					onPress: () => removeNode(node.id, node.tree).catch((err) => toast(errorMessage(err, T), "error")),
+				});
+				close();
+			} catch (err) {
+				// Save failed: the form stays open with everything the user entered.
+				haptics.error();
+				setSaveError(saveErrorMessage(err, existing ? T.save.theChanges : firstName(input.name) || T.save.thisPerson));
+			} finally {
+				setBusy(false);
+			}
+		});
 
 	if (!full || (!owner && full)) {
 		return (

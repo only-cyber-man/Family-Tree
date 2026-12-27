@@ -17,7 +17,7 @@ const useWhen = () => {
 
 export const useOpenCelebration = () => {
 	const router = useRouter();
-	return (c: Celebration) => router.push({ pathname: "/celebrate/[personId]", params: { personId: c.personId, occasion: c.occasion, date: isoDay(c.date) } });
+	return (c: Celebration) => router.navigate({ pathname: "/celebrate/[personId]", params: { personId: c.personId, occasion: c.occasion, date: isoDay(c.date) } });
 };
 
 /** One celebration in the full list. */

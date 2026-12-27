@@ -1,4 +1,4 @@
-import { useLocalSearchParams, useRouter } from "expo-router";
+import { useLocalSearchParams } from "expo-router";
 import { Check, Plus, X } from "lucide-react-native";
 import { useMemo, useRef, useState } from "react";
 import { ActivityIndicator, Keyboard, Pressable, StyleSheet, View } from "react-native";
@@ -8,11 +8,13 @@ import { PersonPicker } from "../src/components/PersonPicker";
 import { RelationFields, RelationSentence, useLinkRecords, useRelationDraft } from "../src/components/RelationFields";
 import { RouteSheet, SheetHeader } from "../src/components/Sheet";
 import { Text } from "../src/components/Text";
+import { useClose } from "../src/hooks/useClose";
 import { useCanWrite, useGraph, useIsOwner, usePictures, useToday } from "../src/hooks/useTreeData";
 import { yearsLabel } from "../src/lib/format";
 import { suggestionKey, suggestionsFor, type Suggestion } from "../src/lib/relate";
 import { familyOf, suggestionReason } from "../src/lib/relating";
 import { typeSentence } from "../src/lib/relations";
+import { createSingleRunner } from "../src/lib/serial";
 import { haptics } from "../src/services/haptics";
 import { useSettings } from "../src/store/settings";
 import { toast } from "../src/store/toast";
@@ -25,7 +27,6 @@ import { useT } from "../src/i18n";
 export default function AddRelationship() {
 	const t = useTheme();
 	const T = useT();
-	const router = useRouter();
 	const params = useLocalSearchParams<{ from?: string; to?: string }>();
 	const full = useTree((s) => s.full);
 	const addRelationship = useTree((s) => s.addRelationship);
@@ -45,12 +46,13 @@ export default function AddRelationship() {
 	const [from, setFrom] = useState<string | null>(params.from ?? null);
 	const [pickFrom, setPickFrom] = useState(!params.from);
 	const [busy, setBusy] = useState(false);
+	const [single] = useState(createSingleRunner);
 	const [adding, setAdding] = useState<string | null>(null);
 	/** The last one-tap change, shown in the form itself: on an iPhone the sheet covers toasts. */
 	const [done, setDone] = useState<{ text: string; undo: () => Promise<void> | void } | null>(null);
 	const skipped = useSettings((s) => (full ? s.skipped[full.tree.id] : undefined));
 	const setSkipped = useSettings((s) => s.setSkipped);
-	const close = () => (router.canGoBack() ? router.back() : router.replace("/"));
+	const close = useClose();
 
 	const types = useMemo(() => full?.relationshipNames ?? [], [full]);
 	const family = useMemo(() => (graph ? familyOf(graph, today) : null), [graph, today]);
@@ -64,26 +66,27 @@ export default function AddRelationship() {
 	 * Saves the records one by one. If it stops halfway, "Try again" carries on
 	 * with exactly the ones left, whatever the form shows by then.
 	 */
-	const write = async (list: ReturnType<typeof records>, what: "form" | string, after: () => void) => {
-		setFailed(null);
-		if (what === "form") setBusy(true);
-		else setAdding(what);
-		let saved = 0;
-		try {
-			for (const record of list) {
-				await addRelationship(record);
-				saved++;
+	const write = (list: ReturnType<typeof records>, what: "form" | string, after: () => void) =>
+		single(async () => {
+			setFailed(null);
+			if (what === "form") setBusy(true);
+			else setAdding(what);
+			let saved = 0;
+			try {
+				for (const record of list) {
+					await addRelationship(record);
+					saved++;
+				}
+				haptics.success();
+				after();
+			} catch (e) {
+				haptics.error();
+				setFailed({ message: saveErrorMessage(e, T.save.theRelationship), retry: () => write(list.slice(saved), what, after) });
+			} finally {
+				setBusy(false);
+				setAdding(null);
 			}
-			haptics.success();
-			after();
-		} catch (e) {
-			haptics.error();
-			setFailed({ message: saveErrorMessage(e, T.save.theRelationship), retry: () => write(list.slice(saved), what, after) });
-		} finally {
-			setBusy(false);
-			setAdding(null);
-		}
-	};
+		});
 
 	const save = () => {
 		if (!draft.links.length || busy || adding) return;
@@ -118,21 +121,22 @@ export default function AddRelationship() {
 		setDone({ text: T.relate.dismissed, undo: () => setSkipped(tree, key, false) });
 	};
 
-	const undo = async () => {
-		if (!done || adding || busy) return;
-		setAdding("undo");
-		try {
-			await done.undo();
-			setFailed(null);
-			setDone(null);
-		} catch (e) {
-			// The Undo button itself is the retry.
-			haptics.error();
-			setFailed({ message: saveErrorMessage(e, T.save.theRelationship), retry: () => setFailed(null) });
-		} finally {
-			setAdding(null);
-		}
-	};
+	const undo = () =>
+		single(async () => {
+			if (!done || adding || busy) return;
+			setAdding("undo");
+			try {
+				await done.undo();
+				setFailed(null);
+				setDone(null);
+			} catch (e) {
+				// The Undo button itself is the retry.
+				haptics.error();
+				setFailed({ message: saveErrorMessage(e, T.save.theRelationship), retry: () => setFailed(null) });
+			} finally {
+				setAdding(null);
+			}
+		});
 
 	if (!full || !graph || !family || !owner) {
 		return (

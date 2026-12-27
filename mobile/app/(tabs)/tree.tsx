@@ -138,8 +138,8 @@ export default function TreeTab() {
 				return;
 			}
 			const treeId = full.tree.id;
-			const edit = () => router.push({ pathname: "/add-person", params: { id } });
-			const link = () => router.push({ pathname: "/add-relationship", params: { from: id } });
+			const edit = () => router.navigate({ pathname: "/add-person", params: { id } });
+			const link = () => router.navigate({ pathname: "/add-relationship", params: { from: id } });
 			const remove = () =>
 				Alert.alert(T.tree.removeTitle(p.name), T.tree.removeBody, [
 					{ text: T.common.cancel, style: "cancel" },
@@ -178,7 +178,7 @@ export default function TreeTab() {
 		return (
 			<View style={[styles.center, { backgroundColor: t.c.canvasBg, paddingBottom: bottomInset }]}>
 				{showSpinner ? <Text variant="caption">{T.tree.loading}</Text> : null}
-				{status === "error" ? <Button kind="secondary" label={T.home.chooseTree} onPress={() => router.push("/trees")} /> : null}
+				{status === "error" ? <Button kind="secondary" label={T.home.chooseTree} onPress={() => router.navigate("/trees")} /> : null}
 			</View>
 		);
 	}
@@ -193,7 +193,7 @@ export default function TreeTab() {
 				<Text size={14} color={t.c.ink2} center>
 					{owner ? T.home.addYourself : T.home.ownerAddedNoOne}
 				</Text>
-				{owner ? <Button size="md" label={T.home.addFirst} onPress={() => router.push("/add-person")} /> : null}
+				{owner ? <Button size="md" label={T.home.addFirst} onPress={() => router.navigate("/add-person")} /> : null}
 			</View>
 		);
 	}
@@ -244,7 +244,7 @@ export default function TreeTab() {
 					<>
 						<View style={styles.row}>
 							<Pressable
-								onPress={() => router.push("/trees")}
+								onPress={() => router.navigate("/trees")}
 								accessibilityRole="button"
 								accessibilityHint={T.home.switchTree}
 								style={[styles.namePill, { backgroundColor: t.c.surface, borderColor: t.c.border }, t.shadow("md")]}
@@ -255,12 +255,12 @@ export default function TreeTab() {
 								<ChevronDown size={16} color={t.c.ink3} strokeWidth={2.5} />
 							</Pressable>
 							<View style={{ flexDirection: "row", gap: 8 }}>
-								<IconButton label={T.tree.search} onPress={() => router.push("/search")} icon={<Search size={18} color={t.c.ink} strokeWidth={1.75} />} />
+								<IconButton label={T.tree.search} onPress={() => router.navigate("/search")} icon={<Search size={18} color={t.c.ink} strokeWidth={1.75} />} />
 								<IconButton
 									label={chips.length ? T.tree.filtersActive(chips.length) : T.tree.filters}
 									variant={chips.length ? "primary" : "surface"}
 									badge={chips.length || undefined}
-									onPress={() => router.push("/filters")}
+									onPress={() => router.navigate("/filters")}
 									icon={<Funnel size={18} color={chips.length ? t.c.onPrimary : t.c.ink} strokeWidth={1.75} />}
 								/>
 							</View>

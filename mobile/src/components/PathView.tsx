@@ -56,7 +56,7 @@ export function PathView({
 				<Text variant="body" color={t.c.ink2}>
 					{T.path.needMe(firstName(target.name))}
 				</Text>
-				<Button label={T.path.chooseWho} onPress={() => router.push("/pick-me")} />
+				<Button label={T.path.chooseWho} onPress={() => router.navigate("/pick-me")} />
 			</View>
 		);
 	}

@@ -1,5 +1,4 @@
 import BottomSheet, { BottomSheetBackdrop, BottomSheetFooter, BottomSheetScrollView, type BottomSheetBackdropProps, type BottomSheetFooterProps } from "@gorhom/bottom-sheet";
-import { useNavigation, useRouter } from "expo-router";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ComponentRef, type ReactNode } from "react";
 import { Keyboard, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, View } from "react-native";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
@@ -9,6 +8,7 @@ import { motion } from "../theme/theme";
 import { useTheme } from "../theme/useTheme";
 import { Text } from "./Text";
 import { useT } from "../i18n";
+import { useClose } from "../hooks/useClose";
 import { useLayout } from "../hooks/useLayout";
 import { FORM_MAX, sheetPresentation } from "../lib/responsive";
 
@@ -119,12 +119,11 @@ function PanelSheet({
 	onChange?: (index: number) => void;
 	children: ReactNode;
 }) {
-	const router = useRouter();
 	const t = useTheme();
 	const insets = useSafeAreaInsets();
 	const layout = useLayout();
 	const T = useT();
-	const close = () => (router.canGoBack() ? router.back() : undefined);
+	const close = useClose();
 	// Person sheets read the index to decide "collapsed"; a panel is always fully open.
 	useEffect(() => {
 		onChange?.(1);
@@ -189,12 +188,10 @@ function BottomRouteSheet({
 	onChange?: (index: number) => void;
 	footerHeight?: number;
 }) {
-	const router = useRouter();
 	const ref = useRef<BottomSheet>(null);
 	const insets = useSafeAreaInsets();
 	const s = useSheetStyles();
-	const closed = useRef(false);
-	const navigation = useNavigation();
+	const close = useClose();
 	const list = useRef<ComponentRef<typeof BottomSheetScrollView>>(null);
 	const body = useRef<View>(null);
 	const wanted = useRef<View | null>(null);
@@ -227,12 +224,6 @@ function BottomRouteSheet({
 		const id = setTimeout(reveal, 50);
 		return () => clearTimeout(id);
 	}, [keyboard, reveal]);
-	const onClose = useCallback(() => {
-		// The form may have left on its own already (Cancel, a finished save).
-		if (closed.current || !navigation.isFocused()) return;
-		closed.current = true;
-		if (router.canGoBack()) router.back();
-	}, [router, navigation]);
 	const renderBackdrop = useCallback((p: BottomSheetBackdropProps) => <Backdrop {...p} />, []);
 	const renderFooter = useCallback(
 		(p: BottomSheetFooterProps) => (
@@ -252,7 +243,7 @@ function BottomRouteSheet({
 				enablePanDownToClose
 				// The library default (true) makes iOS VoiceOver treat the sheet as one element and hide its contents.
 				accessible={false}
-				onClose={onClose}
+				onClose={close}
 				animationConfigs={sheetOpenConfig}
 				backdropComponent={renderBackdrop}
 				keyboardBehavior="extend"

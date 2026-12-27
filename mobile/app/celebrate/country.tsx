@@ -1,8 +1,8 @@
-import { useRouter } from "expo-router";
 import { Check } from "lucide-react-native";
 import { BackHeader } from "../../src/components/BackHeader";
 import { Card, Row } from "../../src/components/List";
 import { Screen } from "../../src/components/Screen";
+import { useClose } from "../../src/hooks/useClose";
 import { useCountry } from "../../src/hooks/useCelebrations";
 import { useC, useCountryNames } from "../../src/i18n/celebrate";
 import { LIST_MAX } from "../../src/lib/responsive";
@@ -13,7 +13,7 @@ import { useTheme } from "../../src/theme/useTheme";
 export default function CelebrateCountry() {
 	const t = useTheme();
 	const C = useC();
-	const router = useRouter();
+	const close = useClose();
 	const names = useCountryNames();
 	const country = useCountry();
 	const set = useCelebrations((s) => s.set);
@@ -31,7 +31,7 @@ export default function CelebrateCountry() {
 						trailing={code === country ? <Check size={20} color={t.c.primary} strokeWidth={2.25} /> : undefined}
 						onPress={() => {
 							set({ country: code });
-							router.back();
+							close();
 						}}
 					/>
 				))}

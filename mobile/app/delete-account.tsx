@@ -7,6 +7,7 @@ import { OfflineWriteHint } from "../src/components/Feedback";
 import { Screen } from "../src/components/Screen";
 import { Text } from "../src/components/Text";
 import { TextField } from "../src/components/TextField";
+import { useClose } from "../src/hooks/useClose";
 import { useCanWrite } from "../src/hooks/useTreeData";
 import { errorMessage } from "../src/lib/errors";
 import { haptics } from "../src/services/haptics";
@@ -27,6 +28,7 @@ export default function DeleteAccount() {
 	const t = useTheme();
 	const T = useT();
 	const router = useRouter();
+	const close = useClose();
 	const user = useSession((s) => s.user);
 	const deleteAccount = useSession((s) => s.deleteAccount);
 	const canWrite = useCanWrite();
@@ -54,7 +56,7 @@ export default function DeleteAccount() {
 
 	return (
 		<Screen maxWidth={FORM_MAX} contentStyle={{ gap: 18 }}>
-			<Pressable onPress={() => router.back()} style={styles.back} accessibilityRole="button" accessibilityLabel={T.common.back}>
+			<Pressable onPress={close} style={styles.back} accessibilityRole="button" accessibilityLabel={T.common.back}>
 				<ChevronLeft size={20} color={t.c.ink2} strokeWidth={2.25} />
 				<Text size={16} weight={600} color={t.c.ink2}>
 					{T.common.settings}
@@ -98,7 +100,7 @@ export default function DeleteAccount() {
 				</View>
 			) : null}
 			<Button kind="danger" label={T.deleteAccount.deleteMine} loadingLabel={T.deleteAccount.deleting} loading={busy} disabled={!confirmed || !canWrite} onPress={submit} />
-			<Button kind="text" label={T.deleteAccount.keep} style={{ alignSelf: "center" }} onPress={() => router.back()} />
+			<Button kind="text" label={T.deleteAccount.keep} style={{ alignSelf: "center" }} onPress={close} />
 		</Screen>
 	);
 }
