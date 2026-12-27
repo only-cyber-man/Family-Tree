@@ -182,6 +182,11 @@ final class Robot {
 			return false
 		}
 		tap(row.center)
+		return rest(person, typing: typing)
+	}
+
+	/// The relation and the second person.
+	func rest(_ person: String, typing: Bool = false) -> Bool {
 		guard let chip = wait("Close friend", starts: true) else {
 			say("no relation to choose")
 			shot("no-chip")
@@ -410,10 +415,57 @@ final class Robot {
 		return true
 	}
 
+	/// The form opened from a person inside the tree, so the tree redraws at every save.
+	func fromTree(_ name: String) -> Bool {
+		say("---- \(name)")
+		if find("Add relationship") == nil {
+			let top = (find("Focus") ?? find("How are we related?"))?.frame.minY ?? 600
+			drag(CGPoint(x: 200, y: top - 75), CGPoint(x: 200, y: 150))
+			pause(1.2)
+		}
+		if find("Add relationship") == nil {
+			drag(CGPoint(x: 200, y: 700), CGPoint(x: 200, y: 300))
+			pause(1)
+		}
+		guard let open = find("Add relationship") else {
+			say("SKIPPED \(name): no way to the form")
+			shot(name + "-skipped")
+			return true
+		}
+		tap(open.center)
+		guard wait("From") != nil else {
+			say("the form did not open over the tree")
+			return report(name)
+		}
+		pause(0.8)
+		if accept() { _ = timed("accepting over the tree", 5) }
+		shot(name + "-accepted")
+		if rest("the person in the tree") {
+			save()
+			_ = timed("saving over the tree", 6)
+		} else {
+			cancel()
+		}
+		shot(name + "-after")
+		guard gone("Cancel") else {
+			say("the form did not close")
+			return report(name)
+		}
+		tab("Home")
+		pause(1)
+		if alive() {
+			say("OK \(name)")
+			return true
+		}
+		return report(name)
+	}
+
 	func session(_ n: Int) {
 		guard openApp() else { return }
 		clearQuestions()
-		say("photos on screen: \(openFocus(n) ? "yes" : "no")")
+		let photos = openFocus(n)
+		say("photos on screen: \(photos ? "yes" : "no")")
+		if photos && !fromTree("s\(n)-from-tree") { return }
 		tab("Home")
 		pause(1)
 		let rounds: [(String, () -> Bool)] = [
@@ -432,6 +484,7 @@ final class Robot {
 		var fine = true
 		for (name, work) in rounds where fine { fine = step("s\(n)-\(name)", work) }
 		if fine { fine = fromPerson("s\(n)-from-person") }
+		guard fine else { return }
 		tab("Tree")
 		say("back in the tree: blocked for up to \(String(format: "%.1f", blocked(4))) s")
 		shot("s\(n)-tree-at-the-end")

@@ -20,13 +20,19 @@ with open("/tmp/photo.bmp", "wb") as f:
 PY
 sips -s format jpeg -s formatOptions 70 /tmp/photo.bmp --out /tmp/photo.jpg > /dev/null; ls -l /tmp/photo.jpg
 PHOTO=/tmp/photo.jpg node "$here/server.mjs" > /tmp/ft/server.log 2>&1 &
+xcrun simctl list runtimes | tee /tmp/ft/runtimes.txt
 udid=$(xcrun simctl list devices available -j | python3 -c '
 import json,sys
-d=json.load(sys.stdin)["devices"]; want=[]
-for runtime,list_ in d.items():
-    for x in list_:
-        if x["name"]=="iPhone 18 Pro": want.append((runtime,x["udid"]))
-print(sorted(want)[-1][1])')
+want=sys.argv[1]; found=[]
+for runtime,phones in json.load(sys.stdin)["devices"].items():
+    name=runtime.rsplit(".",1)[-1]
+    if not name.startswith("iOS-"): continue
+    version=tuple(int(x) for x in name[4:].split("-"))
+    if want and version[0]!=int(want): continue
+    for x in phones:
+        if x["name"].endswith(" Pro") and x["name"].startswith("iPhone"): found.append((version,x["name"],x["udid"]))
+print(max(found)[2] if found else "")' "${IOS:-}")
+if [ -z "$udid" ]; then echo "no iPhone with iOS ${IOS:-} here" | tee -a /tmp/ft/log.txt; exit 0; fi
 echo "simulator $udid"; xcrun simctl list devices | grep "$udid"
 xcrun simctl boot "$udid"; xcrun simctl bootstatus "$udid" -b
 xcrun simctl install "$udid" "$app"
