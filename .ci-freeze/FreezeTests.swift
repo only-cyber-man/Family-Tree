@@ -670,8 +670,126 @@ final class Robot {
 		return true
 	}
 
+	// ---- a slow connection and an impatient person ----
+
+	/// Touches that do not wait until the app is quiet, just like real fingers.
+	func raw(_ p: CGPoint) -> XCUICoordinate {
+		board.coordinate(withNormalizedOffset: CGVector(dx: 0, dy: 0)).withOffset(CGVector(dx: p.x, dy: p.y))
+	}
+
+	/// Where "Add", "Cancel" and the title are; read before the form gets busy.
+	func corners() -> (add: CGPoint, cancel: CGPoint, title: CGPoint)? {
+		let list = nodes()
+		guard let add = find("Add", among: list), let cancel = find("Cancel", among: list), let title = find("Add relationship", among: list) else {
+			say("the form's header is not there")
+			return nil
+		}
+		return (add.center, cancel.center, title.center)
+	}
+
+	/// One impatient ending; the save itself takes 2.5 seconds.
+	func ending(_ kind: String) -> Bool {
+		guard let at = corners() else { return false }
+		switch kind {
+		case "save":
+			raw(at.add).tap()
+		case "hold-list":
+			raw(at.add).tap()
+			raw(CGPoint(x: 200, y: 640)).press(forDuration: 5)
+		case "hold-scroll":
+			raw(at.add).tap()
+			raw(CGPoint(x: 200, y: 720)).press(forDuration: 0.05, thenDragTo: raw(CGPoint(x: 200, y: 320)), withVelocity: 90, thenHoldForDuration: 1)
+		case "hold-handle":
+			raw(at.add).tap()
+			raw(at.title).press(forDuration: 0.05, thenDragTo: raw(CGPoint(x: at.title.x, y: at.title.y + 90)), withVelocity: 25, thenHoldForDuration: 1.5)
+		case "double-add":
+			raw(at.add).doubleTap()
+		case "cancel-while-saving":
+			raw(at.add).tap()
+			raw(at.cancel).tap()
+		case "swipe-while-saving":
+			raw(at.add).tap()
+			raw(at.title).press(forDuration: 0.05, thenDragTo: raw(CGPoint(x: at.title.x, y: screen.maxY - 20)))
+		case "double-cancel":
+			raw(at.cancel).doubleTap()
+		case "double-cancel-while-saving":
+			raw(at.add).tap()
+			raw(at.cancel).doubleTap()
+		default:
+			return false
+		}
+		pause(3.5)
+		return true
+	}
+
+	func openPerson() -> Bool {
+		guard let row = wait("Maria turns", starts: true) else { return false }
+		tap(row.center)
+		pause(1.5)
+		if find("Add relationship") == nil {
+			drag(CGPoint(x: 200, y: 700), CGPoint(x: 200, y: 300))
+			pause(1)
+		}
+		guard let open = find("Add relationship") else { return false }
+		tap(open.center)
+		return wait("From") != nil && then(0.8)
+	}
+
+	/// Puts whatever is still open away, the way a person would.
+	func putAway() {
+		for _ in 0..<3 {
+			let list = nodes()
+			if find("Link two people", among: list) != nil && find("Cancel", among: list) == nil { return }
+			if let cancel = find("Cancel", among: list) {
+				tap(cancel.center)
+			} else {
+				drag(CGPoint(x: 200, y: 300), CGPoint(x: 200, y: screen.maxY - 20))
+			}
+			pause(1.2)
+		}
+		if find("Link two people") == nil {
+			tap(CGPoint(x: 200, y: 70))
+			pause(1.2)
+		}
+	}
+
+	func impatient() {
+		guard openApp() else { return }
+		clearQuestions()
+		// The tree has been looked at before, as in real life.
+		tab("Tree")
+		pause(4)
+		tab("Home")
+		pause(1)
+		let kinds = ["save", "double-add", "cancel-while-saving", "double-cancel", "double-cancel-while-saving", "swipe-while-saving", "hold-list", "hold-scroll", "hold-handle"]
+		for place in ["person", "home"] {
+			for kind in kinds {
+				let name = "\(place)-\(kind)"
+				say("---- \(name)")
+				let there = place == "home" ? openForm() : openPerson()
+				guard there, accept(), then(4), place == "home" ? fill(from: "Anna Klan003") : rest("the person"), ending(kind) else {
+					say("SKIPPED \(name)")
+					shot(name + "-skipped")
+					guard openApp() else { return }
+					continue
+				}
+				shot(name + "-after")
+				say("just after: blocked for up to \(String(format: "%.1f", blocked(1.5))) s")
+				putAway()
+				if alive() {
+					say("OK \(name)")
+				} else {
+					_ = report(name)
+					guard openApp() else { return }
+				}
+			}
+		}
+		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
+	}
+
 	func run() {
 		if FileManager.default.fileExists(atPath: "\(out)/only-tree") { return treeOnly() }
+		if FileManager.default.fileExists(atPath: "\(out)/only-hold") { return impatient() }
 		for n in 1...2 { session(n) }
 		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
 	}

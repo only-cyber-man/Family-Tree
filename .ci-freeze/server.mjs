@@ -7,6 +7,8 @@ import { randomBytes } from "node:crypto";
 
 const PORT = Number(process.env.PORT ?? 3218);
 const DELAY = Number(process.env.DELAY_MS ?? 150);
+// Saving a relationship can be made as slow as on a bad mobile connection.
+const SAVE = Number(process.env.SAVE_DELAY_MS ?? DELAY);
 // A phone photo in full size, for two people in three (made by run.sh).
 const photo = process.env.PHOTO && existsSync(process.env.PHOTO) ? readFileSync(process.env.PHOTO) : null;
 const now = () => new Date().toISOString().replace("T", " ");
@@ -63,7 +65,7 @@ http.createServer((req, res) => {
 			res.writeHead(status, { "content-type": "application/json" });
 			res.end(body === undefined ? "" : JSON.stringify(body));
 			console.log(new Date().toISOString().slice(11, 23), req.method, url.pathname, status);
-		}, DELAY);
+		}, req.method === "POST" && url.pathname.includes("/ft_relationships/") ? SAVE : DELAY);
 		if (url.pathname.startsWith("/api/files/")) {
 			console.log(new Date().toISOString().slice(11, 23), "photo", url.pathname.split("/")[4], url.search);
 			res.writeHead(200, { "content-type": "image/jpeg", "cache-control": "max-age=2592000" });
