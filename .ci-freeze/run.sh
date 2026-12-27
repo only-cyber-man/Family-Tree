@@ -23,12 +23,12 @@ sips -s format jpeg -s formatOptions 70 /tmp/photo.bmp --out /tmp/photo.jpg > /d
 PHOTO=/tmp/photo.jpg node "$here/server.mjs" > /tmp/ft/server.log 2>&1 &
 xcrun simctl list runtimes | tee /tmp/ft/runtimes.txt
 udid=$(xcrun simctl list devices available -j | python3 -c '
-import json,sys
+import json,re,sys
 want=sys.argv[1]; found=[]
 for runtime,phones in json.load(sys.stdin)["devices"].items():
-    name=runtime.rsplit(".",1)[-1]
-    if not name.startswith("iOS-"): continue
-    version=tuple(int(x) for x in name[4:].split("-"))
+    name=re.fullmatch(r"iOS-(\d+)-(\d+)",runtime.rsplit(".",1)[-1])
+    if not name: continue
+    version=tuple(int(x) for x in name.groups())
     if want and version[0]!=int(want): continue
     for x in phones:
         if x["name"].endswith(" Pro") and x["name"].startswith("iPhone"): found.append((version,x["name"],x["udid"]))

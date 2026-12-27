@@ -133,12 +133,13 @@ final class Robot {
 				tap(have.center)
 			} else if let name = list.first(where: { $0.type == .textField }), let pass = list.first(where: { $0.type == .secureTextField }) {
 				tap(name.center)
-				pause(0.8)
+				_ = app.keyboards.element.waitForExistence(timeout: 10)
+				pause(1)
 				app.typeText("demo@example.test")
 				tap(pass.center)
-				pause(0.8)
+				pause(1.5)
 				app.typeText("demo-password\n")
-				pause(2)
+				for _ in 0..<30 where find("Link two people") == nil && find("Not Now") == nil { pause(1) }
 				shot("signed-in")
 			} else {
 				answerSystem()
@@ -396,6 +397,17 @@ final class Robot {
 		pause(1)
 	}
 
+	/// The moments within these seconds when something is on screen.
+	func seen(_ label: String, _ seconds: Double) -> String {
+		let start = Date()
+		var times: [String] = []
+		while Date().timeIntervalSince(start) < seconds {
+			let there = find(label) != nil
+			times.append(String(format: "%.1f", Date().timeIntervalSince(start)) + (there ? " yes" : " no"))
+		}
+		return times.joined(separator: ", ")
+	}
+
 	/// Does the tree take touches at all?
 	func treeOnly() {
 		guard openApp() else { return }
@@ -416,7 +428,8 @@ final class Robot {
 		pause(1.5)
 		shot("tree-after-reset")
 		tap(me)
-		pause(2.5)
+		shot("tree-just-tapped")
+		say("after the tap, the person's sheet is seen at: \(seen("Focus", 3))")
 		shot("tree-after-tap")
 		say("tap on a person: \(find("Focus") != nil ? "opened" : "nothing")")
 		press(me, 0.7)
