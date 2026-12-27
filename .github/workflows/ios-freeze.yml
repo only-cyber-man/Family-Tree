@@ -21,6 +21,10 @@ jobs:
             ref: 28fd6fd5ac36ed1e976e9cc4e3ecae67fcd056f9
             ios: "26"
             part: tree
+          - name: candidate
+            ref: c5f9422f558e3cc1c11da3e95e773c6365da5aa0
+            ios: "26"
+            part: tree
     steps:
       - uses: actions/checkout@v4
         with:

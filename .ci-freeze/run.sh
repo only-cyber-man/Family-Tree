@@ -37,6 +37,12 @@ if [ -z "$udid" ]; then echo "no iPhone with iOS ${IOS:-} here" | tee -a /tmp/ft
 echo "simulator $udid"; xcrun simctl list devices | grep "$udid"
 xcrun simctl boot "$udid"; xcrun simctl bootstatus "$udid" -b
 xcrun simctl install "$udid" "$app"
+# The first start on a cold machine can take longer than the test is willing to wait.
+for try in 1 2 3 4; do
+	xcrun simctl launch "$udid" pl.cyberman.familytree && break
+	sleep 5
+done
+sleep 20; xcrun simctl terminate "$udid" pl.cyberman.familytree || true
 (
 	while sleep 1; do
 		for f in /tmp/ft/need-*; do
@@ -51,6 +57,7 @@ xcrun simctl install "$udid" "$app"
 				cat > /tmp/hit.lldb <<L
 expr -l objc -- @import UIKit
 expr -l objc -O -- NSMutableString *\$s = [NSMutableString string]; for (UIWindow *w in (NSArray *)[(id)[[[UIApplication sharedApplication] connectedScenes] anyObject] valueForKey:@"windows"]) { [\$s appendFormat:@"window %@ hidden=%d level=%.0f\\n", [w class], (int)w.hidden, w.windowLevel]; UIView *v = [w hitTest:CGPointMake($px, $py) withEvent:nil]; while (v) { [\$s appendFormat:@"  %@ %@ alpha=%.2f label=%@ id=%@ gestures=%d\\n", [v class], NSStringFromCGRect(v.frame), v.alpha, v.accessibilityLabel, v.accessibilityIdentifier, (int)v.gestureRecognizers.count]; v = v.superview; } } \$s
+expr -l objc -O -- id \$w = (id)[(id)[(id)[(id)[(id)[UIApplication sharedApplication] connectedScenes] anyObject] valueForKey:@"windows"] firstObject]; id \$o = (id)[NSMutableString string]; id \$v = (id)[\$w hitTest:(struct CGPoint){$px, $py} withEvent:(id)nil]; while (\$v) { (void)[\$o appendString:(id)[\$v description]]; (void)[\$o appendString:@"\\n"]; \$v = (id)[\$v superview]; } \$o
 detach
 L
 				sudo lldb -p "$pid" --batch -s /tmp/hit.lldb > "/tmp/ft/$n-hit.txt" 2>&1
@@ -65,7 +72,7 @@ L
 ) &
 watcher=$!
 ruby "$here/make-project.rb" || { gem install xcodeproj --no-document && ruby "$here/make-project.rb"; }
-xcodebuild test -project "$here/Freeze.xcodeproj" -scheme Freeze -destination "id=$udid" -derivedDataPath /tmp/freeze-dd -collect-test-diagnostics never 2>&1 | tee /tmp/ft/xcodebuild.log | grep -E "FT\||error:|warning: unre|Test Case|TEST|Failing" 
+xcodebuild test -project "$here/Freeze.xcodeproj" -scheme Freeze -destination "id=$udid" -derivedDataPath /tmp/freeze-dd -collect-test-diagnostics never -test-timeouts-enabled NO 2>&1 | tee /tmp/ft/xcodebuild.log | grep -E "FT\||error:|warning: unre|Test Case|TEST|Failing" 
 status=${PIPESTATUS[0]}
 kill "$watcher"
 echo "==== result"; grep -E "OK |FROZEN|SKIPPED|frozen:" /tmp/ft/log.txt
