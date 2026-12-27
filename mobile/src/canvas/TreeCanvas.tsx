@@ -661,7 +661,9 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 				accessible
 				accessibilityLabel={T.tree.canvasA11y(visible.persons.length)}
 			>
+				{/* People are found by position, so the drawing itself never takes a touch away from the gestures. */}
 				<Animated.View
+					pointerEvents="none"
 					style={[{ position: "absolute", left: -MARGIN, top: -MARGIN, width: W, height: H, transformOrigin: [MARGIN, MARGIN, 0] }, transformStyle]}
 				>
 					{content}

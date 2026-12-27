@@ -172,7 +172,7 @@ export default function TreeTab() {
 		? [focusRel.parents.length ? T.tree.parents : null, focusRel.partners.length ? (focusRel.partners.length > 1 ? T.tree.partners : T.tree.partner) : null, focusRel.children.length ? T.tree.children : null, focusRel.siblings.length ? T.tree.siblings : null, focusRel.others.length + focusRel.inLawParents.length + focusRel.inLawChildren.length ? T.tree.others : null].filter(Boolean).join(", ")
 		: "";
 
-	const renderBackdrop = useCallback((p: BottomSheetBackdropProps) => <Backdrop {...p} appearsOnIndex={1} disappearsOnIndex={0} onPress={() => sheet.current?.snapToIndex(0)} />, []);
+	const renderBackdrop = useCallback((p: BottomSheetBackdropProps) => <Backdrop {...p} appearsOnIndex={1} disappearsOnIndex={0} pressBehavior="collapse" />, []);
 
 	if (!full || !graph || !visible) {
 		return (

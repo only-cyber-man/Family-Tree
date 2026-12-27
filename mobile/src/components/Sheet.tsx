@@ -36,15 +36,15 @@ export function useSheetStyles() {
 	);
 }
 
-export function Backdrop(props: BottomSheetBackdropProps & { appearsOnIndex?: number; disappearsOnIndex?: number; onPress?: () => void }) {
+/** The dimmed area above a sheet. A tap on it always does something, otherwise the screen looks frozen. */
+export function Backdrop(props: BottomSheetBackdropProps & { appearsOnIndex?: number; disappearsOnIndex?: number; pressBehavior?: "close" | "collapse" }) {
 	return (
 		<BottomSheetBackdrop
 			{...props}
 			appearsOnIndex={props.appearsOnIndex ?? 0}
 			disappearsOnIndex={props.disappearsOnIndex ?? -1}
 			opacity={0.45}
-			pressBehavior={props.onPress ? "none" : "close"}
-			onPress={props.onPress}
+			pressBehavior={props.pressBehavior ?? "close"}
 		/>
 	);
 }
