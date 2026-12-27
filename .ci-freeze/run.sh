@@ -6,6 +6,7 @@ app="$1"
 mkdir -p /tmp/ft && : > /tmp/ft/log.txt
 [ "${PART:-}" = tree ] && touch /tmp/ft/only-tree
 [ "${PART:-}" = hold ] && touch /tmp/ft/only-hold && export SAVE_DELAY_MS=2500
+[ "${PART:-}" = double ] && touch /tmp/ft/only-double && export SAVE_DELAY_MS=700
 # A 12 megapixel photo, like the ones phones take.
 python3 - <<'PY'
 import random, struct

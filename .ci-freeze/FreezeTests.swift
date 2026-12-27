@@ -787,8 +787,67 @@ final class Robot {
 		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
 	}
 
+	// ---- quick double taps on what opens a page ----
+
+	func doubled() {
+		guard openApp() else { return }
+		clearQuestions()
+		tab("Tree")
+		pause(4)
+		tab("Home")
+		pause(1)
+		for round in 1...2 {
+			for name in ["double-link-save", "double-link-cancel", "double-link-accept-cancel", "double-person-form-save", "double-plus-cancel"] {
+				say("---- \(name)-\(round)")
+				var fine = true
+				if name.hasPrefix("double-link") {
+					guard let link = wait("Link two people") else { fine = false; break }
+					raw(link.center).doubleTap()
+				} else if name.hasPrefix("double-person") {
+					guard let row = wait("Maria turns", starts: true) else { fine = false; break }
+					raw(row.center).doubleTap()
+				} else {
+					raw(CGPoint(x: screen.midX, y: screen.maxY - 70)).doubleTap()
+				}
+				pause(2.5)
+				shot("\(name)-\(round)-open")
+				say("forms on top of each other: \(nodes().filter { $0.label == "Add relationship" || $0.label == "Add person" }.count)")
+				if name.hasPrefix("double-person") {
+					if find("Add relationship") == nil {
+						drag(CGPoint(x: 200, y: 700), CGPoint(x: 200, y: 300))
+						pause(1)
+					}
+					if let open = find("Add relationship") {
+						raw(open.center).doubleTap()
+						pause(2.5)
+						shot("\(name)-\(round)-form")
+					}
+					fine = accept() && then(3) && rest("the person") && store() && then(2.5)
+				} else if name == "double-link-save" {
+					fine = accept() && then(3) && fill(from: "Anna Klan003") && store() && then(2.5)
+				} else if name == "double-link-accept-cancel" {
+					fine = accept() && then(2) && close() && then(1.5)
+				} else {
+					fine = close() && then(1.5)
+				}
+				if !fine { say("could not finish the steps of \(name)") }
+				shot("\(name)-\(round)-after")
+				say("still a form there: \(find("Cancel") != nil ? "yes" : "no")")
+				putAway()
+				if alive() {
+					say("OK \(name)-\(round)")
+				} else {
+					_ = report("\(name)-\(round)")
+					guard openApp() else { return }
+				}
+			}
+		}
+		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
+	}
+
 	func run() {
 		if FileManager.default.fileExists(atPath: "\(out)/only-tree") { return treeOnly() }
+		if FileManager.default.fileExists(atPath: "\(out)/only-double") { return doubled() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-hold") { return impatient() }
 		for n in 1...2 { session(n) }
 		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
