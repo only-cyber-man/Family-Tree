@@ -4,6 +4,7 @@ set -u
 here="$(cd "$(dirname "$0")" && pwd)"
 app="$1"
 mkdir -p /tmp/ft && : > /tmp/ft/log.txt
+[ "${PART:-}" = tree ] && touch /tmp/ft/only-tree
 # A 12 megapixel photo, like the ones phones take.
 python3 - <<'PY'
 import random, struct
@@ -45,6 +46,15 @@ xcrun simctl install "$udid" "$app"
 			pid=$(xcrun simctl spawn "$udid" launchctl list | awk '/pl.cyberman.familytree/ {print $1}' | head -1)
 			echo "looking into $n, process $pid"
 			sample "$pid" 3 -file "/tmp/ft/$n-threads.txt" > /dev/null 2>&1
+			read -r px py < "$f" || true
+			if [ -n "${py:-}" ]; then
+				cat > /tmp/hit.lldb <<L
+expr -l objc -- @import UIKit
+expr -l objc -O -- NSMutableString *\$s = [NSMutableString string]; for (UIWindow *w in (NSArray *)[(id)[[[UIApplication sharedApplication] connectedScenes] anyObject] valueForKey:@"windows"]) { [\$s appendFormat:@"window %@ hidden=%d level=%.0f\\n", [w class], (int)w.hidden, w.windowLevel]; UIView *v = [w hitTest:CGPointMake($px, $py) withEvent:nil]; while (v) { [\$s appendFormat:@"  %@ %@ alpha=%.2f label=%@ id=%@ gestures=%d\\n", [v class], NSStringFromCGRect(v.frame), v.alpha, v.accessibilityLabel, v.accessibilityIdentifier, (int)v.gestureRecognizers.count]; v = v.superview; } } \$s
+detach
+L
+				sudo lldb -p "$pid" --batch -s /tmp/hit.lldb > "/tmp/ft/$n-hit.txt" 2>&1
+			fi
 			sudo lldb -p "$pid" --batch \
 				-o 'expr -l objc -O -- [[[[[UIApplication sharedApplication] connectedScenes] anyObject] valueForKey:@"windows"] valueForKey:@"recursiveDescription"]' \
 				-o 'expr -l objc -O -- [[[[[[[UIApplication sharedApplication] connectedScenes] anyObject] keyWindow] rootViewController] _printHierarchy] description]' \

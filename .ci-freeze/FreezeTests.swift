@@ -369,18 +369,89 @@ final class Robot {
 	/// Apple's own questions (notifications, "Save Password?") cover the app until answered.
 	func clearQuestions() {
 		var quiet = 0
-		for _ in 0..<12 where quiet < 3 {
+		for _ in 0..<16 where quiet < 6 {
 			var found = false
 			for label in ["Allow", "Not Now"] {
-				let button = board.buttons[label]
-				if button.exists {
+				if board.buttons[label].exists {
 					say("system question: \(label)")
-					button.tap()
+					board.buttons[label].tap()
+					found = true
+				} else if let here = find(label) {
+					say("question in the app: \(label)")
+					tap(here.center)
 					found = true
 				}
 			}
 			quiet = found ? 0 : quiet + 1
+			pause(1.2)
+		}
+	}
+
+	/// Asks the script outside to look into the running app; the test goes on afterwards.
+	func look(_ name: String, at p: CGPoint) {
+		try? "\(p.x) \(p.y)".write(toFile: "\(out)/need-\(name)", atomically: true, encoding: .utf8)
+		let end = Date().addingTimeInterval(150)
+		while !FileManager.default.fileExists(atPath: "\(out)/done-\(name)") && Date() < end { pause(1) }
+		say("looked into \(name)")
+		pause(1)
+	}
+
+	/// Does the tree take touches at all?
+	func treeOnly() {
+		guard openApp() else { return }
+		clearQuestions()
+		tab("Tree")
+		pause(5)
+		let me = CGPoint(x: screen.midX, y: screen.maxY * 0.475)
+		shot("tree")
+		look("tree", at: me)
+		drag(CGPoint(x: 230, y: 560), CGPoint(x: 130, y: 480))
+		pause(1.2)
+		shot("tree-after-drag")
+		tab("Home")
+		pause(1)
+		tab("Tree")
+		pause(1.5)
+		if let reset = find("Reset view") { tap(reset.center) }
+		pause(1.5)
+		shot("tree-after-reset")
+		tap(me)
+		pause(2.5)
+		shot("tree-after-tap")
+		say("tap on a person: \(find("Focus") != nil ? "opened" : "nothing")")
+		press(me, 0.7)
+		pause(1.5)
+		shot("tree-after-long-press")
+		say("long press on a person: \(find("Cancel") != nil ? "menu" : "nothing")")
+		if let cancel = find("Cancel") { tap(cancel.center) }
+		pause(1)
+		if let search = nodes().first(where: { $0.type == .button && $0.frame.midY < 130 && $0.frame.midX > 280 && $0.frame.midX < 340 }) {
+			tap(search.center)
 			pause(1.5)
+			shot("tree-after-search")
+			say("search button on the tree: \(find("Cancel") != nil ? "opened" : "nothing")")
+			if let cancel = find("Cancel") { tap(cancel.center) }
+			pause(1.5)
+		}
+		tab("Home")
+		pause(1)
+		if let row = wait("Maria turns", starts: true) {
+			tap(row.center)
+			pause(1.5)
+			if let focus = find("Focus on tree") {
+				tap(focus.center)
+				pause(3)
+				shot("focus")
+				say("focus from Home, blocked for up to \(String(format: "%.1f", blocked(3))) s")
+				look("focus", at: CGPoint(x: 200, y: 300))
+				tap(CGPoint(x: 200, y: 300))
+				pause(1.5)
+				shot("focus-after-tap")
+				drag(CGPoint(x: 200, y: 250), CGPoint(x: 130, y: 330))
+				pause(1)
+				shot("focus-after-drag")
+				_ = fromTree("from-tree")
+			}
 		}
 	}
 
@@ -578,6 +649,7 @@ final class Robot {
 	}
 
 	func run() {
+		if FileManager.default.fileExists(atPath: "\(out)/only-tree") { return treeOnly() }
 		for n in 1...2 { session(n) }
 		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
 	}
