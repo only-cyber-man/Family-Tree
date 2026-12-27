@@ -1,8 +1,8 @@
-import { Image } from "expo-image";
 import { StyleSheet, View } from "react-native";
 import { initials } from "../lib/format";
 import type { Gender } from "../lib/types";
 import { useTheme } from "../theme/useTheme";
+import { Photo } from "./Photo";
 import { Text } from "./Text";
 
 /**
@@ -43,7 +43,7 @@ export function Avatar({
 			]}
 		>
 			{uri ? (
-				<Image source={{ uri }} style={{ width: size, height: size, borderRadius: size / 2 }} contentFit="cover" transition={150} recyclingKey={uri} />
+				<Photo source={{ uri }} style={{ width: size, height: size, borderRadius: size / 2 }} transition={150} recyclingKey={uri} />
 			) : (
 				<Text size={Math.max(8, Math.round(size * 0.32))} weight={700} color={fg} style={{ lineHeight: Math.round(size * 0.42) }} allowFontScaling={false}>
 					{initials(name)}

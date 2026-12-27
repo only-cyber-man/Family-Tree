@@ -1,4 +1,3 @@
-import { Image } from "expo-image";
 import { useLocalSearchParams } from "expo-router";
 import { Camera, Link2 } from "lucide-react-native";
 import { useMemo, useRef, useState } from "react";
@@ -6,6 +5,7 @@ import { Linking, Pressable, StyleSheet, Switch, View } from "react-native";
 import { Chip } from "../src/components/Chip";
 import { DateField } from "../src/components/DateField";
 import { Notice, OfflineWriteHint, SaveFailed, saveErrorMessage } from "../src/components/Feedback";
+import { Photo } from "../src/components/Photo";
 import { RelationFields, RelationSentence, useLinkRecords, useRelationDraft } from "../src/components/RelationFields";
 import { RouteSheet, SheetHeader } from "../src/components/Sheet";
 import { Text } from "../src/components/Text";
@@ -190,7 +190,7 @@ export default function AddPerson() {
 					accessibilityLabel={photoUri ? T.addPerson.changePhoto : T.addPerson.addPhoto}
 					style={[styles.photo, { borderColor: t.c.borderStrong, backgroundColor: t.c.bg }, photoUri && { borderStyle: "solid", borderWidth: 0 }]}
 				>
-					{photoUri ? <Image source={{ uri: photoUri }} style={styles.photoImg} contentFit="cover" /> : <Camera size={32} color={t.c.ink3} strokeWidth={1.5} />}
+					{photoUri ? <Photo source={{ uri: photoUri }} style={styles.photoImg} /> : <Camera size={32} color={t.c.ink3} strokeWidth={1.5} />}
 				</Pressable>
 				{cameraDenied ? (
 					<Notice

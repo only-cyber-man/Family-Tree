@@ -1,9 +1,9 @@
 import { forwardRef, useCallback, useEffect, useImperativeHandle, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { Image } from "expo-image";
 import { StyleSheet, View, type LayoutChangeEvent } from "react-native";
 import { Gesture, GestureDetector } from "react-native-gesture-handler";
 import Animated, { cancelAnimation, Easing, runOnJS, useAnimatedStyle, useSharedValue, withDecay, withSpring, withTiming } from "react-native-reanimated";
 import Svg, { Circle, Defs, G, Path, Pattern, Rect, Text as SvgText } from "react-native-svg";
+import { Photo } from "../components/Photo";
 import {
 	centerOn,
 	clamp,
@@ -596,11 +596,10 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 			const veil = deceased ? 0.75 : 1;
 			if (uri) {
 				photoEls.push(
-					<Image
+					<Photo
 						key={p.id}
 						source={{ uri }}
 						recyclingKey={uri}
-						contentFit="cover"
 						accessible={false}
 						style={{ position: "absolute", left: MARGIN + ax - av / 2, top: MARGIN + s.y - av / 2, width: av, height: av, borderRadius: av / 2, opacity: op * veil * fade }}
 					/>,
