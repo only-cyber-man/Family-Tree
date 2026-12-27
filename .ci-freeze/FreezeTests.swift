@@ -353,36 +353,79 @@ final class Robot {
 		return false
 	}
 
+	/// The longest the app keeps its main thread to itself within these seconds.
+	func blocked(_ seconds: Double) -> Double {
+		let end = Date().addingTimeInterval(seconds)
+		var worst = 0.0
+		repeat { worst = max(worst, answerTime()) } while Date() < end
+		return worst
+	}
+
+	/// Apple's own questions (notifications, "Save Password?") cover the app until answered.
+	func clearQuestions() {
+		var quiet = 0
+		for _ in 0..<12 where quiet < 3 {
+			var found = false
+			for label in ["Allow", "Not Now"] {
+				let button = board.buttons[label]
+				if button.exists {
+					say("system question: \(label)")
+					button.tap()
+					found = true
+				}
+			}
+			quiet = found ? 0 : quiet + 1
+			pause(1.5)
+		}
+	}
+
+	func press(_ p: CGPoint, _ seconds: Double) {
+		app.coordinate(withNormalizedOffset: CGVector(dx: 0, dy: 0)).withOffset(CGVector(dx: p.x, dy: p.y)).press(forDuration: seconds)
+	}
+
+	/// Opens a person in the tree, then the focus view, where the photos are.
+	func openFocus(_ n: Int) -> Bool {
+		tab("Tree")
+		pause(5)
+		shot("s\(n)-tree")
+		let me = CGPoint(x: screen.midX, y: screen.maxY * 0.475)
+		let touches: [(String, () -> Void)] = [
+			("tap", { self.tap(me) }),
+			("tap again", { self.tap(me) }),
+			("press 0.12 s", { self.press(me, 0.12) }),
+			("press 0.2 s", { self.press(me, 0.2) }),
+		]
+		var open = false
+		for (kind, touch) in touches where !open {
+			touch()
+			pause(2.5)
+			open = find("Focus") != nil
+			say("tree, \(kind): \(open ? "the person opened" : "nothing")")
+			shot("s\(n)-tree-\(kind.replacingOccurrences(of: " ", with: "-"))")
+		}
+		guard open, let focus = find("Focus") else { return false }
+		tap(focus.center)
+		say("focus: blocked for up to \(String(format: "%.1f", blocked(4))) s")
+		shot("s\(n)-focus")
+		return true
+	}
+
 	func session(_ n: Int) {
 		guard openApp() else { return }
-		let allow = board.buttons["Allow"]
-		if allow.waitForExistence(timeout: 8) {
-			allow.tap()
-			say("notifications allowed")
-		} else {
-			say("no question about notifications")
-		}
-		pause(2)
-		tab("Tree")
-		pause(6)
-		shot("tree")
-		say("tree on screen, answers after \(String(format: "%.1f", answerTime())) s")
-		tap(CGPoint(x: screen.midX, y: screen.midY - 20))
-		pause(2.5)
-		shot("tree-person")
+		clearQuestions()
+		say("photos on screen: \(openFocus(n) ? "yes" : "no")")
 		tab("Home")
 		pause(1)
 		let rounds: [(String, () -> Bool)] = [
-			("accept-cancel", { self.accept() && self.then(1.2) && self.close() }),
-			("accept-fill-save", { self.accept() && self.then(1) && self.fill(from: "Anna Klan003") && self.store() }),
-			("fill-accept-save", { self.fillAcceptSave("Anna Klan001") }),
+			("accept-cancel", { self.accept() && self.timed("accepting", 3) && self.close() }),
+			("accept-fill-save", { self.accept() && self.then(1) && self.fill(from: "Anna Klan003") && self.store() && self.timed("saving", 3) }),
+			("fill-accept-save", { self.fillAcceptSave("Anna Klan001") && self.timed("accepting and saving", 4) }),
 			("accept-twice-cancel", { self.accept() && self.then(1) && self.accept() && self.then(1) && self.close() }),
-			("fill-accept-save-2", { self.fillAcceptSave("Anna Klan011") }),
-			("typing-save", { self.accept() && self.then(1) && self.fill(from: "Anna Klan003", typing: true) && self.store() }),
+			("typing-save", { self.accept() && self.then(1) && self.fill(from: "Anna Klan003", typing: true) && self.store() && self.timed("saving", 3) }),
 			("save-and-hurry-to-tree", { self.saveAndHurry() }),
-			("fill-accept-save-3", { self.fillAcceptSave("Adam Lis") }),
+			("fill-accept-save-2", { self.fillAcceptSave("Anna Klan001") && self.timed("accepting and saving", 4) }),
 			("accept-swipe-down", { self.acceptAndSwipeDown() }),
-			("accept-wait-save", { self.accept() && self.then(8) && self.fill(from: "Anna Klan011") && self.store() }),
+			("accept-wait-save", { self.accept() && self.then(8) && self.fill(from: "Anna Klan003") && self.store() && self.timed("saving", 3) }),
 			("accept-cancel-2", { self.accept() && self.then(0.3) && self.close() }),
 			("accept-cancel-3", { self.accept() && self.close() }),
 		]
@@ -390,9 +433,13 @@ final class Robot {
 		for (name, work) in rounds where fine { fine = step("s\(n)-\(name)", work) }
 		if fine { fine = fromPerson("s\(n)-from-person") }
 		tab("Tree")
-		pause(5)
-		shot("tree-at-the-end")
-		say("tree at the end answers after \(String(format: "%.1f", answerTime())) s")
+		say("back in the tree: blocked for up to \(String(format: "%.1f", blocked(4))) s")
+		shot("s\(n)-tree-at-the-end")
+	}
+
+	func timed(_ what: String, _ seconds: Double) -> Bool {
+		say("\(what): blocked for up to \(String(format: "%.1f", blocked(seconds))) s")
+		return true
 	}
 
 	/// A person's page, then the form on top of it: two sheets at once.
