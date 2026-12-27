@@ -275,67 +275,163 @@ final class Robot {
 		while !FileManager.default.fileExists(atPath: "\(out)/done-\(name)") && Date() < end { pause(1) }
 	}
 
-	func run() {
-		for n in 1...2 {
-			round("save-only-\(n)") {
-				guard self.fill(from: "Anna Klan001") else { return false }
-				self.save()
-				return true
-			}
-			round("suggestion-cancel-\(n)") {
-				guard self.accept() else { return false }
-				self.pause(1.2)
-				self.shot("accepted")
-				self.cancel()
-				return true
-			}
-			round("suggestion-wait-cancel-\(n)") {
-				guard self.accept() else { return false }
-				self.pause(8)
-				self.cancel()
-				return true
-			}
-			round("three-suggestions-cancel-\(n)") {
-				for _ in 0..<3 {
-					guard self.accept() else { return false }
-					self.pause(1.2)
-				}
-				self.cancel()
-				return true
-			}
-			round("suggestion-fill-save-\(n)") {
-				guard self.accept() else { return false }
-				self.pause(1)
-				guard self.fill(from: "Anna Klan001") else { return false }
-				self.shot("filled")
-				self.save()
-				return true
-			}
-			round("fill-suggestion-save-\(n)") {
-				guard self.fill(from: "Anna Klan001") else { return false }
-				self.drag(CGPoint(x: 200, y: 360), CGPoint(x: 200, y: 620))
-				self.pause(0.8)
-				guard let add = self.find("Add"), self.accept() else { return false }
-				self.pause(0.7)
-				self.tap(add.center)
-				return true
-			}
-			round("suggestion-fill-typing-save-\(n)") {
-				guard self.accept() else { return false }
-				self.pause(1)
-				guard self.fill(from: "Anna Klan001", typing: true) else { return false }
-				self.shot("typed")
-				self.save()
-				return true
-			}
-			round("suggestion-swipe-down-\(n)") {
-				guard self.accept() else { return false }
-				self.pause(1.2)
-				guard let title = self.find("Add relationship") else { return false }
-				self.drag(title.center, CGPoint(x: title.center.x, y: self.screen.maxY - 20))
-				return true
-			}
+	// ---- one long session, like a real one ----
+
+	func tab(_ name: String) {
+		guard let t = wait(name, starts: true, below: screen.maxY - 110) else { return say("no tab \(name)") }
+		tap(t.center)
+	}
+
+	/// Scrolls the form back up in small steps, so that it does not close.
+	func backToTop() {
+		for _ in 0..<2 {
+			drag(CGPoint(x: 200, y: 420), CGPoint(x: 200, y: 540))
+			pause(0.5)
 		}
+	}
+
+	func fillAcceptSave(_ person: String) -> Bool {
+		guard fill(from: person) else { return false }
+		backToTop()
+		guard let add = find("Add"), find("Add relationship") != nil else {
+			say("the form closed while scrolling")
+			return false
+		}
+		guard let s = find("Add: ", starts: true), s.frame.midY > 190 else {
+			say("no suggestion for \(person)")
+			shot("no-suggestion-for")
+			return false
+		}
+		say("accept, then save at once: \(s.label)")
+		tap(s.center)
+		pause(0.7)
+		tap(add.center)
+		return true
+	}
+
+	/// How long the app takes to answer a simple question; a blocked main thread shows here.
+	func answerTime() -> Double {
+		let start = Date()
+		_ = nodes()
+		return Date().timeIntervalSince(start)
+	}
+
+	func step(_ name: String, _ steps: () -> Bool) -> Bool {
+		say("---- \(name)")
+		guard openForm() else {
+			shot(name + "-no-form")
+			say("the form did not open before \(name)")
+			return report(name)
+		}
+		if !steps() {
+			say("SKIPPED \(name)")
+			shot(name + "-skipped")
+			if find("Add relationship") != nil { cancel() }
+			pause(1)
+			return alive() || report(name)
+		}
+		let asked = answerTime()
+		pause(0.3)
+		shot(name + "-after")
+		let start = Date()
+		if alive() {
+			say("OK \(name) (answered after \(String(format: "%.1f", asked)) s, round trip \(String(format: "%.1f", Date().timeIntervalSince(start))) s)")
+			return true
+		}
+		return report(name)
+	}
+
+	/// Evidence for the script outside; false ends the session.
+	func report(_ name: String) -> Bool {
+		say("FROZEN? \(name)")
+		frozen.append(name)
+		shot(name + "-FROZEN")
+		try? app.debugDescription.write(toFile: "\(out)/\(name)-elements.txt", atomically: true, encoding: .utf8)
+		FileManager.default.createFile(atPath: "\(out)/need-\(name)", contents: nil)
+		let end = Date().addingTimeInterval(150)
+		while !FileManager.default.fileExists(atPath: "\(out)/done-\(name)") && Date() < end { pause(1) }
+		return false
+	}
+
+	func session(_ n: Int) {
+		guard openApp() else { return }
+		let allow = board.buttons["Allow"]
+		if allow.waitForExistence(timeout: 8) {
+			allow.tap()
+			say("notifications allowed")
+		} else {
+			say("no question about notifications")
+		}
+		pause(2)
+		tab("Tree")
+		pause(6)
+		shot("tree")
+		say("tree on screen, answers after \(String(format: "%.1f", answerTime())) s")
+		tap(CGPoint(x: screen.midX, y: screen.midY - 20))
+		pause(2.5)
+		shot("tree-person")
+		tab("Home")
+		pause(1)
+		let rounds: [(String, () -> Bool)] = [
+			("accept-cancel", { self.accept() && self.then(1.2) && self.close() }),
+			("accept-fill-save", { self.accept() && self.then(1) && self.fill(from: "Anna Klan003") && self.store() }),
+			("fill-accept-save", { self.fillAcceptSave("Anna Klan001") }),
+			("accept-twice-cancel", { self.accept() && self.then(1) && self.accept() && self.then(1) && self.close() }),
+			("fill-accept-save-2", { self.fillAcceptSave("Anna Klan011") }),
+			("typing-save", { self.accept() && self.then(1) && self.fill(from: "Anna Klan003", typing: true) && self.store() }),
+			("save-and-hurry-to-tree", { self.saveAndHurry() }),
+			("fill-accept-save-3", { self.fillAcceptSave("Adam Lis") }),
+			("accept-swipe-down", { self.acceptAndSwipeDown() }),
+			("accept-wait-save", { self.accept() && self.then(8) && self.fill(from: "Anna Klan011") && self.store() }),
+			("accept-cancel-2", { self.accept() && self.then(0.3) && self.close() }),
+			("accept-cancel-3", { self.accept() && self.close() }),
+		]
+		for (name, work) in rounds {
+			if !step("s\(n)-\(name)", work) { break }
+		}
+		tab("Tree")
+		pause(5)
+		shot("tree-at-the-end")
+		say("tree at the end answers after \(String(format: "%.1f", answerTime())) s")
+	}
+
+	/// Saves and goes for the Tree tab before the form is gone.
+	func saveAndHurry() -> Bool {
+		guard accept(), then(1), fill(from: "Anna Klan001") else { return false }
+		store()
+		for _ in 0..<8 {
+			tap(CGPoint(x: screen.width * 0.305, y: screen.maxY - 62))
+			pause(0.05)
+		}
+		pause(1)
+		tab("Home")
+		return true
+	}
+
+	func acceptAndSwipeDown() -> Bool {
+		guard accept(), then(1.2), let title = find("Add relationship") else { return false }
+		drag(title.center, CGPoint(x: title.center.x, y: screen.maxY - 20))
+		return true
+	}
+
+	func then(_ seconds: Double) -> Bool {
+		pause(seconds)
+		return true
+	}
+
+	func close() -> Bool {
+		cancel()
+		return true
+	}
+
+	@discardableResult
+	func store() -> Bool {
+		save()
+		return true
+	}
+
+	func run() {
+		for n in 1...2 { session(n) }
 		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
 	}
 }

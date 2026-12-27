@@ -2,10 +2,13 @@
 // everything lives in memory, any password signs in, and every start of the
 // app (which refreshes its session) begins with the original family again.
 import http from "node:http";
+import { existsSync, readFileSync } from "node:fs";
 import { randomBytes } from "node:crypto";
 
 const PORT = Number(process.env.PORT ?? 3218);
 const DELAY = Number(process.env.DELAY_MS ?? 150);
+// A phone photo in full size, for two people in three (made by run.sh).
+const photo = process.env.PHOTO && existsSync(process.env.PHOTO) ? readFileSync(process.env.PHOTO) : null;
 const now = () => new Date().toISOString().replace("T", " ");
 const day = 864e5;
 const soon = new Date(Date.now() + day);
@@ -42,7 +45,7 @@ const type = (name) => types.find((t) => t.name === name).id;
 const fresh = () => ({
 	ft_users: [user],
 	ft_trees: [{ id: tree, name: "Nowak family", creator: user.id, invited: [], created: now(), updated: now() }],
-	ft_nodes: people.map(([i, name, gender, b, d = "", u = ""]) => ({ id: pid(i), name, gender, birthDate: `${b} 00:00:00.000Z`, deathDate: d && `${d} 00:00:00.000Z`, user: u, tree, picture: "", note: "", created: now(), updated: now() })),
+	ft_nodes: people.map(([i, name, gender, b, d = "", u = ""], k) => ({ id: pid(i), collectionId: "nodes0000000001", collectionName: "ft_nodes", name, gender, birthDate: `${b} 00:00:00.000Z`, deathDate: d && `${d} 00:00:00.000Z`, user: u, tree, picture: photo && k % 3 ? "photo.jpg" : "", note: "", created: now(), updated: now() })),
 	ft_relationships_names: types,
 	ft_relationships: links.map(([s, name, t], i) => ({ id: "link" + String(i).padStart(11, "0"), sourceNode: pid(s), targetNode: pid(t), relationshipName: type(name), tree, created: now(), updated: now() })),
 	ft_gift_settings: [{ id: "setting00000001", key: "open", value: process.env.GIFTS ?? "1" }],
@@ -61,6 +64,11 @@ http.createServer((req, res) => {
 			res.end(body === undefined ? "" : JSON.stringify(body));
 			console.log(new Date().toISOString().slice(11, 23), req.method, url.pathname, status);
 		}, DELAY);
+		if (url.pathname.startsWith("/api/files/")) {
+			console.log(new Date().toISOString().slice(11, 23), "photo", url.pathname.split("/")[4], url.search);
+			res.writeHead(200, { "content-type": "image/jpeg", "cache-control": "max-age=2592000" });
+			return res.end(photo ?? "");
+		}
 		const [, , , name, what, id] = url.pathname.split("/");
 		if (what?.startsWith("auth-")) db = fresh();
 		if (what?.startsWith("auth-")) return send(200, { token: token(), record: user });
