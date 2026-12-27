@@ -6,6 +6,7 @@ app="$1"
 mkdir -p /tmp/ft && : > /tmp/ft/log.txt
 [ "${PART:-}" = tree ] && touch /tmp/ft/only-tree
 [ "${PART:-}" = hold ] && touch /tmp/ft/only-hold && export SAVE_DELAY_MS=2500
+[ "${PART:-}" = photos ] && touch /tmp/ft/only-photos && export SAVE_DELAY_MS=300
 [ "${PART:-}" = double ] && touch /tmp/ft/only-double && export SAVE_DELAY_MS=700
 # A 12 megapixel photo, like the ones phones take.
 python3 - <<'PY'
@@ -80,9 +81,17 @@ L
 	done
 ) &
 watcher=$!
+# Memory and processor use, every few seconds.
+(
+	while sleep 3; do
+		pid=$(pgrep -x FamilyTree | head -1); [ -n "$pid" ] || continue
+		echo "$(date -u +%H:%M:%S) cpu $(ps -o %cpu= -p "$pid" | tr -d ' ') $(footprint -p "$pid" 2>/dev/null | grep -iE 'phys_footprint(_peak)?:' | tr -s ' \t' ' ' | tr '\n' ' ')"
+	done
+) > /tmp/ft/memory.txt 2>&1 &
+meter=$!
 ruby "$here/make-project.rb" || { gem install xcodeproj --no-document && ruby "$here/make-project.rb"; }
 xcodebuild test -project "$here/Freeze.xcodeproj" -scheme Freeze -destination "id=$udid" -derivedDataPath /tmp/freeze-dd -collect-test-diagnostics never -test-timeouts-enabled NO 2>&1 | tee /tmp/ft/xcodebuild.log | grep -E "FT\||error:|warning: unre|Test Case|TEST|Failing" 
 status=${PIPESTATUS[0]}
-kill "$watcher"
-echo "==== result"; grep -E "OK |FROZEN|SKIPPED|frozen:" /tmp/ft/log.txt
+kill "$watcher" "$meter"
+echo "==== result"; grep -E "OK |FROZEN|SKIPPED|STALL|frozen:" /tmp/ft/log.txt
 exit "$status"

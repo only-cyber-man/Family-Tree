@@ -17,22 +17,16 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: candidate
-            ref: 338e7afedf0cc842ae968f6a717d00c5b2d6865c
+          - name: released-1.3.0
+            ref: 28fd6fd5ac36ed1e976e9cc4e3ecae67fcd056f9
             ios: "26"
-            part: hold
+            part: photos
             on: macos-26
             cpu: ""
           - name: candidate
-            ref: 338e7afedf0cc842ae968f6a717d00c5b2d6865c
+            ref: 987016b04ac35a9934ffba505c18a3076cd171ff
             ios: "26"
-            part: double
-            on: macos-26
-            cpu: ""
-          - name: candidate
-            ref: 338e7afedf0cc842ae968f6a717d00c5b2d6865c
-            ios: "26"
-            part: tree
+            part: photos
             on: macos-26
             cpu: ""
     steps:

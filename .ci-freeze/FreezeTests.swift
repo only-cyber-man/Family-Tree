@@ -845,9 +845,48 @@ final class Robot {
 		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
 	}
 
+	// ---- long lists of people with photos ----
+
+	/// Taps like a finger, then keeps asking the app something until it has been quick for a while.
+	func stall(_ what: String, _ seconds: Double, record: Bool = false, _ touch: () -> Void) {
+		if record { FileManager.default.createFile(atPath: "\(out)/cpu-\(what.replacingOccurrences(of: " ", with: "-"))", contents: nil); pause(2.5) }
+		touch()
+		let end = Date().addingTimeInterval(seconds)
+		var worst = 0.0, total = 0.0
+		repeat {
+			let t = answerTime()
+			worst = max(worst, t)
+			if t > 0.5 { total += t }
+		} while Date() < end
+		say("STALL \(what): longest \(String(format: "%.1f", worst)) s, together \(String(format: "%.1f", total)) s")
+	}
+
+	func photoLists() {
+		guard openApp() else { return }
+		clearQuestions()
+		for n in 1...3 {
+			guard let link = wait("Link two people") else { say("no Home in round \(n)"); return shot("no-home-\(n)") }
+			stall("form \(n)", 9, record: true) { raw(link.center).tap() }
+			shot("form-\(n)")
+			guard let s = wait("Add: ", starts: true) else { say("no suggestion in round \(n)"); return shot("no-suggestion-\(n)") }
+			stall("accept \(n)", 5) { raw(CGPoint(x: s.frame.midX, y: s.frame.midY)).tap() }
+			guard fill(from: "Anna Klan003"), let at = corners() else { return shot("no-fill-\(n)") }
+			stall("save \(n)", 9, record: true) { raw(at.add).tap() }
+			shot("saved-\(n)")
+			putAway()
+			guard let tree = wait("Tree", starts: true, below: screen.maxY - 110) else { return shot("no-tab-\(n)") }
+			stall("tree \(n)", 9, record: true) { raw(tree.center).tap() }
+			shot("tree-\(n)")
+			tab("Home")
+			pause(1.5)
+		}
+		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
+	}
+
 	func run() {
 		if FileManager.default.fileExists(atPath: "\(out)/only-tree") { return treeOnly() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-double") { return doubled() }
+		if FileManager.default.fileExists(atPath: "\(out)/only-photos") { return photoLists() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-hold") { return impatient() }
 		for n in 1...2 { session(n) }
 		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
