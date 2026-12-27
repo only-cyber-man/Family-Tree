@@ -1,8 +1,9 @@
 import { forwardRef, useCallback, useEffect, useImperativeHandle, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { Image } from "expo-image";
 import { StyleSheet, View, type LayoutChangeEvent } from "react-native";
 import { Gesture, GestureDetector } from "react-native-gesture-handler";
 import Animated, { cancelAnimation, Easing, runOnJS, useAnimatedStyle, useSharedValue, withDecay, withSpring, withTiming } from "react-native-reanimated";
-import Svg, { Circle, ClipPath, Defs, G, Image as SvgImage, Path, Pattern, Rect, Text as SvgText } from "react-native-svg";
+import Svg, { Circle, Defs, G, Path, Pattern, Rect, Text as SvgText } from "react-native-svg";
 import {
 	centerOn,
 	clamp,
@@ -509,7 +510,9 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 		}
 
 		const nodeEls: React.ReactNode[] = [];
-		const clipDefs: React.ReactNode[] = [];
+		// Photos lie over the drawing: inside it, iOS would paint every one at its
+		// original size (12 megapixels) on the main thread, each time anything changes.
+		const photoEls: React.ReactNode[] = [];
 		const ordered = [...visible.persons].sort((p, q) => (p.id === selectedId ? 1 : q.id === selectedId ? -1 : 0));
 		for (const p of ordered) {
 			const s = screen[p.id];
@@ -590,22 +593,26 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 			const av = 40;
 			const ax = x + 12 + av / 2;
 			const uri = pictures[p.id];
+			const veil = deceased ? 0.75 : 1;
 			if (uri) {
-				clipDefs.push(
-					<ClipPath key={`c${p.id}`} id={`clip-${p.id}`}>
-						<Circle cx={ax} cy={s.y} r={av / 2} />
-					</ClipPath>,
+				photoEls.push(
+					<Image
+						key={p.id}
+						source={{ uri }}
+						recyclingKey={uri}
+						contentFit="cover"
+						accessible={false}
+						style={{ position: "absolute", left: MARGIN + ax - av / 2, top: MARGIN + s.y - av / 2, width: av, height: av, borderRadius: av / 2, opacity: op * veil * fade }}
+					/>,
 				);
 			}
 			const name = p.name.length <= 12 ? p.name : fitText(firstName(p.name), 12);
 			nodeEls.push(
 				<G key={p.id} opacity={op}>
 					{card}
-					<G opacity={deceased ? 0.75 : 1}>
+					<G opacity={veil}>
 						<Circle cx={ax} cy={s.y} r={av / 2} fill={nc.border} />
-						{uri ? (
-							<SvgImage href={{ uri }} x={ax - av / 2} y={s.y - av / 2} width={av} height={av} preserveAspectRatio="xMidYMid slice" clipPath={`url(#clip-${p.id})`} />
-						) : (
+						{uri ? null : (
 							<SvgText x={ax} y={s.y + 4.5} fontSize={13} fontFamily={fonts.body[700]} fill={t.c.onAvatar} textAnchor="middle">
 								{initials(p.name)}
 							</SvgText>
@@ -624,12 +631,12 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 		const gx = ((cam.x % GRID) + GRID) % GRID;
 		const gy = ((cam.y % GRID) + GRID) % GRID;
 		content = (
+			<>
 			<Svg width={W} height={H}>
 				<Defs>
 					<Pattern id="grid" patternUnits="userSpaceOnUse" x={gx + MARGIN} y={gy + MARGIN} width={GRID} height={GRID}>
 						<Circle cx={1} cy={1} r={1} fill={t.c.grid} />
 					</Pattern>
-					{clipDefs}
 				</Defs>
 				<Rect x={0} y={0} width={W} height={H} fill="url(#grid)" />
 				<G transform={`translate(${MARGIN}, ${MARGIN})`}>
@@ -641,6 +648,8 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 					</G>
 				</G>
 			</Svg>
+			{photoEls}
+			</>
 		);
 	}
 

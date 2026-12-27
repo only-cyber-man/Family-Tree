@@ -191,9 +191,17 @@ export async function deleteNode(id: string): Promise<void> {
 	await pb.collection("ft_nodes").delete(id);
 }
 
+/**
+ * Photos are shown at 104 pt at most, so a small version does: originals have
+ * up to 12 megapixels, and the tree draws all of them at once. The server
+ * makes it on the first request, if ft_nodes.picture lists this size
+ * (../pocketbase/README.md); otherwise it answers with the original.
+ */
+const PICTURE_THUMB = "300x300";
+
 export function pictureUrl(node: Pick<NodeRecord, "id" | "collectionId" | "collectionName" | "picture">): string | undefined {
 	if (!node.picture) return undefined;
-	return pb.files.getURL({ ...node, collectionId: node.collectionId ?? "", collectionName: node.collectionName ?? "ft_nodes" }, node.picture);
+	return pb.files.getURL({ ...node, collectionId: node.collectionId ?? "", collectionName: node.collectionName ?? "ft_nodes" }, node.picture, { thumb: PICTURE_THUMB });
 }
 
 // ---- relationships (AddRelationshipButton.tsx, RemoveRelationshipButton.tsx) ----

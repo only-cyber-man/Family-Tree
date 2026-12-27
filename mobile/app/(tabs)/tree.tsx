@@ -3,7 +3,7 @@ import { useLocalSearchParams, useRouter } from "expo-router";
 import { ArrowUp, ChevronDown, Crosshair, Funnel, Maximize, Search, X } from "lucide-react-native";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ActionSheetIOS, Alert, BackHandler, Platform, Pressable, ScrollView, StyleSheet, View } from "react-native";
-import Animated, { FadeIn, FadeInUp, FadeOutUp } from "react-native-reanimated";
+import Animated, { FadeIn, FadeInUp } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Legend } from "../../src/canvas/Legend";
 import { TreeCanvas, type CanvasHandle } from "../../src/canvas/TreeCanvas";
@@ -230,7 +230,7 @@ export default function TreeTab() {
 			{/* Header */}
 			<View pointerEvents="box-none" style={[styles.top, { top: topOffset }]}>
 				{focusPerson ? (
-					<Animated.View entering={FadeInUp.duration(200)} exiting={FadeOutUp.duration(150)} style={styles.row}>
+					<Animated.View entering={FadeInUp.duration(200)} style={styles.row}>
 						<View style={[styles.focusPill, { backgroundColor: t.c.ink }, t.shadow("md")]}>
 							<Crosshair size={16} color={t.c.bg} strokeWidth={2} />
 							<Text size={13} weight={600} color={t.c.bg} numberOfLines={1} style={{ flexShrink: 1 }}>

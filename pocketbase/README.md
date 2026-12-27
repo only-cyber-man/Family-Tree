@@ -25,3 +25,10 @@ and deletes its own; the admin can read them and delete dead ones, which is what
 `notify.sh` in the repository root does. Import it the same way: replace
 `_USERS_`, turn on "Merge with the existing collections", and the preview must
 list one addition only.
+
+# Photo sizes
+
+`ft_nodes.picture` must list the thumb sizes `100x100`, `200x200` (website) and
+`300x300` (app): collection `ft_nodes`, field `picture`, "Thumb sizes". Without
+them PocketBase answers every `?thumb=` request with the original, up to 5 MB
+per person. Nothing has to be converted: it makes a size when it is first asked.
