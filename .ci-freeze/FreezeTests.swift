@@ -386,13 +386,60 @@ final class Robot {
 			("accept-cancel-2", { self.accept() && self.then(0.3) && self.close() }),
 			("accept-cancel-3", { self.accept() && self.close() }),
 		]
-		for (name, work) in rounds {
-			if !step("s\(n)-\(name)", work) { break }
-		}
+		var fine = true
+		for (name, work) in rounds where fine { fine = step("s\(n)-\(name)", work) }
+		if fine { fine = fromPerson("s\(n)-from-person") }
 		tab("Tree")
 		pause(5)
 		shot("tree-at-the-end")
 		say("tree at the end answers after \(String(format: "%.1f", answerTime())) s")
+	}
+
+	/// A person's page, then the form on top of it: two sheets at once.
+	func fromPerson(_ name: String) -> Bool {
+		say("---- \(name)")
+		guard let row = wait("Maria turns", starts: true) ?? find("Barbara turns", starts: true) else {
+			say("SKIPPED \(name): nobody on Home")
+			shot(name + "-skipped")
+			return true
+		}
+		tap(row.center)
+		pause(1.5)
+		shot(name + "-person")
+		if find("Add relationship") == nil {
+			drag(CGPoint(x: 200, y: 700), CGPoint(x: 200, y: 300))
+			pause(1)
+		}
+		guard let open = find("Add relationship") else {
+			say("SKIPPED \(name): no way to the form")
+			shot(name + "-skipped")
+			return true
+		}
+		tap(open.center)
+		guard wait("From") != nil else {
+			say("the form did not open over the person")
+			return report(name)
+		}
+		pause(0.8)
+		let accepted = accept()
+		pause(1)
+		shot(name + "-form")
+		if accepted { say("accepted over a person") }
+		cancel()
+		pause(1.2)
+		shot(name + "-after")
+		// Down with the person's page as well.
+		drag(CGPoint(x: 200, y: 300), CGPoint(x: 200, y: screen.maxY - 20))
+		pause(1.2)
+		if find("Link two people") == nil {
+			tap(CGPoint(x: 200, y: 70))
+			pause(1.2)
+		}
+		if alive() {
+			say("OK \(name)")
+			return true
+		}
+		return report(name)
 	}
 
 	/// Saves and goes for the Tree tab before the form is gone.
