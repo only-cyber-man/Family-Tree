@@ -883,10 +883,38 @@ final class Robot {
 		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
 	}
 
+	// ---- the round that once held the app up for 100 seconds ----
+
+	/// A fresh start each time; every second round leaves the form while it saves first.
+	func again() {
+		for n in 1...12 {
+			guard openApp() else { return }
+			if n == 1 { clearQuestions() }
+			let busyBefore = n % 2 == 0
+			say("---- again-\(n)\(busyBefore ? ", after leaving a form while it saves" : "")")
+			if busyBefore {
+				guard openPerson() else { say("SKIPPED again-\(n): no form over the person"); shot("again-\(n)-skipped"); continue }
+				if accept() { pause(4) }
+				guard rest("the person"), ending("cancel-while-saving") else { say("SKIPPED again-\(n)"); shot("again-\(n)-skipped"); continue }
+				putAway()
+			}
+			guard let dates = wait("Dates", starts: true, below: screen.maxY - 110) else { say("SKIPPED again-\(n): no tabs"); continue }
+			tap(dates.center)
+			pause(1)
+			guard let home = wait("Home", starts: true, below: screen.maxY - 110) else { say("SKIPPED again-\(n): no Home"); continue }
+			tap(home.center)
+			guard let link = wait("Link two people") else { say("SKIPPED again-\(n): nothing to tap"); continue }
+			stall("again \(n)", 10) { raw(link.center).tap() }
+			if find("Cancel") == nil { shot("again-\(n)-no-form") }
+		}
+		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
+	}
+
 	func run() {
 		if FileManager.default.fileExists(atPath: "\(out)/only-tree") { return treeOnly() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-double") { return doubled() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-photos") { return photoLists() }
+		if FileManager.default.fileExists(atPath: "\(out)/only-again") { return again() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-hold") { return impatient() }
 		for n in 1...2 { session(n) }
 		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")

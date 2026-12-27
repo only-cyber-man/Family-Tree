@@ -6,6 +6,7 @@ app="$1"
 mkdir -p /tmp/ft && : > /tmp/ft/log.txt
 [ "${PART:-}" = tree ] && touch /tmp/ft/only-tree
 [ "${PART:-}" = hold ] && touch /tmp/ft/only-hold && export SAVE_DELAY_MS=2500
+[ "${PART:-}" = again ] && touch /tmp/ft/only-again && export SAVE_DELAY_MS=2500
 [ "${PART:-}" = photos ] && touch /tmp/ft/only-photos && export SAVE_DELAY_MS=300
 [ "${PART:-}" = double ] && touch /tmp/ft/only-double && export SAVE_DELAY_MS=700
 # A 12 megapixel photo, like the ones phones take.
@@ -89,9 +90,24 @@ watcher=$!
 	done
 ) > /tmp/ft/memory.txt 2>&1 &
 meter=$!
+# The hang detector: a second of every two or three, kept when the main thread was busy.
+(
+	n=0
+	while :; do
+		pid=$(pgrep -x FamilyTree | head -1); [ -n "$pid" ] || { sleep 1; continue; }
+		at=$(date -u +%H:%M:%S)
+		sample "$pid" 1 10 -file /tmp/now.txt > /dev/null 2>&1 || { sleep 1; continue; }
+		read -r all idle < <(awk '/com.apple.main-thread|: Main Thread/ && !m {m=1; all=$1; next} m && /Thread_/ {exit} m && /__CFRunLoopServiceMachPort/ && !i {for (k=1;k<=NF;k++) if ($k ~ /^[0-9]+$/) {i=$k; break}} END {print all+0, i+0}' /tmp/now.txt)
+		[ "${all:-0}" -gt 0 ] || continue
+		busy=$((100 - 100 * idle / all))
+		echo "$at main thread busy $busy%" >> /tmp/ft/busy.txt
+		if [ "$busy" -ge 70 ] && [ "$n" -lt 60 ]; then n=$((n + 1)); cp /tmp/now.txt "/tmp/ft/busy-$(echo "$at" | tr -d :)-$busy.txt"; fi
+	done
+) &
+detector=$!
 ruby "$here/make-project.rb" || { gem install xcodeproj --no-document && ruby "$here/make-project.rb"; }
 xcodebuild test -project "$here/Freeze.xcodeproj" -scheme Freeze -destination "id=$udid" -derivedDataPath /tmp/freeze-dd -collect-test-diagnostics never -test-timeouts-enabled NO 2>&1 | tee /tmp/ft/xcodebuild.log | grep -E "FT\||error:|warning: unre|Test Case|TEST|Failing" 
 status=${PIPESTATUS[0]}
-kill "$watcher" "$meter"
+kill "$watcher" "$meter" "$detector"
 echo "==== result"; grep -E "OK |FROZEN|SKIPPED|STALL|frozen:" /tmp/ft/log.txt
 exit "$status"
