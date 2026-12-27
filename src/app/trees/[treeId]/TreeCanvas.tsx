@@ -50,6 +50,8 @@ interface TreeCanvasProps {
 }
 
 const DRAG_THRESHOLD = 4;
+/** Where names stop in the ages view while their bar scrolls on: just under the toolbar, in screen pixels. */
+const NAMES_TOP = 64;
 
 export const TreeCanvas = ({
 	layout,
@@ -69,6 +71,7 @@ export const TreeCanvas = ({
 }: TreeCanvasProps) => {
 	const t = useT();
 	const pathOf = lives ? lifeEdgePath : edgePath;
+	const namesTop = (NAMES_TOP - view.ty) / view.scale;
 	const genderOf = new Map(nodes.map((node) => [node.id, node.gender]));
 	const pointers = useRef(new Map<number, { x: number; y: number }>());
 	const moved = useRef(0);
@@ -188,7 +191,7 @@ export const TreeCanvas = ({
 							background: band.shaded ? "var(--band)" : "transparent",
 						}}
 					>
-						<span className={s.bandLabel}>{t.tree.band(band.year, band.span)}</span>
+						{lives ? null : <span className={s.bandLabel}>{t.tree.band(band.year, band.span)}</span>}
 					</div>
 				))}
 				<svg
@@ -324,7 +327,11 @@ export const TreeCanvas = ({
 							}}
 						>
 							{lives ? (
-								<span className={s.lifeText}>
+								<span
+									className={s.lifeText}
+									// A long life keeps its name in sight for as long as any of it is.
+									style={{ top: Math.max(0, Math.min(namesTop - position.y, position.h - 2 * YEAR_PX)) || undefined }}
+								>
 									{node.name}
 									{position.h >= 2 * YEAR_PX ? <small>{yearsText(node)}</small> : null}
 								</span>
@@ -353,6 +360,15 @@ export const TreeCanvas = ({
 					);
 				})}
 			</div>
+			{lives ? (
+				<div className={s.axis} aria-hidden>
+					{layout.bands.map((band) => (
+						<span key={band.label} style={{ top: band.y * view.scale + view.ty }}>
+							{band.year}
+						</span>
+					))}
+				</div>
+			) : null}
 		</div>
 	);
 };
