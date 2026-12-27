@@ -1,0 +1,55 @@
+# Temporary: finds out why the iPhone app stops answering after "Link two people".
+name: iPhone freeze test (temporary)
+on:
+  push:
+    branches: ["test/ios-freeze"]
+permissions:
+  contents: read
+concurrency:
+  group: ios-freeze
+  cancel-in-progress: true
+jobs:
+  iphone:
+    name: ${{ matrix.name }}
+    runs-on: xcode-27
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: released-1.3.0
+            ref: 28fd6fd5ac36ed1e976e9cc4e3ecae67fcd056f9
+          - name: new-1.3.1
+            ref: 3fcfc12106bdb600be7d4c5b82de64be55b397a2
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: tools
+      - name: Choose Xcode
+        run: sudo xcode-select -s /Applications/Xcode_27.2.app
+      - id: built
+        uses: actions/cache/restore@v4
+        with:
+          path: built
+          key: app-${{ matrix.name }}-${{ matrix.ref }}
+      - if: steps.built.outputs.cache-hit != 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.ref }}
+          path: src
+      - name: Build for the simulator
+        if: steps.built.outputs.cache-hit != 'true'
+        run: tools/.ci-freeze/build.sh src/mobile built
+      - if: steps.built.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: built
+          key: app-${{ matrix.name }}-${{ matrix.ref }}
+      - name: Tap through it
+        run: tools/.ci-freeze/run.sh "$(ls -d built/*.app | head -1)"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.name }}
+          path: /tmp/ft
+          if-no-files-found: ignore
