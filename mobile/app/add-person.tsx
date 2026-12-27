@@ -344,6 +344,7 @@ export default function AddPerson() {
 									setLinkOpen(false);
 									relation.setChoice(null);
 									relation.setTo(null);
+					relation.setSecond(null);
 								}}
 								accessibilityRole="button"
 								style={{ alignSelf: "flex-start", minHeight: 44, justifyContent: "center" }}

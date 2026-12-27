@@ -250,7 +250,15 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 		if (focusId) {
 			const rel = relativesOf(graph, focusId, visible.edges);
 			const only = (ps: Person[]) => ps.filter((p) => visible.personIds.has(p.id)).map((p) => p.id);
-			const fl = focusLayout({ id: focusId, at: layout.positions[focusId] }, { parents: only(rel.parents), partners: only(rel.partners), children: only(rel.children) });
+			const fl = focusLayout({ id: focusId, at: layout.positions[focusId] }, {
+				parents: only(rel.parents),
+				partners: only(rel.partners),
+				children: only(rel.children),
+				siblings: only(rel.siblings),
+				inLawParents: only(rel.inLawParents),
+				inLawChildren: only(rel.inLawChildren),
+				others: only(rel.others),
+			});
 			const op: Record<string, number> = {};
 			for (const id of Object.keys(layout.positions)) op[id] = fl.positions[id] ? 1 : 0;
 			if (!preFocus.current) preFocus.current = { x: lx.value, y: ly.value, k: lk.value };

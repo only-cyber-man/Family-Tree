@@ -1,7 +1,7 @@
 import type { Gender, Locale, ThemePref } from "./config";
 import type { Dict, KnownRelationship } from "./en";
 import { plural, simple } from "./plural";
-import { relateWords } from "@/lib/relateWords";
+import { relateWords, webTypes } from "@/lib/relateWords";
 
 // Spanish strings. Typed as Dict, so TypeScript fails when a key is missing.
 // Neutral international Spanish, informal address ("tú").
@@ -16,6 +16,7 @@ const themes: Record<ThemePref, string> = { light: "Claro", dark: "Oscuro", syst
 
 /** Relationship types from ft_relationships_names that have a Spanish phrasing. */
 const known: Record<string, KnownRelationship> = {
+	...webTypes("es"),
 	IS_FATHER_OF: {
 		type: "Padre",
 		edge: () => "padre",
@@ -421,6 +422,9 @@ export const es: Dict = {
 		findPerson: "Buscar persona",
 		filters: "Filtros",
 		exportCalendar: "Exportar al calendario",
+		/** Toggle: people as bars as long as their lives. */
+		ages: "Edades",
+		agesHint: "Ver edades: cada barra es una vida, una línea por año",
 		zoomIn: "Acercar",
 		zoomOut: "Alejar",
 		fit: "Ajustar a la pantalla",

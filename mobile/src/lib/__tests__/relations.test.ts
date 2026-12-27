@@ -24,6 +24,15 @@ describe("relations", () => {
 		expect(relativesOf(graph, "anna").children.map((p) => p.id)).toEqual(["zofia"]);
 	});
 
+	it("keeps in-laws, former partners and friends as direct relationships", () => {
+		const people = ["me", "fil", "son", "ex", "pal", "far"].map((id) => ({ id, name: id, gender: "male" as const, birth: null, death: null }));
+		const e = (source: string, name: string, target: string) => ({ id: source + target, source, target, typeId: name, name, group: "IN-LAW" as const, bidirectional: false });
+		const g = { persons: people, byId: Object.fromEntries(people.map((x) => [x.id, x])), edges: [e("fil", "IS_FATHER_IN_LAW_TO", "me"), e("me", "IS_FATHER_IN_LAW_TO", "son"), e("ex", "IS_DIVORCED_TO", "me"), e("me", "IS_CLOSE_FRIEND_TO", "pal"), e("pal", "ROOMATE_WITH", "far")] };
+		const r = relativesOf(g, "me");
+		const ids = (list: { id: string }[]) => list.map((x) => x.id);
+		expect([ids(r.inLawParents), ids(r.inLawChildren), ids(r.others), ids(r.partners)]).toEqual([["fil"], ["son"], ["ex", "pal"], []]);
+	});
+
 	it("groups a person's rows by relationship group", () => {
 		const groups = sheetGroups(graph, "stan");
 		expect(groups.map((g) => g.group)).toEqual(["BIOLOGICAL", "IN-LAW", "IRRELEVANT"]);

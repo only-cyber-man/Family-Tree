@@ -11,15 +11,18 @@ import {
 	choicesFor,
 	linksFor,
 	readFamily,
+	secondParents,
 	SIBLING_OF,
+	suggestionKey,
 	suggestionsFor,
 	type Choice,
 	type NewLink,
 	type Suggestion,
+	withLinks,
 } from "@/lib/relate";
 import { hiddenText } from "@/lib/relateWords";
 import { Dialog } from "@/components/Dialog";
-import { AlertIcon, CalendarIcon, CameraIcon, DownloadIcon, SearchIcon } from "@/components/Icons";
+import { AlertIcon, CalendarIcon, CameraIcon, CloseIcon, DownloadIcon, SearchIcon } from "@/components/Icons";
 import { PersonAvatar } from "./PersonAvatar";
 import { useT } from "@/i18n/client";
 import s from "./treeView.module.css";
@@ -67,6 +70,8 @@ export const FindDialog = ({
 							e.preventDefault();
 							setActive((i) => Math.max(i - 1, 0));
 						} else if (e.key === "Enter" && results[active]) {
+							// Focus goes back to the button that opened this; Enter must not press it.
+							e.preventDefault();
 							onPick(results[active]);
 						}
 					}}
@@ -588,6 +593,8 @@ export const RelationshipDialog = ({
 	relationships,
 	relationshipNames,
 	initialFrom,
+	skipped,
+	onSkip,
 	onAdd,
 	onClose,
 }: {
@@ -595,6 +602,9 @@ export const RelationshipDialog = ({
 	relationships: Relationship[];
 	relationshipNames: RelationshipName[];
 	initialFrom: Node | null;
+	/** Suggestions turned down on this device, and turning one down. */
+	skipped: string[];
+	onSkip: (key: string) => void;
 	/** Saves the records; the caller shows the result and offers undo. */
 	onAdd: (links: NewLink[]) => Promise<void>;
 	onClose: () => void;
@@ -604,6 +614,8 @@ export const RelationshipDialog = ({
 	const w = t.relate;
 	const [from, setFrom] = useState<Node | null>(initialFrom);
 	const [to, setTo] = useState<Node | null>(null);
+	/** Son / daughter of: the other parent. */
+	const [second, setSecond] = useState<Node | null>(null);
 	const [choice, setChoice] = useState<Choice | null>(null);
 	/** Shared parents of two siblings the user unticked. */
 	const [off, setOff] = useState<string[]>([]);
@@ -632,8 +644,10 @@ export const RelationshipDialog = ({
 	const possible = candidates?.people.some((p) => p.id === to?.id) ?? false;
 	const target = possible && to ? family.byId.get(to.id) : undefined;
 	const all = person && picked && target ? linksFor(family, person, picked, target) : [];
-	const links = all.filter((l) => !off.includes(linkKey(l)));
-	const suggestions = useMemo(() => suggestionsFor(family, from?.id ?? null, typeNames), [family, from, typeNames]);
+	const seconds = useMemo(() => (person && target && picked === CHILD_OF ? secondParents(family, person, target) : []), [family, person, target, picked]);
+	const other = seconds.find((p) => p.id === second?.id);
+	const links = person && other ? [...all, ...linksFor(withLinks(family, all), person, CHILD_OF, other)] : all.filter((l) => !off.includes(linkKey(l)));
+	const suggestions = useMemo(() => suggestionsFor(family, from?.id ?? null, typeNames, skipped), [family, from, typeNames, skipped]);
 	const nameOf = (id: string) => byId.get(id)?.name ?? t.common.someone;
 	const typeOf = (name: string) => relationshipNames.find((n) => n.name === name);
 
@@ -673,7 +687,7 @@ export const RelationshipDialog = ({
 					<>
 						{dl.readAsSentence}{" "}
 						<em style={{ fontFamily: "var(--font-heading)" }}>
-							{`${read(from.name, picked, target?.name ?? "…", from.gender)}${target ? "." : ""}`}
+							{`${read(from.name, picked, [target?.name ?? "…", other?.name].filter(Boolean).join(" & "), from.gender)}${target ? "." : ""}`}
 						</em>
 					</>
 				) : (
@@ -706,19 +720,24 @@ export const RelationshipDialog = ({
 							const a = byId.get(x.source)!;
 							const b = byId.get(x.target)!;
 							return (
-								<button key={linkKey(x)} type="button" className={s.suggestion} disabled={!!busy} onClick={() => add([x], linkKey(x))}>
-									<span className={s.suggestionPair}>
-										<PersonAvatar node={a} size={34} fontSize={12} />
-										<PersonAvatar node={b} size={34} fontSize={12} />
-									</span>
-									<span className={s.suggestionText}>
-										<strong>{read(a.name, x.name, b.name, a.gender)}</strong>
-										<small>{reasonOf(x)}</small>
-									</span>
-									<span className={s.suggestionPlus} aria-hidden="true">
-										{busy === linkKey(x) ? <span className="spinner" /> : "+"}
-									</span>
-								</button>
+								<div key={linkKey(x)} className={s.suggestionRow}>
+									<button type="button" className={s.suggestion} disabled={!!busy} onClick={() => add([x], linkKey(x))}>
+										<span className={s.suggestionPair}>
+											<PersonAvatar node={a} size={34} fontSize={12} />
+											<PersonAvatar node={b} size={34} fontSize={12} />
+										</span>
+										<span className={s.suggestionText}>
+											<strong>{read(a.name, x.name, b.name, a.gender)}</strong>
+											<small>{reasonOf(x)}</small>
+										</span>
+										<span className={s.suggestionPlus} aria-hidden="true">
+											{busy === linkKey(x) ? <span className="spinner" /> : "+"}
+										</span>
+									</button>
+									<button type="button" className={s.suggestionSkip} title={w.dismiss} aria-label={w.dismiss} disabled={!!busy} onClick={() => onSkip(suggestionKey(x))}>
+										<CloseIcon size={14} />
+									</button>
+								</div>
 							);
 						})}
 					</section>
@@ -776,6 +795,16 @@ export const RelationshipDialog = ({
 							setTo(node);
 							setOff([]);
 						}}
+					/>
+				) : null}
+				{person && to && seconds.length > 0 ? (
+					<PersonPicker
+						key={`second|${person.id}|${to.id}`}
+						label={w.secondParent}
+						nodes={seconds.map((p) => byId.get(p.id)!)}
+						ranked
+						value={other ? second : null}
+						onChange={setSecond}
 					/>
 				) : null}
 				{picked === SIBLING_OF && person && target ? (

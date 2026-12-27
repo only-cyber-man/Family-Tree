@@ -15,6 +15,12 @@ export interface Point {
 	y: number;
 }
 
+/** A card or bar on the canvas. */
+export interface Box extends Point {
+	w: number;
+	h: number;
+}
+
 export interface Band {
 	label: string;
 	/** First year of the band; the UI formats its label per language. */
@@ -26,7 +32,7 @@ export interface Band {
 }
 
 export interface Layout {
-	positions: Map<string, Point>;
+	positions: Map<string, Box>;
 	bands: Band[];
 	width: number;
 	height: number;
@@ -40,7 +46,7 @@ export interface Layout {
  * children and partners side by side.
  */
 export const layoutTree = (nodes: Node[], relationships: Relationship[] = []): Layout => {
-	const positions = new Map<string, Point>();
+	const positions = new Map<string, Box>();
 	if (nodes.length === 0) {
 		return { positions, bands: [], width: 0, height: 0 };
 	}
@@ -80,7 +86,7 @@ export const layoutTree = (nodes: Node[], relationships: Relationship[] = []): L
 		}
 		columnBottoms[column] = y + NODE_H;
 		columnOf.set(node.id, column);
-		positions.set(node.id, { x: LEFT + column * COLUMN_PX, y });
+		positions.set(node.id, { x: LEFT + column * COLUMN_PX, y, w: NODE_W, h: NODE_H });
 	});
 
 	const bands: Band[] = [];
@@ -101,10 +107,147 @@ export const layoutTree = (nodes: Node[], relationships: Relationship[] = []): L
 	return { positions, bands, width, height };
 };
 
+/** One year in the ages view: the height of one line of text, so a one-year-old's bar holds a name. */
+export const YEAR_PX = 16;
+/** Bars are as wide as the longest name in their column. */
+const CHAR_PX = 7.4;
+const BAR_MIN = 72;
+const BAR_GAP = 28;
+const LIVES_BAND = 10;
+
+/** Whole years lived so far, or until death. */
+const yearsLived = (node: Node) => Math.max(0, node.age || 0);
+
+/** Everyone, relatives together: parents, then the person, their partners and their children, oldest first. */
+const byFamily = (nodes: Node[], relationships: Relationship[]): Node[] => {
+	const byId = new Map(nodes.map((n) => [n.id, n]));
+	const parents = new Map<string, string[]>();
+	const children = new Map<string, string[]>();
+	const others = new Map<string, string[]>();
+	const add = (map: Map<string, string[]>, key: string, value: string) => map.set(key, [...(map.get(key) ?? []), value]);
+	relationships.forEach(({ sourceNodeId: a, targetNodeId: b, relationshipName }) => {
+		const name = relationshipName?.name ?? "";
+		if (/^IS_(FATHER|MOTHER)_OF$/.test(name)) {
+			add(parents, b, a);
+			add(children, a, b);
+		} else if (/MARRIED|DIVORCED|ENGAGED|PARTNER/.test(name)) {
+			add(others, a, b);
+			add(others, b, a);
+		}
+	});
+	const oldestFirst = (list: Node[]) => [...list].sort((a, b) => a.birthDate.getTime() - b.birthDate.getTime() || a.name.localeCompare(b.name));
+	const of = (map: Map<string, string[]>, id: string) => oldestFirst((map.get(id) ?? []).flatMap((x) => byId.get(x) ?? []));
+	const seen = new Set<string>();
+	const out: Node[] = [];
+	const visit = (node: Node) => {
+		if (seen.has(node.id)) {
+			return;
+		}
+		seen.add(node.id);
+		of(parents, node.id).forEach(visit);
+		out.push(node);
+		of(others, node.id).forEach(visit);
+		of(children, node.id).forEach(visit);
+	};
+	oldestFirst(nodes).forEach(visit);
+	return out;
+};
+
+/** How far from their relatives somebody may stand to fill a gap in an existing column. */
+const NEAR_COLUMNS = 3;
+
+/**
+ * The ages view: the same vertical axis, but everybody is a bar from the year
+ * they were born, one line of text per year lived. Somebody not yet one is a
+ * line with the name under it. Bars never overlap; families stand together,
+ * and a column is shared by lives that do not touch.
+ */
+export const layoutLives = (nodes: Node[], relationships: Relationship[] = []): Layout => {
+	const positions = new Map<string, Box>();
+	if (nodes.length === 0) {
+		return { positions, bands: [], width: 0, height: 0 };
+	}
+	const baseYear = Math.min(...nodes.map((n) => n.birthDate.getFullYear()));
+	const neighbours = new Map<string, string[]>();
+	relationships.forEach((r) => {
+		neighbours.set(r.sourceNodeId, [...(neighbours.get(r.sourceNodeId) ?? []), r.targetNodeId]);
+		neighbours.set(r.targetNodeId, [...(neighbours.get(r.targetNodeId) ?? []), r.sourceNodeId]);
+	});
+	const columnOf = new Map<string, number>();
+	const columns: { width: number; taken: { from: number; to: number }[] }[] = [];
+	const topOf = (node: Node) => (node.birthDate.getFullYear() - baseYear) * YEAR_PX + TOP;
+	// The name of a baby stands under their line, so it takes a line as well.
+	const bottomOf = (node: Node) => topOf(node) + Math.max(1, yearsLived(node)) * YEAR_PX;
+	byFamily(nodes, relationships).forEach((node) => {
+		const from = topOf(node);
+		const to = bottomOf(node);
+		const near = (neighbours.get(node.id) ?? []).map((id) => columnOf.get(id)).filter((c): c is number => c !== undefined);
+		const target = near.length ? near.reduce((a, b) => a + b, 0) / near.length : columns.length - 1;
+		let column = columns.length;
+		columns.forEach(({ taken }, i) => {
+			const fits = taken.every((t) => t.to + YEAR_PX <= from || to + YEAR_PX <= t.from);
+			if (fits && Math.abs(i - target) <= NEAR_COLUMNS && (column === columns.length || Math.abs(i - target) < Math.abs(column - target))) {
+				column = i;
+			}
+		});
+		columns[column] = columns[column] ?? { width: BAR_MIN, taken: [] };
+		columns[column].taken.push({ from, to });
+		columns[column].width = Math.max(columns[column].width, Math.ceil(node.name.length * CHAR_PX) + 8);
+		columnOf.set(node.id, column);
+	});
+	const lefts: number[] = [];
+	const right = columns.reduce((x, c, i) => {
+		lefts[i] = x;
+		return x + c.width + BAR_GAP;
+	}, LEFT);
+	nodes.forEach((node) => {
+		const column = columnOf.get(node.id)!;
+		positions.set(node.id, { x: lefts[column], y: topOf(node), w: columns[column].width, h: yearsLived(node) * YEAR_PX });
+	});
+
+	const end = Math.max(...nodes.map(bottomOf));
+	const bands: Band[] = [];
+	const lastYear = baseYear + Math.ceil((end - TOP) / YEAR_PX);
+	for (let year = Math.floor(baseYear / LIVES_BAND) * LIVES_BAND, i = 0; year <= lastYear; year += LIVES_BAND, i++) {
+		bands.push({ label: `${year}`, year, span: LIVES_BAND, y: (year - baseYear) * YEAR_PX + TOP, h: LIVES_BAND * YEAR_PX, shaded: i % 2 === 0 });
+	}
+	return { positions, bands, width: right - BAR_GAP + 40, height: end + TOP };
+};
+
 export interface EdgeGeometry {
 	d: string;
 	mid: Point;
 }
+
+/**
+ * In the ages view: level with the child's birth, from the parent's bar to the
+ * top of the child's; for anyone else, across the middle of the years both lived.
+ */
+export const lifeEdgePath = (relationship: Relationship, positions: Map<string, Box>): EdgeGeometry | null => {
+	const a = positions.get(relationship.sourceNodeId);
+	const b = positions.get(relationship.targetNodeId);
+	if (!a || !b) {
+		return null;
+	}
+	const isParent = /^IS_(FATHER|MOTHER)_OF$/.test(relationship.relationshipName?.name ?? "");
+	const from = Math.max(a.y, b.y);
+	const to = Math.min(a.y + a.h, b.y + b.h);
+	const together = to >= from;
+	const aLeft = a.x <= b.x;
+	const side = (box: Box, right: boolean) => (right ? box.x + box.w : box.x);
+	const x1 = side(a, aLeft);
+	const x2 = side(b, !aLeft);
+	const level = isParent ? from + Math.min(YEAR_PX / 2, (to - from) / 2) : (from + to) / 2;
+	const y1 = together ? level : a.y < b.y ? a.y + a.h : a.y;
+	const y2 = together ? level : a.y < b.y ? b.y : b.y + b.h;
+	if (a.x === b.x) {
+		// One column, one after the other.
+		const x = a.x + a.w / 2;
+		return { d: `M${x} ${y1} L${x} ${y2}`, mid: { x, y: (y1 + y2) / 2 } };
+	}
+	const c = (x1 + x2) / 2;
+	return { d: y1 === y2 ? `M${x1} ${y1} L${x2} ${y2}` : `M${x1} ${y1} C${c} ${y1} ${c} ${y2} ${x2} ${y2}`, mid: { x: c, y: (y1 + y2) / 2 } };
+};
 
 /** Straight side-to-side for people on one row, an S-curve between generations. */
 export const edgePath = (

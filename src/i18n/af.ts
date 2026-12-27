@@ -1,7 +1,7 @@
 import type { Gender, Locale, ThemePref } from "./config";
 import type { Dict, KnownRelationship } from "./en";
 import { plural, simple } from "./plural";
-import { relateWords } from "@/lib/relateWords";
+import { relateWords, webTypes } from "@/lib/relateWords";
 
 // Afrikaans strings. Typed as Dict, so TypeScript fails when a key is missing.
 // Informal address ("jy/jou") and the everyday family register ("pa", "ma", "skoonma").
@@ -15,6 +15,7 @@ const themes: Record<ThemePref, string> = { light: "Lig", dark: "Donker", system
 
 /** Relationship types from ft_relationships_names that have an Afrikaans phrasing. */
 const known: Record<string, KnownRelationship> = {
+	...webTypes("af"),
 	IS_FATHER_OF: {
 		type: "Pa van",
 		edge: () => "pa",
@@ -419,6 +420,9 @@ export const af: Dict = {
 		findPerson: "Soek persoon",
 		filters: "Filters",
 		exportCalendar: "Voer uit na kalender",
+		/** Toggle: people as bars as long as their lives. */
+		ages: "Ouderdom",
+		agesHint: "Wys ouderdomme: elke balk is ’n lewe, een reël per jaar",
 		zoomIn: "Zoem in",
 		zoomOut: "Zoem uit",
 		fit: "Pas by skerm",

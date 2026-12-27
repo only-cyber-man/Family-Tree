@@ -6,7 +6,8 @@ import { getPocketbaseError, Node, pb } from "@/lib";
 import { useTree } from "@/lib/hooks/useTree";
 import { activeFilterCount, AGE_MAX, AGE_MIN, EMPTY_FILTERS, TreeFilters, visibleGraph } from "@/lib/filters";
 import { buildCalendar, downloadText, slugify } from "@/lib/calendar";
-import { layoutTree, NODE_H, NODE_W } from "@/lib/treeLayout";
+import { layoutLives, layoutTree } from "@/lib/treeLayout";
+import { useStored } from "@/lib/hooks/useStored";
 import { groupLabel, relationshipsOf, sentence, typeLabel } from "@/lib/relationshipStyle";
 import { LogoMark } from "@/components/Logo";
 import { UserAvatar } from "@/components/AppNav";
@@ -22,6 +23,7 @@ import {
 	CloseIcon,
 	FilterIcon,
 	FitIcon,
+	LifespanIcon,
 	LinkIcon,
 	MinusIcon,
 	PencilIcon,
@@ -219,7 +221,9 @@ export const TreeView = ({
 	const isOwner = current?.isCreator ?? false;
 
 	// Positions come from everyone, so filtering never reshuffles the canvas.
-	const layout = useMemo(() => layoutTree(nodes, relationships), [nodes, relationships]);
+	const [ages, setAges] = useStored("ft.ages", false);
+	const layout = useMemo(() => (ages ? layoutLives : layoutTree)(nodes, relationships), [ages, nodes, relationships]);
+	const [skipped, setSkipped] = useStored<string[]>(`ft.skipped.${treeId}`, []);
 	const { visibleNodes, visibleRelationships } = useMemo(
 		() => visibleGraph(nodes, relationships, filters),
 		[nodes, relationships, filters]
@@ -247,12 +251,13 @@ export const TreeView = ({
 	}, [layout]);
 
 	useEffect(() => {
-		if (current && fitted.current !== current.object.id) {
-			fitted.current = current.object.id;
+		const key = current ? `${current.object.id}|${ages}` : null;
+		if (key && fitted.current !== key) {
+			fitted.current = key;
 			// Wait a frame so the viewport has its final size.
 			requestAnimationFrame(fit);
 		}
-	}, [current, fit]);
+	}, [current, ages, fit]);
 
 	const focusOn = (node: Node) => {
 		const el = viewportRef.current;
@@ -264,8 +269,8 @@ export const TreeView = ({
 		const narrow = el.clientWidth <= 760;
 		setViewState({
 			scale: 1,
-			tx: el.clientWidth / 2 - (position.x + NODE_W / 2) - panelOffset,
-			ty: (narrow ? el.clientHeight * 0.3 : el.clientHeight / 2) - (position.y + NODE_H / 2),
+			tx: el.clientWidth / 2 - (position.x + position.w / 2) - panelOffset,
+			ty: (narrow ? el.clientHeight * 0.3 : el.clientHeight / 2) - (position.y + Math.min(position.h, el.clientHeight / 2) / 2),
 		});
 	};
 
@@ -469,6 +474,7 @@ export const TreeView = ({
 			<div className={s.stage}>
 				<TreeCanvas
 					layout={layout}
+					lives={ages}
 					nodes={visibleNodes}
 					relationships={visibleRelationships}
 					selectedNodeId={selectedNodeId}
@@ -489,8 +495,8 @@ export const TreeView = ({
 						}
 						const left = view.tx + position.x * view.scale;
 						const top = view.ty + position.y * view.scale;
-						const right = left + NODE_W * view.scale;
-						const bottom = top + NODE_H * view.scale;
+						const right = left + position.w * view.scale;
+						const bottom = top + Math.min(position.h, 64) * view.scale;
 						if (left < 0 || top < 0 || right > el.clientWidth || bottom > el.clientHeight) {
 							focusOn(node);
 						}
@@ -568,6 +574,10 @@ export const TreeView = ({
 						<button className={s.tool} onClick={() => setModal({ kind: "export" })} disabled={nodes.length === 0}>
 							<CalendarIcon />
 							<span className={s.toolLabel}>{tv.exportCalendar}</span>
+						</button>
+						<button className={`${s.tool} ${ages ? s.toolActive : ""}`} aria-pressed={ages} title={tv.agesHint} onClick={() => setAges(!ages)} disabled={nodes.length === 0}>
+							<LifespanIcon />
+							<span className={s.toolLabel}>{tv.ages}</span>
 						</button>
 					</div>
 					{chips.length > 0 ? (
@@ -711,6 +721,11 @@ export const TreeView = ({
 					relationships={relationships}
 					relationshipNames={current.relationshipNames}
 					initialFrom={modal.from}
+					skipped={skipped}
+					onSkip={(key) => {
+						setSkipped((all) => [...all.filter((k) => k !== key), key]);
+						toast(t.relate.dismissed, "success", { label: t.common.undo, fn: () => setSkipped((all) => all.filter((k) => k !== key)) });
+					}}
 					onClose={() => setModal(null)}
 					onAdd={async (links) => {
 						const added: string[] = [];

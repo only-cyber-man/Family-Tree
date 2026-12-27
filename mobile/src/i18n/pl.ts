@@ -1,6 +1,6 @@
 import type { Dict, KinGender, KinTerm, KinWord, StepMove, TypeText } from "./en";
 import { plForm } from "./plural";
-import { relateWords } from "../lib/relateWords";
+import { appTypes, relateWords, typeNoun } from "../lib/relateWords";
 
 // Polski. Typed as Dict: a missing or mistyped key does not compile.
 
@@ -223,6 +223,8 @@ export const pl: Dict = {
 		partner: "partner",
 		partners: "partnerzy",
 		children: "dzieci",
+		siblings: "rodzeństwo",
+		others: "inni",
 		exitFocus: "Zakończ skupienie",
 		search: "Szukaj",
 		filters: "Filtry",
@@ -578,6 +580,7 @@ export const pl: Dict = {
 	rel: {
 		groups: { BIOLOGICAL: "Biologiczne", "IN-LAW": "Powinowactwo", CHURCH: "Kościelne", IRRELEVANT: "Inne" },
 		types: {
+			...appTypes("pl"),
 			IS_FATHER_OF: { label: "Ojciec", sentence: () => "jest ojcem dla" },
 			IS_MOTHER_OF: { label: "Matka", sentence: () => "jest matką dla" },
 			IS_MARRIED_TO: { label: "Małżeństwo", sentence: () => "jest w związku małżeńskim z" },
@@ -683,6 +686,8 @@ export const pl: Dict = {
 			}
 		},
 		otherNoun: (typeName, farIsSource, bidirectional, g, fallbackLabel) => {
+			const known = typeNoun("pl", typeName, farIsSource, g);
+			if (known) return known;
 			const f = g === "female";
 			if (typeName === "IS_GODPARENT_OF") {
 				if (farIsSource) return f ? { nom: "chrzestna", gen: "chrzestnej" } : { nom: "chrzestny", gen: "chrzestnego" };

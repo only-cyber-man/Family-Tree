@@ -65,6 +65,8 @@ export default function TreeTab() {
 	const showPanel = personPanelMode(layout.width) === "panel";
 	// Bottom tab bar on phones; nothing at the bottom with the tablet rail.
 	const bottomInset = layout.bottomBar || insets.bottom;
+	// A focused person is centred above the collapsed person sheet, not behind it.
+	const sheetRoom = bottomInset + Math.round(((layout.height - insets.top - bottomInset) * parseFloat(tokens.mobile.sheetSnapPoints.person[0])) / 100);
 	const [panelMode, setPanelMode] = useState<"person" | "path">("person");
 	useEffect(() => setPanelMode("person"), [selectedId]);
 	const topOffset = insets.top + (online ? 8 : 40);
@@ -167,7 +169,7 @@ export default function TreeTab() {
 	const focusRel = useMemo(() => (graph && focusId && visible ? relativesOf(graph, focusId, visible.edges) : null), [graph, focusId, visible]);
 	const upTo = focusRel?.parents.filter((p) => visible?.personIds.has(p.id)).sort((a, b) => (a.gender === b.gender ? 0 : a.gender === "male" ? -1 : 1))[0];
 	const focusParts = focusRel
-		? [focusRel.parents.length ? T.tree.parents : null, focusRel.partners.length ? (focusRel.partners.length > 1 ? T.tree.partners : T.tree.partner) : null, focusRel.children.length ? T.tree.children : null].filter(Boolean).join(", ")
+		? [focusRel.parents.length ? T.tree.parents : null, focusRel.partners.length ? (focusRel.partners.length > 1 ? T.tree.partners : T.tree.partner) : null, focusRel.children.length ? T.tree.children : null, focusRel.siblings.length ? T.tree.siblings : null, focusRel.others.length + focusRel.inLawParents.length + focusRel.inLawChildren.length ? T.tree.others : null].filter(Boolean).join(", ")
 		: "";
 
 	const renderBackdrop = useCallback((p: BottomSheetBackdropProps) => <Backdrop {...p} appearsOnIndex={1} disappearsOnIndex={0} onPress={() => sheet.current?.snapToIndex(0)} />, []);
@@ -219,7 +221,7 @@ export default function TreeTab() {
 				onLongPress={owner ? nodeMenu : undefined}
 				focusId={focusId}
 				onRequestFocus={focus}
-				insets={{ top: topOffset + 60 + (chips.length ? 40 : 0), bottom: bottomInset + 70 }}
+				insets={{ top: topOffset + 60 + (chips.length ? 40 : 0), bottom: focusId && !showPanel ? sheetRoom : bottomInset + 70 }}
 				treeKey={full.tree.id}
 				onAwayChange={setAway}
 				homeId={homeId}

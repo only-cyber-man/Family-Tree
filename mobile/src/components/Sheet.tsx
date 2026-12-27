@@ -1,7 +1,7 @@
 import BottomSheet, { BottomSheetBackdrop, BottomSheetFooter, BottomSheetScrollView, type BottomSheetBackdropProps, type BottomSheetFooterProps } from "@gorhom/bottom-sheet";
-import { useRouter } from "expo-router";
-import { createContext, useCallback, useContext, useEffect, useMemo, useRef, type ReactNode } from "react";
-import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, View } from "react-native";
+import { useNavigation, useRouter } from "expo-router";
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ComponentRef, type ReactNode } from "react";
+import { Keyboard, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, View } from "react-native";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import Animated, { Easing, FadeIn, SlideInRight } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -17,6 +17,9 @@ export const SheetModeContext = createContext<"bottom" | "panel">("bottom");
 export function useSheetMode() {
 	return useContext(SheetModeContext);
 }
+
+/** Scrolls something inside the sheet to the top, e.g. a search whose results the keyboard would hide. */
+export const SheetScrollContext = createContext<(target: View | null) => void>(() => undefined);
 
 export const sheetEasing = Easing.bezier(0.2, 0.8, 0.2, 1);
 export const sheetOpenConfig = { duration: motion.slow, easing: sheetEasing };
@@ -191,11 +194,45 @@ function BottomRouteSheet({
 	const insets = useSafeAreaInsets();
 	const s = useSheetStyles();
 	const closed = useRef(false);
+	const navigation = useNavigation();
+	const list = useRef<ComponentRef<typeof BottomSheetScrollView>>(null);
+	const body = useRef<View>(null);
+	const wanted = useRef<View | null>(null);
+	const reveal = useCallback(() => {
+		if (!wanted.current || !body.current) return;
+		wanted.current.measureLayout(body.current, (_x, y) => list.current?.scrollTo({ y: Math.max(0, y - 8), animated: true }), () => undefined);
+	}, []);
+	const scrollTo = useCallback(
+		(target: View | null) => {
+			wanted.current = target;
+			reveal();
+		},
+		[reveal],
+	);
+	// Room under the content while the keyboard covers the sheet: the last field can be scrolled to the top too.
+	const [keyboard, setKeyboard] = useState(0);
+	useEffect(() => {
+		const show = Keyboard.addListener("keyboardDidShow", (e) => setKeyboard(e.endCoordinates.height));
+		const hide = Keyboard.addListener("keyboardDidHide", () => {
+			wanted.current = null;
+			setKeyboard(0);
+		});
+		return () => {
+			show.remove();
+			hide.remove();
+		};
+	}, []);
+	useEffect(() => {
+		if (!keyboard) return;
+		const id = setTimeout(reveal, 50);
+		return () => clearTimeout(id);
+	}, [keyboard, reveal]);
 	const onClose = useCallback(() => {
-		if (closed.current) return;
+		// The form may have left on its own already (Cancel, a finished save).
+		if (closed.current || !navigation.isFocused()) return;
 		closed.current = true;
 		if (router.canGoBack()) router.back();
-	}, [router]);
+	}, [router, navigation]);
 	const renderBackdrop = useCallback((p: BottomSheetBackdropProps) => <Backdrop {...p} />, []);
 	const renderFooter = useCallback(
 		(p: BottomSheetFooterProps) => (
@@ -228,8 +265,12 @@ function BottomRouteSheet({
 			>
 				{header}
 				{scroll ? (
-					<BottomSheetScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: insets.bottom + 40 + (footer ? footerHeight : 0), gap: 20 }}>
-						{children}
+					<BottomSheetScrollView ref={list} keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: insets.bottom + 40 + (footer ? footerHeight : 0) + keyboard }}>
+						<SheetScrollContext.Provider value={scrollTo}>
+							<View ref={body} collapsable={false} style={{ gap: 20 }}>
+								{children}
+							</View>
+						</SheetScrollContext.Provider>
 					</BottomSheetScrollView>
 				) : (
 					children

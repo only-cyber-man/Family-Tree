@@ -1,6 +1,6 @@
 import type { Dict, KinGender, KinTerm, KinWord, StepMove, TypeText } from "./en";
 import { form } from "./plural";
-import { relateWords } from "../lib/relateWords";
+import { appTypes, relateWords, typeNoun } from "../lib/relateWords";
 
 // Deutsch. Typed as Dict: a missing or mistyped key does not compile.
 // Register: the informal, lower-case "du" of consumer apps.
@@ -268,6 +268,8 @@ export const de: Dict = {
 		partner: "Partner",
 		partners: "Partner",
 		children: "Kinder",
+		siblings: "Geschwister",
+		others: "andere",
 		exitFocus: "Fokus beenden",
 		search: "Suchen",
 		filters: "Filter",
@@ -628,6 +630,7 @@ export const de: Dict = {
 		// The partner-kind labels (married, lives with, partner, engaged) are adjectives on purpose:
 		// the path view lower-cases them, and a lower-case noun would look misspelt.
 		types: {
+			...appTypes("de"),
 			IS_FATHER_OF: { label: "Vater", sentence: () => "ist der Vater von" },
 			IS_MOTHER_OF: { label: "Mutter", sentence: () => "ist die Mutter von" },
 			IS_MARRIED_TO: { label: "Verheiratet", sentence: () => "ist verheiratet mit" },
@@ -726,6 +729,8 @@ export const de: Dict = {
 			}
 		},
 		otherNoun: (typeName, farIsSource, bidirectional, g, fallbackLabel) => {
+			const known = typeNoun("de", typeName, farIsSource, g);
+			if (known) return known;
 			const f = g === "female";
 			if (/^IS_GOD(PARENT|FATHER|MOTHER)_OF$/.test(typeName)) {
 				if (farIsSource) return f ? { nom: "Patin", gen: "Patin" } : { nom: "Pate", gen: "Paten" };

@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { Node, Relationship } from "@/lib";
 import { isDeceased, yearsText } from "@/lib/people";
 import { edgeLabel, edgeStyle, GROUPS, GROUP_ORDER } from "@/lib/relationshipStyle";
-import { edgePath, Layout, NODE_H, NODE_W } from "@/lib/treeLayout";
+import { edgePath, Layout, lifeEdgePath, YEAR_PX } from "@/lib/treeLayout";
 import { AccountIcon } from "@/components/Icons";
 import { PersonAvatar } from "./PersonAvatar";
 import { useT } from "@/i18n/client";
@@ -31,6 +31,8 @@ export const zoomAt = (view: View, factor: number, px: number, py: number): View
 
 interface TreeCanvasProps {
 	layout: Layout;
+	/** The ages view: bars as long as the lives. */
+	lives: boolean;
 	nodes: Node[];
 	relationships: Relationship[];
 	selectedNodeId: string | null;
@@ -51,6 +53,7 @@ const DRAG_THRESHOLD = 4;
 
 export const TreeCanvas = ({
 	layout,
+	lives,
 	nodes,
 	relationships,
 	selectedNodeId,
@@ -65,6 +68,7 @@ export const TreeCanvas = ({
 	currentUserId,
 }: TreeCanvasProps) => {
 	const t = useT();
+	const pathOf = lives ? lifeEdgePath : edgePath;
 	const genderOf = new Map(nodes.map((node) => [node.id, node.gender]));
 	const pointers = useRef(new Map<number, { x: number; y: number }>());
 	const moved = useRef(0);
@@ -221,15 +225,17 @@ export const TreeCanvas = ({
 						</marker>
 					</defs>
 					{relationships.map((r) => {
-						const geometry = edgePath(r, layout.positions);
+						const geometry = pathOf(r, layout.positions);
 						if (!geometry) {
 							return null;
 						}
 						const style = edgeStyle(r.relationshipName);
 						const selected = r.id === selectedEdgeId;
 						const group = r.relationshipName?.group ?? "IRRELEVANT";
+						// Many long lines: with somebody chosen, only theirs stay bright.
+						const faded = lives && selectedNodeId && r.sourceNodeId !== selectedNodeId && r.targetNodeId !== selectedNodeId;
 						return (
-							<g key={r.id}>
+							<g key={r.id} opacity={faded ? 0.2 : undefined}>
 								<path
 									d={geometry.d}
 									fill="none"
@@ -264,8 +270,9 @@ export const TreeCanvas = ({
 					})}
 				</svg>
 				{relationships.map((r) => {
-					const geometry = edgePath(r, layout.positions);
-					if (!geometry) {
+					const geometry = pathOf(r, layout.positions);
+					// Between bars there is no room for them all.
+					if (!geometry || (lives && r.id !== selectedEdgeId)) {
 						return null;
 					}
 					return (
@@ -297,10 +304,10 @@ export const TreeCanvas = ({
 						<button
 							key={node.id}
 							type="button"
-							className={`${s.node} ${node.gender === "male" ? s.male : s.female} ${
+							className={`${lives ? (position.h > 0 ? s.life : `${s.life} ${s.newborn}`) : s.node} ${node.gender === "male" ? s.male : s.female} ${
 								selected ? s.selected : ""
 							} ${link === "you" ? s.isYou : ""}`}
-							style={{ left: position.x, top: position.y, width: NODE_W, height: NODE_H }}
+							style={{ left: position.x, top: position.y, width: position.w, height: lives ? Math.max(position.h, YEAR_PX) : position.h }}
 							aria-pressed={selected}
 							onFocus={(e) => {
 								// Keyboard focus only; a click already shows what was clicked.
@@ -316,15 +323,24 @@ export const TreeCanvas = ({
 								}
 							}}
 						>
-							<PersonAvatar node={node} size={40} fontSize={13} />
-							<span className={s.nodeText}>
-								<span className={s.nodeName}>{node.name}</span>
-								<span className={s.nodeYears}>{yearsText(node)}</span>
-							</span>
-							<span className={s.glyph} aria-hidden>
-								{node.gender === "male" ? "♂" : "♀"}
-							</span>
-							{link === "you" ? (
+							{lives ? (
+								<span className={s.lifeText}>
+									{node.name}
+									{position.h >= 2 * YEAR_PX ? <small>{yearsText(node)}</small> : null}
+								</span>
+							) : (
+								<>
+									<PersonAvatar node={node} size={40} fontSize={13} />
+									<span className={s.nodeText}>
+										<span className={s.nodeName}>{node.name}</span>
+										<span className={s.nodeYears}>{yearsText(node)}</span>
+									</span>
+									<span className={s.glyph} aria-hidden>
+										{node.gender === "male" ? "♂" : "♀"}
+									</span>
+								</>
+							)}
+							{lives ? null : link === "you" ? (
 								<span className={s.youPill} aria-hidden>
 									{t.tree.youPill}
 								</span>

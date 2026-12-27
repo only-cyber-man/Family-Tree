@@ -81,6 +81,10 @@ export interface Relatives {
 	children: Person[];
 	partners: Person[];
 	siblings: Person[];
+	/** Everyone else with a direct relationship: parents-in-law, sons- and daughters-in-law, the rest (former partners, friends, …). */
+	inLawParents: Person[];
+	inLawChildren: Person[];
+	others: Person[];
 }
 
 const uniq = (ps: (Person | undefined)[]) => {
@@ -95,6 +99,9 @@ export function relativesOf(g: Graph, id: string, edges: Edge[] = g.edges): Rela
 	const children: (Person | undefined)[] = [];
 	const partners: (Person | undefined)[] = [];
 	const siblings: (Person | undefined)[] = [];
+	const inLawParents: (Person | undefined)[] = [];
+	const inLawChildren: (Person | undefined)[] = [];
+	const others: (Person | undefined)[] = [];
 	for (const e of edges) {
 		if (e.source !== id && e.target !== id) continue;
 		const other = e.source === id ? e.target : e.source;
@@ -107,6 +114,8 @@ export function relativesOf(g: Graph, id: string, edges: Edge[] = g.edges): Rela
 		const kind = classifyName(e.name).kind;
 		if (kind === "spouse" || kind === "partner") partners.push(g.byId[other]);
 		else if (kind === "sibling") siblings.push(g.byId[other]);
+		else if (/(MOTHER|FATHER|PARENT)_IN_LAW/.test(e.name)) (e.target === id ? inLawParents : inLawChildren).push(g.byId[other]);
+		else others.push(g.byId[other]);
 	}
 	// Siblings through a shared parent, like the web's relatives.getSiblings.
 	const parentIds = new Set(uniq(parents).map((p) => p.id));
@@ -114,7 +123,7 @@ export function relativesOf(g: Graph, id: string, edges: Edge[] = g.edges): Rela
 		const pc = parentChild(e);
 		if (pc && parentIds.has(pc.parent) && pc.child !== id) siblings.push(g.byId[pc.child]);
 	}
-	return { parents: uniq(parents), children: uniq(children), partners: uniq(partners), siblings: uniq(siblings) };
+	return { parents: uniq(parents), children: uniq(children), partners: uniq(partners), siblings: uniq(siblings), inLawParents: uniq(inLawParents), inLawChildren: uniq(inLawChildren), others: uniq(others) };
 }
 
 function genderWord(gender: Gender, male: string, female: string): string {

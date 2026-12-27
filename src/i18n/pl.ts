@@ -1,7 +1,7 @@
 import type { Gender, Locale, ThemePref } from "./config";
 import type { Dict, KnownRelationship } from "./en";
 import { plural, pl as n } from "./plural";
-import { relateWords } from "@/lib/relateWords";
+import { relateWords, webTypes } from "@/lib/relateWords";
 
 // Polish strings. Typed as Dict, so TypeScript fails when a key is missing.
 
@@ -17,6 +17,7 @@ const themes: Record<ThemePref, string> = { light: "Jasny", dark: "Ciemny", syst
 
 /** Relationship types from ft_relationships_names that have a Polish phrasing. */
 const known: Record<string, KnownRelationship> = {
+	...webTypes("pl"),
 	IS_FATHER_OF: {
 		type: "Ojciec",
 		edge: () => "ojciec",
@@ -430,6 +431,9 @@ export const pl: Dict = {
 		findPerson: "Znajdź osobę",
 		filters: "Filtry",
 		exportCalendar: "Eksport do kalendarza",
+		/** Toggle: people as bars as long as their lives. */
+		ages: "Wiek",
+		agesHint: "Pokaż wiek: pasek to życie, jeden wiersz to rok",
 		zoomIn: "Przybliż",
 		zoomOut: "Oddal",
 		fit: "Dopasuj do ekranu",

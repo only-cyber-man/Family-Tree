@@ -58,6 +58,19 @@ describe("layout by birth year", () => {
 		expect(two.positions.jan.x).toBe(19);
 		expect(two.positions.maria.x).toBe(181);
 	});
+
+	it("gives everyone directly related a place of their own", () => {
+		const names = (k: string, n: number) => Array.from({ length: n }, (_, i) => k + i);
+		const rel = { parents: names("p", 2), partners: names("w", 2), children: names("c", 5), siblings: names("s", 7), inLawParents: names("ip", 2), inLawChildren: names("ic", 2), others: ["w0", ...names("o", 3)] };
+		const f = focusLayout({ id: "me", at: { x: 10, y: 20 } }, rel);
+		const points = Object.values(f.positions);
+		expect(points).toHaveLength(1 + 2 + 2 + 5 + 7 + 2 + 2 + 3);
+		// Cards are 156 x 72 at most in this view; neighbours in a stack are 95 apart.
+		points.forEach((a, i) => points.slice(i + 1).forEach((b) => expect(Math.abs(a.x - b.x) >= 160 || Math.abs(a.y - b.y) >= 90).toBe(true)));
+		expect(f.positions.s0).toEqual({ x: -160, y: 20 });
+		expect(f.positions.ip0.y).toBe(f.positions.p0.y);
+		expect(f.positions.w0.y).toBe(20);
+	});
 });
 
 describe("level of detail", () => {

@@ -1,6 +1,6 @@
 import type { Gender, Locale, ThemePref } from "./config";
 import { en as n, plural } from "./plural";
-import { relateWords } from "@/lib/relateWords";
+import { relateWords, webTypes } from "@/lib/relateWords";
 
 // English strings. This object is the source of truth: `Dict = typeof en`, and
 // pl.ts is typed as Dict, so a missing (or extra) Polish key is a TS error.
@@ -369,6 +369,9 @@ export const en = {
 		findPerson: "Find person",
 		filters: "Filters",
 		exportCalendar: "Export to calendar",
+		/** Toggle: people as bars as long as their lives. */
+		ages: "Ages",
+		agesHint: "Show ages: each bar is a life, one line per year",
 		zoomIn: "Zoom in",
 		zoomOut: "Zoom out",
 		fit: "Fit to screen",
@@ -503,8 +506,8 @@ export const en = {
 			married: "Married",
 			livesWith: "Lives with",
 		},
-		/** English reads well from the humanised database names, so none are listed. */
-		known: {} as Record<string, KnownRelationship>,
+		/** The basic ones read well from the humanised database names. */
+		known: webTypes("en") as Record<string, KnownRelationship>,
 		fallbackSentence: (from: string, phrase: string, isVerb: boolean, to: string) =>
 			`${from} ${isVerb ? "is " : ""}${phrase} ${to}`,
 		fallbackRole: (phrase: string, isVerb: boolean, firstName: string, selectedIsSource: boolean) =>

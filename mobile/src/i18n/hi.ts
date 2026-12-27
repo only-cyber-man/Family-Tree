@@ -1,6 +1,6 @@
 import type { Dict, KinGender, KinTerm, KinWord, StepMove, TypeText } from "./en";
 import { form } from "./plural";
-import { relateWords } from "../lib/relateWords";
+import { appTypes, relateWords, typeNoun } from "../lib/relateWords";
 
 // हिन्दी. Typed as Dict: a missing or mistyped key does not compile.
 //
@@ -265,6 +265,8 @@ export const hi: Dict = {
 		partner: "साथी",
 		partners: "साथी",
 		children: "बच्चे",
+		siblings: "भाई-बहन",
+		others: "अन्य",
 		exitFocus: "फ़ोकस से बाहर",
 		search: "खोजें",
 		filters: "फ़िल्टर",
@@ -631,6 +633,7 @@ export const hi: Dict = {
 		groups: { BIOLOGICAL: "ख़ून का रिश्ता", "IN-LAW": "वैवाहिक", CHURCH: "धार्मिक", IRRELEVANT: "अन्य" },
 		// `sentence` is the middle of "<A> <sentence>: <B>।", see addRel.sentenceJoin.
 		types: {
+			...appTypes("hi"),
 			IS_FATHER_OF: { label: "पिता", sentence: () => "इनके पिता हैं" },
 			IS_MOTHER_OF: { label: "माँ", sentence: () => "इनकी माँ हैं" },
 			IS_MARRIED_TO: { label: "विवाह", sentence: () => "इनसे विवाहित हैं" },
@@ -737,6 +740,8 @@ export const hi: Dict = {
 		},
 		/** `gen` holds the oblique form the chain needs before का/की/के. */
 		otherNoun: (typeName, farIsSource, bidirectional, g, fallbackLabel) => {
+			const known = typeNoun("hi", typeName, farIsSource, g);
+			if (known) return known;
 			const f = g === "female";
 			if (typeName === "IS_GODPARENT_OF") {
 				if (farIsSource) return f ? { nom: "धर्ममाता", gen: "धर्ममाता" } : { nom: "धर्मपिता", gen: "धर्मपिता" };

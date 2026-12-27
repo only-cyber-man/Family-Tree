@@ -1,6 +1,6 @@
 import type { Dict, KinGender, KinTerm, KinWord, StepMove, TypeText } from "./en";
 import { form } from "./plural";
-import { relateWords } from "../lib/relateWords";
+import { appTypes, relateWords, typeNoun } from "../lib/relateWords";
 
 // Português do Brasil. Typed as Dict: a missing or mistyped key does not compile.
 
@@ -234,6 +234,8 @@ export const pt: Dict = {
 		partner: "parceiro",
 		partners: "parceiros",
 		children: "filhos",
+		siblings: "irmãos",
+		others: "outros",
 		exitFocus: "Sair do foco",
 		search: "Buscar",
 		filters: "Filtros",
@@ -590,6 +592,7 @@ export const pt: Dict = {
 	rel: {
 		groups: { BIOLOGICAL: "Biológicas", "IN-LAW": "Afinidade", CHURCH: "Religiosas", IRRELEVANT: "Outras" },
 		types: {
+			...appTypes("pt"),
 			IS_FATHER_OF: { label: "Pai", sentence: () => "é pai de" },
 			IS_MOTHER_OF: { label: "Mãe", sentence: () => "é mãe de" },
 			IS_MARRIED_TO: { label: "Cônjuge", sentence: (g) => gw(g, "é casado com", "é casada com") },
@@ -709,6 +712,8 @@ export const pt: Dict = {
 			}
 		},
 		otherNoun: (typeName, farIsSource, bidirectional, g, fallbackLabel) => {
+			const known = typeNoun("pt", typeName, farIsSource, g);
+			if (known) return known;
 			const f = g === "female";
 			const same = (s: string) => ({ nom: s, gen: s });
 			if (typeName === "IS_GODPARENT_OF") return same(farIsSource ? (f ? "madrinha" : "padrinho") : f ? "afilhada" : "afilhado");

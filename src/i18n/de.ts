@@ -1,7 +1,7 @@
 import type { Gender, Locale, ThemePref } from "./config";
 import type { Dict, KnownRelationship } from "./en";
 import { plural, simple } from "./plural";
-import { relateWords } from "@/lib/relateWords";
+import { relateWords, webTypes } from "@/lib/relateWords";
 
 // Deutsch. Typed as Dict, so TypeScript fails when a key is missing.
 // Register: the informal, lower-case "du" of consumer apps.
@@ -15,6 +15,7 @@ const themes: Record<ThemePref, string> = { light: "Hell", dark: "Dunkel", syste
 
 /** Relationship types from ft_relationships_names that have a German phrasing. */
 const known: Record<string, KnownRelationship> = {
+	...webTypes("de"),
 	IS_FATHER_OF: {
 		type: "Vater",
 		edge: () => "Vater",
@@ -417,6 +418,9 @@ export const de: Dict = {
 		findPerson: "Person finden",
 		filters: "Filter",
 		exportCalendar: "In den Kalender exportieren",
+		/** Toggle: people as bars as long as their lives. */
+		ages: "Alter",
+		agesHint: "Alter zeigen: jeder Balken ist ein Leben, eine Zeile pro Jahr",
 		zoomIn: "Vergrößern",
 		zoomOut: "Verkleinern",
 		fit: "An den Bildschirm anpassen",

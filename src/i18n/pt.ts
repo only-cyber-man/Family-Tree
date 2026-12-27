@@ -1,7 +1,7 @@
 import type { Gender, Locale, ThemePref } from "./config";
 import type { Dict, KnownRelationship } from "./en";
 import { plural, simple } from "./plural";
-import { relateWords } from "@/lib/relateWords";
+import { relateWords, webTypes } from "@/lib/relateWords";
 
 // Brazilian Portuguese strings. Typed as Dict, so TypeScript fails when a key is missing.
 
@@ -16,6 +16,7 @@ const themes: Record<ThemePref, string> = { light: "Claro", dark: "Escuro", syst
 
 /** Relationship types from ft_relationships_names that have a Portuguese phrasing. */
 const known: Record<string, KnownRelationship> = {
+	...webTypes("pt"),
 	IS_FATHER_OF: {
 		type: "Pai",
 		edge: () => "pai",
@@ -420,6 +421,9 @@ export const pt: Dict = {
 		findPerson: "Buscar pessoa",
 		filters: "Filtros",
 		exportCalendar: "Exportar para o calendário",
+		/** Toggle: people as bars as long as their lives. */
+		ages: "Idades",
+		agesHint: "Mostrar idades: cada barra é uma vida, uma linha por ano",
 		zoomIn: "Ampliar",
 		zoomOut: "Reduzir",
 		fit: "Ajustar à tela",

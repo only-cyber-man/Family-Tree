@@ -1,6 +1,6 @@
 import type { Dict, KinGender, KinTerm, KinWord, StepMove, TypeText } from "./en";
 import { form } from "./plural";
-import { relateWords } from "../lib/relateWords";
+import { appTypes, relateWords, typeNoun } from "../lib/relateWords";
 
 // Français (France). Typed as Dict: a missing or mistyped key does not compile.
 // Register: "vous" throughout. French typography: a no-break space (U+00A0)
@@ -243,6 +243,8 @@ export const fr: Dict = {
 		partner: "partenaire",
 		partners: "partenaires",
 		children: "enfants",
+		siblings: "fratrie",
+		others: "autres",
 		exitFocus: "Quitter la vue centrée",
 		search: "Rechercher",
 		filters: "Filtres",
@@ -602,6 +604,7 @@ export const fr: Dict = {
 	rel: {
 		groups: { BIOLOGICAL: "Biologique", "IN-LAW": "Par alliance", CHURCH: "Religieux", IRRELEVANT: "Autres" },
 		types: {
+			...appTypes("fr"),
 			IS_FATHER_OF: { label: "Père", sentence: () => "est le père de" },
 			IS_MOTHER_OF: { label: "Mère", sentence: () => "est la mère de" },
 			IS_MARRIED_TO: { label: "Mariage", sentence: (g) => gw(g, "est marié avec", "est mariée avec") },
@@ -698,6 +701,8 @@ export const fr: Dict = {
 			}
 		},
 		otherNoun: (typeName, farIsSource, bidirectional, g, fallbackLabel) => {
+			const known = typeNoun("fr", typeName, farIsSource, g);
+			if (known) return known;
 			const f = g === "female";
 			const same = (nom: string) => ({ nom, gen: nom });
 			if (typeName === "IS_GODPARENT_OF") return same(farIsSource ? (f ? "marraine" : "parrain") : f ? "filleule" : "filleul");

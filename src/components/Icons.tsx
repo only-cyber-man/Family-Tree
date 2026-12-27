@@ -122,6 +122,13 @@ export const DownloadIcon = ({ size = 16, ...p }: IconProps) => (
 	</svg>
 );
 
+/** Lives of different lengths. */
+export const LifespanIcon = ({ size = 18, ...p }: IconProps) => (
+	<svg {...base(size, p, 2)}>
+		<path d="M5 3v18M12 7v14M19 13v8" />
+	</svg>
+);
+
 export const FitIcon = ({ size = 18, ...p }: IconProps) => (
 	<svg {...base(size, p, 2)}>
 		<path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3" />

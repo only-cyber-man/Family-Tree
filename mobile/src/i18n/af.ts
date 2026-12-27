@@ -1,6 +1,6 @@
 import type { Dict, KinGender, KinTerm, KinWord, StepMove, TypeText } from "./en";
 import { form } from "./plural";
-import { relateWords } from "../lib/relateWords";
+import { appTypes, relateWords, typeNoun } from "../lib/relateWords";
 
 // Afrikaans (South Africa). Typed as Dict: a missing or mistyped key does not compile.
 // Informal address ("jy/jou") and the everyday family register ("ma", "pa", "ouma",
@@ -227,6 +227,8 @@ export const af: Dict = {
 		partner: "lewensmaat",
 		partners: "lewensmaats",
 		children: "kinders",
+		siblings: "broers en susters",
+		others: "ander",
 		exitFocus: "Verlaat fokus",
 		search: "Soek",
 		filters: "Filters",
@@ -583,6 +585,7 @@ export const af: Dict = {
 	rel: {
 		groups: { BIOLOGICAL: "Biologies", "IN-LAW": "Aangetroud", CHURCH: "Kerklik", IRRELEVANT: "Ander" },
 		types: {
+			...appTypes("af"),
 			IS_FATHER_OF: { label: "Pa van", sentence: () => "is die pa van" },
 			IS_MOTHER_OF: { label: "Ma van", sentence: () => "is die ma van" },
 			IS_MARRIED_TO: { label: "Getroud met", sentence: () => "is getroud met" },
@@ -682,6 +685,8 @@ export const af: Dict = {
 			}
 		},
 		otherNoun: (typeName, farIsSource, bidirectional, g, fallbackLabel) => {
+			const known = typeNoun("af", typeName, farIsSource, g);
+			if (known) return known;
 			const f = g === "female";
 			const same = (s: string) => ({ nom: s, gen: s });
 			if (typeName === "IS_GODPARENT_OF") return same(farIsSource ? (f ? "peetma" : "peetpa") : f ? "peetdogter" : "peetseun");

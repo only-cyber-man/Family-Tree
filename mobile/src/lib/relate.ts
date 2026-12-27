@@ -40,11 +40,20 @@ export const SIBLING_OF = "SIBLING_OF";
 const FATHER = "IS_FATHER_OF";
 const MOTHER = "IS_MOTHER_OF";
 const MARRIED = "IS_MARRIED_TO";
+const DIVORCED = "IS_DIVORCED_TO";
 const COUPLE = [MARRIED, "IS_ENGAGED_TO", "IS_PARTNER_OF"];
+/** Couples and former couples: rules out blood relations. */
+const EVER_COUPLE = [...COUPLE, DIVORCED];
 const TOGETHER = [...COUPLE, "LIVES_WITH"];
 
 /** The order they are offered in. */
-const ORDER = [CHILD_OF, FATHER, MOTHER, MARRIED, SIBLING_OF, "IS_PARTNER_OF", "IS_ENGAGED_TO", "LIVES_WITH", "IS_STEPPARENT_OF", "IS_GODPARENT_OF", "IS_FRIEND_OF"];
+const ORDER = [CHILD_OF, FATHER, MOTHER, MARRIED, SIBLING_OF, "IS_PARTNER_OF", "IS_ENGAGED_TO", DIVORCED, "LIVES_WITH", "IS_FATHER_IN_LAW_TO", "IS_MOTHER_IN_LAW_TO", "IS_STEPPARENT_OF", "IS_GODPARENT_OF", "IS_CLOSE_FRIEND_TO", "IS_FRIEND_OF", "ROOMATE_WITH"];
+
+const isInLaw = (choice: Choice) => /(FATHER|MOTHER|PARENT)_IN_LAW_(TO|OF)$/.test(choice);
+
+/** Types are data, so whose they are is read from the name: IS_FATHER_IN_LAW_TO is a man's. */
+const genderOf = (choice: Choice): Sex | null =>
+	/(FATHER|HUSBAND|BROTHER|UNCLE|NEPHEW|SON)(_|$)/.test(choice) ? "male" : /(MOTHER|WIFE|SISTER|AUNT|NIECE|DAUGHTER)(_|$)/.test(choice) ? "female" : null;
 
 /** The youngest a parent can be, in years. */
 export const MIN_PARENT_AGE = 12;
@@ -60,9 +69,10 @@ const MIN_ADULT_AGE = 14;
  * dates     - the birth or death dates rule it out
  * taken     - the child already has a father (or mother)
  * family    - they are already related in a way that rules it out
- * gender    - a woman as a father, a man as a mother
+ * spouse    - an in-law who cannot be a parent of the spouse in the tree
+ * gender    - a woman as a father, a man as a mother-in-law
  */
-export type Reason = "same" | "duplicate" | "dates" | "taken" | "family" | "gender";
+export type Reason = "same" | "duplicate" | "dates" | "taken" | "family" | "spouse" | "gender";
 
 type Slot = "father" | "mother";
 const slotOf = (p: RelPerson): Slot => (p.gender === "male" ? "father" : "mother");
@@ -74,25 +84,38 @@ export interface Family {
 	links: RelLink[];
 	parents: Map<string, Map<string, Slot>>;
 	children: Map<string, Set<string>>;
+	/** Couples today, without the divorced. */
 	couples: Map<string, Set<string>>;
+	/** Everyone who is or was a couple. */
+	everCouples: Map<string, Set<string>>;
 	today: Day;
 }
 
 export const readFamily = (people: RelPerson[], links: RelLink[], today: Day): Family => {
-	const f: Family = { people, byId: new Map(people.map((p) => [p.id, p])), links, parents: new Map(), children: new Map(), couples: new Map(), today };
+	const f: Family = { people, byId: new Map(people.map((p) => [p.id, p])), links, parents: new Map(), children: new Map(), couples: new Map(), everCouples: new Map(), today };
 	const add = (map: Map<string, Set<string>>, key: string, value: string) => map.set(key, (map.get(key) ?? new Set<string>()).add(value));
+	const divorced = new Set(links.filter((l) => l.name === DIVORCED).flatMap((l) => [`${l.source}|${l.target}`, `${l.target}|${l.source}`]));
 	for (const { source, target, name } of links) {
 		if (name === FATHER || name === MOTHER) {
 			f.parents.set(target, (f.parents.get(target) ?? new Map<string, Slot>()).set(source, name === FATHER ? "father" : "mother"));
 			add(f.children, source, target);
 		} else if (TOGETHER.includes(name)) {
 			// LIVES_WITH is a couple only when it can be one; a child can live with a parent.
-			add(f.couples, source, target);
-			add(f.couples, target, source);
+			if (!divorced.has(`${source}|${target}`)) {
+				add(f.couples, source, target);
+				add(f.couples, target, source);
+			}
+		}
+		if (EVER_COUPLE.includes(name)) {
+			add(f.everCouples, source, target);
+			add(f.everCouples, target, source);
 		}
 	}
 	return f;
 };
+
+/** The same family with a few more relationships. */
+export const withLinks = (f: Family, more: RelLink[]): Family => readFamily(f.people, [...f.links, ...more], f.today);
 
 const parentIds = (f: Family, id: string) => Array.from(f.parents.get(id)?.keys() ?? []);
 const childIds = (f: Family, id: string) => Array.from(f.children.get(id) ?? []);
@@ -136,6 +159,8 @@ const gap = (older: RelPerson, younger: RelPerson) => (older.birth && younger.bi
 const livedTogether = (a: RelPerson, b: RelPerson) =>
 	!((a.death && b.birth && at(a.death) < at(b.birth)) || (b.death && a.birth && at(b.death) < at(a.birth)));
 
+const isCouple = (f: Family, a: string, b: string) => linked(f, a, b, COUPLE) && !linked(f, a, b, [DIVORCED]);
+
 const oldEnough = (f: Family, p: RelPerson) => !p.birth || at(p.death ?? f.today) - at(p.birth) >= MIN_ADULT_AGE;
 
 const datesAllowParent = (parent: RelPerson, child: RelPerson) => {
@@ -163,7 +188,7 @@ const whyNotParent = (f: Family, parent: RelPerson, child: RelPerson): Reason | 
 	if (
 		directLine(f, parent.id, child.id) ||
 		shareParent(f, parent.id, child.id) ||
-		linked(f, parent.id, child.id, [...COUPLE, "IS_STEPPARENT_OF", "IS_GODPARENT_OF"])
+		linked(f, parent.id, child.id, [...EVER_COUPLE, "IS_STEPPARENT_OF", "IS_GODPARENT_OF", "IS_FATHER_IN_LAW_TO", "IS_MOTHER_IN_LAW_TO"])
 	) {
 		return "family";
 	}
@@ -185,7 +210,7 @@ const siblingLinks = (f: Family, a: RelPerson, b: RelPerson): NewLink[] | Reason
 	if (a.id === b.id) {
 		return "same";
 	}
-	if (directLine(f, a.id, b.id) || linked(f, a.id, b.id, [...COUPLE, "IS_STEPPARENT_OF"])) {
+	if (directLine(f, a.id, b.id) || linked(f, a.id, b.id, [...EVER_COUPLE, "IS_STEPPARENT_OF", "IS_FATHER_IN_LAW_TO", "IS_MOTHER_IN_LAW_TO"])) {
 		return "family";
 	}
 	const links: NewLink[] = [];
@@ -217,6 +242,26 @@ const siblingLinks = (f: Family, a: RelPerson, b: RelPerson): NewLink[] | Reason
 	return shared ? "duplicate" : blocked ?? [];
 };
 
+/** A parent-in-law is a parent of the husband or wife, when that one is in the tree. */
+const whyNotInLaw = (f: Family, from: RelPerson, to: RelPerson): Reason | null => {
+	const age = from.birth ? at(from.death ?? f.today) - at(from.birth) : null;
+	// Old enough to have a child who is old enough to have a partner.
+	if ((age !== null && age < MIN_PARENT_AGE + MIN_ADULT_AGE) || !oldEnough(f, to)) {
+		return "dates";
+	}
+	const already = f.links.some((l) => l.source === to.id && l.target === from.id && isInLaw(l.name));
+	if (already || directLine(f, from.id, to.id) || shareParent(f, from.id, to.id) || linked(f, from.id, to.id, [...EVER_COUPLE, "IS_STEPPARENT_OF"])) {
+		return "family";
+	}
+	const spouses = Array.from(f.everCouples.get(to.id) ?? []).flatMap((id) => f.byId.get(id) ?? []);
+	const possible = spouses.some((s) => {
+		const why = whyNotParent(f, from, s);
+		// A parent-in-law record with the spouse's own parent is what we want.
+		return why === null || why === "duplicate";
+	});
+	return spouses.length === 0 || possible ? null : "spouse";
+};
+
 /** Null when `from` can be `choice` to `to`; otherwise why not. */
 export const whyNot = (f: Family, from: RelPerson, choice: Choice, to: RelPerson): Reason | null => {
 	if (from.id === to.id) {
@@ -232,18 +277,25 @@ export const whyNot = (f: Family, from: RelPerson, choice: Choice, to: RelPerson
 	if (choice === FATHER || choice === MOTHER) {
 		return choice === parentType(from) ? whyNotParent(f, from, to) : "gender";
 	}
+	const only = genderOf(choice);
+	if (only && only !== from.gender) {
+		return "gender";
+	}
 	if (linked(f, from.id, to.id, [choice])) {
 		return "duplicate";
+	}
+	if (isInLaw(choice)) {
+		return whyNotInLaw(f, from, to);
 	}
 	if (!livedTogether(from, to)) {
 		return "dates";
 	}
-	if (COUPLE.includes(choice)) {
+	if (EVER_COUPLE.includes(choice)) {
 		if (directLine(f, from.id, to.id) || shareParent(f, from.id, to.id)) {
 			return "family";
 		}
-		// Partners get engaged, the engaged marry; a married couple does not go back.
-		if (choice !== MARRIED && linked(f, from.id, to.id, [MARRIED])) {
+		// Partners get engaged, the engaged marry; a married couple does not go back, but can divorce.
+		if (choice !== MARRIED && choice !== DIVORCED && linked(f, from.id, to.id, [MARRIED])) {
 			return "duplicate";
 		}
 		return oldEnough(f, from) && oldEnough(f, to) ? null : "dates";
@@ -252,7 +304,7 @@ export const whyNot = (f: Family, from: RelPerson, choice: Choice, to: RelPerson
 		return "dates";
 	}
 	if (choice === "IS_STEPPARENT_OF") {
-		return directLine(f, from.id, to.id) || shareParent(f, from.id, to.id) || linked(f, from.id, to.id, COUPLE) ? "family" : null;
+		return directLine(f, from.id, to.id) || shareParent(f, from.id, to.id) || linked(f, from.id, to.id, EVER_COUPLE) ? "family" : null;
 	}
 	if (choice === "IS_GODPARENT_OF") {
 		const years = gap(from, to);
@@ -302,7 +354,7 @@ const score = (f: Family, a: RelPerson, choice: Choice, b: RelPerson): number =>
 	const partners = Array.from(f.couples.get(a.id) ?? []);
 	if (choice === CHILD_OF || choice === FATHER || choice === MOTHER) {
 		const [parent, child] = choice === CHILD_OF ? [b, a] : [a, b];
-		const mates = Array.from(f.couples.get(parent.id) ?? []);
+		const mates = [...Array.from(f.couples.get(parent.id) ?? []), ...Array.from(f.everCouples.get(parent.id) ?? [])];
 		const viaPartner = mates.some((m) => f.parents.get(child.id)?.has(m)) ? 3 : 0;
 		// Siblings of the child who already have this parent.
 		const viaSibling = parentIds(f, child.id).some((p) => childIds(f, p).some((c) => f.parents.get(c)?.has(parent.id))) ? 3 : 0;
@@ -311,7 +363,17 @@ const score = (f: Family, a: RelPerson, choice: Choice, b: RelPerson): number =>
 	if (choice === SIBLING_OF) {
 		return sameName * 1.5 + loose + (shareParent(f, a.id, b.id) ? 3 : 0) + (parentIds(f, b.id).length || parentIds(f, a.id).length ? 0.5 : 0) + 1.5 * near(gap(a, b), 0, 20);
 	}
+	if (choice === DIVORCED) {
+		return (isCouple(f, a.id, b.id) ? 5 : 0) + (childIds(f, a.id).some((c) => f.parents.get(c)?.has(b.id)) ? 4 : 0) + (a.gender !== b.gender ? 0.3 : 0) + 2 * near(gap(a, b), 0, 18);
+	}
+	if (isInLaw(choice)) {
+		const spouses = Array.from(f.everCouples.get(b.id) ?? []);
+		return (spouses.some((x) => f.parents.get(x)?.has(a.id)) ? 5 : 0) + (spouses.length ? 1 : 0) + near(gap(a, b), 28, 25);
+	}
 	if (TOGETHER.includes(choice)) {
+		if (linked(f, a.id, b.id, [DIVORCED])) {
+			return -1;
+		}
 		const child = childIds(f, a.id).some((c) => f.parents.get(c)?.has(b.id)) ? 4 : 0;
 		const already = partners.includes(b.id) ? 3 : 0;
 		const free = f.couples.get(b.id)?.size ? 0 : 0.8;
@@ -349,6 +411,10 @@ export const candidatesFor = (f: Family, from: RelPerson, choice: Choice): Candi
 	return { people: people.map((x) => x.person), hidden };
 };
 
+/** Who else can be a parent of `child` once `first` is one, most likely first. */
+export const secondParents = (f: Family, child: RelPerson, first: RelPerson): RelPerson[] =>
+	whyNotParent(f, first, child) ? [] : candidatesFor(withLinks(f, [{ source: first.id, target: child.id, name: parentType(first) }]), child, CHILD_OF).people;
+
 export interface Suggestion extends NewLink {
 	/**
 	 * couple   - `source` and `via` are a couple, and `via` is the other parent
@@ -359,14 +425,18 @@ export interface Suggestion extends NewLink {
 	via: string;
 }
 
-/** Relationships that follow from the tree and are still missing, for one person or for everyone. */
-export const suggestionsFor = (f: Family, id: string | null, typeNames: string[], limit = 3): Suggestion[] => {
+/** The same for A-B and B-A when the relationship goes both ways; also remembers what the user turned down. */
+export const suggestionKey = (s: NewLink) => (s.name === MARRIED ? `${s.name}|${[s.source, s.target].sort().join("|")}` : `${s.name}|${s.source}|${s.target}`);
+
+/** Relationships that follow from the tree and are still missing, for one person or for everyone; never the `skipped` ones. */
+export const suggestionsFor = (f: Family, id: string | null, typeNames: string[], skipped: string[] = [], limit = 3): Suggestion[] => {
 	const known = new Set(typeNames);
+	const skip = new Set(skipped);
 	const found = new Map<string, Suggestion & { rank: number }>();
 	const put = (s: Suggestion, rank: number) => {
-		const key = s.name === MARRIED ? `${s.name}|${[s.source, s.target].sort().join("|")}` : `${s.name}|${s.source}|${s.target}`;
+		const key = suggestionKey(s);
 		const old = found.get(key);
-		if (known.has(s.name) && (id === null || s.source === id || s.target === id) && (!old || old.rank < rank)) {
+		if (!skip.has(key) && known.has(s.name) && (id === null || s.source === id || s.target === id) && (!old || old.rank < rank)) {
 			found.set(key, { ...s, rank });
 		}
 	};
@@ -386,16 +456,16 @@ export const suggestionsFor = (f: Family, id: string | null, typeNames: string[]
 				if (sibling !== child.id) {
 					parentIds(f, sibling)
 						.filter((p) => p !== parent)
-						.forEach((p) => offerParent(p, child.id, "siblings", sibling, linked(f, p, parent, COUPLE) ? 4 : 2));
+						.forEach((p) => offerParent(p, child.id, "siblings", sibling, isCouple(f, p, parent) ? 4 : 2));
 				}
 			}
 			f.links
-				.filter((l) => COUPLE.includes(l.name) && (l.source === parent || l.target === parent))
+				.filter((l) => COUPLE.includes(l.name) && (l.source === parent || l.target === parent) && isCouple(f, l.source, l.target))
 				.forEach((l) => offerParent(l.source === parent ? l.target : l.source, child.id, "couple", parent, l.name === MARRIED ? 3 : 1.5));
 		}
 		const father = parentIn(f, child.id, "father");
 		const mother = parentIn(f, child.id, "mother");
-		if (father && mother && !linked(f, father, mother, TOGETHER)) {
+		if (father && mother && !linked(f, father, mother, [...TOGETHER, DIVORCED])) {
 			const [a, b] = [f.byId.get(father), f.byId.get(mother)];
 			if (a && b && !whyNot(f, a, MARRIED, b)) {
 				put({ source: father, target: mother, name: MARRIED, why: "child", via: child.id }, 1);

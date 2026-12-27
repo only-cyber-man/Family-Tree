@@ -1,7 +1,7 @@
 import type { Gender, Locale, ThemePref } from "./config";
 import type { Dict, KnownRelationship } from "./en";
 import { plural, simple } from "./plural";
-import { relateWords } from "@/lib/relateWords";
+import { relateWords, webTypes } from "@/lib/relateWords";
 
 // हिन्दी. Typed as Dict, so TypeScript fails when a key is missing.
 // Respectful "आप", everyday vocabulary with the usual loanwords, danda "।" as the full stop.
@@ -22,6 +22,7 @@ const themes: Record<ThemePref, string> = { light: "हल्की", dark: "ग
  * Both names are known here, so the sentences are verb-final: "Jan, Anna के पिता हैं".
  */
 const known: Record<string, KnownRelationship> = {
+	...webTypes("hi"),
 	IS_FATHER_OF: {
 		type: "पिता",
 		edge: () => "पिता",
@@ -425,6 +426,9 @@ export const hi: Dict = {
 		findPerson: "किसी को खोजें",
 		filters: "फ़िल्टर",
 		exportCalendar: "कैलेंडर में एक्सपोर्ट करें",
+		/** Toggle: people as bars as long as their lives. */
+		ages: "उम्र",
+		agesHint: "उम्र दिखाएँ: हर पट्टी एक जीवन है, हर पंक्ति एक साल",
 		zoomIn: "ज़ूम इन",
 		zoomOut: "ज़ूम आउट",
 		fit: "स्क्रीन में फ़िट करें",

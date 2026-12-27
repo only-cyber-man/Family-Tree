@@ -3,7 +3,7 @@ import { useMemo, useRef, useState } from "react";
 import { Pressable, StyleSheet, View } from "react-native";
 import { firstName, yearsLabel } from "../lib/format";
 import { newRecordId } from "../lib/ids";
-import { candidatesFor, choicesFor, linksFor, SIBLING_OF, whyNot, type Choice, type Family, type NewLink, type RelPerson } from "../lib/relate";
+import { candidatesFor, CHILD_OF, choicesFor, linksFor, secondParents, SIBLING_OF, withLinks, whyNot, type Choice, type Family, type NewLink, type RelPerson } from "../lib/relate";
 import { choiceGlyph, choiceGroup, choiceLabel, choiceVerb } from "../lib/relating";
 import { hiddenText } from "../lib/relateWords";
 import type { CalendarDate, Graph, Person, RelationshipGroup, RelationshipNameRecord } from "../lib/types";
@@ -25,6 +25,10 @@ export interface RelationDraft {
 	choices: Choice[];
 	/** Everything "Add" will save; empty while the choice is incomplete. */
 	links: NewLink[];
+	/** Son / daughter of: the other parent, and who that can be (most likely first). */
+	second: Person | undefined;
+	seconds: Person[];
+	setSecond: (id: string | null) => void;
 	/** Siblings only: the parents they will share, before any is unticked. */
 	shared: NewLink[];
 	off: ReadonlySet<string>;
@@ -43,12 +47,18 @@ const keyOf = (l: NewLink) => `${l.source}|${l.target}|${l.name}`;
 export function useRelationDraft(family: Family | null, from: RelPerson | undefined, types: RelationshipNameRecord[], graph: Graph | null, initialTo?: string): RelationDraft {
 	const [choice, setChoiceRaw] = useState<Choice | null>(null);
 	const [to, setTo] = useState<string | null>(initialTo ?? null);
+	const [second, setSecond] = useState<string | null>(null);
 	const [off, setOff] = useState<ReadonlySet<string>>(new Set());
 	const choices = useMemo(() => (family && from ? choicesFor(family, from, types.map((x) => x.name)) : []), [family, from, types]);
 	const picked = choice && choices.includes(choice) ? choice : null;
 	const target = to ? graph?.byId[to] : undefined;
 	const valid = family && from && target && picked && !whyNot(family, from, picked, target) ? target : undefined;
 	const all = useMemo(() => (family && from && valid && picked ? linksFor(family, from, picked, valid) : []), [family, from, valid, picked]);
+	const seconds = useMemo(
+		() => (family && from && valid && graph && picked === CHILD_OF ? secondParents(family, from, valid).flatMap((p) => graph.byId[p.id] ?? []) : []),
+		[family, from, valid, graph, picked],
+	);
+	const other = seconds.find((p) => p.id === second);
 	return {
 		from,
 		choice: picked,
@@ -56,7 +66,10 @@ export function useRelationDraft(family: Family | null, from: RelPerson | undefi
 		to: picked ? valid : target,
 		dropped: picked && !valid ? target : undefined,
 		choices,
-		links: all.filter((l) => picked !== SIBLING_OF || !off.has(keyOf(l))),
+		links: other && family && from ? [...all, ...linksFor(withLinks(family, all), from, CHILD_OF, other)] : all.filter((l) => picked !== SIBLING_OF || !off.has(keyOf(l))),
+		second: other,
+		seconds,
+		setSecond,
 		shared: picked === SIBLING_OF ? all : [],
 		off,
 		setChoice: (c) => {
@@ -104,7 +117,7 @@ export function RelationSentence({ draft, fromName }: { draft: RelationDraft; fr
 				{draft.choice && draft.from ? choiceVerb(draft.choice, draft.from.gender, T) : T.addRel.isRelatedTo}
 				{T.addRel.sentenceJoin}
 				<Text serif size={17} weight={600}>
-					{draft.to?.name ?? "…"}
+					{[draft.to?.name ?? "…", draft.second?.name].filter(Boolean).join(" & ")}
 				</Text>
 				{draft.to ? "." : null}
 			</Text>
@@ -159,6 +172,13 @@ export function RelationFields({ draft, family, graph, types, today, pictures }:
 				{dropped ? <Text variant="caption">{dropped}</Text> : null}
 				<PersonPicker inSheet ranked={!!choice} persons={persons} missing={missing} value={draft.to?.id ?? null} onChange={draft.setTo} today={today} pictures={pictures} limit={5} />
 			</View>
+
+			{draft.seconds.length ? (
+				<View style={{ gap: 6 }}>
+					<Text variant="label">{T.relate.secondParent}</Text>
+					<PersonPicker inSheet ranked persons={draft.seconds} value={draft.second?.id ?? null} onChange={(id) => draft.setSecond(id === draft.second?.id ? null : id)} today={today} pictures={pictures} limit={3} />
+				</View>
+			) : null}
 
 			{choice === SIBLING_OF && draft.to ? (
 				draft.shared.length === 0 ? (

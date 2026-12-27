@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { Pressable, StyleSheet, View } from "react-native";
 import { Gesture, GestureDetector } from "react-native-gesture-handler";
-import Animated, { FadeInDown, FadeOutDown, runOnJS, useAnimatedStyle, useSharedValue, withTiming } from "react-native-reanimated";
+import Animated, { runOnJS, useAnimatedStyle, useSharedValue, withTiming } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useToast } from "../store/toast";
 import { useTheme } from "../theme/useTheme";
@@ -16,13 +16,17 @@ export function ToastHost({ bottomOffset }: { bottomOffset?: number }) {
 	const layout = useLayout();
 	const dismiss = useToast((s) => s.dismiss);
 	const x = useSharedValue(0);
+	// A plain fade instead of entering / exiting: a message can be replaced at the very moment a sheet is removed.
+	const shown = useSharedValue(0);
 
 	useEffect(() => {
 		x.value = 0;
+		shown.value = 0;
 		if (!current) return;
+		shown.value = withTiming(1, { duration: 220 });
 		const id = setTimeout(() => dismiss(current.id), current.duration);
 		return () => clearTimeout(id);
-	}, [current, dismiss, x]);
+	}, [current, dismiss, x, shown]);
 
 	const pan = Gesture.Pan()
 		.activeOffsetX([-10, 10])
@@ -35,7 +39,7 @@ export function ToastHost({ bottomOffset }: { bottomOffset?: number }) {
 				if (current) runOnJS(dismiss)(current.id);
 			} else x.value = withTiming(0, { duration: 150 });
 		});
-	const style = useAnimatedStyle(() => ({ transform: [{ translateX: x.value }], opacity: 1 - Math.min(1, Math.abs(x.value) / 300) }));
+	const style = useAnimatedStyle(() => ({ transform: [{ translateX: x.value }, { translateY: (1 - shown.value) * 24 }], opacity: shown.value * (1 - Math.min(1, Math.abs(x.value) / 300)) }));
 
 	if (!current) return null;
 	const dot = current.tone === "error" ? "#E07B71" : current.tone === "success" ? "#6FB08A" : t.c.accent;
@@ -44,8 +48,6 @@ export function ToastHost({ bottomOffset }: { bottomOffset?: number }) {
 			<GestureDetector gesture={pan}>
 				<Animated.View
 					key={current.id}
-					entering={FadeInDown.duration(220)}
-					exiting={FadeOutDown.duration(150)}
 					accessibilityRole="alert"
 					accessibilityLiveRegion="polite"
 					style={[

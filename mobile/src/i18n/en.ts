@@ -1,6 +1,6 @@
 import type { Lang } from "./index";
 import { enForm } from "./plural";
-import { relateWords } from "../lib/relateWords";
+import { appTypes, relateWords, typeNoun } from "../lib/relateWords";
 
 // English strings. This object is the source of truth: `Dict = typeof en`, and
 // pl.ts is typed as Dict, so a missing or mistyped Polish key is a TS error.
@@ -224,6 +224,8 @@ export const en = {
 		partner: "partner",
 		partners: "partners",
 		children: "children",
+		siblings: "siblings",
+		others: "others",
 		exitFocus: "Exit focus",
 		search: "Search",
 		filters: "Filters",
@@ -584,6 +586,7 @@ export const en = {
 	rel: {
 		groups: { BIOLOGICAL: "Biological", "IN-LAW": "In-law", CHURCH: "Church", IRRELEVANT: "Other" } as Record<string, string>,
 		types: {
+			...appTypes("en"),
 			IS_FATHER_OF: { label: "Father of", sentence: () => "is father of" },
 			IS_MOTHER_OF: { label: "Mother of", sentence: () => "is mother of" },
 			IS_MARRIED_TO: { label: "Married to", sentence: () => "is married to" },
@@ -681,6 +684,8 @@ export const en = {
 		},
 		/** Noun for the far end of an "other" edge. */
 		otherNoun: (typeName: string, farIsSource: boolean, bidirectional: boolean, g: KinGender, fallbackLabel: string): { nom: string; gen: string } => {
+			const known = typeNoun("en", typeName, farIsSource, g);
+			if (known) return known;
 			const word = fallbackLabel.replace(/ (of|to|with)$/, "").toLowerCase();
 			if (farIsSource || bidirectional) return { nom: word, gen: word };
 			if (typeName === "IS_GODPARENT_OF" || /god(parent|mother|father)/.test(word)) return { nom: "godchild", gen: "godchild" };

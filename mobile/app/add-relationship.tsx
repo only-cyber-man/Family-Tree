@@ -1,7 +1,7 @@
 import { useLocalSearchParams, useRouter } from "expo-router";
-import { Plus } from "lucide-react-native";
+import { Check, Plus, X } from "lucide-react-native";
 import { useMemo, useRef, useState } from "react";
-import { ActivityIndicator, Pressable, StyleSheet, View } from "react-native";
+import { ActivityIndicator, Keyboard, Pressable, StyleSheet, View } from "react-native";
 import { Avatar } from "../src/components/Avatar";
 import { Notice, OfflineWriteHint, SaveFailed, saveErrorMessage } from "../src/components/Feedback";
 import { PersonPicker } from "../src/components/PersonPicker";
@@ -10,11 +10,11 @@ import { RouteSheet, SheetHeader } from "../src/components/Sheet";
 import { Text } from "../src/components/Text";
 import { useCanWrite, useGraph, useIsOwner, usePictures, useToday } from "../src/hooks/useTreeData";
 import { yearsLabel } from "../src/lib/format";
-import { errorMessage } from "../src/lib/errors";
-import { suggestionsFor, type Suggestion } from "../src/lib/relate";
+import { suggestionKey, suggestionsFor, type Suggestion } from "../src/lib/relate";
 import { familyOf, suggestionReason } from "../src/lib/relating";
 import { typeSentence } from "../src/lib/relations";
 import { haptics } from "../src/services/haptics";
+import { useSettings } from "../src/store/settings";
 import { toast } from "../src/store/toast";
 import { useTree } from "../src/store/tree";
 import { tokens } from "../src/theme/tokens";
@@ -38,7 +38,7 @@ export default function AddRelationship() {
 	// cannot redirect the write.
 	const boundTree = useRef<string | null>(full?.tree.id ?? null);
 	if (!boundTree.current && full) boundTree.current = full.tree.id;
-	const [saveError, setSaveError] = useState<string | null>(null);
+	const [failed, setFailed] = useState<{ message: string; retry: () => void } | null>(null);
 	const pictures = usePictures();
 	const today = useToday();
 	const owner = useIsOwner();
@@ -46,6 +46,10 @@ export default function AddRelationship() {
 	const [pickFrom, setPickFrom] = useState(!params.from);
 	const [busy, setBusy] = useState(false);
 	const [adding, setAdding] = useState<string | null>(null);
+	/** The last one-tap change, shown in the form itself: on an iPhone the sheet covers toasts. */
+	const [done, setDone] = useState<{ text: string; undo: () => Promise<void> | void } | null>(null);
+	const skipped = useSettings((s) => (full ? s.skipped[full.tree.id] : undefined));
+	const setSkipped = useSettings((s) => s.setSkipped);
 	const close = () => (router.canGoBack() ? router.back() : router.replace("/"));
 
 	const types = useMemo(() => full?.relationshipNames ?? [], [full]);
@@ -53,50 +57,78 @@ export default function AddRelationship() {
 	const fromP = from ? graph?.byId[from] : undefined;
 	const draft = useRelationDraft(family, fromP, types, graph, params.to);
 	const records = useLinkRecords(types);
-	const suggestions = useMemo(() => (family ? suggestionsFor(family, from, types.map((x) => x.name)) : []), [family, from, types]);
+	const suggestions = useMemo(() => (family ? suggestionsFor(family, from, types.map((x) => x.name), skipped) : []), [family, from, types, skipped]);
 	const treeId = () => boundTree.current ?? useTree.getState().full?.tree.id ?? null;
 
-	const save = async () => {
+	/**
+	 * Saves the records one by one. If it stops halfway, "Try again" carries on
+	 * with exactly the ones left, whatever the form shows by then.
+	 */
+	const write = async (list: ReturnType<typeof records>, what: "form" | string, after: () => void) => {
+		setFailed(null);
+		if (what === "form") setBusy(true);
+		else setAdding(what);
+		let saved = 0;
+		try {
+			for (const record of list) {
+				await addRelationship(record);
+				saved++;
+			}
+			haptics.success();
+			after();
+		} catch (e) {
+			haptics.error();
+			setFailed({ message: saveErrorMessage(e, T.save.theRelationship), retry: () => write(list.slice(saved), what, after) });
+		} finally {
+			setBusy(false);
+			setAdding(null);
+		}
+	};
+
+	const save = () => {
 		if (!draft.links.length || busy || adding) return;
 		const tree = treeId();
 		if (!tree) {
 			haptics.error();
-			setSaveError(T.save.noTree);
+			setFailed({ message: T.save.noTree, retry: () => setFailed(null) });
 			return;
 		}
-		setSaveError(null);
-		setBusy(true);
-		try {
-			for (const record of records(draft.links, tree)) await addRelationship(record);
-			haptics.success();
-			toast(T.addRel.added, "success");
+		write(records(draft.links, tree), "form", () => {
+			Keyboard.dismiss();
 			close();
-		} catch (e) {
-			// Save failed: the form stays open with the choices intact.
-			haptics.error();
-			setSaveError(saveErrorMessage(e, T.save.theRelationship));
-		} finally {
-			setBusy(false);
-		}
+			// After the sheet is gone: nothing else moves while it is being removed.
+			setTimeout(() => toast(T.addRel.added, "success"), 350);
+		});
 	};
 
 	/** One tap: saved at once, with Undo; the sheet stays open for the next one. */
-	const accept = async (s: Suggestion) => {
+	const accept = (s: Suggestion) => {
 		const tree = treeId();
 		const [record] = tree ? records([s], tree) : [];
 		if (!record || busy || adding) return;
-		setSaveError(null);
-		setAdding(record.id);
+		write([record], suggestionKey(s), () => setDone({ text: T.addRel.added, undo: () => removeRelationship(record.id, record.tree) }));
+	};
+
+	/** Never suggested again, on this phone. */
+	const dismiss = (s: Suggestion) => {
+		const tree = full!.tree.id;
+		const key = suggestionKey(s);
+		haptics.select();
+		setSkipped(tree, key, true);
+		setDone({ text: T.relate.dismissed, undo: () => setSkipped(tree, key, false) });
+	};
+
+	const undo = async () => {
+		if (!done || adding || busy) return;
+		setAdding("undo");
 		try {
-			await addRelationship(record);
-			haptics.success();
-			toast(T.addRel.added, "success", {
-				label: T.common.undo,
-				onPress: () => removeRelationship(record.id, record.tree).catch((e) => toast(errorMessage(e, T), "error")),
-			});
+			await done.undo();
+			setFailed(null);
+			setDone(null);
 		} catch (e) {
+			// The Undo button itself is the retry.
 			haptics.error();
-			toast(saveErrorMessage(e, T.save.theRelationship), "error");
+			setFailed({ message: saveErrorMessage(e, T.save.theRelationship), retry: () => setFailed(null) });
 		} finally {
 			setAdding(null);
 		}
@@ -114,9 +146,22 @@ export default function AddRelationship() {
 		<RouteSheet
 			snapPoints={tokens.mobile.sheetSnapPoints.addPerson as unknown as string[]}
 			header={<SheetHeader title={T.addRel.title} onCancel={close} action={T.common.add} onAction={save} busy={busy} actionDisabled={!draft.links.length || !!adding || !canWrite} />}
-			notice={saveError ? <SaveFailed message={saveError} onRetry={save} busy={busy || !canWrite} /> : null}
+			notice={failed ? <SaveFailed message={failed.message} onRetry={failed.retry} busy={busy || !canWrite} /> : null}
 		>
 			<OfflineWriteHint />
+			{done ? (
+				<View style={[styles.done, { backgroundColor: t.c.surface2 }]} accessibilityLiveRegion="polite">
+					<Check size={18} color={t.c.primary} strokeWidth={2.5} />
+					<Text size={14} weight={600} style={{ flex: 1 }}>
+						{done.text}
+					</Text>
+					<Pressable onPress={undo} disabled={!!adding || busy} hitSlop={12} accessibilityRole="button">
+						<Text size={14} weight={700} color={t.c.accent}>
+							{T.common.undo}
+						</Text>
+					</Pressable>
+				</View>
+			) : null}
 			{suggestions.length ? (
 				<View style={{ gap: 8 }}>
 					<View style={{ gap: 2 }}>
@@ -126,39 +171,43 @@ export default function AddRelationship() {
 					{suggestions.map((s) => {
 						const a = graph.byId[s.source];
 						const b = graph.byId[s.target];
-						const key = `${s.source}|${s.target}|${s.name}`;
+						const key = suggestionKey(s);
 						return (
-							<Pressable
-								key={key}
-								onPress={() => accept(s)}
-								disabled={!canWrite || busy || !!adding}
-								accessibilityRole="button"
-								accessibilityLabel={`${T.common.add}: ${a.name} ${typeSentence(s.name, a.gender, T)}${T.addRel.sentenceJoin}${b.name}. ${suggestionReason(s, graph, T)}`}
-								style={({ pressed }) => [styles.suggestion, { borderColor: t.c.border, backgroundColor: pressed ? t.c.accentSoft : t.c.bg, opacity: canWrite ? 1 : 0.5 }]}
-							>
-								<View style={styles.pair}>
-									<Avatar name={a.name} gender={a.gender} size={36} uri={pictures[a.id]} deceased={!!a.death} />
-									<View style={{ marginLeft: -12 }}>
-										<Avatar name={b.name} gender={b.gender} size={36} uri={pictures[b.id]} deceased={!!b.death} />
+							<View key={key} style={[styles.suggestion, { borderColor: t.c.border, backgroundColor: t.c.bg, opacity: canWrite ? 1 : 0.5 }]}>
+								<Pressable
+									onPress={() => accept(s)}
+									disabled={!canWrite || busy || !!adding}
+									accessibilityRole="button"
+									accessibilityLabel={`${T.common.add}: ${a.name} ${typeSentence(s.name, a.gender, T)}${T.addRel.sentenceJoin}${b.name}. ${suggestionReason(s, graph, T)}`}
+									style={({ pressed }) => [styles.accept, pressed && { backgroundColor: t.c.accentSoft }]}
+								>
+									<View style={styles.pair}>
+										<Avatar name={a.name} gender={a.gender} size={36} uri={pictures[a.id]} deceased={!!a.death} />
+										<View style={{ marginLeft: -12 }}>
+											<Avatar name={b.name} gender={b.gender} size={36} uri={pictures[b.id]} deceased={!!b.death} />
+										</View>
 									</View>
-								</View>
-								<View style={{ flex: 1, gap: 2 }}>
-									<Text size={15} style={{ lineHeight: 20 }}>
-										<Text size={15} weight={600}>
-											{a.name}
-										</Text>{" "}
-										{typeSentence(s.name, a.gender, T)}
-										{T.addRel.sentenceJoin}
-										<Text size={15} weight={600}>
-											{b.name}
+									<View style={{ flex: 1, gap: 2 }}>
+										<Text size={15} style={{ lineHeight: 20 }}>
+											<Text size={15} weight={600}>
+												{a.name}
+											</Text>{" "}
+											{typeSentence(s.name, a.gender, T)}
+											{T.addRel.sentenceJoin}
+											<Text size={15} weight={600}>
+												{b.name}
+											</Text>
 										</Text>
-									</Text>
-									<Text variant="caption">{suggestionReason(s, graph, T)}</Text>
-								</View>
-								<View style={[styles.plus, { backgroundColor: t.c.accentSoft }]}>
-									{adding ? <ActivityIndicator size="small" color={t.c.accent} /> : <Plus size={18} color={t.c.accent} strokeWidth={2.5} />}
-								</View>
-							</Pressable>
+										<Text variant="caption">{suggestionReason(s, graph, T)}</Text>
+									</View>
+									<View style={[styles.plus, { backgroundColor: t.c.accentSoft }]}>
+										{adding === key ? <ActivityIndicator size="small" color={t.c.accent} /> : <Plus size={18} color={t.c.accent} strokeWidth={2.5} />}
+									</View>
+								</Pressable>
+								<Pressable onPress={() => dismiss(s)} disabled={busy || !!adding} accessibilityRole="button" accessibilityLabel={T.relate.dismiss} style={({ pressed }) => [styles.dismiss, { borderLeftColor: t.c.border }, pressed && { backgroundColor: t.c.surface2 }]}>
+									<X size={16} color={t.c.ink3} strokeWidth={2} />
+								</Pressable>
+							</View>
 						);
 					})}
 				</View>
@@ -206,7 +255,10 @@ export default function AddRelationship() {
 }
 
 const styles = StyleSheet.create({
-	suggestion: { borderWidth: 1, borderRadius: 14, padding: 12, flexDirection: "row", alignItems: "center", gap: 12 },
+	suggestion: { borderWidth: 1, borderRadius: 14, flexDirection: "row", overflow: "hidden" },
+	accept: { flex: 1, padding: 12, flexDirection: "row", alignItems: "center", gap: 12 },
+	dismiss: { width: 44, borderLeftWidth: 1, alignItems: "center", justifyContent: "center" },
+	done: { flexDirection: "row", alignItems: "center", gap: 10, borderRadius: 12, paddingHorizontal: 14, minHeight: 48 },
 	pair: { flexDirection: "row" },
 	plus: { width: 32, height: 32, borderRadius: 16, alignItems: "center", justifyContent: "center" },
 	selected: { height: 56, borderWidth: 1, borderRadius: 12, paddingHorizontal: 12, flexDirection: "row", alignItems: "center", gap: 12 },

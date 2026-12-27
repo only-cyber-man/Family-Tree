@@ -1,5 +1,5 @@
 import { Check, Search } from "lucide-react-native";
-import { useMemo, useState } from "react";
+import { useContext, useMemo, useRef, useState } from "react";
 import { View } from "react-native";
 import { yearsLabel } from "../lib/format";
 import { searchPersons } from "../lib/search";
@@ -8,6 +8,7 @@ import { useTheme } from "../theme/useTheme";
 import { Avatar } from "./Avatar";
 import { Row } from "./List";
 import { Text } from "./Text";
+import { SheetScrollContext } from "./Sheet";
 import { TextField } from "./TextField";
 import { useT } from "../i18n";
 
@@ -44,6 +45,9 @@ export function PersonPicker({
 	const t = useTheme();
 	const T = useT();
 	const [q, setQ] = useState("");
+	const box = useRef<View>(null);
+	const scrollTo = useContext(SheetScrollContext);
+	const reveal = () => scrollTo(box.current);
 	const pool = useMemo(() => persons.filter((p) => !exclude?.includes(p.id)), [persons, exclude]);
 	const results = useMemo(() => {
 		if (q.trim()) return searchPersons(pool, q, limit).map((m) => m.person);
@@ -57,12 +61,17 @@ export function PersonPicker({
 		return searchPersons(missing.map((m) => m.person), q, 2).map((m) => texts.get(m.person.id)!);
 	}, [q, missing]);
 	return (
-		<View style={{ gap: 8 }}>
+		<View ref={box} collapsable={false} style={{ gap: 8 }}>
 			<TextField
 				label={label}
 				inSheet={inSheet}
 				value={q}
-				onChangeText={setQ}
+				onChangeText={(text) => {
+					setQ(text);
+					reveal();
+				}}
+				// Once the keyboard is up: the results are below the field.
+				onFocus={() => setTimeout(reveal, 350)}
 				placeholder={placeholder ?? T.common.searchByName}
 				autoCorrect={false}
 				autoCapitalize="words"

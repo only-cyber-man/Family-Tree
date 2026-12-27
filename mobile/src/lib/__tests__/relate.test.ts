@@ -1,7 +1,7 @@
 import { readFileSync } from "fs";
 import { join } from "path";
-import { candidatesFor, CHILD_OF, choicesFor, linksFor, readFamily, SIBLING_OF, suggestionsFor, whyNot, type RelLink, type RelPerson } from "../relate";
-import { hiddenText, relateWords } from "../relateWords";
+import { candidatesFor, CHILD_OF, choicesFor, linksFor, readFamily, secondParents, SIBLING_OF, suggestionKey, suggestionsFor, whyNot, type RelLink, type RelPerson } from "../relate";
+import { appTypes, hiddenText, relateWords, typeNoun, webTypes } from "../relateWords";
 
 const TYPES = ["IS_FATHER_OF", "IS_MOTHER_OF", "IS_MARRIED_TO", "LIVES_WITH", "IS_PARTNER_OF", "IS_ENGAGED_TO", "IS_GODPARENT_OF", "IS_FRIEND_OF", "IS_STEPPARENT_OF"];
 const today = { year: 2026, month: 12, day: 24 };
@@ -188,4 +188,93 @@ it("handles a large tree quickly", () => {
 	for (const c of choicesFor(f, many[900], TYPES)) candidatesFor(f, many[900], c);
 	suggestionsFor(f, null, TYPES);
 	expect(Date.now() - start).toBeLessThan(1500);
+});
+
+describe("the types of the live database", () => {
+	const LIVE = ["IS_FATHER_OF", "IS_MOTHER_OF", "IS_MARRIED_TO", "IS_DIVORCED_TO", "IS_FATHER_IN_LAW_TO", "IS_MOTHER_IN_LAW_TO", "IS_CLOSE_FRIEND_TO", "ROOMATE_WITH"];
+	const FIL = "IS_FATHER_IN_LAW_TO";
+	const MIL = "IS_MOTHER_IN_LAW_TO";
+	const X = "IS_DIVORCED_TO";
+
+	it("never offers a man's role to a woman or the other way round", () => {
+		for (const x of people) {
+			const mine = choicesFor(fam(), x, LIVE);
+			expect(mine).not.toContain(x.gender === "male" ? MIL : FIL);
+			expect(mine).not.toContain(x.gender === "male" ? M : F);
+		}
+		expect(why("ewa", FIL, "adam")).toBe("gender");
+		expect(why("jan", MIL, "adam")).toBe("gender");
+		// Any other gendered type somebody may add to the database.
+		expect(why("ewa", "IS_UNCLE_OF", "kid")).toBe("gender");
+		expect(why("ewa", "IS_GODFATHER_OF", "kid")).toBe("gender");
+		expect(why("jan", "IS_GODMOTHER_OF", "kid")).toBe("gender");
+	});
+
+	it("accepts as a parent-in-law only somebody who can be a parent of the spouse", () => {
+		const f = fam([...base, l("anna", W, "adam")]);
+		expect(why("jan", FIL, "adam", f)).toBeNull();
+		expect(why("ewa", MIL, "adam", f)).toBeNull();
+		// Anna already has a father.
+		expect(why("opa", FIL, "adam", f)).toBe("spouse");
+		expect(why("jan", FIL, "anna", f)).toBe("family");
+		expect(why("piotr", FIL, "ewa", fam())).toBe("spouse");
+		expect(why("jan", FIL, "kid", fam())).toBe("dates");
+		expect(candidatesFor(f, byId.jan, FIL).people[0].id).toBe("adam");
+	});
+
+	it("does not marry off a divorced couple", () => {
+		const parents = [l("jan", F, "anna"), l("ewa", M, "anna")];
+		expect(suggestionsFor(fam(parents), null, LIVE)).toContainEqual(expect.objectContaining({ name: W }));
+		for (const links of [[...parents, l("jan", X, "ewa")], [...parents, l("ewa", X, "jan")], [...parents, l("jan", W, "ewa"), l("jan", X, "ewa")]]) {
+			expect(suggestionsFor(fam(links), null, LIVE).filter((s) => s.name === W)).toEqual([]);
+		}
+		const f = fam([...parents, l("jan", X, "ewa")]);
+		expect(why("jan", W, "ewa", f)).toBeNull();
+		expect(candidatesFor(f, byId.jan, W).people[0].id).not.toBe("ewa");
+		// Nor is the former partner offered as a parent because of "the couple".
+		expect(suggestionsFor(fam([l("jan", W, "ewa"), l("jan", X, "ewa"), l("jan", F, "anna")]), null, LIVE)).toEqual([]);
+	});
+
+	it("lets the married divorce, and nobody else in the family", () => {
+		expect(why("jan", X, "ewa")).toBeNull();
+		expect(why("jan", X, "anna")).toBe("family");
+		expect(why("anna", X, "piotr")).toBe("family");
+		expect(candidatesFor(fam(), byId.jan, X).people[0].id).toBe("ewa");
+	});
+
+	it("drops a suggestion for good once it is turned down", () => {
+		const links = [l("jan", F, "anna"), l("ewa", M, "anna"), l("jan", F, "piotr")];
+		const all = suggestionsFor(fam(links), null, LIVE);
+		expect(all.length).toBeGreaterThan(1);
+		const left = suggestionsFor(fam(links), null, LIVE, [suggestionKey(all[0])]);
+		expect(left).toEqual(all.slice(1));
+		expect(suggestionKey(l("a", W, "b"))).toBe(suggestionKey(l("b", W, "a")));
+		expect(suggestionKey(l("a", F, "b"))).not.toBe(suggestionKey(l("b", F, "a")));
+	});
+
+	it("offers the other parent, the partner first", () => {
+		const baby = p("baby", "female", "1999");
+		const f = fam(base, [p("other", "female", "1970")]);
+		const list = secondParents(f, baby, byId.jan);
+		expect(list[0].id).toBe("ewa");
+		expect(list.every((x) => x.gender === "female")).toBe(true);
+		expect(secondParents(f, baby, byId.adam)).toEqual([]);
+	});
+
+	it("has words for each of them in every language", () => {
+		for (const lang of Object.keys(relateWords) as (keyof typeof relateWords)[]) {
+			for (const name of LIVE.slice(3)) {
+				const app = appTypes(lang)[name];
+				const web = webTypes(lang)[name];
+				for (const sex of ["male", "female"] as const) {
+					const texts = [app.label, app.sentence(sex), app.role(sex), app.inverseRole(sex), web.type, web.edge(sex), web.role(true, sex), web.role(false, sex), typeNoun(lang, name, true, sex)!.gen];
+					expect(texts.every((x) => x && !x.includes("/") && !x.includes("undefined"))).toBe(true);
+					expect(web.sentence("Jan", "Ewa", sex)).toMatch(/Jan.*Ewa/);
+				}
+			}
+		}
+		expect(typeNoun("pl", FIL, true, "male")).toEqual({ nom: "teść", gen: "teścia" });
+		expect(typeNoun("pl", FIL, false, "female")).toEqual({ nom: "synowa", gen: "synowej" });
+		expect(typeNoun("pl", F, true, "male")).toBeUndefined();
+	});
 });

@@ -25,6 +25,8 @@ interface SettingsState {
 	 */
 	meByTree: Record<string, string>;
 	reminders: ReminderSettings;
+	/** Relationship suggestions turned down, per tree (suggestionKey in lib/relate.ts). */
+	skipped: Record<string, string[]>;
 	/** Occasional messages from Family Tree (push). */
 	tips: boolean;
 	/** Record id of this phone's push address, while it is on the server. */
@@ -42,6 +44,7 @@ interface SettingsState {
 	setActiveTree: (id: string | null) => void;
 	setMe: (treeId: string, nodeId: string | null) => void;
 	setReminders: (patch: Partial<ReminderSettings>) => void;
+	setSkipped: (treeId: string, key: string, on: boolean) => void;
 	setTips: (on: boolean) => void;
 	setPushId: (id: string | null) => void;
 	setLastLogin: (login: string | null) => void;
@@ -56,6 +59,7 @@ export const useSettings = create<SettingsState>()(
 			onboardingDone: false,
 			activeTreeId: null,
 			meByTree: {},
+			skipped: {},
 			reminders: { enabled: false, birthdays: true, remembrance: true, roundEarly: false },
 			tips: true,
 			pushId: null,
@@ -67,6 +71,7 @@ export const useSettings = create<SettingsState>()(
 					accountId: null,
 					lastLogin: null,
 					meByTree: {},
+					skipped: {},
 					tips: true,
 					pushId: null,
 					reminders: { ...s.reminders, enabled: false },
@@ -83,6 +88,11 @@ export const useSettings = create<SettingsState>()(
 					return { meByTree };
 				}),
 			setReminders: (patch) => set((s) => ({ reminders: { ...s.reminders, ...patch } })),
+			setSkipped: (treeId, key, on) =>
+				set((s) => {
+					const rest = (s.skipped[treeId] ?? []).filter((k) => k !== key);
+					return { skipped: { ...s.skipped, [treeId]: on ? [...rest, key] : rest } };
+				}),
 			setTips: (tips) => set({ tips }),
 			setPushId: (pushId) => set({ pushId }),
 			setLastLogin: (lastLogin) => set({ lastLogin }),

@@ -1,7 +1,7 @@
 import type { Gender, Locale, ThemePref } from "./config";
 import type { Dict, KnownRelationship } from "./en";
 import { plural, simple } from "./plural";
-import { relateWords } from "@/lib/relateWords";
+import { relateWords, webTypes } from "@/lib/relateWords";
 
 // Français (France). Typed as Dict, so TypeScript fails when a key is missing.
 // Register: "vous" throughout. French typography: a no-break space before
@@ -20,6 +20,7 @@ const arriere = (level: number) => "arrière-".repeat(level);
 
 /** Relationship types from ft_relationships_names that have a French phrasing. */
 const known: Record<string, KnownRelationship> = {
+	...webTypes("fr"),
 	IS_FATHER_OF: {
 		type: "Père",
 		edge: () => "père",
@@ -425,6 +426,9 @@ export const fr: Dict = {
 		findPerson: "Rechercher une personne",
 		filters: "Filtres",
 		exportCalendar: "Exporter vers le calendrier",
+		/** Toggle: people as bars as long as their lives. */
+		ages: "Âges",
+		agesHint: "Afficher les âges : chaque barre est une vie, une ligne par an",
 		zoomIn: "Zoom avant",
 		zoomOut: "Zoom arrière",
 		fit: "Ajuster à l’écran",

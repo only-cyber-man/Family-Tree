@@ -1,6 +1,6 @@
 import type { Dict, KinGender, KinTerm, KinWord, StepMove, TypeText } from "./en";
 import { form } from "./plural";
-import { relateWords } from "../lib/relateWords";
+import { appTypes, relateWords, typeNoun } from "../lib/relateWords";
 
 // Español. Typed as Dict: a missing or mistyped key does not compile.
 // Neutral international Spanish, informal address ("tú").
@@ -228,6 +228,8 @@ export const es: Dict = {
 		partner: "pareja",
 		partners: "parejas",
 		children: "hijos",
+		siblings: "hermanos",
+		others: "otros",
 		exitFocus: "Salir del enfoque",
 		search: "Buscar",
 		filters: "Filtros",
@@ -582,6 +584,7 @@ export const es: Dict = {
 	rel: {
 		groups: { BIOLOGICAL: "Biológicas", "IN-LAW": "Afinidad", CHURCH: "Religiosas", IRRELEVANT: "Otras" },
 		types: {
+			...appTypes("es"),
 			IS_FATHER_OF: { label: "Padre", sentence: () => "es padre de" },
 			IS_MOTHER_OF: { label: "Madre", sentence: () => "es madre de" },
 			IS_MARRIED_TO: { label: "Matrimonio", sentence: (g) => gw(g, "está casado con", "está casada con") },
@@ -708,6 +711,8 @@ export const es: Dict = {
 			}
 		},
 		otherNoun: (typeName, farIsSource, bidirectional, g, fallbackLabel) => {
+			const known = typeNoun("es", typeName, farIsSource, g);
+			if (known) return known;
 			const same = (word: string) => ({ nom: word, gen: word });
 			if (typeName === "IS_GODPARENT_OF") return same(farIsSource ? gw(g, "padrino", "madrina") : gw(g, "ahijado", "ahijada"));
 			if (typeName === "IS_FRIEND_OF") return same(gw(g, "amigo", "amiga"));

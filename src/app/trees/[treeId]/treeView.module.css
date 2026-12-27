@@ -151,6 +151,38 @@
 	color: var(--ink);
 }
 
+/* Ages view: one line of text per year, so no padding and no border that adds height. */
+.life {
+	position: absolute;
+	box-sizing: border-box;
+	padding: 0;
+	cursor: pointer;
+	text-align: center;
+	font: inherit;
+	color: var(--ink);
+	border-radius: 3px;
+	transition: box-shadow 0.15s, background 0.15s;
+}
+
+.lifeText {
+	position: absolute;
+	inset: 0;
+	display: block;
+	overflow: visible;
+	font-size: 12.5px;
+	font-weight: 700;
+	line-height: 16px;
+	white-space: nowrap;
+}
+
+.lifeText small {
+	display: block;
+	font-size: 11px;
+	font-weight: 500;
+	line-height: 16px;
+	color: var(--ink2);
+}
+
 .male {
 	background: var(--male-fill);
 	border: 2px solid var(--male-border);
@@ -190,6 +222,44 @@
 .selected {
 	border: 3px solid var(--accent);
 	box-shadow: var(--shadow-md);
+}
+
+.life.male,
+.life.female {
+	border: 0;
+	box-shadow: inset 0 0 0 1.5px var(--life);
+}
+
+.life.male {
+	--life: var(--male-border);
+}
+
+.life.female {
+	--life: var(--female-border);
+}
+
+.life.isYou {
+	box-shadow: inset 0 0 0 1.5px var(--life), 0 0 0 2px var(--bg), 0 0 0 4px var(--accent);
+}
+
+.life.selected,
+.life.isYou.selected {
+	box-shadow: 0 0 0 3px var(--accent), var(--shadow-md);
+}
+
+/* Not yet one: only the line of the birth year, with the name below it. */
+.life.newborn {
+	background: none;
+	border-radius: 0;
+	box-shadow: inset 0 2px 0 var(--life);
+}
+
+.life.newborn .lifeText {
+	top: 2px;
+}
+
+.life.newborn.selected {
+	box-shadow: inset 0 3px 0 var(--accent);
 }
 
 /* The person linked to the signed-in account: an accent ring set off from the
@@ -1060,7 +1130,32 @@
 	color: var(--ink3);
 }
 
+.suggestionRow {
+	display: flex;
+	align-items: stretch;
+	gap: 6px;
+}
+
+.suggestionSkip {
+	flex: none;
+	width: 36px;
+	border: 1px solid var(--border);
+	border-radius: 12px;
+	background: transparent;
+	color: var(--ink3);
+	display: grid;
+	place-items: center;
+	cursor: pointer;
+}
+
+.suggestionSkip:hover:not(:disabled) {
+	background: var(--surface2);
+	color: var(--ink);
+}
+
 .suggestion {
+	flex: 1;
+	min-width: 0;
 	display: flex;
 	align-items: center;
 	gap: 12px;
