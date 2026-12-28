@@ -8,6 +8,8 @@ mkdir -p /tmp/ft && : > /tmp/ft/log.txt
 [ "${PART:-}" = hold ] && touch /tmp/ft/only-hold && export SAVE_DELAY_MS=2500
 [ "${PART:-}" = again ] && touch /tmp/ft/only-again && export SAVE_DELAY_MS=2500
 [ "${PART:-}" = photos ] && touch /tmp/ft/only-photos && export SAVE_DELAY_MS=300
+photo=/tmp/photo.jpg
+[ "${PART:-}" = real ] && touch /tmp/ft/only-real && photo= && export TIDY=1 DELAY_MS=200 SAVE_DELAY_MS=250
 [ "${PART:-}" = double ] && touch /tmp/ft/only-double && export SAVE_DELAY_MS=700
 # A 12 megapixel photo, like the ones phones take.
 python3 - <<'PY'
@@ -24,7 +26,7 @@ with open("/tmp/photo.bmp", "wb") as f:
         f.write(bytes(row[: w * 3]))
 PY
 sips -s format jpeg -s formatOptions 70 /tmp/photo.bmp --out /tmp/photo.jpg > /dev/null; ls -l /tmp/photo.jpg
-PHOTO=/tmp/photo.jpg node "$here/server.mjs" > /tmp/ft/server.log 2>&1 &
+PHOTO=$photo node "$here/server.mjs" > /tmp/ft/server.log 2>&1 &
 xcrun simctl list runtimes | tee /tmp/ft/runtimes.txt
 udid=$(xcrun simctl list devices available -j | python3 -c '
 import json,re,sys

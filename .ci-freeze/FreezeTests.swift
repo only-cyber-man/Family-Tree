@@ -365,7 +365,7 @@ final class Robot {
 		frozen.append(name)
 		shot(name + "-FROZEN")
 		try? app.debugDescription.write(toFile: "\(out)/\(name)-elements.txt", atomically: true, encoding: .utf8)
-		FileManager.default.createFile(atPath: "\(out)/need-\(name)", contents: nil)
+		try? "\(screen.width * 0.7) \(screen.maxY - 62)".write(toFile: "\(out)/need-\(name)", atomically: true, encoding: .utf8)
 		let end = Date().addingTimeInterval(150)
 		while !FileManager.default.fileExists(atPath: "\(out)/done-\(name)") && Date() < end { pause(1) }
 		return false
@@ -933,7 +933,180 @@ final class Robot {
 		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
 	}
 
+	// ---- the evening it really happened: a new person, then at once the suggested parent ----
+
+	/// Scrolls the open form until this is comfortably on screen.
+	func reach(_ label: String, starts: Bool = false, bottom: CGFloat = 520) -> Node? {
+		for _ in 0..<7 {
+			if let n = find(label, starts: starts, below: 130), n.frame.maxY < bottom { return n }
+			drag(CGPoint(x: 330, y: 480), CGPoint(x: 330, y: 330))
+			pause(0.5)
+		}
+		return find(label, starts: starts, below: 130)
+	}
+
+	/// The middle button, name, gender, date, "child of", the parent typed in, Save.
+	func addChild(_ name: String, boy: Bool, born: String, of parent: String) -> Bool {
+		func miss(_ what: String) -> Bool {
+			say("adding a person: no \(what)")
+			shot("no-" + what.replacingOccurrences(of: " ", with: "-"))
+			return false
+		}
+		raw(CGPoint(x: screen.midX, y: screen.maxY - 70)).tap()
+		guard wait("Full name") != nil else { return miss("form") }
+		_ = app.keyboards.element.waitForExistence(timeout: 6)
+		pause(0.5)
+		app.typeText(name)
+		guard let sex = reach(boy ? "Male" : "Female") else { return miss("gender") }
+		tap(sex.center)
+		pause(0.3)
+		guard let date = reach("Birth date:", starts: true) else { return miss("date") }
+		tap(date.center)
+		guard wait("Done") != nil, let year = nodes().first(where: { $0.type == .textField && $0.label == "Year" }) else { return miss("year") }
+		pause(0.4)
+		tap(CGPoint(x: year.frame.maxX - 12, y: year.frame.midY))
+		pause(0.9)
+		app.typeText(String(repeating: XCUIKeyboardKey.delete.rawValue, count: 5) + born)
+		pause(0.4)
+		guard let done = find("Done") else { return miss("Done") }
+		tap(done.center)
+		guard gone("Done") else { return miss("way out of the date") }
+		pause(0.4)
+		guard let link = reach("e.g. mother of", starts: true, bottom: 760) else { return miss("link row") }
+		tap(link.center)
+		pause(0.6)
+		guard let chip = reach(boy ? "Son of" : "Daughter of", starts: true, bottom: 700) else { return miss("chip") }
+		tap(chip.center)
+		pause(0.5)
+		guard reach("To", bottom: 560) != nil, let field = nodes().filter({ $0.type == .textField && $0.label == "Search by name" && $0.frame.midY > 130 && $0.frame.maxY < screen.maxY }).last else { return miss("second person") }
+		tap(field.center)
+		pause(0.8)
+		app.typeText(String(parent.prefix(5)))
+		pause(0.6)
+		guard let row = nodes().filter({ $0.label == parent && $0.type == .button && $0.frame.midY > 130 && $0.frame.midY < 540 }).last else { return miss("row of the parent") }
+		tap(row.center)
+		pause(0.4)
+		guard let save = find("Save") else { return miss("Save") }
+		raw(save.center).tap()
+		if gone("Full name", seconds: 8) { return true }
+		return miss("end of saving")
+	}
+
+	/// What the person does once the suggestion is accepted.
+	func leave(_ kind: String) -> Bool {
+		switch kind {
+		case "cancel":
+			pause(1.5)
+			cancel()
+		case "cancel-at-once":
+			pause(0.3)
+			cancel()
+		case "wait-cancel":
+			pause(8)
+			cancel()
+		case "swipe":
+			pause(1.2)
+			guard let title = find("Add relationship", among: nodes().filter { $0.frame.midY < 200 }) else { return false }
+			drag(title.center, CGPoint(x: title.center.x, y: screen.maxY - 20))
+		case "scrim":
+			pause(1.2)
+			tap(CGPoint(x: 200, y: 90))
+		case "second":
+			pause(1)
+			_ = accept()
+			pause(1)
+			cancel()
+		case "undo":
+			pause(0.6)
+			cancel()
+			guard let undo = wait("Undo", seconds: 4) else { say("no Undo on screen"); return true }
+			tap(undo.center)
+		case "grey-add":
+			pause(1)
+			if let add = find("Add") { for _ in 0..<3 { raw(add.center).tap() } }
+			pause(0.6)
+			cancel()
+		case "form":
+			pause(1)
+			guard fill(from: "Anna Klan003", typing: true) else { return false }
+			save()
+		default:
+			return false
+		}
+		return true
+	}
+
+	/// Another page may simply be open; only an app that takes no touches at all is dead.
+	func really(_ name: String) -> Bool {
+		pause(0.6)
+		if find("Search people") != nil, let cancel = find("Cancel") {
+			say("a tap fell through to the search page")
+			tap(cancel.center)
+			pause(1.2)
+		}
+		if alive() { return true }
+		shot(name + "-first-look")
+		putAway()
+		if alive() {
+			say("RECOVERED \(name): the first look failed, the second did not")
+			return true
+		}
+		return false
+	}
+
+	func evening() {
+		let kinds = ["cancel", "form", "cancel-at-once", "wait-cancel", "swipe", "scrim", "second", "undo", "grey-add"]
+		guard openApp() else { return }
+		clearQuestions()
+		tab("Tree")
+		pause(3)
+		tab("Home")
+		pause(1)
+		var n = 0
+		for lap in 1...3 {
+			for kind in kinds {
+				n += 1
+				let name = "\(lap)-\(kind)"
+				say("---- \(name)")
+				// Home scrolled so that the next button is on screen before the person is saved.
+				if let link = wait("Link two people"), link.frame.midY > screen.maxY - 110 {
+					drag(CGPoint(x: 200, y: 600), CGPoint(x: 200, y: 400))
+					pause(0.8)
+				}
+				let young = n % 2 == 0
+				guard addChild("Nowa Osoba\(n)", boy: n % 3 == 0, born: young ? "\(2010 + n % 9)" : "\(1985 + n % 9)", of: young ? "Zofia Nowak" : "Maria Nowak") else {
+					say("SKIPPED \(name)")
+					guard openApp() else { return }
+					continue
+				}
+				let saved = Date()
+				guard let link = wait("Link two people") else { say("SKIPPED \(name): no Home"); continue }
+				raw(link.center).tap()
+				guard let s = wait("Add: ", starts: true) else {
+					shot(name + "-no-suggestion")
+					say("SKIPPED \(name): no suggestion")
+					guard openApp() else { return }
+					continue
+				}
+				raw(s.center).tap()
+				say("accepted \(String(format: "%.1f", Date().timeIntervalSince(saved))) s after the person: \(s.label)")
+				let left = leave(kind)
+				if !left { say("could not finish \(name) as planned"); shot(name + "-unfinished"); putAway() }
+				pause(0.4)
+				shot(name + "-after")
+				if really(name) {
+					say("OK \(name)")
+				} else {
+					_ = report(name)
+					guard openApp() else { return }
+				}
+			}
+		}
+		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
+	}
+
 	func run() {
+		if FileManager.default.fileExists(atPath: "\(out)/only-real") { return evening() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-tree") { return treeOnly() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-double") { return doubled() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-photos") { return photoLists() }

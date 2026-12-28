@@ -42,6 +42,11 @@ for (let c = 0; c < 6; c++) {
 		if (i < 3) links.push([ids[(g - 1) * 4 + 1], M, ids[g * 4 + i]]);
 	}
 }
+// A tidy tree: every child has both parents, so the only sure suggestions are the ones for new people.
+if (process.env.TIDY) {
+	links.push([11, F, 6], [2, M, 7], [5, F, 8], [1, M, 13]);
+	for (let c = 0; c < 6; c++) for (let g = 1; g < 3; g++) links.push([100 + c * 12 + (g - 1) * 4 + 1, M, 100 + c * 12 + g * 4 + 3]);
+}
 const newId = () => randomBytes(8).toString("hex").slice(0, 15);
 const type = (name) => types.find((t) => t.name === name).id;
 const fresh = () => ({
