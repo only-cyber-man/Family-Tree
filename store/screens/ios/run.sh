@@ -1,11 +1,10 @@
 #!/usr/bin/env bash
-# run.sh <built .app> <iphone|ipad> [languages]: takes the store pictures in a simulator, into /tmp/shots.
-# The app must be a simulator build with EXPO_PUBLIC_POCKETBASE_URL=http://localhost:3218.
+# run.sh <built .app> <iphone|ipad|duo> [languages]: takes the store pictures in a simulator, into /tmp/shots.
+# The app is a simulator build with main.jsbundle replaced by what bundle.sh makes.
 set -euo pipefail
 here="$(cd "$(dirname "$0")" && pwd)"; app="$1"; device="$2"; langs="${3:-en pl de fr es pt hi af}"
-[ "$device" = ipad ] && want="iPad Pro 13-inch" || want="Pro Max"
-# No house ads in the pictures, and no false views in the ad statistics.
-grep -q ads.cyber-man.pl /etc/hosts || echo "127.0.0.1 ads.cyber-man.pl" | sudo tee -a /etc/hosts > /dev/null
+case "$device" in ipad) want="iPad Pro 13-inch" ;; duo) want="iPhone Duo" ;; *) want="Pro Max" ;; esac
+grep -q "localhost:3218" "$app/main.jsbundle" && ! grep -q "ads.cyber-man.pl" "$app/main.jsbundle" || { echo "error: main.jsbundle is not the one from bundle.sh"; exit 1; }
 node "$here/../server.mjs" > /tmp/shots-server.log 2>&1 &
 server=$!; trap 'kill $server' EXIT
 udid=$(xcrun simctl list devices available | grep "$want" | tail -1 | grep -oE '[0-9A-F-]{36}')

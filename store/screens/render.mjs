@@ -9,10 +9,12 @@ const FONTS = resolve(here, "../../mobile/node_modules/@expo-google-fonts");
 /** Picture size, where the device starts (share of the height), its width (share of the width) and corner. */
 const DEVICES = {
 	"play-phone": { raw: "phone", w: 1440, h: 2560, top: 0.262, dw: 0.76, corner: 0.085, bezel: 0.022, font: 0.081 },
+	"play-tablet": { raw: "tablet10", w: 2560, h: 1440, top: 0.225, dw: 0.8, corner: 0.022, bezel: 0.0095, font: 0.037, wide: true },
+	fold: { raw: "fold", w: 2076, h: 2152, top: 0.235, dw: 0.8, corner: 0.03, bezel: 0.011, font: 0.055, wide: true },
 	iphone: { raw: "iphone", w: 1320, h: 2868, top: 0.262, dw: 0.83, corner: 0.125, bezel: 0.022, font: 0.086, island: true },
 };
 const SHOTS = [
-	{ name: "tree", bg: ["#3C7257", "#2A5540"], ink: "#F5F0E6", thread: "#E0955E" },
+	{ name: "tree", wide: "all", bg: ["#3C7257", "#2A5540"], ink: "#F5F0E6", thread: "#E0955E" },
 	{ name: "gift", raw: "tone", bg: ["#F8F1E4", "#EFDCC6"], ink: "#33251B", thread: "#2F5D46" },
 	{ name: "path", bg: ["#C27336", "#A85A22"], ink: "#FFF8EC", thread: "#F3D9BC" },
 	{ name: "home", bg: ["#E2EDEB", "#CFE0DD"], ink: "#1F3A33", thread: "#B5652B" },
@@ -35,7 +37,7 @@ h1:lang(hi) { font-size: ${d.w * d.font * 0.95}px; line-height: 1.32; letter-spa
 .island { position: absolute; left: 50%; transform: translateX(-50%); background: #000; border-radius: 99px; }
 .cover { position: absolute; box-shadow: 0 ${d.w * 0.02}px ${d.w * 0.05}px rgba(40,20,5,.36), 0 ${d.w * 0.004}px ${d.w * 0.01}px rgba(40,20,5,.28); }
 .langs { position: absolute; left: 5%; right: 5%; display: flex; flex-wrap: wrap; justify-content: center; gap: ${d.w * 0.014}px; }
-.langs span { font: 600 ${d.w * 0.03}px/1 Manrope, "Noto Sans Devanagari", sans-serif; padding: ${d.w * 0.014}px ${d.w * 0.026}px; border: ${d.w * 0.002}px solid rgba(237,230,216,.35); border-radius: 99px; color: #D8D2C4; }
+.langs span { font: 600 ${d.w * d.font * 0.37}px/1 Manrope, "Noto Sans Devanagari", sans-serif; padding: .45em .85em; border: ${d.w * 0.002}px solid rgba(237,230,216,.35); border-radius: 99px; color: #D8D2C4; }
 `;
 
 /** One line runs through all pictures, like a relationship through the tree; `i` is which piece of it to show. */
@@ -47,18 +49,23 @@ const thread = (d, i, n, color) => {
 	return `<svg class="thread" viewBox="${i * d.w} 0 ${d.w} ${d.h}"><path d="${path}" fill="none" stroke="${color}" stroke-width="${d.w * 0.016}" stroke-linecap="round"/>${dots}</svg>`;
 };
 
-const phone = (d, src) => {
+const phone = (d, src, top = d.top) => {
 	const w = d.w * d.dw, b = w * d.bezel, r = w * d.corner;
-	return `<div class="device" style="top:${d.top * d.h}px;width:${w}px;padding:${b}px;border-radius:${r}px"><div style="overflow:hidden;border-radius:${r - b}px"><img src="file://${src}"></div>${d.island ? `<div class="island" style="top:${b + w * 0.026}px;width:${w * 0.27}px;height:${w * 0.078}px"></div>` : ""}</div>`;
+	return `<div class="device" style="top:${top * d.h}px;width:${w}px;padding:${b}px;border-radius:${r}px"><div style="overflow:hidden;border-radius:${r - b}px"><img src="file://${src}"></div>${d.island ? `<div class="island" style="top:${b + w * 0.026}px;width:${w * 0.27}px;height:${w * 0.078}px"></div>` : ""}</div>`;
 };
 
 function page(d, shot, i, lang, raw, covers) {
-	const extra = shot.name === "gift"
-		? `<img class="cover" style="width:${d.w * 0.4}px;left:${-d.w * 0.045}px;top:${d.h * 0.27}px;transform:rotate(-9deg)" src="file://${covers}/m2.png">
-			<img class="cover" style="width:${d.w * 0.4}px;right:${-d.w * 0.045}px;top:${d.h * 0.27}px;transform:rotate(9deg)" src="file://${covers}/m4.png">
+	const src = `${raw}/${(d.wide && shot.wide) || (shot.raw ?? shot.name)}.png`;
+	const at = (file, width, x, y, tilt) => `<img class="cover" style="width:${d.w * width}px;left:${d.w * x}px;top:${d.h * y}px;transform:rotate(${tilt}deg)" src="file://${covers}/${file}.png">`;
+	const extra = d.wide && shot.name === "gift" ? (d.w > d.h
+			? at("m2", 0.2, -0.035, 0.4, -9) + at("m6", 0.18, 0.835, 0.6, -5) + at("m4", 0.205, 0.735, 0.25, 6) + at("m0", 0.24, 0.078, 0.24, 2)
+			: at("m2", 0.27, -0.03, 0.27, -8) + at("m4", 0.27, 0.76, 0.27, 8) + at("m0", 0.31, 0.03, 0.5, -3) + at("m6", 0.27, 0.72, 0.56, 5))
+		: shot.name === "gift"
+		? `<img class="cover" style="width:${d.w * 0.42}px;left:${-d.w * 0.045}px;top:${d.h * 0.277}px;transform:rotate(-9deg)" src="file://${covers}/m2.png">
+			<img class="cover" style="width:${d.w * 0.42}px;right:${-d.w * 0.045}px;top:${d.h * 0.268}px;transform:rotate(9deg)" src="file://${covers}/m4.png">
 			<img class="cover" style="width:${d.w * 0.5}px;left:${d.w * 0.25}px;top:${d.h * 0.229}px;transform:rotate(-1.5deg)" src="file://${covers}/m0.png">`
-		: shot.name === "dark" ? `<div class="langs" style="top:${d.h * 0.163}px">${LANGUAGE_NAMES.map((x) => `<span>${x}</span>`).join("")}</div>` : "";
-	return `<!doctype html><html lang="${lang}"><meta charset="utf-8"><style>${css(d)}body{background:linear-gradient(170deg,${shot.bg[0]},${shot.bg[1]})}</style><body>${thread(d, i, SHOTS.length, shot.thread)}<h1 style="top:${d.h * 0.046}px;color:${shot.ink}">${CAPTIONS[lang][shot.name]}</h1>${phone(d, `${raw}/${shot.raw ?? shot.name}.png`)}${extra}</body></html>`;
+		: shot.name === "dark" ? `<div class="langs" style="top:${d.h * (d.wide ? 0.142 : 0.163)}px">${LANGUAGE_NAMES.map((x) => `<span>${x}</span>`).join("")}</div>` : "";
+	return `<!doctype html><html lang="${lang}"><meta charset="utf-8"><style>${css(d)}body{background:linear-gradient(170deg,${shot.bg[0]},${shot.bg[1]})}</style><body>${thread(d, i, SHOTS.length, shot.thread)}<h1 style="top:${d.h * 0.046}px;color:${shot.ink}">${CAPTIONS[lang][shot.name].replace("\n", d.wide ? " " : "<br>")}</h1>${phone(d, src, shot.name === "gift" && !d.wide ? d.top + 0.017 : d.top)}${extra}</body></html>`;
 }
 
 if (process.argv[1] === import.meta.filename) {

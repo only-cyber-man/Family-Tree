@@ -30,9 +30,9 @@ export const CAPTIONS = {
 	fr: {
 		tree: "Toute votre famille sur une page",
 		gift: "Un magazine sur Mamie, créé par vous",
-		path: "« Quel est notre lien ? » Vous le savez enfin",
+		path: "Quel est notre lien ?\nVous le savez enfin",
 		home: "Des anniversaires que vous n’oublierez plus",
-		link: "Un lien manque ? Un geste l’ajoute",
+		link: "Un lien manque ? Un geste l’ajoute",
 		dates: "Un rappel discret la veille",
 		dark: "Clair ou sombre, en huit langues",
 	},
