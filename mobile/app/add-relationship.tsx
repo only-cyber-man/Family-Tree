@@ -126,15 +126,14 @@ export default function AddRelationship() {
 	const undo = () =>
 		single(async () => {
 			if (!done || adding || busy) return;
+			setFailed(null);
 			setAdding("undo");
 			try {
 				await done.undo();
-				setFailed(null);
 				setDone(null);
 			} catch (e) {
-				// The Undo button itself is the retry.
 				haptics.error();
-				setFailed({ message: saveErrorMessage(e, T.save.theRelationship), retry: () => setFailed(null) });
+				setFailed({ message: saveErrorMessage(e, T.save.theRelationship), retry: undo });
 			} finally {
 				setAdding(null);
 			}
