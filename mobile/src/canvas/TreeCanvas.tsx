@@ -2,12 +2,14 @@ import { forwardRef, useCallback, useEffect, useImperativeHandle, useLayoutEffec
 import { StyleSheet, View, type LayoutChangeEvent } from "react-native";
 import { Gesture, GestureDetector } from "react-native-gesture-handler";
 import Animated, { cancelAnimation, Easing, runOnJS, useAnimatedStyle, useSharedValue, withDecay, withSpring, withTiming } from "react-native-reanimated";
-import Svg, { Circle, ClipPath, Defs, G, Image as SvgImage, Path, Pattern, Rect, Text as SvgText } from "react-native-svg";
+import Svg, { Circle, Defs, G, Path, Pattern, Rect, Text as SvgText } from "react-native-svg";
+import { Photo } from "../components/Photo";
 import {
 	centerOn,
 	clamp,
 	easeStandard,
 	fitCamera,
+	focusCamera,
 	isAwayFrom,
 	lerpCamera,
 	MAX_SCALE,
@@ -19,8 +21,8 @@ import {
 	type Viewport,
 } from "../lib/camera";
 import { arrowPath, edgeGeometry, edgeMayBeVisible, edgeStyle, type Box } from "../lib/edges";
-import { yearsLabel, initials, firstName } from "../lib/format";
-import { focusLayout, layoutByBirthYear, DEFAULT_LAYOUT, type LayoutOptions, type Point } from "../lib/layout";
+import { cardName, yearsLabel, initials } from "../lib/format";
+import { boundsOf, focusLayout, layoutByBirthYear, DEFAULT_LAYOUT, type LayoutOptions, type Point } from "../lib/layout";
 import { NODE_SIZE, selectLod, type Lod } from "../lib/lod";
 import { relativesOf, typeLabel } from "../lib/relations";
 import type { Visibility } from "../lib/filters";
@@ -43,6 +45,15 @@ const MARGIN = 240;
 export const MOBILE_LAYOUT: LayoutOptions = { ...DEFAULT_LAYOUT, columnPx: Math.max(DEFAULT_LAYOUT.columnPx, 280) };
 const EASING = Easing.bezier(0.2, 0.8, 0.2, 1);
 const GRID = 20;
+/** A finger resting this long asks for the person's menu; anything shorter is a tap. */
+const LONG_PRESS_MS = 400;
+/** How long a first tap waits for a second one. */
+const SECOND_TAP_MS = 200;
+/**
+ * iOS keeps counting a tap's longest duration while the tap waits for a second one, so the limit has to cover both. With
+ * 250 ms every tap longer than 50 ms was dropped: ordinary taps on a person did nothing on an iPhone.
+ */
+const TAP_MAX_MS = LONG_PRESS_MS + SECOND_TAP_MS + 400;
 
 export interface CanvasHandle {
 	resetView: () => void;
@@ -267,7 +278,8 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 				ring: refresh ? {} : fl.ring,
 				duration: refresh ? motion.base : motion.focus,
 				stagger: refresh ? 0 : 30,
-				camTo: centerOn(fl.positions[focusId], refresh ? lk.value : 1, viewport),
+				// A refresh keeps the zoom the person chose, not one the opening animation is passing through.
+				camTo: focusCamera(fl.positions[focusId], boundsOf(Object.keys(fl.ring).map((id) => fl.positions[id]), { x: NODE_SIZE.full.w / 2, y: NODE_SIZE.full.h / 2 }), refresh && !raf.current ? lk.value : 1, viewport),
 				onDone: refresh ? undefined : () => haptics.success(),
 			});
 		} else if (displayRef.current) {
@@ -399,17 +411,18 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 				} else runOnJS(commit)();
 			});
 		const single = Gesture.Tap()
-			.maxDuration(250)
+			.maxDuration(TAP_MAX_MS)
 			.onEnd((e, success) => {
 				if (success) runOnJS(jsTap)(e.x, e.y);
 			});
 		const double = Gesture.Tap()
 			.numberOfTaps(2)
+			.maxDelay(SECOND_TAP_MS)
 			.onEnd((e, success) => {
 				if (success) runOnJS(jsDoubleTap)(e.x, e.y);
 			});
 		const long = Gesture.LongPress()
-			.minDuration(400)
+			.minDuration(LONG_PRESS_MS)
 			.onStart((e) => {
 				runOnJS(jsLongPress)(e.x, e.y);
 			});
@@ -509,7 +522,9 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 		}
 
 		const nodeEls: React.ReactNode[] = [];
-		const clipDefs: React.ReactNode[] = [];
+		// Photos lie over the drawing: inside it, iOS would paint every one at its
+		// original size (12 megapixels) on the main thread, each time anything changes.
+		const photoEls: React.ReactNode[] = [];
 		const ordered = [...visible.persons].sort((p, q) => (p.id === selectedId ? 1 : q.id === selectedId ? -1 : 0));
 		for (const p of ordered) {
 			const s = screen[p.id];
@@ -590,29 +605,31 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 			const av = 40;
 			const ax = x + 12 + av / 2;
 			const uri = pictures[p.id];
+			const veil = deceased ? 0.75 : 1;
 			if (uri) {
-				clipDefs.push(
-					<ClipPath key={`c${p.id}`} id={`clip-${p.id}`}>
-						<Circle cx={ax} cy={s.y} r={av / 2} />
-					</ClipPath>,
+				photoEls.push(
+					<Photo
+						key={p.id}
+						source={{ uri }}
+						recyclingKey={uri}
+						accessible={false}
+						style={{ position: "absolute", left: MARGIN + ax - av / 2, top: MARGIN + s.y - av / 2, width: av, height: av, borderRadius: av / 2, opacity: op * veil * fade }}
+					/>,
 				);
 			}
-			const name = p.name.length <= 12 ? p.name : fitText(firstName(p.name), 12);
 			nodeEls.push(
 				<G key={p.id} opacity={op}>
 					{card}
-					<G opacity={deceased ? 0.75 : 1}>
+					<G opacity={veil}>
 						<Circle cx={ax} cy={s.y} r={av / 2} fill={nc.border} />
-						{uri ? (
-							<SvgImage href={{ uri }} x={ax - av / 2} y={s.y - av / 2} width={av} height={av} preserveAspectRatio="xMidYMid slice" clipPath={`url(#clip-${p.id})`} />
-						) : (
+						{uri ? null : (
 							<SvgText x={ax} y={s.y + 4.5} fontSize={13} fontFamily={fonts.body[700]} fill={t.c.onAvatar} textAnchor="middle">
 								{initials(p.name)}
 							</SvgText>
 						)}
 					</G>
 					<SvgText x={x + 62} y={s.y - 3} fontSize={13} fontFamily={fonts.body[700]} fill={nc.text}>
-						{name}
+						{cardName(p.name)}
 					</SvgText>
 					<SvgText x={x + 62} y={s.y + 13} fontSize={11} fontFamily={fonts.body[500]} fill={t.c.ink2}>
 						{years}
@@ -624,12 +641,12 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 		const gx = ((cam.x % GRID) + GRID) % GRID;
 		const gy = ((cam.y % GRID) + GRID) % GRID;
 		content = (
+			<>
 			<Svg width={W} height={H}>
 				<Defs>
 					<Pattern id="grid" patternUnits="userSpaceOnUse" x={gx + MARGIN} y={gy + MARGIN} width={GRID} height={GRID}>
 						<Circle cx={1} cy={1} r={1} fill={t.c.grid} />
 					</Pattern>
-					{clipDefs}
 				</Defs>
 				<Rect x={0} y={0} width={W} height={H} fill="url(#grid)" />
 				<G transform={`translate(${MARGIN}, ${MARGIN})`}>
@@ -641,6 +658,8 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 					</G>
 				</G>
 			</Svg>
+			{photoEls}
+			</>
 		);
 	}
 
@@ -652,7 +671,9 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 				accessible
 				accessibilityLabel={T.tree.canvasA11y(visible.persons.length)}
 			>
+				{/* People are found by position, so the drawing itself never takes a touch away from the gestures. */}
 				<Animated.View
+					pointerEvents="none"
 					style={[{ position: "absolute", left: -MARGIN, top: -MARGIN, width: W, height: H, transformOrigin: [MARGIN, MARGIN, 0] }, transformStyle]}
 				>
 					{content}

@@ -177,7 +177,7 @@ export default function SignIn() {
 				<View style={{ flex: 1, minHeight: 24 }} />
 				<View style={{ gap: 10 }}>
 					<Button label={T.common.signIn} loading={busy} onPress={submit} />
-					<Pressable onPress={() => router.push("/sign-up")} style={{ padding: 8 }} accessibilityRole="button">
+					<Pressable onPress={() => router.navigate("/sign-up")} style={{ padding: 8 }} accessibilityRole="button">
 						<Text size={14} color={t.c.ink2} center>
 							{T.auth.newHere}{" "}
 							<Text size={14} weight={700} color={t.c.accent}>

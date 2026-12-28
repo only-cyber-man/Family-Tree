@@ -109,8 +109,8 @@ export const layoutTree = (nodes: Node[], relationships: Relationship[] = []): L
 
 /** One year in the ages view: the height of one line of text, so a one-year-old's bar holds a name. */
 export const YEAR_PX = 16;
-/** Bars are as wide as the longest name in their column. */
-const CHAR_PX = 7.4;
+/** Bars are as wide as the longest text in their column: a name, or "1932 – †2001 · 68" under it. */
+const barWidth = (node: Node) => Math.ceil(Math.max(node.name.length * 7.4, (node.deathDate ? 17 : 9) * 6.2)) + 8;
 const BAR_MIN = 72;
 const BAR_GAP = 28;
 const LIVES_BAND = 10;
@@ -192,7 +192,7 @@ export const layoutLives = (nodes: Node[], relationships: Relationship[] = []): 
 		});
 		columns[column] = columns[column] ?? { width: BAR_MIN, taken: [] };
 		columns[column].taken.push({ from, to });
-		columns[column].width = Math.max(columns[column].width, Math.ceil(node.name.length * CHAR_PX) + 8);
+		columns[column].width = Math.max(columns[column].width, barWidth(node));
 		columnOf.set(node.id, column);
 	});
 	const lefts: number[] = [];

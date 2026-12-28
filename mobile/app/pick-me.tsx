@@ -1,10 +1,10 @@
-import { useRouter } from "expo-router";
 import { useState } from "react";
 import { Alert, View } from "react-native";
 import { Button } from "../src/components/Button";
 import { Notice } from "../src/components/Feedback";
 import { PersonPicker } from "../src/components/PersonPicker";
 import { RouteSheet, SheetHeader } from "../src/components/Sheet";
+import { useClose } from "../src/hooks/useClose";
 import { useCanWrite, useGraph, useIsOwner, useMeInfo, usePictures, useToday } from "../src/hooks/useTreeData";
 import { useT } from "../src/i18n";
 import { errorMessage } from "../src/lib/errors";
@@ -21,7 +21,6 @@ import { useTree } from "../src/store/tree";
  * trees I own the app offers to save it as the server link.
  */
 export default function PickMe() {
-	const router = useRouter();
 	const T = useT();
 	const treeId = useTree((s) => s.treeId);
 	const setNodeUser = useTree((s) => s.setNodeUser);
@@ -35,7 +34,7 @@ export default function PickMe() {
 	const current = useSettings((s) => (treeId ? s.meByTree[treeId] : undefined));
 	const setMe = useSettings((s) => s.setMe);
 	const [value, setValue] = useState<string | null>(current ?? null);
-	const close = () => router.back();
+	const close = useClose();
 
 	if (me.source === "server" && me.person) {
 		return (

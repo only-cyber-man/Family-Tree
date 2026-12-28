@@ -37,7 +37,7 @@ export default function Celebrate() {
 					<Text variant="body" color={t.c.ink2} style={{ lineHeight: 22 }}>
 						{C.upcomingEmpty}
 					</Text>
-					{me ? null : <Button kind="secondary" label={T.settings.thisIsMe} onPress={() => router.push("/pick-me")} />}
+					{me ? null : <Button kind="secondary" label={T.settings.thisIsMe} onPress={() => router.navigate("/pick-me")} />}
 				</View>
 			)}
 			<Card>

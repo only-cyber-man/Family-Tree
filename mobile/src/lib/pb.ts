@@ -1,5 +1,6 @@
 import PocketBase, { AsyncAuthStore, ClientResponseError, getTokenPayload } from "pocketbase";
 import { getT } from "../i18n";
+import { answerWithin, READ_WITHIN_MS, SAVE_WITHIN_MS } from "./answer";
 import { sessionAction } from "./session";
 import { deleteSecure, getSecure, setSecure } from "./secureStorage";
 
@@ -82,6 +83,7 @@ export async function ensureSession(withinSeconds: number): Promise<boolean> {
 // (empty lists / 404, no 401), so expiry is checked on the client before
 // every request instead of relying on the server's answer.
 pb.beforeSend = async (url, options) => {
+	options.fetch ??= answerWithin(options.method === "GET" ? READ_WITHIN_MS : SAVE_WITHIN_MS);
 	if (/\/auth-(refresh|with-password)|\/request-(verification|password-reset)/.test(url)) return { url, options };
 	const action = tokenAction(REFRESH_BEFORE_REQUEST_S);
 	if (action === "none" || action === "ok") return { url, options };

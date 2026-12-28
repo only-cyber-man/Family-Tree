@@ -23,6 +23,27 @@ export async function createOnce<T>(
 	}
 }
 
+/**
+ * A delete that can be tried again: when an earlier attempt got through but its
+ * answer was lost, "not found" means done. PocketBase says the same when
+ * deleting is not allowed, but then the record can still be read.
+ */
+export async function deleteOnce(remove: () => Promise<unknown>, fetchExisting: () => Promise<unknown>, isNotFound: (e: unknown) => boolean): Promise<void> {
+	try {
+		await remove();
+	} catch (e) {
+		if (!isNotFound(e)) throw e;
+		const gone = await fetchExisting().then(
+			() => false,
+			(x) => {
+				if (isNotFound(x)) return true;
+				throw x;
+			},
+		);
+		if (!gone) throw e;
+	}
+}
+
 /** Names of the fields whose values differ (dates compared on their YYYY-MM-DD part). */
 export function changedFields(existing: Record<string, unknown>, desired: Record<string, unknown>): string[] {
 	const norm = (v: unknown) => {

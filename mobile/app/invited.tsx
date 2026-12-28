@@ -1,4 +1,3 @@
-import { useRouter } from "expo-router";
 import { ChevronLeft } from "lucide-react-native";
 import { useCallback, useEffect, useState } from "react";
 import { Alert, Platform, Pressable, StyleSheet, View } from "react-native";
@@ -10,6 +9,7 @@ import { Card, Row } from "../src/components/List";
 import { Screen } from "../src/components/Screen";
 import { Text } from "../src/components/Text";
 import { TextField } from "../src/components/TextField";
+import { useClose } from "../src/hooks/useClose";
 import { useCanWrite, useIsOwner } from "../src/hooks/useTreeData";
 import { findUserIdByEmail, getUserEmail } from "../src/lib/api";
 import { errorMessage, isNotFound } from "../src/lib/errors";
@@ -32,7 +32,7 @@ const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 export default function Invited() {
 	const t = useTheme();
 	const T = useT();
-	const router = useRouter();
+	const close = useClose();
 	const full = useTree((s) => s.full);
 	const addInvited = useTree((s) => s.addInvited);
 	const removeInvited = useTree((s) => s.removeInvited);
@@ -132,7 +132,7 @@ export default function Invited() {
 
 	return (
 		<Screen maxWidth={FORM_MAX} contentStyle={{ gap: 18 }}>
-			<Pressable onPress={() => router.back()} style={styles.back} accessibilityRole="button" accessibilityLabel={T.common.back}>
+			<Pressable onPress={close} style={styles.back} accessibilityRole="button" accessibilityLabel={T.common.back}>
 				<ChevronLeft size={20} color={t.c.ink2} strokeWidth={2.25} />
 				<Text size={16} weight={600} color={t.c.ink2}>
 					{T.common.settings}

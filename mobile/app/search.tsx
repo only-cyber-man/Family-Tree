@@ -1,13 +1,14 @@
-import { useRouter } from "expo-router";
+import { type Href, useRouter } from "expo-router";
 import { Search as SearchIcon } from "lucide-react-native";
 import { useMemo, useState } from "react";
-import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, View } from "react-native";
+import { Keyboard, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Notice } from "../src/components/Feedback";
 import { Card } from "../src/components/List";
 import { PersonRow } from "../src/components/People";
 import { Text } from "../src/components/Text";
 import { TextField } from "../src/components/TextField";
+import { useClose } from "../src/hooks/useClose";
 import { useGraph, useMe, usePictures, useToday } from "../src/hooks/useTreeData";
 import { yearsLabel } from "../src/lib/format";
 import { describeKinship, relationshipPath } from "../src/lib/path";
@@ -22,6 +23,12 @@ export default function Search() {
 	const t = useTheme();
 	const T = useT();
 	const router = useRouter();
+	const close = useClose();
+	/** A sheet opened with the keyboard up would sit behind it. */
+	const open = (href: Href) => {
+		Keyboard.dismiss();
+		router.navigate(href);
+	};
 	const insets = useSafeAreaInsets();
 	const graph = useGraph();
 	const me = useMe();
@@ -56,7 +63,7 @@ export default function Search() {
 					accessibilityLabel={T.search.a11y}
 					leading={<SearchIcon size={20} color={t.c.ink3} strokeWidth={1.75} />}
 				/>
-				<Pressable onPress={() => router.back()} hitSlop={10} accessibilityRole="button" style={{ minHeight: 44, justifyContent: "center" }}>
+				<Pressable onPress={close} hitSlop={10} accessibilityRole="button" style={{ minHeight: 44, justifyContent: "center" }}>
 					<Text size={16} weight={600} color={t.c.accent}>
 						{T.common.cancel}
 					</Text>
@@ -66,7 +73,7 @@ export default function Search() {
 				{!me && graph && graph.persons.length ? (
 					<Notice
 						actions={
-							<Pressable onPress={() => router.push("/pick-me")} accessibilityRole="button">
+							<Pressable onPress={() => open("/pick-me")} accessibilityRole="button">
 								<Text size={13} weight={700} color={t.c.accent}>
 									{T.search.chooseWho}
 								</Text>
@@ -86,7 +93,7 @@ export default function Search() {
 								uri={pictures[item.person.id]}
 								highlight={item.range}
 								subtitle={[yearsLabel(item.person, today), relation(item.person.id), item.noteSnippet].filter(Boolean).join(" · ")}
-								onPress={() => router.push({ pathname: "/person/[id]", params: { id: item.person.id } })}
+								onPress={() => open({ pathname: "/person/[id]", params: { id: item.person.id } })}
 							/>
 						))}
 					</Card>

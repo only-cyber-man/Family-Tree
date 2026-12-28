@@ -3,7 +3,7 @@ import { useLocalSearchParams, useRouter } from "expo-router";
 import { ArrowUp, ChevronDown, Crosshair, Funnel, Maximize, Search, X } from "lucide-react-native";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ActionSheetIOS, Alert, BackHandler, Platform, Pressable, ScrollView, StyleSheet, View } from "react-native";
-import Animated, { FadeIn, FadeInUp, FadeOutUp } from "react-native-reanimated";
+import Animated, { FadeIn, FadeInUp } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Legend } from "../../src/canvas/Legend";
 import { TreeCanvas, type CanvasHandle } from "../../src/canvas/TreeCanvas";
@@ -12,7 +12,7 @@ import { FilterChip } from "../../src/components/Chip";
 import { useDelayed } from "../../src/components/Feedback";
 import { EmptyTreeIllustration } from "../../src/components/Illustrations";
 import { PersonSheetContent } from "../../src/components/PersonSheetContent";
-import { Backdrop, sheetOpenConfig, useSheetStyles } from "../../src/components/Sheet";
+import { Backdrop, sheetOpenConfig, useSheetIndex, useSheetStyles, useSheetScroll } from "../../src/components/Sheet";
 import { Text } from "../../src/components/Text";
 import { useCanWrite, useIsOwner, useMeInfo, usePictures, useToday, useVisibility } from "../../src/hooks/useTreeData";
 import { errorMessage } from "../../src/lib/errors";
@@ -58,6 +58,12 @@ export default function TreeTab() {
 	const [focusId, setFocusId] = useState<string | null>(null);
 	const [sheetIndex, setSheetIndex] = useState(-1);
 	const sheetIndexRef = useRef(-1);
+	const onSheet = useCallback((i: number) => {
+		sheetIndexRef.current = i;
+		setSheetIndex(i);
+		if (i === -1) setSelectedId(null);
+	}, []);
+	const sheetAt = useSheetIndex(onSheet);
 	const [away, setAway] = useState(false);
 	const showSpinner = useDelayed(status === "loading" && !full);
 	const chips = filterChips(filters, T);
@@ -138,8 +144,8 @@ export default function TreeTab() {
 				return;
 			}
 			const treeId = full.tree.id;
-			const edit = () => router.push({ pathname: "/add-person", params: { id } });
-			const link = () => router.push({ pathname: "/add-relationship", params: { from: id } });
+			const edit = () => router.navigate({ pathname: "/add-person", params: { id } });
+			const link = () => router.navigate({ pathname: "/add-relationship", params: { from: id } });
 			const remove = () =>
 				Alert.alert(T.tree.removeTitle(p.name), T.tree.removeBody, [
 					{ text: T.common.cancel, style: "cancel" },
@@ -155,11 +161,17 @@ export default function TreeTab() {
 					(i) => [edit, link, remove][i]?.(),
 				);
 			} else {
-				Alert.alert(p.name, undefined, [
-					{ text: T.common.edit, onPress: edit },
-					{ text: T.tree.addRelationship, onPress: link },
-					{ text: T.common.remove, style: "destructive", onPress: remove },
-				]);
+				// Android shows three buttons at most, so there is no room for Cancel; Back or a tap beside it closes it.
+				Alert.alert(
+					p.name,
+					undefined,
+					[
+						{ text: T.common.edit, onPress: edit },
+						{ text: T.tree.addRelationship, onPress: link },
+						{ text: T.common.remove, style: "destructive", onPress: remove },
+					],
+					{ cancelable: true },
+				);
 			}
 		},
 		[graph, owner, full, canWrite, router, removeNode, t.c.accent, T],
@@ -172,13 +184,13 @@ export default function TreeTab() {
 		? [focusRel.parents.length ? T.tree.parents : null, focusRel.partners.length ? (focusRel.partners.length > 1 ? T.tree.partners : T.tree.partner) : null, focusRel.children.length ? T.tree.children : null, focusRel.siblings.length ? T.tree.siblings : null, focusRel.others.length + focusRel.inLawParents.length + focusRel.inLawChildren.length ? T.tree.others : null].filter(Boolean).join(", ")
 		: "";
 
-	const renderBackdrop = useCallback((p: BottomSheetBackdropProps) => <Backdrop {...p} appearsOnIndex={1} disappearsOnIndex={0} onPress={() => sheet.current?.snapToIndex(0)} />, []);
+	const renderBackdrop = useCallback((p: BottomSheetBackdropProps) => <Backdrop {...p} appearsOnIndex={1} disappearsOnIndex={0} pressBehavior="collapse" />, []);
 
 	if (!full || !graph || !visible) {
 		return (
 			<View style={[styles.center, { backgroundColor: t.c.canvasBg, paddingBottom: bottomInset }]}>
 				{showSpinner ? <Text variant="caption">{T.tree.loading}</Text> : null}
-				{status === "error" ? <Button kind="secondary" label={T.home.chooseTree} onPress={() => router.push("/trees")} /> : null}
+				{status === "error" ? <Button kind="secondary" label={T.home.chooseTree} onPress={() => router.navigate("/trees")} /> : null}
 			</View>
 		);
 	}
@@ -193,7 +205,7 @@ export default function TreeTab() {
 				<Text size={14} color={t.c.ink2} center>
 					{owner ? T.home.addYourself : T.home.ownerAddedNoOne}
 				</Text>
-				{owner ? <Button size="md" label={T.home.addFirst} onPress={() => router.push("/add-person")} /> : null}
+				{owner ? <Button size="md" label={T.home.addFirst} onPress={() => router.navigate("/add-person")} /> : null}
 			</View>
 		);
 	}
@@ -230,7 +242,7 @@ export default function TreeTab() {
 			{/* Header */}
 			<View pointerEvents="box-none" style={[styles.top, { top: topOffset }]}>
 				{focusPerson ? (
-					<Animated.View entering={FadeInUp.duration(200)} exiting={FadeOutUp.duration(150)} style={styles.row}>
+					<Animated.View entering={FadeInUp.duration(200)} style={styles.row}>
 						<View style={[styles.focusPill, { backgroundColor: t.c.ink }, t.shadow("md")]}>
 							<Crosshair size={16} color={t.c.bg} strokeWidth={2} />
 							<Text size={13} weight={600} color={t.c.bg} numberOfLines={1} style={{ flexShrink: 1 }}>
@@ -244,7 +256,7 @@ export default function TreeTab() {
 					<>
 						<View style={styles.row}>
 							<Pressable
-								onPress={() => router.push("/trees")}
+								onPress={() => router.navigate("/trees")}
 								accessibilityRole="button"
 								accessibilityHint={T.home.switchTree}
 								style={[styles.namePill, { backgroundColor: t.c.surface, borderColor: t.c.border }, t.shadow("md")]}
@@ -255,12 +267,12 @@ export default function TreeTab() {
 								<ChevronDown size={16} color={t.c.ink3} strokeWidth={2.5} />
 							</Pressable>
 							<View style={{ flexDirection: "row", gap: 8 }}>
-								<IconButton label={T.tree.search} onPress={() => router.push("/search")} icon={<Search size={18} color={t.c.ink} strokeWidth={1.75} />} />
+								<IconButton label={T.tree.search} onPress={() => router.navigate("/search")} icon={<Search size={18} color={t.c.ink} strokeWidth={1.75} />} />
 								<IconButton
 									label={chips.length ? T.tree.filtersActive(chips.length) : T.tree.filters}
 									variant={chips.length ? "primary" : "surface"}
 									badge={chips.length || undefined}
-									onPress={() => router.push("/filters")}
+									onPress={() => router.navigate("/filters")}
 									icon={<Funnel size={18} color={chips.length ? t.c.onPrimary : t.c.ink} strokeWidth={1.75} />}
 								/>
 							</View>
@@ -383,14 +395,11 @@ export default function TreeTab() {
 				topInset={insets.top}
 				animationConfigs={sheetOpenConfig}
 				backdropComponent={renderBackdrop}
-				onChange={(i) => {
-					sheetIndexRef.current = i;
-					setSheetIndex(i);
-					if (i === -1) setSelectedId(null);
-				}}
+				onChange={onSheet}
+				animatedIndex={sheetAt}
 				{...sheetStyles}
 			>
-				<BottomSheetScrollView contentContainerStyle={{ paddingHorizontal: 20, paddingTop: 6 }}>
+				<BottomSheetScrollView scrollEventsHandlersHook={useSheetScroll} contentContainerStyle={{ paddingHorizontal: 20, paddingTop: 6 }}>
 					{selectedId ? (
 						<Animated.View key={selectedId} entering={FadeIn.duration(150)}>
 						<PersonSheetContent

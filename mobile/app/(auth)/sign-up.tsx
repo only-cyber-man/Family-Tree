@@ -17,6 +17,7 @@ import { QuickPrefs } from "../../src/components/Preferences";
 import { AuthFrame } from "../../src/components/AuthFrame";
 import { useLayout } from "../../src/hooks/useLayout";
 import { FORM_MAX } from "../../src/lib/responsive";
+import { createSingleRunner } from "../../src/lib/serial";
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -34,6 +35,7 @@ export default function SignUp() {
 	const [form, setForm] = useState({ username: "", name: "", email: "", password: "", passwordConfirm: "" });
 	const [errors, setErrors] = useState<Partial<Record<keyof typeof form | "form", string>>>({});
 	const [busy, setBusy] = useState(false);
+	const [single] = useState(createSingleRunner);
 	const nameRef = useRef<TextInput>(null);
 	const emailRef = useRef<TextInput>(null);
 	const confirmRef = useRef<TextInput>(null);
@@ -47,23 +49,24 @@ export default function SignUp() {
 		if (!Object.keys(e).length) setStep(2);
 	};
 
-	const submit = async () => {
-		const e: typeof errors = {};
-		if (form.password.length < 8) e.password = T.auth.passwordRule;
-		if (form.password !== form.passwordConfirm) e.passwordConfirm = T.errors.passwordsDontMatch;
-		setErrors(e);
-		if (Object.keys(e).length) return;
-		setBusy(true);
-		try {
-			await signUp({ ...form, username: form.username.trim(), email: form.email.trim() });
-			haptics.success();
-		} catch (err) {
-			haptics.error();
-			setErrors({ form: errorMessage(err, T) });
-		} finally {
-			setBusy(false);
-		}
-	};
+	const submit = () =>
+		single(async () => {
+			const e: typeof errors = {};
+			if (form.password.length < 8) e.password = T.auth.passwordRule;
+			if (form.password !== form.passwordConfirm) e.passwordConfirm = T.errors.passwordsDontMatch;
+			setErrors(e);
+			if (Object.keys(e).length) return;
+			setBusy(true);
+			try {
+				await signUp({ ...form, username: form.username.trim(), email: form.email.trim() });
+				haptics.success();
+			} catch (err) {
+				haptics.error();
+				setErrors({ form: errorMessage(err, T) });
+			} finally {
+				setBusy(false);
+			}
+		});
 
 	return (
 		<AuthFrame>

@@ -114,7 +114,7 @@ export default function Dates() {
 									person={graph?.byId[e.personId]}
 									uri={pictures[e.personId]}
 									bell={scheduled.has(e.key)}
-									onPress={() => (layout.isWide ? setDetailId(e.personId) : router.push({ pathname: "/person/[id]", params: { id: e.personId } }))}
+									onPress={() => (layout.isWide ? setDetailId(e.personId) : router.navigate({ pathname: "/person/[id]", params: { id: e.personId } }))}
 									highlighted={layout.isWide && detailId === e.personId}
 								/>
 							))}

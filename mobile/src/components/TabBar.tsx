@@ -45,14 +45,14 @@ export function TabBar({ state, navigation }: BottomTabBarProps) {
 							accessibilityLabel={find ? T.tabs.findPerson : T.tabs.addPerson}
 							onPress={() => {
 								haptics.select();
-								router.push(find ? "/search" : "/add-person");
+								router.navigate(find ? "/search" : "/add-person");
 							}}
 							style={styles.tab}
 						>
 							<View style={[styles.raised, { backgroundColor: t.c.primary }, t.shadow("md")]}>
 								{find ? <Search size={24} color={t.c.onPrimary} strokeWidth={2.25} /> : <Plus size={26} color={t.c.onPrimary} strokeWidth={2.25} />}
 							</View>
-							<Text size={11} weight={600} color={t.c.ink2} allowFontScaling={false}>
+							<Text size={11} weight={600} color={t.c.ink2} allowFontScaling={false} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.75}>
 								{find ? T.tabs.find : T.tabs.add}
 							</Text>
 						</Pressable>
@@ -76,7 +76,7 @@ export function TabBar({ state, navigation }: BottomTabBarProps) {
 						style={styles.tab}
 					>
 						<Icon size={26} color={color} strokeWidth={focused ? 2.25 : 1.75} />
-						<Text size={11} weight={focused ? 700 : 600} color={color} allowFontScaling={false}>
+						<Text size={11} weight={focused ? 700 : 600} color={color} allowFontScaling={false} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.75}>
 							{T.tabs[LABEL_KEYS[key]]}
 						</Text>
 					</Pressable>
@@ -112,7 +112,7 @@ function NavRail({ state, navigation }: Pick<BottomTabBarProps, "state" | "navig
 				accessibilityLabel={find ? T.tabs.findPerson : T.tabs.addPerson}
 				onPress={() => {
 					haptics.select();
-					router.push(find ? "/search" : "/add-person");
+					router.navigate(find ? "/search" : "/add-person");
 				}}
 				style={styles.railItem}
 			>

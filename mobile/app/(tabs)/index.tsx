@@ -90,7 +90,7 @@ export default function Home() {
 						{T.home.noTreesBody}
 					</Text>
 				</View>
-				<Button label={T.home.createFirst} onPress={() => router.push({ pathname: "/trees", params: { create: "1" } })} />
+				<Button label={T.home.createFirst} onPress={() => router.navigate({ pathname: "/trees", params: { create: "1" } })} />
 			</Screen>
 		);
 	}
@@ -109,7 +109,7 @@ export default function Home() {
 							: error}
 				</Text>
 				<View style={{ flexDirection: "row", gap: 8 }}>
-					<Button kind="secondary" label={T.home.chooseTree} onPress={() => router.push("/trees")} />
+					<Button kind="secondary" label={T.home.chooseTree} onPress={() => router.navigate("/trees")} />
 					{activeTreeId && errorKind !== "notFound" ? <Button label={T.common.tryAgain} onPress={() => load(activeTreeId)} /> : null}
 				</View>
 			</Screen>
@@ -119,11 +119,11 @@ export default function Home() {
 	const empty = !!full && full.nodes.length === 0;
 	const split = layout.isWide;
 	// Wide tablets: tapping a date opens the person beside the list (master–detail).
-	const openPerson = (id: string) => (split ? setDetailId(id) : router.push({ pathname: "/person/[id]", params: { id } }));
+	const openPerson = (id: string) => (split ? setDetailId(id) : router.navigate({ pathname: "/person/[id]", params: { id } }));
 
 	const header = (
 			<View style={styles.header}>
-				<Pressable onPress={() => router.push("/trees")} style={styles.title} accessibilityRole="button" accessibilityHint={T.home.switchTree}>
+				<Pressable onPress={() => router.navigate("/trees")} style={styles.title} accessibilityRole="button" accessibilityHint={T.home.switchTree}>
 					<Text variant="display" numberOfLines={1} style={{ flexShrink: 1 }} color={stale ? t.c.ink2 : t.c.ink}>
 						{full?.tree.name ?? T.common.familyTree}
 					</Text>
@@ -135,7 +135,7 @@ export default function Home() {
 
 	const searchField = (
 			<Pressable
-				onPress={() => router.push("/search")}
+				onPress={() => router.navigate("/search")}
 				disabled={empty}
 				accessibilityRole="search"
 				accessibilityLabel={T.home.lookingFor}
@@ -150,7 +150,7 @@ export default function Home() {
 
 	const celebrate = giftsOpen && !empty ? (
 			<View style={{ gap: 10 }}>
-				<SectionHeader title={C.title} action={T.home.seeAll} onAction={() => router.push("/celebrate")} />
+				<SectionHeader title={C.title} action={T.home.seeAll} onAction={() => router.navigate("/celebrate")} />
 				{next ? <NextCelebration celebration={next} /> : null}
 			</View>
 	) : null;
@@ -188,29 +188,29 @@ export default function Home() {
 							{owner ? T.home.addYourself : T.home.ownerAddedNoOne}
 						</Text>
 					</View>
-					{owner ? <Button size="md" label={T.home.addFirst} onPress={() => router.push("/add-person")} /> : null}
+					{owner ? <Button size="md" label={T.home.addFirst} onPress={() => router.navigate("/add-person")} /> : null}
 				</View>
 			) : owner ? (
 				<View style={{ gap: 10 }}>
 					<SectionHeader title={T.home.quick} />
 					<View style={styles.quick}>
 						<Pressable
-							onPress={() => router.push("/add-person")}
+							onPress={() => router.navigate("/add-person")}
 							accessibilityRole="button"
 							style={({ pressed }) => [styles.quickBtn, { backgroundColor: pressed ? t.c.primaryHover : t.c.primary }]}
 						>
 							<UserPlus size={22} color={t.c.onPrimary} strokeWidth={1.75} />
-							<Text size={15} weight={700} color={t.c.onPrimary}>
+							<Text size={15} weight={700} color={t.c.onPrimary} numberOfLines={2} style={{ flexShrink: 1 }}>
 								{T.home.addPerson}
 							</Text>
 						</Pressable>
 						<Pressable
-							onPress={() => router.push("/add-relationship")}
+							onPress={() => router.navigate("/add-relationship")}
 							accessibilityRole="button"
 							style={({ pressed }) => [styles.quickBtn, { backgroundColor: pressed ? t.c.surface2 : t.c.surface, borderWidth: 1, borderColor: t.c.border }]}
 						>
 							<Link2 size={22} color={t.c.ink} strokeWidth={1.75} />
-							<Text size={15} weight={700}>
+							<Text size={15} weight={700} numberOfLines={2} style={{ flexShrink: 1 }}>
 								{T.home.linkTwo}
 							</Text>
 						</Pressable>
@@ -306,7 +306,7 @@ const styles = StyleSheet.create({
 	emptyBox: { padding: 24, borderWidth: 1, borderStyle: "dashed", borderRadius: 14, gap: 6 },
 	emptyTree: { alignItems: "center", gap: 16, paddingVertical: 20 },
 	quick: { flexDirection: "row", gap: 10 },
-	quickBtn: { flex: 1, height: 64, borderRadius: 14, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 10 },
+	quickBtn: { flex: 1, height: 64, paddingHorizontal: 12, borderRadius: 14, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 10 },
 	split: { flexDirection: "row", gap: 24, alignItems: "flex-start" },
 	col: { flex: 1, gap: 20, minWidth: 0 },
 	pane: { borderWidth: 1, borderRadius: 16, padding: 20 },

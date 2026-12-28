@@ -240,15 +240,18 @@ export const TreeView = ({
 		const vw = el.clientWidth;
 		const vh = el.clientHeight;
 		const top = 72;
+		// The ages view has years along the left edge and children's names under their bars.
+		const side = ages ? 48 : 16;
+		const under = ages ? 96 : 24;
 		const scale = clampScale(
-			Math.min((vw - 32) / layout.width, (vh - top - 24) / layout.height, 1.1)
+			Math.min((vw - side - 16) / layout.width, (vh - top - under) / layout.height, 1.1)
 		);
 		setViewState({
 			scale,
-			tx: Math.max(16, (vw - layout.width * scale) / 2),
+			tx: Math.max(side, (vw - layout.width * scale) / 2),
 			ty: top,
 		});
-	}, [layout]);
+	}, [layout, ages]);
 
 	useEffect(() => {
 		const key = current ? `${current.object.id}|${ages}` : null;
@@ -613,7 +616,7 @@ export const TreeView = ({
 					</button>
 					<div className={s.zoomSep} />
 					<div className={s.zoomPct} aria-live="polite">
-						{Math.round(view.scale * 100)}%
+						{Math.max(1, Math.round(view.scale * 100))}%
 					</div>
 				</div>
 

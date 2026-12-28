@@ -1,7 +1,8 @@
 import { getT } from "../i18n";
+import { answerWithin, PHOTO_WITHIN_MS } from "./answer";
 import { toISODate } from "./dates";
 import { isNotFound } from "./errors";
-import { changedFields, createOnce, isIdTaken } from "./idempotent";
+import { changedFields, createOnce, deleteOnce, isIdTaken } from "./idempotent";
 import { nodeForm } from "./nodeForm";
 import { pb } from "./pb";
 import type {
@@ -164,10 +165,13 @@ export function nodeFields(input: NodeInput, treeId: string) {
 	};
 }
 
+/** A photo may take longer than anything else (see answer.ts). */
+const patience = (input: NodeInput) => (input.photo ? { fetch: answerWithin(PHOTO_WITHIN_MS) } : {});
+
 /** Idempotent for a given client-generated `id`; a committed earlier attempt is updated to `input`. */
 export async function createNode(treeId: string, input: NodeInput, id: string): Promise<NodeRecord> {
 	return createOnce(
-		() => pb.collection("ft_nodes").create<NodeRecord>(nodeForm(input, { tree: treeId, id })),
+		() => pb.collection("ft_nodes").create<NodeRecord>(nodeForm(input, { tree: treeId, id }), patience(input)),
 		() => pb.collection("ft_nodes").getOne<NodeRecord>(id),
 		isIdTaken,
 		(existing) =>
@@ -179,7 +183,7 @@ export async function createNode(treeId: string, input: NodeInput, id: string): 
 }
 
 export async function updateNode(id: string, input: NodeInput): Promise<NodeRecord> {
-	return pb.collection("ft_nodes").update<NodeRecord>(id, nodeForm(input, { clearDeath: true }));
+	return pb.collection("ft_nodes").update<NodeRecord>(id, nodeForm(input, { clearDeath: true }), patience(input));
 }
 
 /** Sets or clears ("") the account a person is linked to. */
@@ -188,12 +192,24 @@ export async function setNodeUser(id: string, userId: string): Promise<NodeRecor
 }
 
 export async function deleteNode(id: string): Promise<void> {
-	await pb.collection("ft_nodes").delete(id);
+	await deleteOnce(
+		() => pb.collection("ft_nodes").delete(id),
+		() => pb.collection("ft_nodes").getOne(id),
+		isNotFound,
+	);
 }
+
+/**
+ * Photos are shown at 104 pt at most, so a small version does: originals have
+ * up to 12 megapixels, and the tree draws all of them at once. The server
+ * makes it on the first request, if ft_nodes.picture lists this size
+ * (../pocketbase/README.md); otherwise it answers with the original.
+ */
+const PICTURE_THUMB = "300x300";
 
 export function pictureUrl(node: Pick<NodeRecord, "id" | "collectionId" | "collectionName" | "picture">): string | undefined {
 	if (!node.picture) return undefined;
-	return pb.files.getURL({ ...node, collectionId: node.collectionId ?? "", collectionName: node.collectionName ?? "ft_nodes" }, node.picture);
+	return pb.files.getURL({ ...node, collectionId: node.collectionId ?? "", collectionName: node.collectionName ?? "ft_nodes" }, node.picture, { thumb: PICTURE_THUMB });
 }
 
 // ---- relationships (AddRelationshipButton.tsx, RemoveRelationshipButton.tsx) ----
@@ -237,7 +253,11 @@ export async function listNodeRelationships(treeId: string, nodeId: string): Pro
 }
 
 export async function deleteRelationship(id: string): Promise<void> {
-	await pb.collection("ft_relationships").delete(id);
+	await deleteOnce(
+		() => pb.collection("ft_relationships").delete(id),
+		() => pb.collection("ft_relationships").getOne(id),
+		isNotFound,
+	);
 }
 
 // ---- gifts (../src/lib/celebrations/store.ts) ----

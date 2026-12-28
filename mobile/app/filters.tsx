@@ -1,4 +1,3 @@
-import { useRouter } from "expo-router";
 import { useMemo, useState } from "react";
 import { Pressable, View } from "react-native";
 import { Button } from "../src/components/Button";
@@ -8,6 +7,7 @@ import { Segmented } from "../src/components/Segmented";
 import { RouteSheet } from "../src/components/Sheet";
 import { Text } from "../src/components/Text";
 import { TextField } from "../src/components/TextField";
+import { useClose } from "../src/hooks/useClose";
 import { useGraph, useToday } from "../src/hooks/useTreeData";
 import { AGE_MAX, applyFilters, DEFAULT_FILTERS, type Filters } from "../src/lib/filters";
 import { GROUP_ORDER, groupGlyph, typeLabel } from "../src/lib/relations";
@@ -21,7 +21,7 @@ import { useT } from "../src/i18n";
 export default function FiltersSheet() {
 	const t = useTheme();
 	const T = useT();
-	const router = useRouter();
+	const close = useClose();
 	const current = useTree((s) => s.filters);
 	const setFilters = useTree((s) => s.setFilters);
 	const full = useTree((s) => s.full);
@@ -37,7 +37,7 @@ export default function FiltersSheet() {
 
 	const apply = () => {
 		setFilters(draft);
-		router.back();
+		close();
 	};
 
 	return (

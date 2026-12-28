@@ -1,4 +1,4 @@
-import { clamp, fitCamera, isAwayFrom, panLimits, rubberBand, screenToWorld, worldToScreen, zoomAt, easeStandard, visibleWorld } from "../camera";
+import { clamp, fitCamera, focusCamera, isAwayFrom, panLimits, rubberBand, screenToWorld, worldToScreen, zoomAt, easeStandard, visibleWorld } from "../camera";
 import { arrowPath, edgeGeometry, edgeMayBeVisible, edgeStyle } from "../edges";
 import { DEFAULT_LAYOUT, focusLayout, layoutByBirthYear } from "../layout";
 import { selectLod } from "../lod";
@@ -84,6 +84,21 @@ describe("level of detail", () => {
 });
 
 describe("camera", () => {
+	it("shows everybody in focus when they fit, and otherwise keeps the person in the middle", () => {
+		const phone = { width: 411, height: 891, insetTop: 100, insetBottom: 191 };
+		const person = { x: 0, y: 0 };
+		// A partner on the right, parents above, children below.
+		const family = { minX: -156, maxX: 245, minY: -225, maxY: 255 };
+		expect(worldToScreen(focusCamera(person, family, 1, phone), { x: 44.5, y: 15 })).toEqual({ x: 205.5, y: 400 });
+		// Narrow phones too, with a sliver of the outer cards past the edge.
+		expect(worldToScreen(focusCamera(person, family, 1, { ...phone, width: 360 }), { x: 245, y: 0 }).x).toBeLessThanOrEqual(382);
+		// With a sibling on the left as well it is too wide for a phone, but not too tall.
+		const wide = focusCamera(person, { ...family, minX: -245 }, 1, phone);
+		expect(worldToScreen(wide, { x: 0, y: 15 })).toEqual({ x: 205.5, y: 400 });
+		// The person's sheet covers the lower half: not enough height.
+		expect(worldToScreen(focusCamera(person, family, 1, { ...phone, insetBottom: 491 }), person).y).toBe(250);
+	});
+
 	const vp = { width: 400, height: 800 };
 
 	it("round-trips world and screen coordinates", () => {

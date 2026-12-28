@@ -52,7 +52,8 @@ export function Button({ label, onPress, kind = "primary", size, icon, loading, 
 			]}
 		>
 			{loading ? <ActivityIndicator color={fg} size="small" /> : icon ? <View>{icon}</View> : null}
-			<Text weight={filled || kind === "text" ? 700 : 600} size={h >= 52 ? 16 : 15} color={fg} numberOfLines={1}>
+			{/* Longer languages get a slightly smaller label instead of a cut-off one. */}
+			<Text weight={filled || kind === "text" ? 700 : 600} size={h >= 52 ? 16 : 15} color={fg} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.75} style={{ flexShrink: 1 }}>
 				{loading && loadingLabel ? loadingLabel : label}
 			</Text>
 		</Pressable>

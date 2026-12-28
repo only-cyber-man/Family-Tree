@@ -1,15 +1,25 @@
-import BottomSheet, { BottomSheetBackdrop, BottomSheetFooter, BottomSheetScrollView, type BottomSheetBackdropProps, type BottomSheetFooterProps } from "@gorhom/bottom-sheet";
-import { useNavigation, useRouter } from "expo-router";
+import BottomSheet, {
+	BottomSheetBackdrop,
+	BottomSheetFooter,
+	BottomSheetScrollView,
+	useScrollEventsHandlersDefault,
+	type BottomSheetBackdropProps,
+	type BottomSheetFooterProps,
+	type ScrollEventsHandlersHookType,
+} from "@gorhom/bottom-sheet";
+import { useIsFocused } from "expo-router";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ComponentRef, type ReactNode } from "react";
 import { Keyboard, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, View } from "react-native";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
-import Animated, { Easing, FadeIn, SlideInRight } from "react-native-reanimated";
+import Animated, { Easing, FadeIn, runOnJS, SlideInRight, useAnimatedReaction, useSharedValue } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { motion } from "../theme/theme";
 import { useTheme } from "../theme/useTheme";
 import { Text } from "./Text";
 import { useT } from "../i18n";
+import { useClose } from "../hooks/useClose";
 import { useLayout } from "../hooks/useLayout";
+import { notWithinItself } from "../lib/ownScroll";
 import { FORM_MAX, sheetPresentation } from "../lib/responsive";
 
 /** "bottom" inside a @gorhom bottom sheet, "panel" inside a tablet card / drawer (plain inputs). */
@@ -36,15 +46,41 @@ export function useSheetStyles() {
 	);
 }
 
-export function Backdrop(props: BottomSheetBackdropProps & { appearsOnIndex?: number; disappearsOnIndex?: number; onPress?: () => void }) {
+/**
+ * Reports the height a sheet rests at; the result goes into the sheet's `animatedIndex`. The library's own onChange
+ * stays silent when the finger itself, not an animation, brings the sheet to its place: a person dragged all the way up
+ * by the content kept the short version, without "Add relationship".
+ */
+export function useSheetIndex(report?: (index: number) => void) {
+	const at = useSharedValue(-1);
+	useAnimatedReaction(
+		() => at.value,
+		(now, before) => {
+			if (report && now !== before && now >= 0 && now % 1 === 0) runOnJS(report)(now);
+		},
+		[report],
+	);
+	return at;
+}
+
+/** For the `scrollEventsHandlersHook` of everything that scrolls inside a sheet; without it the iPhone app can hang. */
+export const useSheetScroll: ScrollEventsHandlersHookType = (ref, offset) => {
+	const { handleOnScroll, handleOnBeginDrag, handleOnEndDrag, handleOnMomentumEnd } = useScrollEventsHandlersDefault(ref, offset);
+	return useMemo(
+		() => ({ handleOnScroll: notWithinItself(handleOnScroll), handleOnBeginDrag, handleOnEndDrag: notWithinItself(handleOnEndDrag), handleOnMomentumEnd: notWithinItself(handleOnMomentumEnd) }),
+		[handleOnScroll, handleOnBeginDrag, handleOnEndDrag, handleOnMomentumEnd],
+	);
+};
+
+/** The dimmed area above a sheet. A tap on it always does something, otherwise the screen looks frozen. */
+export function Backdrop(props: BottomSheetBackdropProps & { appearsOnIndex?: number; disappearsOnIndex?: number; pressBehavior?: "close" | "collapse" }) {
 	return (
 		<BottomSheetBackdrop
 			{...props}
 			appearsOnIndex={props.appearsOnIndex ?? 0}
 			disappearsOnIndex={props.disappearsOnIndex ?? -1}
 			opacity={0.45}
-			pressBehavior={props.onPress ? "none" : "close"}
-			onPress={props.onPress}
+			pressBehavior={props.pressBehavior ?? "close"}
 		/>
 	);
 }
@@ -119,12 +155,11 @@ function PanelSheet({
 	onChange?: (index: number) => void;
 	children: ReactNode;
 }) {
-	const router = useRouter();
 	const t = useTheme();
 	const insets = useSafeAreaInsets();
 	const layout = useLayout();
 	const T = useT();
-	const close = () => (router.canGoBack() ? router.back() : undefined);
+	const close = useClose();
 	// Person sheets read the index to decide "collapsed"; a panel is always fully open.
 	useEffect(() => {
 		onChange?.(1);
@@ -189,12 +224,22 @@ function BottomRouteSheet({
 	onChange?: (index: number) => void;
 	footerHeight?: number;
 }) {
-	const router = useRouter();
 	const ref = useRef<BottomSheet>(null);
 	const insets = useSafeAreaInsets();
 	const s = useSheetStyles();
-	const closed = useRef(false);
-	const navigation = useNavigation();
+	const close = useClose();
+	const at = useSheetIndex(onChange);
+	// A page whose sheet has left still takes every touch, so the app looks frozen. It is left behind when another page
+	// opens while the sheet slides away; it closes as soon as it is in front again.
+	const [gone, setGone] = useState(false);
+	const leave = useCallback(() => setGone(true), []);
+	const inFront = useIsFocused();
+	useEffect(() => {
+		if (!gone || !inFront) return;
+		close();
+		const id = setInterval(close, 1500);
+		return () => clearInterval(id);
+	}, [gone, inFront, close]);
 	const list = useRef<ComponentRef<typeof BottomSheetScrollView>>(null);
 	const body = useRef<View>(null);
 	const wanted = useRef<View | null>(null);
@@ -227,12 +272,6 @@ function BottomRouteSheet({
 		const id = setTimeout(reveal, 50);
 		return () => clearTimeout(id);
 	}, [keyboard, reveal]);
-	const onClose = useCallback(() => {
-		// The form may have left on its own already (Cancel, a finished save).
-		if (closed.current || !navigation.isFocused()) return;
-		closed.current = true;
-		if (router.canGoBack()) router.back();
-	}, [router, navigation]);
 	const renderBackdrop = useCallback((p: BottomSheetBackdropProps) => <Backdrop {...p} />, []);
 	const renderFooter = useCallback(
 		(p: BottomSheetFooterProps) => (
@@ -252,7 +291,7 @@ function BottomRouteSheet({
 				enablePanDownToClose
 				// The library default (true) makes iOS VoiceOver treat the sheet as one element and hide its contents.
 				accessible={false}
-				onClose={onClose}
+				onClose={leave}
 				animationConfigs={sheetOpenConfig}
 				backdropComponent={renderBackdrop}
 				keyboardBehavior="extend"
@@ -260,12 +299,13 @@ function BottomRouteSheet({
 				android_keyboardInputMode="adjustResize"
 				topInset={insets.top}
 				onChange={onChange}
+				animatedIndex={at}
 				footerComponent={footer ? renderFooter : undefined}
 				{...s}
 			>
 				{header}
 				{scroll ? (
-					<BottomSheetScrollView ref={list} keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: insets.bottom + 40 + (footer ? footerHeight : 0) + keyboard }}>
+					<BottomSheetScrollView ref={list} scrollEventsHandlersHook={useSheetScroll} keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: insets.bottom + 40 + (footer ? footerHeight : 0) + keyboard }}>
 						<SheetScrollContext.Provider value={scrollTo}>
 							<View ref={body} collapsable={false} style={{ gap: 20 }}>
 								{children}
@@ -305,7 +345,7 @@ export function SheetHeader({
 					{T.common.cancel}
 				</Text>
 			</Pressable>
-			<Text variant="serif" accessibilityRole="header" numberOfLines={1} style={{ flexShrink: 1 }}>
+			<Text variant="serif" accessibilityRole="header" numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.75} style={{ flexShrink: 1 }}>
 				{title}
 			</Text>
 			<Pressable

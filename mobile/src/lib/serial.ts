@@ -16,3 +16,21 @@ export function createLatestRunner() {
 		return result;
 	};
 }
+
+/**
+ * Runs one job at a time and drops any other asked for meanwhile: a double tap
+ * on "Save". A `busy` state is not enough for that, because two quick taps both
+ * see its value from before the first one.
+ */
+export function createSingleRunner() {
+	let running = false;
+	return async function run(job: () => Promise<void>): Promise<void> {
+		if (running) return;
+		running = true;
+		try {
+			await job();
+		} finally {
+			running = false;
+		}
+	};
+}
