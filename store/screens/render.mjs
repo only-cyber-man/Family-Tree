@@ -1,4 +1,5 @@
-// render.mjs <raw dir> <covers dir> <out dir> <device> [languages]: raw screens + covers + captions → store pictures.
+// render.mjs <raw dir> <covers dir> <out dir> <device> [languages] [order]: raw screens + covers + captions → store pictures.
+// `order` ("gift home dates tree path link dark") is for pages that start with something else: the line through the pictures follows it.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { launch } from "./browser.mjs";
@@ -69,13 +70,14 @@ function page(d, shot, i, lang, raw, covers) {
 }
 
 if (process.argv[1] === import.meta.filename) {
-	const [rawDir, coversDir, outDir, device, langs = Object.keys(CAPTIONS).join(" ")] = process.argv.slice(2);
+	const [rawDir, coversDir, outDir, device, langs = Object.keys(CAPTIONS).join(" "), order] = process.argv.slice(2);
+	const shots = order ? order.split(" ").map((name) => SHOTS.find((s) => s.name === name)) : SHOTS;
 	const d = DEVICES[device];
 	const browser = await launch();
 	await Promise.all([0, 1, 2].map(async (worker) => {
 		const p = await browser.open();
 		await p.size(d.w, d.h);
-		const jobs = langs.split(" ").flatMap((lang) => SHOTS.map((shot, i) => ({ lang, shot, i })));
+		const jobs = langs.split(" ").flatMap((lang) => shots.map((shot, i) => ({ lang, shot, i })));
 		for (let k = worker; k < jobs.length; k += 3) {
 			const { lang, shot, i } = jobs[k];
 			const out = join(resolve(outDir), device, lang);
