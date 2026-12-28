@@ -534,6 +534,11 @@ final class Robot {
 			drag(CGPoint(x: 200, y: 700), CGPoint(x: 200, y: 300))
 			pause(1)
 		}
+		if let hidden = find("Add relationship"), hidden.frame.maxY > screen.maxY - 100 {
+			// Under the tab bar: scroll the sheet's list.
+			drag(CGPoint(x: 200, y: 640), CGPoint(x: 200, y: 400))
+			pause(1)
+		}
 		guard let open = find("Add relationship") else {
 			say("SKIPPED \(name): no way to the form")
 			shot(name + "-skipped")
