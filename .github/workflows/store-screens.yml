@@ -20,7 +20,7 @@ jobs:
           path: main.hbc
           retention-days: 3
   shots:
-    name: ${{ matrix.device }}
+    name: ${{ matrix.device }} ${{ matrix.langs }}
     needs: js
     runs-on: macos-latest
     timeout-minutes: 30
@@ -28,6 +28,7 @@ jobs:
       fail-fast: false
       matrix:
         device: [iphone, ipad]
+        langs: ["en pl de fr", "es pt hi"]
     steps:
       - uses: actions/checkout@v4
       - name: Choose Xcode
@@ -42,11 +43,11 @@ jobs:
           name: js
           path: js
       - run: ls -l built/*.app/main.jsbundle js/main.hbc && cp js/main.hbc "$(ls -d built/*.app | head -1)/main.jsbundle"
-      - run: store/screens/ios/run.sh "$(ls -d built/*.app | head -1)" ${{ matrix.device }}
+      - run: store/screens/ios/run.sh "$(ls -d built/*.app | head -1)" ${{ matrix.device }} "${{ matrix.langs }}"
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: shots-${{ matrix.device }}
+          name: shots-${{ matrix.device }}-${{ strategy.job-index }}
           path: |
             /tmp/shots
             /tmp/shots-build.log

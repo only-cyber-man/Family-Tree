@@ -10,11 +10,50 @@ final class Shots: XCTestCase {
 
 	func pause(_ s: Double) { Thread.sleep(forTimeInterval: s) }
 
-	/// Picks the family the demo server hands out next; answers with the ids of its people.
-	func family(_ lang: String, gaps: Bool = false) -> (tree: String, people: [String: String]) {
-		let data = try! Data(contentsOf: URL(string: "http://localhost:3218/family/\(lang)\(gaps ? "?gaps=1" : "")")!)
-		let json = try! JSONSerialization.jsonObject(with: data) as! [String: Any]
-		return (json["tree"] as! String, json["people"] as! [String: String])
+	struct Family: Decodable { let tree: String; let people: [String: String]; let names: [String: String] }
+
+	/// Picks the family the demo server hands out next.
+	func family(_ lang: String, gaps: Bool = false) -> Family {
+		try! JSONDecoder().decode(Family.self, from: Data(contentsOf: URL(string: "http://localhost:3218/family/\(lang)\(gaps ? "?gaps=1" : "")")!))
+	}
+
+	/// Until the screen stands still: three equal pictures in a row.
+	func settle(_ limit: Double = 25) {
+		let end = Date().addingTimeInterval(limit)
+		var last = XCUIScreen.main.screenshot().pngRepresentation
+		var same = 0
+		while same < 2 && Date() < end {
+			pause(0.6)
+			let next = XCUIScreen.main.screenshot().pngRepresentation
+			same = next == last ? same + 1 : 0
+			last = next
+		}
+		if same < 2 { print("SHOTS| still moving after \(limit) s") }
+	}
+
+	/// Until the app shows this text.
+	func see(_ text: String, _ limit: Double = 60) {
+		let found = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", text)).firstMatch
+		if !found.waitForExistence(timeout: limit) { print("SHOTS| did not see \(text)") }
+	}
+
+	/// 0 is black, 1 is white.
+	func brightness() -> Double {
+		let image = XCUIScreen.main.screenshot().image
+		let format = UIGraphicsImageRendererFormat()
+		format.scale = 1
+		let dot = UIGraphicsImageRenderer(size: CGSize(width: 1, height: 1), format: format).image { _ in image.draw(in: CGRect(x: 0, y: 0, width: 1, height: 1)) }
+		guard let data = dot.cgImage?.dataProvider?.data, let p = CFDataGetBytePtr(data) else { return 1 }
+		return Double(Int(p[0]) + Int(p[1]) + Int(p[2])) / 765
+	}
+
+	/// run.sh watches the file and asks the simulator too; the test's own way is ignored on some machines.
+	func dark(_ on: Bool) {
+		XCUIDevice.shared.appearance = on ? .dark : .light
+		try? (on ? "dark" : "light").write(toFile: "/tmp/shots-look", atomically: true, encoding: .utf8)
+		let end = Date().addingTimeInterval(20)
+		while (brightness() < 0.45) != on && Date() < end { pause(0.5) }
+		settle()
 	}
 
 	func start(_ lang: String) {
@@ -29,9 +68,12 @@ final class Shots: XCTestCase {
 		for label in ["Allow", "Not Now"] where board.buttons[label].exists { board.buttons[label].tap(); pause(1) }
 	}
 
-	func go(_ path: String, _ seconds: Double = 2.2) {
+	func go(_ path: String) {
+		let before = XCUIScreen.main.screenshot().pngRepresentation
 		app.open(URL(string: "familytree://\(path)")!)
-		pause(seconds)
+		let end = Date().addingTimeInterval(20)
+		while XCUIScreen.main.screenshot().pngRepresentation == before && Date() < end { pause(0.4) }
+		settle()
 	}
 
 	func shot(_ lang: String, _ name: String) {
@@ -71,7 +113,7 @@ final class Shots: XCTestCase {
 
 	@MainActor
 	func testShots() throws {
-		XCUIDevice.shared.appearance = .light
+		dark(false)
 		XCUIDevice.shared.orientation = pad ? .landscapeLeft : .portrait
 		signIn()
 		let size = app.frame.size
@@ -80,34 +122,38 @@ final class Shots: XCTestCase {
 		day.dateFormat = "yyyy-MM-dd"
 		let birthday = day.string(from: Date().addingTimeInterval(3 * 86400))
 		for lang in (env["LANGS"] ?? "en pl de fr es pt hi af").split(separator: " ").map(String.init) {
-			_ = family(lang, gaps: true)
+			let gaps = family(lang, gaps: true)
 			start(lang)
+			see(gaps.names["b2"]!)
+			settle()
 			go("add-relationship")
 			shot(lang, "link")
-			let (tree, people) = family(lang)
+			let it = family(lang)
 			start(lang)
+			see(it.names["b2"]!)
+			settle()
 			shot(lang, "home")
-			go("celebrate/\(people["b2"]!)?occasion=birthday&date=\(birthday)")
+			go("celebrate/\(it.people["b2"]!)?occasion=birthday&date=\(birthday)")
 			shot(lang, "tone")
 			go("dates")
 			shot(lang, "dates")
-			go("person/\(people["c5"]!)/path")
+			go("person/\(it.people["c5"]!)/path")
+			see(it.names["b3"]!)
+			settle()
 			shot(lang, "path")
-			go("tree/\(tree)", 3)
+			go("tree/\(it.tree)")
 			if pad { shot(lang, "all") }
-			go("tree?focus=\(people["c1"]!)", 3)
+			go("tree?focus=\(it.people["c1"]!)")
 			// The person's sheet covers the lower half; its round close button is the only small square one there.
 			if let close = app.buttons.allElementsBoundByIndex.first(where: { $0.frame.minX > size.width * 0.8 && $0.frame.minY > size.height * 0.4 && abs($0.frame.width - $0.frame.height) < 2 && $0.frame.width < 60 }) {
 				close.tap()
-				pause(1.2)
+				settle()
 			}
-			if !pad { drag(CGPoint(x: size.width * 0.6, y: size.height * 0.66), by: CGVector(dx: 0, dy: 50)); pause(0.8) }
+			if !pad { drag(CGPoint(x: size.width * 0.6, y: size.height * 0.66), by: CGVector(dx: 0, dy: 50)); settle() }
 			shot(lang, "tree")
-			XCUIDevice.shared.appearance = .dark
-			pause(1.6)
+			dark(true)
 			shot(lang, "dark")
-			XCUIDevice.shared.appearance = .light
-			pause(0.6)
+			dark(false)
 			print("SHOTS| \(lang) done")
 		}
 	}

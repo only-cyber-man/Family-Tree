@@ -49,7 +49,7 @@ http.createServer((req, res) => {
 		if (path[0] === "family") {
 			if (!LANGS.includes(path[1])) return send(404, LANGS);
 			db = family(path[1], url.searchParams.has("gaps"));
-			return send(200, { user: db.user.id, tree: db.ft_trees[0].id, people: Object.fromEntries(people().map(([role], i) => [role, db.ft_nodes[i].id])) });
+			return send(200, { user: db.user.id, tree: db.ft_trees[0].id, people: Object.fromEntries(people().map(([role], i) => [role, db.ft_nodes[i].id])), names: Object.fromEntries(people().map(([role]) => [role, nameOf(path[1], role)])) });
 		}
 		if (path[1] === "files") {
 			const file = /^(light|dark)-[a-d]\d\.png$/.exec(path[4])?.[0];

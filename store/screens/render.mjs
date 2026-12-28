@@ -10,8 +10,8 @@ const FONTS = resolve(here, "../../mobile/node_modules/@expo-google-fonts");
 const DEVICES = {
 	"play-phone": { raw: "phone", w: 1440, h: 2560, top: 0.262, dw: 0.76, corner: 0.085, bezel: 0.022, font: 0.081 },
 	"play-tablet": { raw: "tablet10", w: 2560, h: 1440, top: 0.225, dw: 0.8, corner: 0.022, bezel: 0.0095, font: 0.037, wide: true },
-	fold: { raw: "fold", w: 2076, h: 2152, top: 0.235, dw: 0.8, corner: 0.03, bezel: 0.011, font: 0.055, wide: true },
 	iphone: { raw: "iphone", w: 1320, h: 2868, top: 0.262, dw: 0.83, corner: 0.125, bezel: 0.022, font: 0.086, island: true },
+	ipad: { raw: "ipad", w: 2752, h: 2064, top: 0.2, dw: 0.84, corner: 0.03, bezel: 0.0105, font: 0.038, wide: true },
 };
 const SHOTS = [
 	{ name: "tree", wide: "all", bg: ["#3C7257", "#2A5540"], ink: "#F5F0E6", thread: "#E0955E" },
