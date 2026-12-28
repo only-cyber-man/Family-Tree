@@ -24,9 +24,12 @@ NSString *FTTouch(NSArray<NSArray<NSNumber *> *> *touches) {
 			id path = [[Path alloc] initForTouchAtPoint:a offset:down];
 			if (t.count >= 6) {
 				CGPoint b = CGPointMake(t[4].doubleValue, t[5].doubleValue);
-				for (int i = 1; i <= 12; i++) {
-					double k = i / 12.0;
-					[path moveToPoint:CGPointMake(a.x + (b.x - a.x) * k, a.y + (b.y - a.y) * k) atOffset:down + (up - down) * k * 0.95];
+				// A seventh number says when the finger arrives; it then rests until it lifts.
+				double there = t.count >= 7 ? t[6].doubleValue : down + (up - down) * 0.95;
+				int steps = MAX(12, (int)((there - down) * 60));
+				for (int i = 1; i <= steps; i++) {
+					double k = (double)i / steps;
+					[path moveToPoint:CGPointMake(a.x + (b.x - a.x) * k, a.y + (b.y - a.y) * k) atOffset:down + (there - down) * k];
 				}
 			}
 			[path liftUpAtOffset:up];

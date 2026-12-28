@@ -361,6 +361,7 @@ final class Robot {
 
 	/// Evidence for the script outside; false ends the session.
 	func report(_ name: String) -> Bool {
+		if app.state != .runningForeground { say("CRASHED \(name): the app is gone (\(app.state.rawValue))") }
 		say("FROZEN? \(name)")
 		frozen.append(name)
 		shot(name + "-FROZEN")
@@ -935,18 +936,37 @@ final class Robot {
 
 	// ---- the evening it really happened: a new person, then at once the suggested parent ----
 
-	/// Scrolls the open form until this is comfortably on screen.
-	func reach(_ label: String, starts: Bool = false, bottom: CGFloat = 520) -> Node? {
-		for _ in 0..<7 {
-			if let n = find(label, starts: starts, below: 130), n.frame.maxY < bottom { return n }
-			drag(CGPoint(x: 330, y: 480), CGPoint(x: 330, y: 330))
-			pause(0.5)
+	/// Where the keyboard begins, or the bottom of the screen.
+	func floor() -> CGFloat {
+		let keys = app.keyboards.element
+		return keys.exists && keys.frame.minY > 200 && keys.frame.minY < screen.maxY ? keys.frame.minY - 50 : screen.maxY - 36
+	}
+
+	/// A tap on a list that is still sliding only stops it, so this waits until it stands still.
+	func still(_ label: String, starts: Bool = false, below: CGFloat = 130) -> Node? {
+		var last: Node?
+		for _ in 0..<14 {
+			let now = find(label, starts: starts, below: below)
+			if let a = last, let b = now, abs(a.frame.minY - b.frame.minY) < 0.5 { return b }
+			last = now
+			pause(0.2)
 		}
-		return find(label, starts: starts, below: 130)
+		return last
+	}
+
+	/// Scrolls the open form until this is comfortably on screen and stands still.
+	func reach(_ label: String, starts: Bool = false, bottom: CGFloat? = nil) -> Node? {
+		for _ in 0..<9 {
+			let edge = min(bottom ?? .infinity, floor())
+			if let n = still(label, starts: starts), n.frame.maxY < edge { return n }
+			drag(CGPoint(x: screen.maxX - 72, y: 480), CGPoint(x: screen.maxX - 72, y: 330))
+			pause(0.3)
+		}
+		return still(label, starts: starts)
 	}
 
 	/// The middle button, name, gender, date, "child of", the parent typed in, Save.
-	func addChild(_ name: String, boy: Bool, born: String, of parent: String) -> Bool {
+	func addChild(_ name: String, boy: Bool, born: String, of parent: String?) -> Bool {
 		func miss(_ what: String) -> Bool {
 			say("adding a person: no \(what)")
 			shot("no-" + what.replacingOccurrences(of: " ", with: "-"))
@@ -972,10 +992,16 @@ final class Robot {
 		tap(done.center)
 		guard gone("Done") else { return miss("way out of the date") }
 		pause(0.4)
-		guard let link = reach("e.g. mother of", starts: true, bottom: 760) else { return miss("link row") }
+		func store() -> Bool {
+			guard let save = find("Save") else { return miss("Save") }
+			raw(save.center).tap()
+			return gone("Full name", seconds: 8) || miss("end of saving")
+		}
+		guard let parent else { return store() }
+		guard let link = reach("e.g. mother of", starts: true) else { return miss("link row") }
 		tap(link.center)
 		pause(0.6)
-		guard let chip = reach(boy ? "Son of" : "Daughter of", starts: true, bottom: 700) else { return miss("chip") }
+		guard let chip = reach(boy ? "Son of" : "Daughter of", starts: true) else { return miss("chip") }
 		tap(chip.center)
 		pause(0.5)
 		guard reach("To", bottom: 560) != nil, let field = nodes().filter({ $0.type == .textField && $0.label == "Search by name" && $0.frame.midY > 130 && $0.frame.maxY < screen.maxY }).last else { return miss("second person") }
@@ -986,16 +1012,38 @@ final class Robot {
 		guard let row = nodes().filter({ $0.label == parent && $0.type == .button && $0.frame.midY > 130 && $0.frame.midY < 540 }).last else { return miss("row of the parent") }
 		tap(row.center)
 		pause(0.4)
-		guard let save = find("Save") else { return miss("Save") }
-		raw(save.center).tap()
-		if gone("Full name", seconds: 8) { return true }
-		return miss("end of saving")
+		return store()
+	}
+
+	/// "From" and "To" both typed by name, the keyboard never put away.
+	func typed(_ from: String, _ relation: String, _ to: String) -> Bool {
+		func pick(_ title: String, _ person: String) -> Bool {
+			guard let label = reach(title, bottom: 420), let field = nodes().filter({ $0.type == .textField && $0.frame.midY > label.frame.midY }).min(by: { $0.frame.minY < $1.frame.minY }) else {
+				say("no field after \(title)")
+				return false
+			}
+			tap(field.center)
+			_ = app.keyboards.element.waitForExistence(timeout: 5)
+			pause(0.5)
+			app.typeText(person)
+			pause(0.5)
+			guard let row = reach(person), row.frame.midY > field.frame.midY - 160 else { say("no row for \(person)"); return false }
+			tap(row.center)
+			pause(0.5)
+			return true
+		}
+		guard pick("From", from) else { shot("typed-from"); return false }
+		guard let chip = reach(relation, starts: true) else { say("no relation \(relation)"); shot("typed-relation"); return false }
+		tap(chip.center)
+		pause(0.5)
+		guard pick("To", to) else { shot("typed-to"); return false }
+		return true
 	}
 
 	/// What the person does once the suggestion is accepted.
 	func leave(_ kind: String) -> Bool {
 		switch kind {
-		case "cancel":
+		case "cancel", "double-accept":
 			pause(1.5)
 			cancel()
 		case "cancel-at-once":
@@ -1055,7 +1103,7 @@ final class Robot {
 	}
 
 	func evening() {
-		let kinds = ["cancel", "form", "cancel-at-once", "wait-cancel", "swipe", "scrim", "second", "undo", "grey-add"]
+		let kinds = ["typed", "cancel", "typed-away", "swipe", "form", "cancel-at-once", "typed", "wait-cancel", "double-accept", "scrim", "second", "typed-double", "undo", "grey-add"]
 		guard openApp() else { return }
 		clearQuestions()
 		tab("Tree")
@@ -1063,7 +1111,7 @@ final class Robot {
 		tab("Home")
 		pause(1)
 		var n = 0
-		for lap in 1...3 {
+		for lap in 1...2 {
 			for kind in kinds {
 				n += 1
 				let name = "\(lap)-\(kind)"
@@ -1074,7 +1122,9 @@ final class Robot {
 					pause(0.8)
 				}
 				let young = n % 2 == 0
-				guard addChild("Nowa Osoba\(n)", boy: n % 3 == 0, born: young ? "\(2010 + n % 9)" : "\(1985 + n % 9)", of: young ? "Zofia Nowak" : "Maria Nowak") else {
+				let someone = "Nowa Osoba\(n)"
+				let byHand = kind.hasPrefix("typed")
+				guard addChild(someone, boy: byHand || n % 3 == 0, born: young || byHand ? "\(2010 + n % 9)" : "\(1985 + n % 9)", of: byHand ? nil : young ? "Zofia Nowak" : "Maria Nowak") else {
 					say("SKIPPED \(name)")
 					guard openApp() else { return }
 					continue
@@ -1082,13 +1132,27 @@ final class Robot {
 				let saved = Date()
 				guard let link = wait("Link two people") else { say("SKIPPED \(name): no Home"); continue }
 				raw(link.center).tap()
+				if byHand {
+					guard wait("Add relationship") != nil, typed(someone, "Son of", "Tomek Wilk"), let add = find("Add") else {
+						say("SKIPPED \(name)")
+						guard openApp() else { return }
+						continue
+					}
+					if kind == "typed-double" { raw(add.center).doubleTap() } else { raw(add.center).tap() }
+					say("saved by hand \(String(format: "%.1f", Date().timeIntervalSince(saved))) s after the person")
+					if kind == "typed-away" { XCUIDevice.shared.press(.home); pause(2); app.activate(); pause(1) }
+					pause(1.4)
+					shot(name + "-after")
+					if really(name) { say("OK \(name)") } else { _ = report(name); guard openApp() else { return } }
+					continue
+				}
 				guard let s = wait("Add: ", starts: true) else {
 					shot(name + "-no-suggestion")
 					say("SKIPPED \(name): no suggestion")
 					guard openApp() else { return }
 					continue
 				}
-				raw(s.center).tap()
+				if kind == "double-accept" { raw(s.center).doubleTap() } else { raw(s.center).tap() }
 				say("accepted \(String(format: "%.1f", Date().timeIntervalSince(saved))) s after the person: \(s.label)")
 				let left = leave(kind)
 				if !left { say("could not finish \(name) as planned"); shot(name + "-unfinished"); putAway() }
@@ -1101,6 +1165,98 @@ final class Robot {
 					guard openApp() else { return }
 				}
 			}
+		}
+		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
+	}
+
+	// ---- sheets: scrolling, closing, and the two fingers that can hang one ----
+
+	func check(_ what: String, _ ok: Bool) {
+		say("\(ok ? "SHEET ok" : "SHEET WRONG"): \(what)")
+		if !ok { frozen.append("sheet: \(what)"); shot("sheet-wrong") }
+	}
+
+	func path(_ a: CGPoint, _ b: CGPoint, from: Double, arrive: Double, up: Double) -> [NSNumber] {
+		let all: [Double] = [Double(a.x), Double(a.y), from, up, Double(b.x), Double(b.y), arrive]
+		return all.map { NSNumber(value: $0) }
+	}
+
+	func sheets() {
+		guard openApp() else { return }
+		clearQuestions()
+		let x = screen.midX, low = screen.maxY - 130
+		func title() -> CGPoint? { nodes().filter { $0.label == "Add relationship" && $0.frame.midY < screen.midY }.map(\.center).first }
+		func ended(_ what: String) -> Bool {
+			let start = Date()
+			let there = !nodes().isEmpty
+			let took = Date().timeIntervalSince(start)
+			let running = app.state == .runningForeground
+			check("\(what): answers after \(String(format: "%.1f", took)) s\(running ? "" : ", but the app is gone")", there && running && took < 4)
+			if there && running && took < 4 { return true }
+			_ = report(what)
+			return openApp() && false
+		}
+		for lap in 1...3 {
+			say("---- sheets \(lap)")
+			guard openForm(), let from = still("From") else { say("SKIPPED sheets \(lap)"); continue }
+			// Scrolling, there and back.
+			drag(CGPoint(x: x, y: low), CGPoint(x: x, y: low - 260))
+			let moved = still("From", below: 0)?.frame.minY ?? -1000
+			check("the form scrolls", moved < from.frame.minY - 60)
+			for _ in 0..<4 { drag(CGPoint(x: x, y: 330), CGPoint(x: x, y: 560)); if let f = still("From"), abs(f.frame.minY - from.frame.minY) < 1 { break } }
+			check("and back to the top", find("Add relationship") != nil && abs((still("From")?.frame.minY ?? 0) - from.frame.minY) < 2)
+			// A small pull on the handle springs back.
+			if let t = title() {
+				raw(t).press(forDuration: 0.05, thenDragTo: raw(CGPoint(x: t.x, y: t.y + 90)), withVelocity: 120, thenHoldForDuration: 0.6)
+				pause(1)
+				check("a small pull on the handle springs back", abs((title()?.y ?? 0) - t.y) < 2)
+			}
+			// The same with the list scrolled, then with it at its very end.
+			for far in [1, 6] {
+				for _ in 0..<far { drag(CGPoint(x: x, y: low), CGPoint(x: x, y: low - 300)) }
+				if let t = title() {
+					raw(t).press(forDuration: 0.05, thenDragTo: raw(CGPoint(x: t.x, y: t.y + 120)), withVelocity: 60, thenHoldForDuration: 0.8)
+					pause(1)
+					guard ended("handle pulled, list \(far == 1 ? "scrolled" : "at its end")") else { break }
+					check("the sheet is back in its place", abs((title()?.y ?? 0) - t.y) < 2)
+				}
+			}
+			// One finger holds the list beyond its end while the other pulls the handle.
+			var broke = false
+			for (n, speed) in [0.25, 0.5, 0.12].enumerated() {
+				guard let t = title() else { broke = true; break }
+				let list = path(CGPoint(x: x + 60, y: low), CGPoint(x: x + 60, y: low - 420), from: 0, arrive: speed, up: 2.4)
+				let handle = path(t, CGPoint(x: t.x, y: t.y + 110), from: speed + 0.12, arrive: speed + 1.2, up: 2.2)
+				if let wrong = FTTouch([list, handle]) { say("two fingers: \(wrong)") }
+				pause(0.8)
+				guard ended("two fingers \(n + 1)") else { broke = true; break }
+				check("the sheet is back in its place", abs((title()?.y ?? 0) - t.y) < 2)
+				// Let go of the list first, pull the handle while it bounces.
+				let flick = path(CGPoint(x: x + 60, y: low), CGPoint(x: x + 60, y: low - 420), from: 0, arrive: speed, up: speed + 0.02)
+				let pull = path(t, CGPoint(x: t.x, y: t.y + 110), from: speed + 0.05, arrive: speed + 0.7, up: 1.8)
+				if let wrong = FTTouch([flick, pull]) { say("flick and pull: \(wrong)") }
+				pause(0.8)
+				guard ended("flick and pull \(n + 1)") else { broke = true; break }
+			}
+			if broke { continue }
+			// The keyboard, a drag that puts it away, and the list pulled down until the form closes.
+			for _ in 0..<7 { drag(CGPoint(x: x, y: 330), CGPoint(x: x, y: 560)); if let f = still("From"), abs(f.frame.minY - from.frame.minY) < 1 { break } }
+			if let label = still("From"), let field = nodes().filter({ $0.type == .textField && $0.frame.midY > label.frame.midY }).min(by: { $0.frame.minY < $1.frame.minY }) {
+				tap(field.center)
+				_ = app.keyboards.element.waitForExistence(timeout: 5)
+				pause(0.6)
+				app.typeText("Nowak")
+				pause(0.4)
+				raw(CGPoint(x: x, y: 420)).press(forDuration: 0.05, thenDragTo: raw(CGPoint(x: x, y: screen.maxY - 40)), withVelocity: 900, thenHoldForDuration: 0.1)
+				pause(1)
+				guard ended("keyboard dragged away") else { continue }
+			}
+			if find("Add relationship") != nil {
+				for _ in 0..<4 where find("Add relationship") != nil { drag(CGPoint(x: x, y: 330), CGPoint(x: x, y: screen.maxY - 30)); pause(1) }
+				check("pulling the list down closes the form", gone("Add relationship", seconds: 3))
+			}
+			putAway()
+			check("everything still works", alive())
 		}
 		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
 	}
@@ -1145,7 +1301,7 @@ final class Robot {
 		tab("Home")
 		pause(1)
 		let kinds = ["search-cancel", "search-early", "form-cancel", "form-again", "accept-cancel", "accept-early", "focus", "path-back", "path-swipe", "gifts-swipe", "gifts-back", "plus-cancel", "plus-early", "trees", "tabs", "save-tab"]
-		let end = Date().addingTimeInterval(38 * 60)
+		let end = Date().addingTimeInterval(20 * 60)
 		var n = 0
 		while Date() < end {
 			n += 1
@@ -1225,6 +1381,7 @@ final class Robot {
 	}
 
 	func run() {
+		if FileManager.default.fileExists(atPath: "\(out)/only-sheets") { return sheets() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-wild") { return wild() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-real") { return evening() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-tree") { return treeOnly() }

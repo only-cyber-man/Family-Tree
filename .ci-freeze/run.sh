@@ -10,6 +10,7 @@ mkdir -p /tmp/ft && : > /tmp/ft/log.txt
 [ "${PART:-}" = photos ] && touch /tmp/ft/only-photos && export SAVE_DELAY_MS=300
 photo=/tmp/photo.jpg
 [ "${PART:-}" = real ] && touch /tmp/ft/only-real && photo= && export TIDY=1 DELAY_MS=200 SAVE_DELAY_MS=250
+[ "${PART:-}" = sheets ] && touch /tmp/ft/only-sheets && photo= && export DELAY_MS=200 SAVE_DELAY_MS=250
 case "${PART:-}" in wild*) echo "${PART#wild}" > /tmp/ft/only-wild; photo=; export DELAY_MS=200 SAVE_DELAY_MS=250 ;; esac
 [ "${PART:-}" = double ] && touch /tmp/ft/only-double && export SAVE_DELAY_MS=700
 # A 12 megapixel photo, like the ones phones take.
@@ -38,7 +39,7 @@ for runtime,phones in json.load(sys.stdin)["devices"].items():
     version=tuple(int(x) for x in name.groups())
     if want and version[0]!=int(want): continue
     for x in phones:
-        if x["name"].endswith(" Pro") and x["name"].startswith("iPhone"): found.append((version,x["name"],x["udid"]))
+        if x["name"].endswith(" Pro Max") and x["name"].startswith("iPhone"): found.append((version,x["name"],x["udid"]))
 print(max(found)[2] if found else "")' "${IOS:-}")
 if [ -z "$udid" ]; then echo "no iPhone with iOS ${IOS:-} here" | tee -a /tmp/ft/log.txt; exit 0; fi
 echo "simulator $udid"; xcrun simctl list devices | grep "$udid"
@@ -109,8 +110,9 @@ meter=$!
 ) &
 detector=$!
 ruby "$here/make-project.rb" || { gem install xcodeproj --no-document && ruby "$here/make-project.rb"; }
-xcodebuild test -project "$here/Freeze.xcodeproj" -scheme Freeze -destination "id=$udid" -derivedDataPath /tmp/freeze-dd -collect-test-diagnostics never -test-timeouts-enabled NO 2>&1 | tee /tmp/ft/xcodebuild.log | grep -E "FT\||error:|warning: unre|Test Case|TEST|Failing" 
+xcodebuild test -project "$here/Freeze.xcodeproj" -scheme Freeze -destination "id=$udid" -derivedDataPath /tmp/freeze-dd -collect-test-diagnostics never -test-timeouts-enabled NO 2>&1 | tee /tmp/ft/xcodebuild.log | grep --line-buffered -E "FT\||error:|warning: unre|Test Case|TEST|Failing" 
 status=${PIPESTATUS[0]}
 kill "$watcher" "$meter" "$detector"
-echo "==== result"; grep -E "OK |FROZEN|SKIPPED|STALL|frozen:" /tmp/ft/log.txt
+cp ~/Library/Logs/DiagnosticReports/FamilyTree* /tmp/ft/ 2>/dev/null && echo "the app crashed at least once"
+echo "==== result"; grep -E "OK |FROZEN|CRASHED|SKIPPED|STALL|SHEET|frozen:" /tmp/ft/log.txt
 exit "$status"
