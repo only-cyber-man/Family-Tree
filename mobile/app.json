@@ -103,8 +103,7 @@
       ],
       "expo-localization",
       "./plugins/with-release-signing.js",
-      "./plugins/with-scene-lifecycle.js",
-      "./plugins/with-fetch-fix.js"
+      "./plugins/with-scene-lifecycle.js"
     ],
     "experiments": {
       "typedRoutes": true,
