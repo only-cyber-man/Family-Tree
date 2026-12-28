@@ -1,4 +1,12 @@
-import BottomSheet, { BottomSheetBackdrop, BottomSheetFooter, BottomSheetScrollView, type BottomSheetBackdropProps, type BottomSheetFooterProps } from "@gorhom/bottom-sheet";
+import BottomSheet, {
+	BottomSheetBackdrop,
+	BottomSheetFooter,
+	BottomSheetScrollView,
+	useScrollEventsHandlersDefault,
+	type BottomSheetBackdropProps,
+	type BottomSheetFooterProps,
+	type ScrollEventsHandlersHookType,
+} from "@gorhom/bottom-sheet";
 import { useIsFocused } from "expo-router";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ComponentRef, type ReactNode } from "react";
 import { Keyboard, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, View } from "react-native";
@@ -11,6 +19,7 @@ import { Text } from "./Text";
 import { useT } from "../i18n";
 import { useClose } from "../hooks/useClose";
 import { useLayout } from "../hooks/useLayout";
+import { notWithinItself } from "../lib/ownScroll";
 import { FORM_MAX, sheetPresentation } from "../lib/responsive";
 
 /** "bottom" inside a @gorhom bottom sheet, "panel" inside a tablet card / drawer (plain inputs). */
@@ -53,6 +62,15 @@ export function useSheetIndex(report?: (index: number) => void) {
 	);
 	return at;
 }
+
+/** For the `scrollEventsHandlersHook` of everything that scrolls inside a sheet; without it the iPhone app can hang. */
+export const useSheetScroll: ScrollEventsHandlersHookType = (ref, offset) => {
+	const { handleOnScroll, handleOnBeginDrag, handleOnEndDrag, handleOnMomentumEnd } = useScrollEventsHandlersDefault(ref, offset);
+	return useMemo(
+		() => ({ handleOnScroll: notWithinItself(handleOnScroll), handleOnBeginDrag, handleOnEndDrag: notWithinItself(handleOnEndDrag), handleOnMomentumEnd: notWithinItself(handleOnMomentumEnd) }),
+		[handleOnScroll, handleOnBeginDrag, handleOnEndDrag, handleOnMomentumEnd],
+	);
+};
 
 /** The dimmed area above a sheet. A tap on it always does something, otherwise the screen looks frozen. */
 export function Backdrop(props: BottomSheetBackdropProps & { appearsOnIndex?: number; disappearsOnIndex?: number; pressBehavior?: "close" | "collapse" }) {
@@ -287,7 +305,7 @@ function BottomRouteSheet({
 			>
 				{header}
 				{scroll ? (
-					<BottomSheetScrollView ref={list} keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: insets.bottom + 40 + (footer ? footerHeight : 0) + keyboard }}>
+					<BottomSheetScrollView ref={list} scrollEventsHandlersHook={useSheetScroll} keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: insets.bottom + 40 + (footer ? footerHeight : 0) + keyboard }}>
 						<SheetScrollContext.Provider value={scrollTo}>
 							<View ref={body} collapsable={false} style={{ gap: 20 }}>
 								{children}

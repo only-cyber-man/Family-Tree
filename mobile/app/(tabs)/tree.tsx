@@ -12,7 +12,7 @@ import { FilterChip } from "../../src/components/Chip";
 import { useDelayed } from "../../src/components/Feedback";
 import { EmptyTreeIllustration } from "../../src/components/Illustrations";
 import { PersonSheetContent } from "../../src/components/PersonSheetContent";
-import { Backdrop, sheetOpenConfig, useSheetIndex, useSheetStyles } from "../../src/components/Sheet";
+import { Backdrop, sheetOpenConfig, useSheetIndex, useSheetStyles, useSheetScroll } from "../../src/components/Sheet";
 import { Text } from "../../src/components/Text";
 import { useCanWrite, useIsOwner, useMeInfo, usePictures, useToday, useVisibility } from "../../src/hooks/useTreeData";
 import { errorMessage } from "../../src/lib/errors";
@@ -399,7 +399,7 @@ export default function TreeTab() {
 				animatedIndex={sheetAt}
 				{...sheetStyles}
 			>
-				<BottomSheetScrollView contentContainerStyle={{ paddingHorizontal: 20, paddingTop: 6 }}>
+				<BottomSheetScrollView scrollEventsHandlersHook={useSheetScroll} contentContainerStyle={{ paddingHorizontal: 20, paddingTop: 6 }}>
 					{selectedId ? (
 						<Animated.View key={selectedId} entering={FadeIn.duration(150)}>
 						<PersonSheetContent
