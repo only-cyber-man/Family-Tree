@@ -4,7 +4,7 @@
 set -euo pipefail
 here="$(cd "$(dirname "$0")" && pwd)"; app="$1"; device="$2"; langs="${3:-en pl de fr es pt hi af}"
 case "$device" in ipad) want="iPad Pro 13-inch" ;; duo) want="iPhone Duo" ;; *) want="Pro Max" ;; esac
-grep -q "localhost:3218" "$app/main.jsbundle" && ! grep -q "ads.cyber-man.pl" "$app/main.jsbundle" || { echo "error: main.jsbundle is not the one from bundle.sh"; exit 1; }
+grep -aq "localhost:3218" "$app/main.jsbundle" && ! grep -aq "ads.cyber-man.pl" "$app/main.jsbundle" || { echo "error: main.jsbundle is not the one from bundle.sh"; exit 1; }
 node "$here/../server.mjs" > /tmp/shots-server.log 2>&1 &
 server=$!; trap 'kill $server' EXIT
 udid=$(xcrun simctl list devices available | grep "$want" | tail -1 | grep -oE '[0-9A-F-]{36}')
