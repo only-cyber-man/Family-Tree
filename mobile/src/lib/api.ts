@@ -1,4 +1,5 @@
 import { getT } from "../i18n";
+import { answerWithin, PHOTO_WITHIN_MS } from "./answer";
 import { toISODate } from "./dates";
 import { isNotFound } from "./errors";
 import { changedFields, createOnce, isIdTaken } from "./idempotent";
@@ -164,10 +165,13 @@ export function nodeFields(input: NodeInput, treeId: string) {
 	};
 }
 
+/** A photo may take longer than anything else (see answer.ts). */
+const patience = (input: NodeInput) => (input.photo ? { fetch: answerWithin(PHOTO_WITHIN_MS) } : {});
+
 /** Idempotent for a given client-generated `id`; a committed earlier attempt is updated to `input`. */
 export async function createNode(treeId: string, input: NodeInput, id: string): Promise<NodeRecord> {
 	return createOnce(
-		() => pb.collection("ft_nodes").create<NodeRecord>(nodeForm(input, { tree: treeId, id })),
+		() => pb.collection("ft_nodes").create<NodeRecord>(nodeForm(input, { tree: treeId, id }), patience(input)),
 		() => pb.collection("ft_nodes").getOne<NodeRecord>(id),
 		isIdTaken,
 		(existing) =>
@@ -179,7 +183,7 @@ export async function createNode(treeId: string, input: NodeInput, id: string): 
 }
 
 export async function updateNode(id: string, input: NodeInput): Promise<NodeRecord> {
-	return pb.collection("ft_nodes").update<NodeRecord>(id, nodeForm(input, { clearDeath: true }));
+	return pb.collection("ft_nodes").update<NodeRecord>(id, nodeForm(input, { clearDeath: true }), patience(input));
 }
 
 /** Sets or clears ("") the account a person is linked to. */
