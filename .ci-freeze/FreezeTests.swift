@@ -117,7 +117,13 @@ final class Robot {
 
 	func openApp() -> Bool {
 		app.terminate()
-		app.launch()
+		// A slow Mac sometimes gives up on the first try.
+		for n in 1...3 {
+			app.launch()
+			if app.state == .runningForeground { break }
+			say("start \(n) of the app failed")
+			pause(5)
+		}
 		pause(2)
 		if app.frame.height > 0 { screen = app.frame }
 		for _ in 0..<45 {
