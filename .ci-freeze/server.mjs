@@ -2,7 +2,7 @@
 // everything lives in memory, any password signs in, and every start of the
 // app (which refreshes its session) begins with the original family again.
 import http from "node:http";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import { randomBytes } from "node:crypto";
 
 const PORT = Number(process.env.PORT ?? 3218);
@@ -11,6 +11,16 @@ const DELAY = Number(process.env.DELAY_MS ?? 150);
 const SAVE = Number(process.env.SAVE_DELAY_MS ?? DELAY);
 // A phone photo in full size, for two people in three (made by run.sh).
 const photo = process.env.PHOTO && existsSync(process.env.PHOTO) ? readFileSync(process.env.PHOTO) : null;
+// The self-driving test: the app says twice a second that it lives; whoever taps leaves the time of the last tap in a file.
+const DIR = process.env.FT_DIR ?? "/tmp/ft";
+const note = (f) => {
+	try {
+		return readFileSync(`${DIR}/${f}`, "utf8").trim();
+	} catch {
+		return "";
+	}
+};
+const JITTER = Number(process.env.JITTER_MS ?? 0);
 const now = () => new Date().toISOString().replace("T", " ");
 const day = 864e5;
 const soon = new Date(Date.now() + day);
@@ -71,7 +81,14 @@ http.createServer((req, res) => {
 			res.writeHead(status, { "content-type": "application/json" });
 			res.end(body === undefined ? "" : JSON.stringify(body));
 			console.log(new Date().toISOString().slice(11, 23), req.method, url.pathname, status);
-		}, req.method === "POST" && url.pathname.includes("/ft_relationships/") ? SAVE : DELAY);
+		}, req.method === "POST" && url.pathname.includes("/ft_relationships/") ? SAVE + Math.random() * JITTER : DELAY);
+		if (url.pathname.startsWith("/beat/")) {
+			const [cycle, saves, lost, missed, touches, hold] = url.pathname.split("/").slice(2, 8).map(Number);
+			writeFileSync(`${DIR}/pulse.new`, JSON.stringify({ at: Date.now(), cycle, saves, lost, missed, touches, hold, step: url.pathname.split("/")[8] }));
+			renameSync(`${DIR}/pulse.new`, `${DIR}/pulse`);
+			res.writeHead(200, { "content-type": "application/json" });
+			return res.end(JSON.stringify({ mode: note("mode") || "idle", tapAgo: Date.now() - Number(note("tap") || 0) }));
+		}
 		if (url.pathname.startsWith("/api/files/")) {
 			console.log(new Date().toISOString().slice(11, 23), "photo", url.pathname.split("/")[4], url.search);
 			res.writeHead(200, { "content-type": "image/jpeg", "cache-control": "max-age=2592000" });

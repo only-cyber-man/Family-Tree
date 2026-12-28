@@ -1409,7 +1409,77 @@ final class Robot {
 		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
 	}
 
+	// ---- the app drives itself; the finger only checks that touches still arrive ----
+
+	struct Pulse: Decodable {
+		let at: Double
+		let cycle: Int, saves: Int, lost: Int, missed: Int, touches: Int, hold: Int
+		let step: String
+	}
+
+	func pulse() -> Pulse? {
+		guard let data = FileManager.default.contents(atPath: "\(out)/pulse") else { return nil }
+		return try? JSONDecoder().decode(Pulse.self, from: data)
+	}
+
+	func put(_ text: String, in file: String) {
+		try? text.write(toFile: "\(out)/\(file)", atomically: true, encoding: .utf8)
+	}
+
+	func stress(_ mode: String, _ minutes: Double) {
+		let end = Date().addingTimeInterval(minutes * 60)
+		var rounds = 0, saves = 0, lost = 0, missed = 0, taps = 0, starts = 0, deaf = 0, dead = 0
+		while Date() < end {
+			put("idle", in: "mode")
+			guard openApp() else {
+				say("SKIPPED \(mode): no Home")
+				break
+			}
+			starts += 1
+			put(mode, in: "mode")
+			pause(1)
+			var touches = -1, heard = Date(), picture = Date().addingTimeInterval(7), last: Pulse?
+			while Date() < end {
+				put(String(Int(Date().timeIntervalSince1970 * 1000)), in: "tap")
+				quick([(CGPoint(x: screen.width * CGFloat.random(in: 0.35...0.65), y: 112), 0)])
+				taps += 1
+				pause(Double.random(in: 0.05...0.3))
+				guard let p = pulse() else { continue }
+				last = p
+				if p.touches != touches {
+					touches = p.touches
+					heard = Date()
+				}
+				if Date() > picture {
+					shot("\(mode)-\(p.cycle)")
+					picture = Date().addingTimeInterval(75)
+				}
+				let silent = Date().timeIntervalSince1970 - p.at / 1000, unheard = Date().timeIntervalSince(heard)
+				guard silent > 8 || unheard > 9 else { continue }
+				if silent > 8 { dead += 1 } else { deaf += 1 }
+				let name = "\(mode)-\(starts)"
+				say("\(silent > 8 ? "SILENT" : "DEAF") \(name): round \(p.cycle), step \(p.step), \(p.saves) saves, no touch for \(Int(unheard)) s, JavaScript heard \(String(format: "%.1f", silent)) s ago, app state \(app.state.rawValue)")
+				frozen.append(name)
+				shot(name + "-FROZEN")
+				if deaf + dead <= 2 { look(name, at: CGPoint(x: screen.midX, y: 112)) }
+				break
+			}
+			rounds += last?.cycle ?? 0
+			saves += last?.saves ?? 0
+			lost += last?.lost ?? 0
+			missed += last?.missed ?? 0
+		}
+		put("idle", in: "mode")
+		say("STRESS \(mode): \(rounds) rounds, \(saves) saves, \(lost) without an answer, \(missed) forms that did not open, \(taps) taps, \(starts) starts; took no touches \(deaf) times, JavaScript silent \(dead) times")
+	}
+
 	func run() {
+		if FileManager.default.fileExists(atPath: "\(out)/only-stress") {
+			let minutes = Double((try? String(contentsOfFile: "\(out)/only-stress", encoding: .utf8))?.trimmingCharacters(in: .whitespacesAndNewlines) ?? "") ?? 4
+			stress("forms", minutes)
+			stress("pages", minutes)
+			return say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
+		}
 		if FileManager.default.fileExists(atPath: "\(out)/only-lost") { return lost() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-sheets") { return sheets() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-wild") { return wild() }

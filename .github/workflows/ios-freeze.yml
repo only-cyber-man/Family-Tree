@@ -5,60 +5,85 @@ on:
     branches: ["test/ios-freeze"]
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: ios-freeze-${{ github.sha }}
   cancel-in-progress: true
 jobs:
-  iphone:
-    name: ${{ matrix.name }} ${{ matrix.on }}
-    runs-on: ${{ matrix.on }}
-    timeout-minutes: 120
+  js:
+    name: JavaScript ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
     strategy:
       fail-fast: false
       matrix:
         include:
-          - name: v1.3.2
+          - name: "1.3.0"
+            ref: 28fd6fd5ac36ed1e976e9cc4e3ecae67fcd056f9
+          - name: "1.3.2"
             ref: 29b1c6d8698e1d04126a6f0664c3be31b594f446
-            ios: "26"
-            part: real
-            on: macos-26
-            cpu: ""
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: tools
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.ref }}
+          path: src
+      - run: tools/.ci-freeze/stress/bundle.sh src main.hbc
+      - uses: actions/upload-artifact@v4
+        with:
+          name: js-${{ matrix.name }}
+          path: main.hbc
+  iphone:
+    name: ${{ matrix.name }} ${{ matrix.n }}
+    runs-on: macos-26
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: "1.3.0"
+            n: one
+            app: app-released-1.3.0-28fd6fd5ac36ed1e976e9cc4e3ecae67fcd056f9
+          - name: "1.3.0"
+            n: two
+            app: app-released-1.3.0-28fd6fd5ac36ed1e976e9cc4e3ecae67fcd056f9
+          - name: "1.3.2"
+            n: one
+            app: app-final-c3ddb90727be4b3246e3c54816d834524683a0f4
     steps:
       - uses: actions/checkout@v4
         with:
           path: tools
       - name: Choose Xcode
         run: |
-          ls -d /Applications/Xcode*.app
           newest=$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | tail -1)
           sudo xcode-select -s "$newest"
           xcodebuild -version
-      - id: built
-        uses: actions/cache/restore@v4
+      - uses: actions/cache/restore@v4
         with:
           path: built
-          key: app-${{ matrix.name }}-${{ matrix.ref }}${{ matrix.cpu }}
-      - if: steps.built.outputs.cache-hit != 'true'
-        uses: actions/checkout@v4
-        with:
-          ref: ${{ matrix.ref }}
-          path: src
-      - name: Build for the simulator
-        if: steps.built.outputs.cache-hit != 'true'
-        run: tools/.ci-freeze/build.sh src/mobile built
-      - if: steps.built.outputs.cache-hit != 'true'
-        uses: actions/cache/save@v4
-        with:
-          path: built
-          key: app-${{ matrix.name }}-${{ matrix.ref }}${{ matrix.cpu }}
-      - name: Tap through it
+          key: ${{ matrix.app }}
+          fail-on-cache-miss: true
+      - name: Wait for the JavaScript
         env:
-          IOS: ${{ matrix.ios }}
-          PART: ${{ matrix.part }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for _ in $(seq 90); do
+            gh run download "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" --name "js-${{ matrix.name }}" --dir js 2> /dev/null && break
+            sleep 5
+          done
+          ls -l js/main.hbc
+      - name: Let it drive itself
+        env:
+          IOS: "26"
+          PART: stress5
+          JS: js/main.hbc
         run: tools/.ci-freeze/run.sh "$(ls -d built/*.app | head -1)"
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ matrix.name }}${{ matrix.ios && format('-ios{0}', matrix.ios) }}${{ matrix.part && format('-{0}', matrix.part) }}-${{ matrix.on }}
+          name: stress-${{ matrix.name }}-${{ matrix.n }}
           path: /tmp/ft
           if-no-files-found: ignore

@@ -13,6 +13,7 @@ photo=/tmp/photo.jpg
 [ "${PART:-}" = lost ] && touch /tmp/ft/only-lost && photo= && export LOSE=1 DELAY_MS=200
 [ "${PART:-}" = sheets ] && touch /tmp/ft/only-sheets && photo= && export DELAY_MS=200 SAVE_DELAY_MS=250
 case "${PART:-}" in wild*) echo "${PART#wild}" > /tmp/ft/only-wild; photo=; export DELAY_MS=200 SAVE_DELAY_MS=250 ;; esac
+case "${PART:-}" in stress*) echo "${PART#stress}" > /tmp/ft/only-stress; echo idle > /tmp/ft/mode; photo=; export DELAY_MS=40 SAVE_DELAY_MS=30 JITTER_MS=250 ;; esac
 [ "${PART:-}" = double ] && touch /tmp/ft/only-double && export SAVE_DELAY_MS=700
 # A 12 megapixel photo, like the ones phones take.
 python3 - <<'PY'
@@ -31,6 +32,11 @@ PY
 sips -s format jpeg -s formatOptions 70 /tmp/photo.bmp --out /tmp/photo.jpg > /dev/null; ls -l /tmp/photo.jpg
 PHOTO=$photo node "$here/server.mjs" > /tmp/ft/server.log 2>&1 &
 xcrun simctl list runtimes | tee /tmp/ft/runtimes.txt
+if [ -n "${JS:-}" ]; then
+	ls -l "$app/main.jsbundle" "$JS"
+	cp "$JS" "$app/main.jsbundle"
+	codesign --force --sign - --preserve-metadata=entitlements "$app" 2>&1 | tail -1
+fi
 udid=$(xcrun simctl list devices available -j | python3 -c '
 import json,re,sys
 want=sys.argv[1]; found=[]
@@ -98,6 +104,7 @@ meter=$!
 # The hang detector: a second of every two or three, kept when the main thread was busy.
 (
 	n=0
+	while [ -e /tmp/ft/only-stress ]; do sleep 60; done
 	while :; do
 		pid=$(pgrep -x FamilyTree | head -1); [ -n "$pid" ] || { sleep 1; continue; }
 		at=$(date -u +%H:%M:%S)
@@ -116,5 +123,5 @@ status=${PIPESTATUS[0]}
 kill "$watcher" "$meter" "$detector"
 cp ~/Library/Logs/DiagnosticReports/FamilyTree* /tmp/ft/ 2>/dev/null && echo "the app crashed at least once"
 echo "==== server: $(curl -s http://localhost:3218/count)" | tee -a /tmp/ft/log.txt; grep -E "LOST|relationships/records|nodes/records" /tmp/ft/server.log | grep -v GET | tail -30
-echo "==== result"; grep -E "OK |LOST|Try again|FROZEN|CRASHED|SKIPPED|STALL|SHEET|frozen:" /tmp/ft/log.txt
+echo "==== result"; grep -E "OK |LOST|Try again|FROZEN|CRASHED|SKIPPED|STALL|SHEET|STRESS|DEAF|SILENT|frozen:" /tmp/ft/log.txt
 exit "$status"
