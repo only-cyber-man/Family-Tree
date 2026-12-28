@@ -44,6 +44,15 @@ const MARGIN = 240;
 export const MOBILE_LAYOUT: LayoutOptions = { ...DEFAULT_LAYOUT, columnPx: Math.max(DEFAULT_LAYOUT.columnPx, 280) };
 const EASING = Easing.bezier(0.2, 0.8, 0.2, 1);
 const GRID = 20;
+/** A finger resting this long asks for the person's menu; anything shorter is a tap. */
+const LONG_PRESS_MS = 400;
+/** How long a first tap waits for a second one. */
+const SECOND_TAP_MS = 200;
+/**
+ * iOS keeps counting a tap's longest duration while the tap waits for a second one, so the limit has to cover both. With
+ * 250 ms every tap longer than 50 ms was dropped: ordinary taps on a person did nothing on an iPhone.
+ */
+const TAP_MAX_MS = LONG_PRESS_MS + SECOND_TAP_MS + 400;
 
 export interface CanvasHandle {
 	resetView: () => void;
@@ -400,17 +409,18 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 				} else runOnJS(commit)();
 			});
 		const single = Gesture.Tap()
-			.maxDuration(250)
+			.maxDuration(TAP_MAX_MS)
 			.onEnd((e, success) => {
 				if (success) runOnJS(jsTap)(e.x, e.y);
 			});
 		const double = Gesture.Tap()
 			.numberOfTaps(2)
+			.maxDelay(SECOND_TAP_MS)
 			.onEnd((e, success) => {
 				if (success) runOnJS(jsDoubleTap)(e.x, e.y);
 			});
 		const long = Gesture.LongPress()
-			.minDuration(400)
+			.minDuration(LONG_PRESS_MS)
 			.onStart((e) => {
 				runOnJS(jsLongPress)(e.x, e.y);
 			});
