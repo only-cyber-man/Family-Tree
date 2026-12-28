@@ -17,23 +17,17 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: released-1.3.0
-            ref: 28fd6fd5ac36ed1e976e9cc4e3ecae67fcd056f9
+          - name: corrected
+            ref: c9ed7dd7bb6f99abc68bef9fb3d590f5fe7f21ab
+            ios: "26"
+            part: lost
+            on: macos-26
+            cpu: ""
+          - name: corrected
+            ref: c9ed7dd7bb6f99abc68bef9fb3d590f5fe7f21ab
             ios: "26"
             part: real
-            on: macos-26
-            cpu: ""
-          - name: released-1.3.0
-            ref: 28fd6fd5ac36ed1e976e9cc4e3ecae67fcd056f9
-            ios: "26"
-            part: sheets
             on: macos-latest
-            cpu: ""
-          - name: guard
-            ref: 060157fce969557cb5f25c8da2499aa87b6fa3b7
-            ios: "26"
-            part: sheets
-            on: macos-26
             cpu: ""
     steps:
       - uses: actions/checkout@v4

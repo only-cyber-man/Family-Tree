@@ -966,7 +966,7 @@ final class Robot {
 	}
 
 	/// The middle button, name, gender, date, "child of", the parent typed in, Save.
-	func addChild(_ name: String, boy: Bool, born: String, of parent: String?) -> Bool {
+	func addChild(_ name: String, boy: Bool, born: String, of parent: String?, waits: Bool = true) -> Bool {
 		func miss(_ what: String) -> Bool {
 			say("adding a person: no \(what)")
 			shot("no-" + what.replacingOccurrences(of: " ", with: "-"))
@@ -995,7 +995,7 @@ final class Robot {
 		func store() -> Bool {
 			guard let save = find("Save") else { return miss("Save") }
 			raw(save.center).tap()
-			return gone("Full name", seconds: 8) || miss("end of saving")
+			return !waits || gone("Full name", seconds: 8) || miss("end of saving")
 		}
 		guard let parent else { return store() }
 		guard let link = reach("e.g. mother of", starts: true) else { return miss("link row") }
@@ -1380,7 +1380,37 @@ final class Robot {
 		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
 	}
 
+	/// Every save is stored, but its first answer never arrives. The app has to say so by itself.
+	func lost() {
+		func recovers(_ what: String, _ done: () -> Bool) -> Bool {
+			let start = Date()
+			guard let again = wait("Try again", seconds: 40) else {
+				say("LOST \(what): the app waits forever")
+				shot("waits-forever")
+				return false
+			}
+			say("\(what): \"Try again\" after \(String(format: "%.1f", Date().timeIntervalSince(start))) s")
+			shot("try-again")
+			tap(again.center)
+			return done()
+		}
+		guard openApp() else { return }
+		for n in 1...4 {
+			say("---- link \(n)")
+			guard openForm(), accept() else { frozen.append("link \(n) could not be tried"); continue }
+			let ok = recovers("link \(n)") { wait("Relationship added", seconds: 8) != nil }
+			shot("link-\(n)")
+			cancel()
+			if ok && alive() { say("OK link \(n)") } else { _ = report("link-\(n)"); guard openApp() else { return } }
+		}
+		say("---- person")
+		_ = addChild("Nela Nowak", boy: false, born: "2020", of: nil, waits: false)
+		if recovers("person", { gone("Full name", seconds: 8) }) && alive() { say("OK person") } else { _ = report("person") }
+		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
+	}
+
 	func run() {
+		if FileManager.default.fileExists(atPath: "\(out)/only-lost") { return lost() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-sheets") { return sheets() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-wild") { return wild() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-real") { return evening() }

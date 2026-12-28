@@ -10,6 +10,7 @@ mkdir -p /tmp/ft && : > /tmp/ft/log.txt
 [ "${PART:-}" = photos ] && touch /tmp/ft/only-photos && export SAVE_DELAY_MS=300
 photo=/tmp/photo.jpg
 [ "${PART:-}" = real ] && touch /tmp/ft/only-real && photo= && export TIDY=1 DELAY_MS=200 SAVE_DELAY_MS=250
+[ "${PART:-}" = lost ] && touch /tmp/ft/only-lost && photo= && export LOSE=1 DELAY_MS=200
 [ "${PART:-}" = sheets ] && touch /tmp/ft/only-sheets && photo= && export DELAY_MS=200 SAVE_DELAY_MS=250
 case "${PART:-}" in wild*) echo "${PART#wild}" > /tmp/ft/only-wild; photo=; export DELAY_MS=200 SAVE_DELAY_MS=250 ;; esac
 [ "${PART:-}" = double ] && touch /tmp/ft/only-double && export SAVE_DELAY_MS=700
@@ -114,5 +115,6 @@ xcodebuild test -project "$here/Freeze.xcodeproj" -scheme Freeze -destination "i
 status=${PIPESTATUS[0]}
 kill "$watcher" "$meter" "$detector"
 cp ~/Library/Logs/DiagnosticReports/FamilyTree* /tmp/ft/ 2>/dev/null && echo "the app crashed at least once"
-echo "==== result"; grep -E "OK |FROZEN|CRASHED|SKIPPED|STALL|SHEET|frozen:" /tmp/ft/log.txt
+echo "==== server: $(curl -s http://localhost:3218/count)" | tee -a /tmp/ft/log.txt; grep -E "LOST|relationships/records|nodes/records" /tmp/ft/server.log | grep -v GET | tail -30
+echo "==== result"; grep -E "OK |LOST|Try again|FROZEN|CRASHED|SKIPPED|STALL|SHEET|frozen:" /tmp/ft/log.txt
 exit "$status"

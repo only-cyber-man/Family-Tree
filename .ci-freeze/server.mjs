@@ -60,6 +60,7 @@ const fresh = () => ({
 	ft_push: [],
 });
 let db = fresh();
+let half = false;
 const expand = (name, r) => (name === "ft_relationships" ? { ...r, expand: { relationshipName: types.find((t) => t.id === r.relationshipName) } } : r);
 
 http.createServer((req, res) => {
@@ -76,6 +77,7 @@ http.createServer((req, res) => {
 			res.writeHead(200, { "content-type": "image/jpeg", "cache-control": "max-age=2592000" });
 			return res.end(photo ?? "");
 		}
+		if (url.pathname === "/count") return send(200, { people: db.ft_nodes.length, links: db.ft_relationships.length, twice: db.ft_relationships.filter((r, i) => db.ft_relationships.some((q, k) => k < i && q.sourceNode === r.sourceNode && q.targetNode === r.targetNode && q.relationshipName === r.relationshipName)).length });
 		const [, , , name, what, id] = url.pathname.split("/");
 		if (what?.startsWith("auth-")) db = fresh();
 		if (what?.startsWith("auth-")) return send(200, { token: token(), record: user });
@@ -98,6 +100,12 @@ http.createServer((req, res) => {
 		if (body.id && list.some((r) => r.id === body.id)) return send(400, { status: 400, message: "Failed.", data: { id: { code: "validation_not_unique", message: "Taken." } } });
 		const record = { ...body, id: body.id || newId(), created: now(), updated: now() };
 		list.push(record);
+		if (process.env.LOSE && (name === "ft_relationships" || name === "ft_nodes")) {
+			// Stored, but the phone never hears of it: no answer at all, or headers without the text.
+			half = !half;
+			if (!half) res.writeHead(200, { "content-type": "application/json", "content-length": 500 }), res.write("{");
+			return console.log(new Date().toISOString().slice(11, 23), "SAVED, ANSWER LOST", name, record.id, half ? "completely" : "after the headers");
+		}
 		send(200, expand(name, record));
 	});
 }).listen(PORT, () => console.log(`demo server on ${PORT}`));
