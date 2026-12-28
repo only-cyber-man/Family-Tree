@@ -345,7 +345,7 @@ export function SheetHeader({
 					{T.common.cancel}
 				</Text>
 			</Pressable>
-			<Text variant="serif" accessibilityRole="header" numberOfLines={1} style={{ flexShrink: 1 }}>
+			<Text variant="serif" accessibilityRole="header" numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.75} style={{ flexShrink: 1 }}>
 				{title}
 			</Text>
 			<Pressable

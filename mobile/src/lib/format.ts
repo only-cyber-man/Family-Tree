@@ -16,6 +16,31 @@ export function firstName(name: string): string {
 	return name.trim().split(/\s+/)[0] ?? name;
 }
 
+/** About how wide the text is, in ems of the bold body font: "Emma" takes more room than "Oliver". */
+function widthInEms(text: string): number {
+	let width = 0;
+	for (const ch of text.normalize("NFD")) {
+		// Accents and Hindi vowel signs sit on the letter before them.
+		if (/[\u0300-\u036f\u0900-\u0903\u093a-\u094f]/.test(ch)) continue;
+		if (/[mwMW]/.test(ch)) width += 0.87;
+		else if (/[ijlI .'’-]/.test(ch)) width += 0.26;
+		else if (/[frtłJ]/.test(ch)) width += 0.42;
+		else if (/[acksvxyz]/.test(ch)) width += 0.56;
+		else width += ch === ch.toLowerCase() ? 0.62 : 0.69;
+	}
+	return width;
+}
+
+/** The name on a card in the tree: in full where it fits, otherwise the first name. */
+export function cardName(name: string): string {
+	const fits = (s: string) => s.length <= 12 && widthInEms(s) <= 6.45;
+	if (fits(name)) return name;
+	let short = firstName(name);
+	if (fits(short)) return short;
+	while (short.length > 1 && !fits(short + "…")) short = short.slice(0, -1);
+	return short.replace(/-$/, "") + "…";
+}
+
 /** "1948 · 78" for the living, "1921 – †1998" for the deceased. */
 export function yearsLabel(p: Pick<Person, "birth" | "death">, today: CalendarDate): string {
 	if (!p.birth) return p.death ? `† ${p.death.year}` : "";

@@ -9,6 +9,7 @@ import {
 	clamp,
 	easeStandard,
 	fitCamera,
+	focusCamera,
 	isAwayFrom,
 	lerpCamera,
 	MAX_SCALE,
@@ -20,8 +21,8 @@ import {
 	type Viewport,
 } from "../lib/camera";
 import { arrowPath, edgeGeometry, edgeMayBeVisible, edgeStyle, type Box } from "../lib/edges";
-import { yearsLabel, initials, firstName } from "../lib/format";
-import { focusLayout, layoutByBirthYear, DEFAULT_LAYOUT, type LayoutOptions, type Point } from "../lib/layout";
+import { cardName, yearsLabel, initials } from "../lib/format";
+import { boundsOf, focusLayout, layoutByBirthYear, DEFAULT_LAYOUT, type LayoutOptions, type Point } from "../lib/layout";
 import { NODE_SIZE, selectLod, type Lod } from "../lib/lod";
 import { relativesOf, typeLabel } from "../lib/relations";
 import type { Visibility } from "../lib/filters";
@@ -277,7 +278,8 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 				ring: refresh ? {} : fl.ring,
 				duration: refresh ? motion.base : motion.focus,
 				stagger: refresh ? 0 : 30,
-				camTo: centerOn(fl.positions[focusId], refresh ? lk.value : 1, viewport),
+				// A refresh keeps the zoom the person chose, not one the opening animation is passing through.
+				camTo: focusCamera(fl.positions[focusId], boundsOf(Object.keys(fl.ring).map((id) => fl.positions[id]), { x: NODE_SIZE.full.w / 2, y: NODE_SIZE.full.h / 2 }), refresh && !raf.current ? lk.value : 1, viewport),
 				onDone: refresh ? undefined : () => haptics.success(),
 			});
 		} else if (displayRef.current) {
@@ -615,7 +617,6 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 					/>,
 				);
 			}
-			const name = p.name.length <= 12 ? p.name : fitText(firstName(p.name), 12);
 			nodeEls.push(
 				<G key={p.id} opacity={op}>
 					{card}
@@ -628,7 +629,7 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 						)}
 					</G>
 					<SvgText x={x + 62} y={s.y - 3} fontSize={13} fontFamily={fonts.body[700]} fill={nc.text}>
-						{name}
+						{cardName(p.name)}
 					</SvgText>
 					<SvgText x={x + 62} y={s.y + 13} fontSize={11} fontFamily={fonts.body[500]} fill={t.c.ink2}>
 						{years}

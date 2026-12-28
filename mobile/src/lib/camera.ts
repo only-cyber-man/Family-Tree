@@ -68,6 +68,17 @@ export function fitCamera(b: Bounds, vp: Viewport, padding = 24, maxK = 1): Came
 	return centerOn({ x: (b.minX + b.maxX) / 2, y: (b.minY + b.maxY) / 2 }, k, vp);
 }
 
+/**
+ * Everybody in focus where there is room for them, otherwise the person in the middle.
+ * On narrow phones the outermost cards may lose up to `spill` of their empty edge.
+ */
+export function focusCamera(person: Point, b: Bounds, k: number, vp: Viewport, spill = 22): Camera {
+	const height = vp.height - (vp.insetTop ?? 0) - (vp.insetBottom ?? 0);
+	const fitsWidth = (b.maxX - b.minX) * k <= vp.width + spill * 2;
+	const fitsHeight = (b.maxY - b.minY) * k <= height - 16;
+	return centerOn({ x: fitsWidth ? (b.minX + b.maxX) / 2 : person.x, y: fitsHeight ? (b.minY + b.maxY) / 2 : person.y }, k, vp);
+}
+
 /** Translation limits so content stays within reach: bounds + slack. */
 export function panLimits(b: Bounds, k: number, vp: Viewport, slack = 120) {
 	"worklet";

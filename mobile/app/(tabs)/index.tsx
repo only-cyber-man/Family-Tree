@@ -200,7 +200,7 @@ export default function Home() {
 							style={({ pressed }) => [styles.quickBtn, { backgroundColor: pressed ? t.c.primaryHover : t.c.primary }]}
 						>
 							<UserPlus size={22} color={t.c.onPrimary} strokeWidth={1.75} />
-							<Text size={15} weight={700} color={t.c.onPrimary}>
+							<Text size={15} weight={700} color={t.c.onPrimary} numberOfLines={2} style={{ flexShrink: 1 }}>
 								{T.home.addPerson}
 							</Text>
 						</Pressable>
@@ -210,7 +210,7 @@ export default function Home() {
 							style={({ pressed }) => [styles.quickBtn, { backgroundColor: pressed ? t.c.surface2 : t.c.surface, borderWidth: 1, borderColor: t.c.border }]}
 						>
 							<Link2 size={22} color={t.c.ink} strokeWidth={1.75} />
-							<Text size={15} weight={700}>
+							<Text size={15} weight={700} numberOfLines={2} style={{ flexShrink: 1 }}>
 								{T.home.linkTwo}
 							</Text>
 						</Pressable>
@@ -306,7 +306,7 @@ const styles = StyleSheet.create({
 	emptyBox: { padding: 24, borderWidth: 1, borderStyle: "dashed", borderRadius: 14, gap: 6 },
 	emptyTree: { alignItems: "center", gap: 16, paddingVertical: 20 },
 	quick: { flexDirection: "row", gap: 10 },
-	quickBtn: { flex: 1, height: 64, borderRadius: 14, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 10 },
+	quickBtn: { flex: 1, height: 64, paddingHorizontal: 12, borderRadius: 14, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 10 },
 	split: { flexDirection: "row", gap: 24, alignItems: "flex-start" },
 	col: { flex: 1, gap: 20, minWidth: 0 },
 	pane: { borderWidth: 1, borderRadius: 16, padding: 20 },
