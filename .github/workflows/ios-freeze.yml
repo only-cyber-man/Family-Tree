@@ -1,89 +1,17 @@
-# Temporary: finds out why the iPhone app stops answering after "Link two people".
-name: iPhone freeze test (temporary)
+# Temporary: which Macs are free, and do they have what the store pictures need.
+name: Mac probe (temporary)
 on:
   push:
     branches: ["test/ios-freeze"]
 permissions:
   contents: read
-  actions: read
-concurrency:
-  group: ios-freeze-${{ github.sha }}
-  cancel-in-progress: true
 jobs:
-  js:
-    name: JavaScript ${{ matrix.name }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
+  probe:
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 5
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - name: "1.3.0"
-            ref: 28fd6fd5ac36ed1e976e9cc4e3ecae67fcd056f9
-          - name: "1.3.2"
-            ref: 29b1c6d8698e1d04126a6f0664c3be31b594f446
+        os: [macos-15, macos-latest, macos-26, macos-14]
     steps:
-      - uses: actions/checkout@v4
-        with:
-          path: tools
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ matrix.ref }}
-          path: src
-      - run: tools/.ci-freeze/stress/bundle.sh src main.hbc
-      - uses: actions/upload-artifact@v4
-        with:
-          name: js-${{ matrix.name }}
-          path: main.hbc
-  iphone:
-    name: ${{ matrix.name }} ${{ matrix.n }}
-    runs-on: macos-26
-    timeout-minutes: 60
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - name: "1.3.0"
-            n: one
-            app: app-released-1.3.0-28fd6fd5ac36ed1e976e9cc4e3ecae67fcd056f9
-          - name: "1.3.0"
-            n: two
-            app: app-released-1.3.0-28fd6fd5ac36ed1e976e9cc4e3ecae67fcd056f9
-          - name: "1.3.2"
-            n: one
-            app: app-final-c3ddb90727be4b3246e3c54816d834524683a0f4
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          path: tools
-      - name: Choose Xcode
-        run: |
-          newest=$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | tail -1)
-          sudo xcode-select -s "$newest"
-          xcodebuild -version
-      - uses: actions/cache/restore@v4
-        with:
-          path: built
-          key: ${{ matrix.app }}
-          fail-on-cache-miss: true
-      - name: Wait for the JavaScript
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          for _ in $(seq 90); do
-            gh run download "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" --name "js-${{ matrix.name }}" --dir js 2> /dev/null && break
-            sleep 5
-          done
-          ls -l js/main.hbc
-      - name: Let it drive itself
-        env:
-          IOS: "26"
-          PART: stress5
-          JS: js/main.hbc
-        run: tools/.ci-freeze/run.sh "$(ls -d built/*.app | head -1)"
-      - if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: stress-${{ matrix.name }}-${{ matrix.n }}
-          path: /tmp/ft
-          if-no-files-found: ignore
+      - run: sw_vers -productVersion; ls -d /Applications/Xcode_*.app; xcrun simctl list runtimes | grep iOS; xcrun simctl list devices available | grep -E "Pro Max|iPad Pro 13|Duo" | sort | uniq -c
