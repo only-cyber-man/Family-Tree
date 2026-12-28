@@ -16,6 +16,11 @@ for (const [lang, all] of Object.entries(texts)) {
 		} else if ([...text].length > limit) complain(`${lang}: ${name} has ${[...text].length} characters, ${limit} fit`);
 		else if (UNTRUE.test(text)) complain(`${lang}: ${name} says "${UNTRUE.exec(text)[0]}"`);
 	}
+	if (!apple) continue;
+	// An extra page can only pick from the app's own keywords, and each one works for a single page.
+	const left = new Set(all.apple_keywords.split(","));
+	for (const page of ["page_gifts", "page_related", "page_dates"])
+		for (const word of (all[`${page}_keywords`] ?? "").split(",")) if (!left.delete(word)) complain(`${lang}: ${page} cannot use the keyword "${word}"`);
 }
 for (const [store, locales] of Object.entries(stores)) for (const [locale, lang] of Object.entries(locales)) if (!texts[lang]) complain(`${store} ${locale}: no texts for "${lang}"`);
 console.log(bad ? `${bad} to fix` : "all texts fit");
