@@ -1,5 +1,5 @@
 import { answerWithin, PHOTO_WITHIN_MS, READ_WITHIN_MS, SAVE_WITHIN_MS } from "../answer";
-import { createNode, createRelationship, listTrees } from "../api";
+import { createNode, createRelationship, deleteRelationship, listTrees } from "../api";
 import { isNetworkError } from "../errors";
 
 jest.mock("../secureStorage", () => ({ getSecure: async () => null, setSecure: async () => undefined, deleteSecure: async () => undefined }));
@@ -76,6 +76,25 @@ describe("a save whose answer gets lost", () => {
 
 		expect(await createRelationship(link)).toMatchObject(link);
 		expect(saved).toHaveLength(1);
+	});
+
+	it("can be a delete: trying again finds it gone, which is what was asked for", async () => {
+		let there = true;
+		send.mockImplementation(async (_url: string, init: RequestInit) => {
+			if (!there) return json({ status: 404, message: "Not found.", data: {} }, 404);
+			if (init.method === "GET") return json(link);
+			there = false;
+			return never();
+		});
+		const first = follow(deleteRelationship(link.id));
+		await jest.advanceTimersByTimeAsync(SAVE_WITHIN_MS);
+		expect(isNetworkError(first.error)).toBe(true);
+		await expect(deleteRelationship(link.id)).resolves.toBeUndefined();
+	});
+
+	it("does not take a delete that is not allowed for one that is done", async () => {
+		send.mockImplementation(async (_url: string, init: RequestInit) => (init.method === "GET" ? json(link) : json({ status: 404, message: "Not found.", data: {} }, 404)));
+		await expect(deleteRelationship(link.id)).rejects.toMatchObject({ status: 404 });
 	});
 
 	it("is given longer when it carries a photo", async () => {

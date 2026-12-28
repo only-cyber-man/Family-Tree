@@ -81,6 +81,8 @@ export default function AddRelationship() {
 				after();
 			} catch (e) {
 				haptics.error();
+				// "Relationship added" is about the one before.
+				setDone(null);
 				setFailed({ message: saveErrorMessage(e, T.save.theRelationship), retry: () => write(list.slice(saved), what, after) });
 			} finally {
 				setBusy(false);

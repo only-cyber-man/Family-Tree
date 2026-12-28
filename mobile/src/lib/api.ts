@@ -2,7 +2,7 @@ import { getT } from "../i18n";
 import { answerWithin, PHOTO_WITHIN_MS } from "./answer";
 import { toISODate } from "./dates";
 import { isNotFound } from "./errors";
-import { changedFields, createOnce, isIdTaken } from "./idempotent";
+import { changedFields, createOnce, deleteOnce, isIdTaken } from "./idempotent";
 import { nodeForm } from "./nodeForm";
 import { pb } from "./pb";
 import type {
@@ -192,7 +192,11 @@ export async function setNodeUser(id: string, userId: string): Promise<NodeRecor
 }
 
 export async function deleteNode(id: string): Promise<void> {
-	await pb.collection("ft_nodes").delete(id);
+	await deleteOnce(
+		() => pb.collection("ft_nodes").delete(id),
+		() => pb.collection("ft_nodes").getOne(id),
+		isNotFound,
+	);
 }
 
 /**
@@ -249,7 +253,11 @@ export async function listNodeRelationships(treeId: string, nodeId: string): Pro
 }
 
 export async function deleteRelationship(id: string): Promise<void> {
-	await pb.collection("ft_relationships").delete(id);
+	await deleteOnce(
+		() => pb.collection("ft_relationships").delete(id),
+		() => pb.collection("ft_relationships").getOne(id),
+		isNotFound,
+	);
 }
 
 // ---- gifts (../src/lib/celebrations/store.ts) ----
