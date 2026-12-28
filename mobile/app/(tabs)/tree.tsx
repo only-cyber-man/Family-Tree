@@ -233,7 +233,7 @@ export default function TreeTab() {
 				onLongPress={owner ? nodeMenu : undefined}
 				focusId={focusId}
 				onRequestFocus={focus}
-				insets={{ top: topOffset + 60 + (chips.length ? 40 : 0), bottom: focusId && !showPanel ? sheetRoom : bottomInset + 70 }}
+				insets={{ top: topOffset + 60 + (chips.length ? 40 : 0), bottom: focusId && selectedId && !showPanel ? sheetRoom : bottomInset + 70 }}
 				treeKey={full.tree.id}
 				onAwayChange={setAway}
 				homeId={homeId}

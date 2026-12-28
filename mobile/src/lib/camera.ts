@@ -68,15 +68,27 @@ export function fitCamera(b: Bounds, vp: Viewport, padding = 24, maxK = 1): Came
 	return centerOn({ x: (b.minX + b.maxX) / 2, y: (b.minY + b.maxY) / 2 }, k, vp);
 }
 
+/** A focused family may shrink to this, cards included; any smaller and the names could not be read. */
+export const MIN_FOCUS_SCALE = 0.65;
+
+/** What the header, the person's sheet and a small margin leave free for a focused family. */
+export function focusRoom(vp: Viewport, margin = 8): { width: number; height: number } {
+	return { width: vp.width - margin * 2, height: vp.height - (vp.insetTop ?? 0) - (vp.insetBottom ?? 0) - margin * 2 };
+}
+
 /**
- * Everybody in focus where there is room for them, otherwise the person in the middle.
- * On narrow phones the outermost cards may lose up to `spill` of their empty edge.
+ * Everybody in focus, smaller where there is little room. Where that is not
+ * enough in one direction, the person is in the middle of it and the rest is a
+ * swipe away. `k` keeps a zoom chosen by hand.
  */
-export function focusCamera(person: Point, b: Bounds, k: number, vp: Viewport, spill = 22): Camera {
-	const height = vp.height - (vp.insetTop ?? 0) - (vp.insetBottom ?? 0);
-	const fitsWidth = (b.maxX - b.minX) * k <= vp.width + spill * 2;
-	const fitsHeight = (b.maxY - b.minY) * k <= height - 16;
-	return centerOn({ x: fitsWidth ? (b.minX + b.maxX) / 2 : person.x, y: fitsHeight ? (b.minY + b.maxY) / 2 : person.y }, k, vp);
+export function focusCamera(person: Point, b: Bounds, vp: Viewport, k?: number): Camera {
+	const room = focusRoom(vp);
+	const w = b.maxX - b.minX;
+	const h = b.maxY - b.minY;
+	const shrink = (s: number) => (s >= MIN_FOCUS_SCALE ? Math.min(1, s) : 1);
+	const scale = k ?? Math.min(shrink(room.width / w), shrink(room.height / h));
+	const fits = (need: number, have: number) => need * scale <= have + 0.5;
+	return centerOn({ x: fits(w, room.width) ? (b.minX + b.maxX) / 2 : person.x, y: fits(h, room.height) ? (b.minY + b.maxY) / 2 : person.y }, scale, vp);
 }
 
 /** Translation limits so content stays within reach: bounds + slack. */

@@ -162,7 +162,7 @@ export function layoutByBirthYear(persons: Person[], edges: Edge[], opts: Layout
 	return { positions, bands, bounds: { minX, minY, maxX, maxY }, firstYear };
 }
 
-export const FOCUS = { parentDy: -190, partnerDx: 170, childDy: 220, rowGap: 162, stackDy: 95 } as const;
+export const FOCUS = { parentDy: -190, partnerDx: 170, childDy: 220, rowGap: 162, stackDy: 95, minRows: 0.6 } as const;
 
 export interface FocusLayout {
 	positions: Record<string, Point>;
@@ -185,8 +185,18 @@ export interface FocusPeople {
  * the left, children below; in-laws continue the row of their generation, and
  * everyone else (former partners, friends) gets a row at the bottom. Somebody
  * in two groups stands in the first.
+ *
+ * `room` is the height there is between the middles of the first and the last
+ * row: with less than they would like, rows move closer together.
  */
-export function focusLayout(center: { id: string; at: Point }, rel: FocusPeople): FocusLayout {
+export function focusLayout(center: { id: string; at: Point }, rel: FocusPeople, room = Infinity): FocusLayout {
+	const roomy = placeFocus(center, rel, 1);
+	const ys = Object.values(roomy.positions).map((p) => p.y);
+	const rows = Math.max(...ys) - Math.min(...ys);
+	return rows <= room ? roomy : placeFocus(center, rel, Math.max(FOCUS.minRows, room / rows));
+}
+
+function placeFocus(center: { id: string; at: Point }, rel: FocusPeople, near: number): FocusLayout {
 	const { x, y } = center.at;
 	const positions: Record<string, Point> = { [center.id]: { x, y } };
 	const ring: Record<string, number> = { [center.id]: 0 };
@@ -204,16 +214,21 @@ export function focusLayout(center: { id: string; at: Point }, rel: FocusPeople)
 		rest.forEach((id, i) => put(id, { x: x + from + i * FOCUS.rowGap, y: y + dy }, r));
 		return main.length + rest.length > 0;
 	};
+	// Stacked siblings reach up and down: the rows above and below stay clear of them.
+	const stacked = rel.siblings?.length ?? 0;
+	const clear = FOCUS.stackDy + 80;
+	const up = Math.min(FOCUS.parentDy * near, stacked > 2 ? -clear : 0);
+	const down = Math.max(FOCUS.childDy * near, stacked > 1 ? clear : 0);
 	fresh(rel.partners).forEach((id, i) => put(id, { x: x + FOCUS.partnerDx * (i + 1), y }, 1));
-	row(rel.parents, rel.inLawParents ?? [], FOCUS.parentDy, 2);
-	const below = row(rel.children, rel.inLawChildren ?? [], FOCUS.childDy, 3);
+	row(rel.parents, rel.inLawParents ?? [], up, 2);
+	const below = row(rel.children, rel.inLawChildren ?? [], down, 3);
 	// Three to a column, the middle one beside the person.
 	fresh(rel.siblings).forEach((id, i) => put(id, { x: x - FOCUS.partnerDx * (Math.floor(i / 3) + 1), y: y + [0, 1, -1][i % 3] * FOCUS.stackDy }, 1));
 	// Between the children's columns, so that no line runs behind a child.
 	const others = fresh(rel.others);
 	const childCount = Object.values(ring).filter((r) => r === 3).length;
 	const shift = below && childCount % 2 === others.length % 2 ? FOCUS.rowGap / 2 : 0;
-	others.forEach((id, i) => put(id, { x: x + (i - (others.length - 1) / 2) * FOCUS.rowGap + shift, y: y + (below ? FOCUS.childDy * 1.75 : FOCUS.childDy) }, 3));
+	others.forEach((id, i) => put(id, { x: x + (i - (others.length - 1) / 2) * FOCUS.rowGap + shift, y: y + (below ? down + FOCUS.childDy * 0.75 * near : down) }, 3));
 	return { positions, ring };
 }
 

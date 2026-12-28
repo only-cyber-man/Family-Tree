@@ -1,6 +1,6 @@
-import { clamp, fitCamera, focusCamera, isAwayFrom, panLimits, rubberBand, screenToWorld, worldToScreen, zoomAt, easeStandard, visibleWorld } from "../camera";
+import { clamp, fitCamera, focusCamera, focusRoom, isAwayFrom, MIN_FOCUS_SCALE, panLimits, rubberBand, screenToWorld, worldToScreen, zoomAt, easeStandard, visibleWorld, type Viewport } from "../camera";
 import { arrowPath, edgeGeometry, edgeMayBeVisible, edgeStyle } from "../edges";
-import { DEFAULT_LAYOUT, focusLayout, layoutByBirthYear } from "../layout";
+import { boundsOf, DEFAULT_LAYOUT, focusLayout, layoutByBirthYear, type FocusPeople } from "../layout";
 import { selectLod } from "../lod";
 import { graph } from "./fixtures";
 
@@ -84,19 +84,63 @@ describe("level of detail", () => {
 });
 
 describe("camera", () => {
-	it("shows everybody in focus when they fit, and otherwise keeps the person in the middle", () => {
-		const phone = { width: 411, height: 891, insetTop: 100, insetBottom: 191 };
-		const person = { x: 0, y: 0 };
-		// A partner on the right, parents above, children below.
-		const family = { minX: -156, maxX: 245, minY: -225, maxY: 255 };
-		expect(worldToScreen(focusCamera(person, family, 1, phone), { x: 44.5, y: 15 })).toEqual({ x: 205.5, y: 400 });
-		// Narrow phones too, with a sliver of the outer cards past the edge.
-		expect(worldToScreen(focusCamera(person, family, 1, { ...phone, width: 360 }), { x: 245, y: 0 }).x).toBeLessThanOrEqual(382);
-		// With a sibling on the left as well it is too wide for a phone, but not too tall.
-		const wide = focusCamera(person, { ...family, minX: -245 }, 1, phone);
-		expect(worldToScreen(wide, { x: 0, y: 15 })).toEqual({ x: 205.5, y: 400 });
-		// The person's sheet covers the lower half: not enough height.
-		expect(worldToScreen(focusCamera(person, family, 1, { ...phone, insetBottom: 491 }), person).y).toBe(250);
+	describe("a person in focus", () => {
+		const phone = { width: 411, height: 914, insetTop: 100, insetBottom: 114 };
+		const half = { x: 75, y: 35 };
+		const seen = (rel: Partial<FocusPeople>, vp: Viewport) => {
+			const at = { x: 1000, y: 700 };
+			const f = focusLayout({ id: "me", at }, { parents: ["p0", "p1"], partners: ["w"], children: ["c0", "c1"], ...rel }, focusRoom(vp).height - half.y * 2);
+			const cam = focusCamera(at, boundsOf(Object.values(f.positions), half), vp);
+			const cards = Object.fromEntries(Object.entries(f.positions).map(([id, p]) => [id, worldToScreen(cam, p)]));
+			const free = (id: string) => {
+				const c = cards[id], w = half.x * cam.k, h = half.y * cam.k;
+				return c.x - w >= 0 && c.x + w <= vp.width && c.y - h >= (vp.insetTop ?? 0) && c.y + h <= vp.height - (vp.insetBottom ?? 0);
+			};
+			const apart = Object.values(f.positions).every((p, i, all) => all.slice(i + 1).every((q) => Math.abs(p.x - q.x) >= 160 || Math.abs(p.y - q.y) >= 80));
+			return { cam, cards, apart, hidden: Object.keys(cards).filter((id) => !free(id)) };
+		};
+		const sheet = (vp: Viewport) => ({ ...vp, insetBottom: 83 + Math.round((vp.height - 59 - 83) * 0.38) });
+
+		it("has everybody around, full size where there is room", () => {
+			const v = seen({}, { ...phone, width: 440 });
+			expect(v.cam.k).toBe(1);
+			expect(v.hidden).toEqual([]);
+			// The whole family is centred, not the person.
+			expect(v.cards.me.x).toBe(220 - 44.5);
+		});
+
+		it("has everybody above the open sheet, on small phones too", () => {
+			for (const [width, height] of [[440, 956], [411, 914], [393, 852], [375, 812], [466, 678], [360, 740]]) {
+				const vp = sheet({ width, height, insetTop: height > 700 ? 119 : 84 });
+				for (const rel of [{}, { siblings: ["s0"] }, { siblings: ["s0", "s1"] }, { others: ["o"] }]) {
+					const v = seen(rel, vp);
+					expect([width, height, rel, v.hidden, v.apart]).toEqual([width, height, rel, [], true]);
+					expect(v.cam.k).toBeGreaterThanOrEqual(MIN_FOCUS_SCALE);
+				}
+			}
+		});
+
+		it("moves rows closer before it makes cards smaller", () => {
+			const v = seen({ partners: [] }, sheet({ width: 440, height: 852, insetTop: 119 }));
+			expect(v.cam.k).toBe(1);
+			expect(v.cards.me.y - v.cards.p0.y).toBeLessThan(190);
+			expect(v.cards.me.y - v.cards.p0.y).toBeGreaterThanOrEqual(190 * 0.6);
+		});
+
+		it("keeps rows clear of stacked siblings", () => {
+			for (const n of [2, 3, 7]) expect(seen({ siblings: Array.from({ length: n }, (_, i) => `s${i}`) }, sheet({ width: 360, height: 640, insetTop: 84 })).apart).toBe(true);
+		});
+
+		it("stays on the person, readable, when there are too many for the width", () => {
+			const v = seen({ children: ["c0", "c1", "c2", "c3", "c4", "c5"] }, phone);
+			expect(v.cards.me.x).toBeCloseTo(phone.width / 2, 5);
+			expect(v.cam.k).toBe(1);
+			expect(v.hidden).not.toContain("me");
+		});
+
+		it("keeps a zoom chosen by hand", () => {
+			expect(focusCamera({ x: 0, y: 0 }, { minX: -156, maxX: 245, minY: -225, maxY: 255 }, phone, 0.4).k).toBe(0.4);
+		});
 	});
 
 	const vp = { width: 400, height: 800 };

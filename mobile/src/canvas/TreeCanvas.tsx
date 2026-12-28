@@ -10,6 +10,7 @@ import {
 	easeStandard,
 	fitCamera,
 	focusCamera,
+	focusRoom,
 	isAwayFrom,
 	lerpCamera,
 	MAX_SCALE,
@@ -143,6 +144,8 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 	const preFocus = useRef<Camera | null>(null);
 	const appliedFocus = useRef<string | null>(null);
 	const appliedLayout = useRef<typeof layout | null>(null);
+	const appliedRoom = useRef<Viewport | null>(null);
+	const focusCam = useRef<Camera | null>(null);
 	const pendingCenter = useRef<string | null>(null);
 	useEffect(() => {
 		if (!fit || !viewport || initFor.current === treeKey) return;
@@ -249,15 +252,19 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 	// Re-runs when the layout / viewport arrive, so a focus requested before
 	// the canvas was mounted (e.g. "Focus on tree" from another tab) applies.
 	// While focused, a data change (people / relationships edited, added,
-	// synced) recomputes the focus layout instead of keeping frozen positions.
+	// synced) recomputes the focus layout instead of keeping frozen positions,
+	// and more or less room (sheet closed, phone unfolded) fits the family again
+	// unless somebody has moved it by hand.
 	useEffect(() => {
 		if (!viewport || !fit) return;
 		const sameFocus = focusId === appliedFocus.current;
-		if (sameFocus && (!focusId || layout === appliedLayout.current)) return;
+		const moved = !raf.current && !!focusCam.current && isAwayFrom({ x: lx.value, y: ly.value, k: lk.value }, focusCam.current, 2);
+		if (sameFocus && (!focusId || (layout === appliedLayout.current && (viewport === appliedRoom.current || moved)))) return;
 		if (focusId && !layout.positions[focusId]) return;
 		const refresh = sameFocus && !!focusId;
 		appliedFocus.current = focusId;
 		appliedLayout.current = layout;
+		appliedRoom.current = viewport;
 		if (focusId) {
 			const rel = relativesOf(graph, focusId, visible.edges);
 			const only = (ps: Person[]) => ps.filter((p) => visible.personIds.has(p.id)).map((p) => p.id);
@@ -269,17 +276,19 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 				inLawParents: only(rel.inLawParents),
 				inLawChildren: only(rel.inLawChildren),
 				others: only(rel.others),
-			});
+			}, focusRoom(viewport).height - NODE_SIZE.full.h);
 			const op: Record<string, number> = {};
 			for (const id of Object.keys(layout.positions)) op[id] = fl.positions[id] ? 1 : 0;
 			if (!preFocus.current) preFocus.current = { x: lx.value, y: ly.value, k: lk.value };
+			const family = boundsOf(Object.keys(fl.ring).map((id) => fl.positions[id]), { x: NODE_SIZE.full.w / 2, y: NODE_SIZE.full.h / 2 });
+			// A refresh keeps the zoom the person chose.
+			focusCam.current = focusCamera(fl.positions[focusId], family, viewport, refresh && moved ? lk.value : undefined);
 			runTransition({
 				to: { pos: { ...layout.positions, ...fl.positions }, op },
 				ring: refresh ? {} : fl.ring,
 				duration: refresh ? motion.base : motion.focus,
 				stagger: refresh ? 0 : 30,
-				// A refresh keeps the zoom the person chose, not one the opening animation is passing through.
-				camTo: focusCamera(fl.positions[focusId], boundsOf(Object.keys(fl.ring).map((id) => fl.positions[id]), { x: NODE_SIZE.full.w / 2, y: NODE_SIZE.full.h / 2 }), refresh && !raf.current ? lk.value : 1, viewport),
+				camTo: focusCam.current,
 				onDone: refresh ? undefined : () => haptics.success(),
 			});
 		} else if (displayRef.current) {
@@ -314,8 +323,9 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 		(sx: number, sy: number): string | null => {
 			const c = { x: lx.value, y: ly.value, k: lk.value };
 			const box = NODE_SIZE[lod];
-			const hw = Math.max(box.w, 44) / 2;
-			const hh = Math.max(box.h, 44) / 2;
+			const z = display ? Math.min(1, c.k) : 1;
+			const hw = Math.max(box.w * z, 44) / 2;
+			const hh = Math.max(box.h * z, 44) / 2;
 			let best: string | null = null;
 			let bestD = Infinity;
 			for (const [id, p] of Object.entries(positionsRef.current)) {
@@ -463,7 +473,9 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 	let content: React.ReactNode = null;
 	if (cam && size) {
 		const toS = (p: Point) => ({ x: p.x * cam.k + cam.x, y: p.y * cam.k + cam.y });
-		const box = NODE_SIZE[lod];
+		// In focus, cards shrink with the family instead of covering each other.
+		const z = display ? Math.min(1, cam.k) : 1;
+		const box = { w: NODE_SIZE[lod].w * z, h: NODE_SIZE[lod].h * z };
 		const inView = (s: Point, pad = 0) => s.x > -MARGIN - pad && s.x < size.width + MARGIN + pad && s.y > -MARGIN - pad && s.y < size.height + MARGIN + pad;
 		const screen: Record<string, Point> = {};
 		for (const [id, p] of Object.entries(positions)) screen[id] = toS(p);
@@ -504,7 +516,7 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 			edgeEls.push(
 				<G key={e.id} opacity={op}>
 					<Path d={g.d} stroke={st.color} strokeWidth={st.width} strokeDasharray={st.dash} strokeLinecap="round" fill="none" />
-					{st.arrow ? <Path d={arrowPath(g.end, g.angle, 7 * 1)} fill={st.color} /> : null}
+					{st.arrow ? <Path d={arrowPath(g.end, g.angle, 7 * z)} fill={st.color} /> : null}
 				</G>,
 			);
 			if (sel && lod === "full" && !display) {
@@ -558,8 +570,7 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 				);
 				continue;
 			}
-			const w = box.w;
-			const h = box.h;
+			const { w, h } = NODE_SIZE[lod];
 			const x = s.x - w / 2;
 			const y = s.y - h / 2;
 			const rx = lod === "full" ? 12 : 10;
@@ -613,12 +624,12 @@ export const TreeCanvas = forwardRef<CanvasHandle, TreeCanvasProps>(function Tre
 						source={{ uri }}
 						recyclingKey={uri}
 						accessible={false}
-						style={{ position: "absolute", left: MARGIN + ax - av / 2, top: MARGIN + s.y - av / 2, width: av, height: av, borderRadius: av / 2, opacity: op * veil * fade }}
+						style={{ position: "absolute", left: MARGIN + s.x + (ax - av / 2 - s.x) * z, top: MARGIN + s.y - (av / 2) * z, width: av * z, height: av * z, borderRadius: (av / 2) * z, opacity: op * veil * fade }}
 					/>,
 				);
 			}
 			nodeEls.push(
-				<G key={p.id} opacity={op}>
+				<G key={p.id} opacity={op} transform={z < 1 ? [z, 0, 0, z, s.x * (1 - z), s.y * (1 - z)] : undefined}>
 					{card}
 					<G opacity={veil}>
 						<Circle cx={ax} cy={s.y} r={av / 2} fill={nc.border} />
