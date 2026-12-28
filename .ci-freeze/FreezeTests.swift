@@ -177,6 +177,12 @@ final class Robot {
 
 	/// From, relation and To, all by tapping rows (or typing the second name).
 	func fill(from person: String, typing: Bool = false) -> Bool {
+		// Suggestions can push the list of people below the screen's edge.
+		for _ in 0..<3 {
+			if let label = wait("From"), let row = find(person, below: label.frame.maxY + 20), row.frame.maxY < screen.maxY - 40 { break }
+			drag(CGPoint(x: 200, y: 700), CGPoint(x: 200, y: 420))
+			pause(0.8)
+		}
 		guard let label = wait("From"), let row = find(person, below: label.frame.maxY + 20) else {
 			say("\(person) is not on the list")
 			shot("no-from")
@@ -416,7 +422,6 @@ final class Robot {
 		pause(5)
 		let me = CGPoint(x: screen.midX, y: screen.maxY * 0.475)
 		shot("tree")
-		look("tree", at: me)
 		drag(CGPoint(x: 230, y: 560), CGPoint(x: 130, y: 480))
 		pause(1.2)
 		shot("tree-after-drag")
@@ -432,6 +437,14 @@ final class Robot {
 		say("after the tap, the person's sheet is seen at: \(seen("Focus", 3))")
 		shot("tree-after-tap")
 		say("tap on a person: \(find("Focus") != nil ? "opened" : "nothing")")
+		for held in [0.05, 0.12, 0.3] {
+			if let away = find("Close") { tap(away.center); pause(1.5) }
+			let before = find("Focus") != nil
+			press(me, held)
+			pause(1.8)
+			say("a press of \(held) s on a person: \(before ? "the sheet did not close before" : find("Focus") != nil ? "opened" : "nothing")")
+		}
+		shot("tree-after-presses")
 		press(me, 0.7)
 		pause(1.5)
 		shot("tree-after-long-press")
@@ -456,7 +469,6 @@ final class Robot {
 				pause(3)
 				shot("focus")
 				say("focus from Home, blocked for up to \(String(format: "%.1f", blocked(3))) s")
-				look("focus", at: CGPoint(x: 200, y: 300))
 				tap(CGPoint(x: 200, y: 300))
 				pause(1.5)
 				shot("focus-after-tap")

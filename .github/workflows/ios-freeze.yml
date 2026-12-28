@@ -17,11 +17,29 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: released-1.3.0
-            ref: 28fd6fd5ac36ed1e976e9cc4e3ecae67fcd056f9
+          - name: candidate
+            ref: 987016b04ac35a9934ffba505c18a3076cd171ff
+            ios: "26"
+            part: again
+            on: macos-latest
+            cpu: ""
+          - name: candidate
+            ref: 987016b04ac35a9934ffba505c18a3076cd171ff
+            ios: "26"
+            part: again
+            on: macos-26
+            cpu: ""
+          - name: final
+            ref: c3ddb90727be4b3246e3c54816d834524683a0f4
             ios: "26"
             part: tree
             on: macos-26
+            cpu: ""
+          - name: final
+            ref: c3ddb90727be4b3246e3c54816d834524683a0f4
+            ios: "26"
+            part: hold
+            on: macos-latest
             cpu: ""
     steps:
       - uses: actions/checkout@v4
