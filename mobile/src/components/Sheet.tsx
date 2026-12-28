@@ -1,8 +1,9 @@
 import BottomSheet, { BottomSheetBackdrop, BottomSheetFooter, BottomSheetScrollView, type BottomSheetBackdropProps, type BottomSheetFooterProps } from "@gorhom/bottom-sheet";
+import { useIsFocused } from "expo-router";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ComponentRef, type ReactNode } from "react";
 import { Keyboard, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, View } from "react-native";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
-import Animated, { Easing, FadeIn, SlideInRight } from "react-native-reanimated";
+import Animated, { Easing, FadeIn, runOnJS, SlideInRight, useAnimatedReaction, useSharedValue } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { motion } from "../theme/theme";
 import { useTheme } from "../theme/useTheme";
@@ -34,6 +35,23 @@ export function useSheetStyles() {
 		}),
 		[t],
 	);
+}
+
+/**
+ * Reports the height a sheet rests at; the result goes into the sheet's `animatedIndex`. The library's own onChange
+ * stays silent when the finger itself, not an animation, brings the sheet to its place: a person dragged all the way up
+ * by the content kept the short version, without "Add relationship".
+ */
+export function useSheetIndex(report?: (index: number) => void) {
+	const at = useSharedValue(-1);
+	useAnimatedReaction(
+		() => at.value,
+		(now, before) => {
+			if (report && now !== before && now >= 0 && now % 1 === 0) runOnJS(report)(now);
+		},
+		[report],
+	);
+	return at;
 }
 
 /** The dimmed area above a sheet. A tap on it always does something, otherwise the screen looks frozen. */
@@ -192,6 +210,18 @@ function BottomRouteSheet({
 	const insets = useSafeAreaInsets();
 	const s = useSheetStyles();
 	const close = useClose();
+	const at = useSheetIndex(onChange);
+	// A page whose sheet has left still takes every touch, so the app looks frozen. It is left behind when another page
+	// opens while the sheet slides away; it closes as soon as it is in front again.
+	const [gone, setGone] = useState(false);
+	const leave = useCallback(() => setGone(true), []);
+	const inFront = useIsFocused();
+	useEffect(() => {
+		if (!gone || !inFront) return;
+		close();
+		const id = setInterval(close, 1500);
+		return () => clearInterval(id);
+	}, [gone, inFront, close]);
 	const list = useRef<ComponentRef<typeof BottomSheetScrollView>>(null);
 	const body = useRef<View>(null);
 	const wanted = useRef<View | null>(null);
@@ -243,7 +273,7 @@ function BottomRouteSheet({
 				enablePanDownToClose
 				// The library default (true) makes iOS VoiceOver treat the sheet as one element and hide its contents.
 				accessible={false}
-				onClose={close}
+				onClose={leave}
 				animationConfigs={sheetOpenConfig}
 				backdropComponent={renderBackdrop}
 				keyboardBehavior="extend"
@@ -251,6 +281,7 @@ function BottomRouteSheet({
 				android_keyboardInputMode="adjustResize"
 				topInset={insets.top}
 				onChange={onChange}
+				animatedIndex={at}
 				footerComponent={footer ? renderFooter : undefined}
 				{...s}
 			>

@@ -12,7 +12,7 @@ import { FilterChip } from "../../src/components/Chip";
 import { useDelayed } from "../../src/components/Feedback";
 import { EmptyTreeIllustration } from "../../src/components/Illustrations";
 import { PersonSheetContent } from "../../src/components/PersonSheetContent";
-import { Backdrop, sheetOpenConfig, useSheetStyles } from "../../src/components/Sheet";
+import { Backdrop, sheetOpenConfig, useSheetIndex, useSheetStyles } from "../../src/components/Sheet";
 import { Text } from "../../src/components/Text";
 import { useCanWrite, useIsOwner, useMeInfo, usePictures, useToday, useVisibility } from "../../src/hooks/useTreeData";
 import { errorMessage } from "../../src/lib/errors";
@@ -58,6 +58,12 @@ export default function TreeTab() {
 	const [focusId, setFocusId] = useState<string | null>(null);
 	const [sheetIndex, setSheetIndex] = useState(-1);
 	const sheetIndexRef = useRef(-1);
+	const onSheet = useCallback((i: number) => {
+		sheetIndexRef.current = i;
+		setSheetIndex(i);
+		if (i === -1) setSelectedId(null);
+	}, []);
+	const sheetAt = useSheetIndex(onSheet);
 	const [away, setAway] = useState(false);
 	const showSpinner = useDelayed(status === "loading" && !full);
 	const chips = filterChips(filters, T);
@@ -155,11 +161,17 @@ export default function TreeTab() {
 					(i) => [edit, link, remove][i]?.(),
 				);
 			} else {
-				Alert.alert(p.name, undefined, [
-					{ text: T.common.edit, onPress: edit },
-					{ text: T.tree.addRelationship, onPress: link },
-					{ text: T.common.remove, style: "destructive", onPress: remove },
-				]);
+				// Android shows three buttons at most, so there is no room for Cancel; Back or a tap beside it closes it.
+				Alert.alert(
+					p.name,
+					undefined,
+					[
+						{ text: T.common.edit, onPress: edit },
+						{ text: T.tree.addRelationship, onPress: link },
+						{ text: T.common.remove, style: "destructive", onPress: remove },
+					],
+					{ cancelable: true },
+				);
 			}
 		},
 		[graph, owner, full, canWrite, router, removeNode, t.c.accent, T],
@@ -383,11 +395,8 @@ export default function TreeTab() {
 				topInset={insets.top}
 				animationConfigs={sheetOpenConfig}
 				backdropComponent={renderBackdrop}
-				onChange={(i) => {
-					sheetIndexRef.current = i;
-					setSheetIndex(i);
-					if (i === -1) setSelectedId(null);
-				}}
+				onChange={onSheet}
+				animatedIndex={sheetAt}
 				{...sheetStyles}
 			>
 				<BottomSheetScrollView contentContainerStyle={{ paddingHorizontal: 20, paddingTop: 6 }}>

@@ -117,7 +117,7 @@ export function PersonSheetContent({
 						await removeRelationship(row.edge.id, full.tree.id);
 						toast(T.person.relationshipRemoved, "success");
 					} catch (e) {
-						toast(errorMessage(e), "error");
+						toast(errorMessage(e, T), "error");
 					}
 				},
 			},
