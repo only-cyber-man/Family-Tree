@@ -16,6 +16,12 @@ export default async function SamplePage({ searchParams }: { searchParams: Recor
 		notFound();
 	}
 	return (
-		<Sample ui={await loadUi(getLocale())} relation={oneOf(RELATIONS, searchParams.relation)} occasion={oneOf(OCCASIONS, searchParams.occasion)} tone={oneOf(TONES, searchParams.tone)} />
+		<Sample
+			ui={await loadUi(getLocale())}
+			relation={oneOf(RELATIONS, searchParams.relation)}
+			occasion={oneOf(OCCASIONS, searchParams.occasion)}
+			tone={oneOf(TONES, searchParams.tone)}
+			names={searchParams}
+		/>
 	);
 }

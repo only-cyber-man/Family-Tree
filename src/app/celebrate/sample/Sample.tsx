@@ -3,11 +3,11 @@
 import { useMemo } from "react";
 import type { UiWords } from "@/lib/celebrations/words";
 import type { Occasion, Relation, Tone } from "@/lib/celebrations/types";
-import { saveGift, sampleBasis } from "@/lib/celebrations/sample";
+import { saveGift, sampleBasis, type SampleNames } from "@/lib/celebrations/sample";
 import { Studio } from "../Studio";
 
-export const Sample = ({ ui, relation, occasion, tone }: { ui: UiWords; relation: Relation; occasion: Occasion; tone: Tone }) => {
-	const basis = useMemo(() => sampleBasis(relation, occasion), [relation, occasion]);
+export const Sample = ({ ui, relation, occasion, tone, names }: { ui: UiWords; relation: Relation; occasion: Occasion; tone: Tone; names?: SampleNames }) => {
+	const basis = useMemo(() => sampleBasis(relation, occasion, names), [relation, occasion, names]);
 	return (
 		<Studio
 			basis={basis}

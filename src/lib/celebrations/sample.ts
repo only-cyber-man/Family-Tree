@@ -12,19 +12,23 @@ const DATE: Record<Occasion, string> = {
 	womens_day: "2027-03-08", mens_day: "2027-09-30", childrens_day: "2027-06-01",
 };
 
-export const sampleBasis = (relation: Relation, occasion: Occasion) => {
+/** Names from the address, for store pictures in every language: ?to=…&from=…&birth=…&date=…&children=A,B&grandchildren=C */
+export type SampleNames = Partial<Record<"to" | "from" | "birth" | "date" | "children" | "grandchildren", string>>;
+const below = (names?: string) => (names ? names.split(",").map((name) => ({ name, parent: 0 })) : []);
+
+export const sampleBasis = (relation: Relation, occasion: Occasion, names: SampleNames = {}) => {
 	const woman = WOMEN.test(relation);
-	const birth = BIRTH[relation] ?? "1988-09-12";
+	const birth = names.birth || (BIRTH[relation] ?? "1988-09-12");
 	const senior = Number(birth.slice(0, 4)) < 1980;
 	return {
 		tree: "",
 		person: "",
 		relation,
 		occasion,
-		date: DATE[occasion] || `2027${birth.slice(4)}`,
-		to: { name: woman ? "Maria Kowalska" : "Tomasz Kowalski", gender: woman ? ("female" as const) : ("male" as const), birth },
-		from: { name: "Zofia Wiśniewska", gender: "female" as const },
-		descendants: senior ? [[{ name: "Anna", parent: 0 }, { name: "Piotr", parent: 0 }], [{ name: "Zofia", parent: 0 }, { name: "Kuba", parent: 0 }]] : [],
+		date: names.date || DATE[occasion] || `2027${birth.slice(4)}`,
+		to: { name: names.to || (woman ? "Maria Kowalska" : "Tomasz Kowalski"), gender: woman ? ("female" as const) : ("male" as const), birth },
+		from: { name: names.from || "Zofia Wiśniewska", gender: "female" as const },
+		descendants: names.children ? [below(names.children), below(names.grandchildren)] : senior ? [[{ name: "Anna", parent: 0 }, { name: "Piotr", parent: 0 }], [{ name: "Zofia", parent: 0 }, { name: "Kuba", parent: 0 }]] : [],
 	};
 };
 
