@@ -28,7 +28,9 @@ list one addition only.
 
 # Photo sizes
 
-`ft_nodes.picture` must list the thumb sizes `100x100`, `200x200` (website) and
-`300x300` (app): collection `ft_nodes`, field `picture`, "Thumb sizes". Without
-them PocketBase answers every `?thumb=` request with the original, up to 5 MB
-per person. Nothing has to be converted: it makes a size when it is first asked.
+`ft_nodes.picture` lists the thumb sizes `100x100`, `200x200` (website) and
+`300x300` (app): collection `ft_nodes`, field `picture`, "Thumb sizes" (set in
+production on 2026-12-28). PocketBase always serves `100x100`; any other size
+that is not on the list comes back as the original, up to 5 MB per person.
+Nothing has to be converted: it makes a size when it is first asked. Cloudflare
+keeps what it once served for 30 days.
