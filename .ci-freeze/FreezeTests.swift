@@ -1105,7 +1105,127 @@ final class Robot {
 		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
 	}
 
+	// ---- random quick taps: pages closed and tabs changed at the same moment ----
+
+	/// Two or more fingers' worth of taps at exact moments (seconds from now).
+	func quick(_ touches: [(CGPoint, Double)]) {
+		let list = touches.map { [NSNumber(value: Double($0.0.x)), NSNumber(value: Double($0.0.y)), NSNumber(value: $0.1), NSNumber(value: $0.1 + 0.045)] }
+		if let wrong = FTTouch(list) {
+			say("exact taps: \(wrong)")
+			for (p, _) in touches { raw(p).tap() }
+		}
+	}
+
+	func swipe(_ a: CGPoint, _ b: CGPoint, _ seconds: Double, then p: CGPoint, after gap: Double) {
+		let list = [
+			[NSNumber(value: Double(a.x)), NSNumber(value: Double(a.y)), NSNumber(value: 0.0), NSNumber(value: seconds), NSNumber(value: Double(b.x)), NSNumber(value: Double(b.y))],
+			[NSNumber(value: Double(p.x)), NSNumber(value: Double(p.y)), NSNumber(value: seconds + gap), NSNumber(value: seconds + gap + 0.045)],
+		]
+		if let wrong = FTTouch(list) { say("exact swipe: \(wrong)") }
+	}
+
+	func spot(_ i: Int) -> CGPoint {
+		let unit = (screen.width - 16) / 5
+		return CGPoint(x: 8 + unit * (CGFloat(i) + 0.5), y: screen.maxY - 62)
+	}
+
+	func wild() {
+		var state = UInt64((try? String(contentsOfFile: "\(out)/only-wild", encoding: .utf8))?.trimmingCharacters(in: .whitespacesAndNewlines) ?? "") ?? 7
+		func dice(_ n: Int) -> Int {
+			state = state &* 6364136223846793005 &+ 1442695040888963407
+			return Int((state >> 33) % UInt64(n))
+		}
+		/// Mostly during the closing animation, sometimes after it.
+		func gap() -> Double { [0.02, 0.05, 0.08, 0.12, 0.16, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.7][dice(15)] }
+		func anyTab() -> CGPoint { spot([0, 1, 3, 4][dice(4)]) }
+		guard openApp() else { return }
+		clearQuestions()
+		tab("Tree")
+		pause(3)
+		tab("Home")
+		pause(1)
+		let kinds = ["search-cancel", "search-early", "form-cancel", "form-again", "accept-cancel", "accept-early", "focus", "path-back", "path-swipe", "gifts-swipe", "gifts-back", "plus-cancel", "plus-early", "trees", "tabs", "save-tab"]
+		let end = Date().addingTimeInterval(38 * 60)
+		var n = 0
+		while Date() < end {
+			n += 1
+			let kind = kinds[dice(kinds.count)]
+			let (a, b) = (gap(), gap())
+			let name = "\(n)-\(kind)"
+			say("---- \(name) \(a) \(b)")
+			// Home, scrolled to its top.
+			if find("Link two people") == nil { tab("Home"); pause(0.8) }
+			let home = nodes()
+			var ready = true
+			switch kind {
+			case "search-cancel", "search-early":
+				guard let field = find("Who are you looking for?", among: home) else { ready = false; break }
+				let cancelAt = CGPoint(x: screen.maxX - 47, y: 99)
+				if kind == "search-early" {
+					quick([(field.center, 0), (cancelAt, a + 0.1), (anyTab(), a + 0.1 + b)])
+				} else {
+					raw(field.center).tap()
+					guard let cancel = wait("Cancel", seconds: 4) else { ready = false; break }
+					pause(Double(dice(3)) * 0.4)
+					quick([(cancel.center, 0), (anyTab(), a)])
+				}
+			case "form-cancel", "form-again", "accept-cancel", "accept-early", "save-tab":
+				guard let link = find("Link two people", among: home), openForm(), let at = corners() else { ready = false; break }
+				if kind == "form-again" {
+					quick([(at.cancel, 0), (link.center, a), (at.cancel, a + 0.15 + b)])
+				} else if kind == "save-tab" {
+					guard fill(from: "Anna Klan003") else { ready = false; break }
+					quick([(at.add, 0), (anyTab(), 0.2 + a)])
+				} else if kind == "form-cancel" {
+					quick([(at.cancel, 0), (anyTab(), a)])
+				} else {
+					guard let s = find("Add: ", starts: true) else { ready = false; break }
+					quick(kind == "accept-early" ? [(s.center, 0), (at.cancel, a), (anyTab(), a + b)] : [(s.center, 0), (at.cancel, 0.9 + a), (anyTab(), 0.9 + a + b)])
+				}
+			case "focus", "path-back", "path-swipe":
+				guard let row = find("Maria turns", starts: true, among: home) else { ready = false; break }
+				raw(row.center).tap()
+				guard let focus = wait("Focus on tree", seconds: 4), let how = find("How are we related?") else { ready = false; break }
+				pause(0.4)
+				if kind == "focus" { quick([(focus.center, 0), (anyTab(), a)]); break }
+				raw(how.center).tap()
+				guard let back = wait("Back", seconds: 4) else { ready = false; break }
+				pause(0.6)
+				if kind == "path-back" {
+					quick([(back.center, 0), (CGPoint(x: 40, y: 90), a), (anyTab(), a + b)])
+				} else {
+					swipe(CGPoint(x: 200, y: back.frame.minY + 4), CGPoint(x: 200, y: screen.maxY - 30), 0.22, then: CGPoint(x: 40, y: 90), after: a)
+				}
+			case "gifts-swipe", "gifts-back":
+				guard let all = find("See all", among: home) else { ready = false; break }
+				raw(all.center).tap()
+				guard let back = wait("Back", seconds: 4) else { ready = false; break }
+				pause(0.6)
+				if kind == "gifts-back" { quick([(back.center, 0), (anyTab(), a)]) } else { swipe(CGPoint(x: 1, y: 420), CGPoint(x: 330, y: 425), 0.2, then: anyTab(), after: a) }
+			case "plus-cancel":
+				raw(spot(2)).tap()
+				guard let cancel = wait("Cancel", seconds: 4) else { ready = false; break }
+				pause(Double(dice(3)) * 0.4)
+				quick([(cancel.center, 0), (anyTab(), a)])
+			case "plus-early":
+				quick([(spot(2), 0), (CGPoint(x: 45, y: 160), a + 0.1), (anyTab(), a + 0.1 + b)])
+			case "trees":
+				quick([(CGPoint(x: 90, y: 90), 0), (CGPoint(x: 40, y: 90), a + 0.35), (anyTab(), a + 0.35 + b)])
+			default:
+				quick((0..<7).map { (anyTab(), Double($0) * (0.05 + a / 4)) })
+			}
+			pause(1.1)
+			if !ready { say("could not finish \(name) as planned") }
+			if find("Cancel") != nil || find("Link two people") == nil { putAway() }
+			if really(name) { say("OK \(name)"); continue }
+			_ = report(name)
+			guard openApp() else { return }
+		}
+		say("frozen: \(frozen.isEmpty ? "never" : frozen.joined(separator: ", "))")
+	}
+
 	func run() {
+		if FileManager.default.fileExists(atPath: "\(out)/only-wild") { return wild() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-real") { return evening() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-tree") { return treeOnly() }
 		if FileManager.default.fileExists(atPath: "\(out)/only-double") { return doubled() }

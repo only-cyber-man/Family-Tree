@@ -10,6 +10,7 @@ mkdir -p /tmp/ft && : > /tmp/ft/log.txt
 [ "${PART:-}" = photos ] && touch /tmp/ft/only-photos && export SAVE_DELAY_MS=300
 photo=/tmp/photo.jpg
 [ "${PART:-}" = real ] && touch /tmp/ft/only-real && photo= && export TIDY=1 DELAY_MS=200 SAVE_DELAY_MS=250
+case "${PART:-}" in wild*) echo "${PART#wild}" > /tmp/ft/only-wild; photo=; export DELAY_MS=200 SAVE_DELAY_MS=250 ;; esac
 [ "${PART:-}" = double ] && touch /tmp/ft/only-double && export SAVE_DELAY_MS=700
 # A 12 megapixel photo, like the ones phones take.
 python3 - <<'PY'
