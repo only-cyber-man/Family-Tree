@@ -17,18 +17,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: candidate
-            ref: 987016b04ac35a9934ffba505c18a3076cd171ff
-            ios: "26"
-            part: again
-            on: macos-latest
-            cpu: ""
-          - name: candidate
-            ref: 987016b04ac35a9934ffba505c18a3076cd171ff
-            ios: "26"
-            part: again
-            on: macos-26
-            cpu: ""
           - name: final
             ref: c3ddb90727be4b3246e3c54816d834524683a0f4
             ios: "26"
@@ -38,7 +26,7 @@ jobs:
           - name: final
             ref: c3ddb90727be4b3246e3c54816d834524683a0f4
             ios: "26"
-            part: hold
+            part: tree
             on: macos-latest
             cpu: ""
     steps:
