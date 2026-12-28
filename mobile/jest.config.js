@@ -6,7 +6,7 @@ module.exports = {
 	testPathIgnorePatterns: ["/node_modules/", "/android/", "/ios/", "/.expo/"],
 	moduleNameMapper: {
 		"^@/(.*)$": "<rootDir>/src/$1",
-		// The build the app uses; it is an ES module, so jest has to translate it.
+		// The code the app gets (pocketbase.es.mjs), under the name that jest translates.
 		"^pocketbase$": "<rootDir>/node_modules/pocketbase/dist/pocketbase.es.js",
 	},
 	transformIgnorePatterns: transformIgnorePatterns.map((p) => p.replace("(?!", "(?!pocketbase|")),
