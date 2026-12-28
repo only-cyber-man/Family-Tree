@@ -8,8 +8,20 @@ permissions:
   contents: read
   actions: read
 jobs:
+  js:
+    name: JavaScript
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: store/screens/ios/bundle.sh main.hbc
+      - uses: actions/upload-artifact@v4
+        with:
+          name: js
+          path: main.hbc
+          retention-days: 3
   shots:
     name: ${{ matrix.device }}
+    needs: js
     runs-on: macos-latest
     timeout-minutes: 30
     strategy:
@@ -25,6 +37,11 @@ jobs:
           path: built
           key: app-final-c3ddb90727be4b3246e3c54816d834524683a0f4
           fail-on-cache-miss: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: js
+          path: js
+      - run: ls -l built/*.app/main.jsbundle js/main.hbc && cp js/main.hbc "$(ls -d built/*.app | head -1)/main.jsbundle"
       - run: store/screens/ios/run.sh "$(ls -d built/*.app | head -1)" ${{ matrix.device }}
       - if: always()
         uses: actions/upload-artifact@v4

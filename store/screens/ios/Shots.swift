@@ -101,7 +101,7 @@ final class Shots: XCTestCase {
 				close.tap()
 				pause(1.2)
 			}
-			if !pad { drag(CGPoint(x: size.width * 0.6, y: size.height * 0.66), by: CGVector(dx: -78, dy: 60)); pause(0.8) }
+			if !pad { drag(CGPoint(x: size.width * 0.6, y: size.height * 0.66), by: CGVector(dx: 0, dy: 50)); pause(0.8) }
 			shot(lang, "tree")
 			XCUIDevice.shared.appearance = .dark
 			pause(1.6)
